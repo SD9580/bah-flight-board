@@ -26,6 +26,6 @@ jobs:
         run: |
           git config user.name "feed-test"
           git config user.email "feed-test@users.noreply.github.com"
-          git add test-results
+          git add test-results/report.md
           git commit -m "Feed test results" || echo "nothing to commit"
           git push
