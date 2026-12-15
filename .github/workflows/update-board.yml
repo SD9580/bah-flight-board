@@ -1,29 +1,60 @@
 name: Update flight board
+
+# How this stays running: GitHub's own scheduler did not start this job reliably, so each run
+# refreshes the board, waits, and then starts the next run itself. To start the chain, use
+# "Run workflow" on the Actions tab. To stop it, cancel the run in progress.
 on:
   workflow_dispatch:
   schedule:
-    # Hourly, 5 AM to 11 PM Eastern (times here are UTC). On the free AeroDataBox plan this
-    # uses about 38 of 400 monthly units a day. After upgrading, change to "*/15" for every 15 minutes.
-    - cron: "37 10-23,0-4 * * *"
+    - cron: "50 9 * * *"   # once a day (4:50 AM Eastern) as a restart in case the chain ever breaks
+
 permissions:
   contents: write
-concurrency: update-board
+  actions: write
+
+concurrency:
+  group: update-board      # only one chain at a time; an extra start waits, then replaces the next link
+  cancel-in-progress: false
+
+env:
+  # Minutes between refreshes. 60 uses about 38 of AeroDataBox's 400 free units a day.
+  # After upgrading the AeroDataBox plan, change to 15.
+  REFRESH_MINUTES: 60
+
 jobs:
   update:
     runs-on: ubuntu-latest
+    timeout-minutes: 120
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
-      - name: Pull flights
+      - name: Pull flights, trains and games (5 AM to 11 PM Eastern)
+        continue-on-error: true
         env:
           AERODATABOX_KEY: ${{ secrets.AERODATABOX_KEY }}
-        run: python scripts/fetch_board.py
+        run: |
+          hour=$(TZ=America/New_York date +%-H)
+          if [ "$hour" -ge 5 ] && [ "$hour" -le 23 ]; then
+            python scripts/fetch_board.py
+          else
+            echo "Overnight: no pull this hour."
+          fi
       - name: Publish
+        continue-on-error: true
         run: |
           git config user.name "board-update"
           git config user.email "board-update@users.noreply.github.com"
           git add data/board.json data/amtrak-timetable.json
           git commit -m "Update flight data" || echo "no change"
+          git pull --rebase origin main
           git push
+      - name: Wait until the next refresh is due
+        if: always()
+        run: sleep $(( (REFRESH_MINUTES - 2) * 60 ))
+      - name: Start the next run
+        if: always()
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh workflow run update-board.yml --ref main
