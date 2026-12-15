@@ -112,6 +112,33 @@ def trains(now):
     return sorted(rows, key=lambda r: r["sched"])
 
 
+# ---------- Bills home games, from ESPN's public schedule ----------
+def games(now):
+    out = []
+    for season in (now.year, now.year - 1):   # the season that started last fall runs into January
+        url = f"https://site.api.espn.com/apis/site/v2/sports/football/nfl/teams/buf/schedule?season={season}"
+        for e in get_json(url).get("events", []):
+            c = e["competitions"][0]
+            home = next(x for x in c["competitors"] if x["homeAway"] == "home")["team"]
+            away = next(x for x in c["competitors"] if x["homeAway"] == "away")["team"]
+            when = dt.datetime.fromisoformat(e["date"].replace("Z", "+00:00"))
+            if home.get("abbreviation") != "BUF" or when < now - dt.timedelta(hours=5):
+                continue
+            tv = ", ".join(b.get("media", {}).get("shortName", "") for b in c.get("broadcasts", []) if b.get("media"))
+            g = {"opp": away.get("shortDisplayName") or away.get("displayName", ""), "date": e["date"]}
+            if c.get("timeValid"):
+                g.update(k=when.strftime("%Y-%m-%dT%H:%M:%SZ"), tv=("On " + tv) if tv else "")
+            else:   # opponent and week are set, kickoff is not
+                wk = (e.get("week") or {}).get("number")
+                local = when.astimezone(ET)
+                g.update(k=None, when=f"Week {wk}, weekend of {local:%B} {local.day - 1}\u2013{local.day}" if wk else "Date to be set",
+                         tv="Kickoff time not yet set by the NFL")
+            out.append(g)
+        if out:
+            break
+    return sorted(out, key=lambda g: g["date"])
+
+
 def main():
     now = dt.datetime.now(ET)
     if len(sys.argv) > 1:
@@ -135,6 +162,14 @@ def main():
         print("Train feed failed, keeping the previous train list:", e)
         try:
             board["trains"] = json.load(open("data/board.json")).get("trains")
+        except Exception:
+            pass
+    try:
+        board["games"] = games(now)
+    except Exception as e:
+        print("Bills schedule failed, keeping the previous list:", e)
+        try:
+            board["games"] = json.load(open("data/board.json")).get("games")
         except Exception:
             pass
     json.dump(board, open("data/board.json", "w"), indent=1)

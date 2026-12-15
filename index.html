@@ -93,6 +93,8 @@ small{font-size:.5em;font-weight:600;margin-left:.18em;letter-spacing:.02em}
 .stitle svg{width:26px;height:26px;fill:none;stroke:var(--muted);stroke-width:2;flex:none}
 .stitle h2{font-size:27px;font-weight:700;letter-spacing:.1em;text-transform:uppercase}
 .stitle .rail-logo{display:none;height:24px}
+.stitle .team-logo{display:none;height:32px}
+.stitle .team-logo.ok{display:block}
 .stitle .rail-logo.ok{display:block}
 .stitle em{margin-left:auto;font-family:var(--body);font-style:normal;font-size:16px;font-weight:500;color:var(--muted)}
 .trow{display:grid;grid-template-columns:132px 1fr 300px 170px;column-gap:14px;align-items:center;height:55px;padding:0 18px;border-top:1px solid var(--line)}
@@ -121,7 +123,7 @@ small{font-size:.5em;font-weight:600;margin-left:.18em;letter-spacing:.02em}
     <div id="trains"></div>
   </div>
   <div class="panel">
-    <div class="stitle"><svg viewBox="0 0 24 24"><ellipse cx="12" cy="12" rx="10" ry="6" transform="rotate(-35 12 12)"/><path d="M9 15l6-6M10.5 11.5l2 2M12.5 9.5l2 2"/></svg><h2>Bills Game Day</h2><em>Highmark Stadium, Orchard Park</em></div>
+    <div class="stitle"><svg viewBox="0 0 24 24"><ellipse cx="12" cy="12" rx="10" ry="6" transform="rotate(-35 12 12)"/><path d="M9 15l6-6M10.5 11.5l2 2M12.5 9.5l2 2"/></svg><img class="team-logo" src="logos/BILLS.svg" alt="Buffalo Bills" onload="this.classList.add('ok');this.previousElementSibling.style.display='none'" onerror="this.remove()"><h2>Bills Game Day</h2><em>Highmark Stadium, Orchard Park</em></div>
     <div class="game">
       <div><div class="lab">Next home game</div><div class="match" id="match"></div><div class="sub" id="when"></div></div>
       <div><div class="lab">Kickoff in</div><div class="big" id="count"></div><div class="sub" id="tv"></div></div>
@@ -147,15 +149,15 @@ const DEP_WINDOW = [-30, 180]; // minutes around now: 30 min after departure, 3 
 const ARR_WINDOW = [-30, 120];
 // Scheduled passenger airlines only. Anything not listed here (cargo, charter, private) never reaches the board.
 const AIRLINES = {
-  WN:{n:'Southwest',c:'#2d4fb3'}, DL:{n:'Delta',c:'#a3222e'}, AA:{n:'American',c:'#4d6272'},
-  UA:{n:'United',c:'#1d3f94'}, B6:{n:'JetBlue',c:'#12366f'}, F9:{n:'Frontier',c:'#1c6b3c'}, MX:{n:'Breeze',c:'#256a96'},
-  SY:{n:'Sun Country',c:'#c4612a'}
+  WN:{n:'Southwest',c:'#2d4fb3',logo:'WN.svg'}, DL:{n:'Delta',c:'#a3222e'}, AA:{n:'American',c:'#4d6272'},
+  UA:{n:'United',c:'#1d3f94'}, B6:{n:'JetBlue',c:'#12366f'}, F9:{n:'Frontier',c:'#1c6b3c',logo:'F9.svg'}, MX:{n:'Breeze',c:'#256a96',logo:'MX.svg'},
+  SY:{n:'Sun Country',c:'#c4612a',logo:'SY.svg'}
 };
 const isScheduledPassenger = f => f.type === 'passenger' && !f.codeshare && !!AIRLINES[f.code];
 // Home games (kickoff in Eastern time). The live feed replaces this list.
 const GAMES = [
   {opp:'Bears', k:Date.parse('2026-12-19T20:20:00-05:00'), tv:'Saturday night on CBS'},
-  {opp:'Jets',  k:null, tv:'Week 18, date and time to be announced'}
+  {opp:'Jets',  k:null, when:'Week 18, weekend of January 9\u201310', tv:'Kickoff time not yet set by the NFL'}
 ];
 let LIVE = null;
 
@@ -234,7 +236,7 @@ function draw(dir, now){
   document.getElementById(dir).innerHTML = rows.map((f, i) => {
     const a = AIRLINES[f.code], [cls, txt, rowCls] = status(f, dir, now);
     return `<div class="row ${rowCls}" style="animation-delay:${i*45}ms">
-      <div class="logo" style="--c:${a.c}"><span>${a.n}</span><img src="logos/${f.code}.png" alt="${a.n}" onload="this.classList.add('ok')" onerror="this.remove()"></div>
+      <div class="logo" style="--c:${a.c}"><span>${a.n}</span><img src="logos/${a.logo || f.code + '.png'}" alt="${a.n}" onload="this.classList.add('ok')" onerror="this.remove()"></div>
       <div class="city fit">${f.city}</div><div class="flt">${f.flight}</div><div class="gate">${f.gate || ''}</div>
       <div class="time">${hm(f.sched)}</div><div class="st ${cls} fit">${txt}</div></div>`;
   }).join('');
@@ -271,7 +273,7 @@ function drawGame(now){
   document.getElementById('match').innerHTML = g.opp ? `Bills <span>vs</span> ${g.opp}` : 'Season complete';
   document.getElementById('tv').textContent = g.tv || '';
   document.getElementById('drive').innerHTML = drive + '<i>min</i>';
-  if (!k){ document.getElementById('when').textContent = 'Date to be announced'; document.getElementById('count').textContent = 'TBA'; document.getElementById('leave').textContent = 'Live traffic on game day'; return; }
+  if (!k){ document.getElementById('when').textContent = g.when || 'Date to be announced'; document.getElementById('count').textContent = 'TBA'; document.getElementById('leave').textContent = 'Live traffic on game day'; return; }
   document.getElementById('when').textContent = new Intl.DateTimeFormat('en-US',{timeZone:TZ,weekday:'long',month:'long',day:'numeric'}).format(k) + ' at ' + pf.format(k);
   const s = Math.floor((k - now) / 1000);
   document.getElementById('count').innerHTML = s <= 0 ? 'Game on' :
