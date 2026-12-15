@@ -49,7 +49,7 @@ small{font-size:.5em;font-weight:600;margin-left:.18em;letter-spacing:.02em}
 .boards{flex:none;display:grid;grid-template-columns:1fr 1fr;gap:20px;padding:16px 28px 0}
 .panel{background:var(--panel);border:1px solid var(--line);border-radius:6px;overflow:hidden}
 .ptitle{height:56px;display:flex;align-items:center;gap:14px;padding:0 18px;background:#221a1b;border-bottom:2px solid var(--gold)}
-.ptitle svg{width:34px;height:34px;fill:var(--gold);flex:none}
+.ptitle svg{width:34px;height:34px;fill:var(--muted);flex:none}
 .ptitle h2{font-size:40px;font-weight:700;letter-spacing:.1em;text-transform:uppercase}
 .ptitle .pg{margin-left:auto;font-family:var(--body);font-size:18px;font-weight:600;color:var(--muted);letter-spacing:.05em}
 .cols,.row{display:grid;grid-template-columns:112px 1fr 104px 58px 132px 158px;column-gap:12px;align-items:center;padding:0 16px}
@@ -65,7 +65,7 @@ small{font-size:.5em;font-weight:600;margin-left:.18em;letter-spacing:.02em}
 .logo img.ok{display:block}
 .city{font-size:44px;font-weight:600;white-space:nowrap;overflow:hidden;line-height:60px}
 .flt{font-size:30px;font-weight:500;color:#d9d2c6;white-space:nowrap}
-.gate{font-size:38px;font-weight:700;color:var(--gold)}
+.gate{font-size:38px;font-weight:700;color:var(--text)}
 .time{font-size:42px;font-weight:700;white-space:nowrap}
 .st{font-size:32px;font-weight:700;white-space:nowrap;overflow:hidden;line-height:44px}
 .st.ok{color:var(--ok)} .st.warn{color:var(--warn)} .st.bad{color:var(--bad)} .st.done{color:var(--muted);font-weight:600}
@@ -90,7 +90,7 @@ small{font-size:.5em;font-weight:600;margin-left:.18em;letter-spacing:.02em}
 <style>
 .strip{flex:1;min-height:0;display:grid;grid-template-columns:1fr 1fr;gap:20px;padding:16px 28px 0}
 .stitle{height:42px;display:flex;align-items:center;gap:12px;padding:0 18px;background:#221a1b;border-bottom:2px solid var(--gold)}
-.stitle svg{width:26px;height:26px;fill:none;stroke:var(--gold);stroke-width:2;flex:none}
+.stitle svg{width:26px;height:26px;fill:none;stroke:var(--muted);stroke-width:2;flex:none}
 .stitle h2{font-size:27px;font-weight:700;letter-spacing:.1em;text-transform:uppercase}
 .stitle .rail-logo{display:none;height:24px}
 .stitle .rail-logo.ok{display:block}
@@ -99,13 +99,14 @@ small{font-size:.5em;font-weight:600;margin-left:.18em;letter-spacing:.02em}
 .trow:nth-child(odd){background:var(--row-alt)}
 .trow .tt{font-size:34px;font-weight:700}
 .trow .tn{font-size:32px;font-weight:600;white-space:nowrap;overflow:hidden}
-.trow .tn b{color:var(--gold);font-weight:700;margin-right:10px}
+.trow .tn b{color:var(--text);font-weight:700;margin-right:10px}
+.trow .tn{color:#d9d2c6}
 .trow .to{font-size:28px;font-weight:500;color:#d9d2c6;white-space:nowrap}
 .trow .st{font-size:28px}
 .game{display:grid;grid-template-columns:1.2fr .95fr 1fr;height:166px}
 .game>div{padding:12px 20px 0;border-left:1px solid var(--line)}
 .game>div:first-child{border-left:0}
-.lab{font-family:var(--body);font-size:15px;font-weight:600;letter-spacing:.12em;text-transform:uppercase;color:var(--gold)}
+.lab{font-family:var(--body);font-size:15px;font-weight:600;letter-spacing:.12em;text-transform:uppercase;color:var(--muted)}
 
 .big{font-size:60px;font-weight:700;line-height:1.08;white-space:nowrap}
 .big i{font-style:normal;font-size:.48em;font-weight:600;color:var(--muted);margin:0 .32em 0 .06em}
