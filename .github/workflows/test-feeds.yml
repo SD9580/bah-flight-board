@@ -1,0 +1,31 @@
+name: Test flight feeds
+on:
+  workflow_dispatch:
+    inputs:
+      day:
+        description: "Day to test, YYYY-MM-DD (blank = today, Eastern time)"
+        required: false
+permissions:
+  contents: write
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Pull one day of BUF flights and write the report
+        env:
+          AEROAPI_KEY: ${{ secrets.AEROAPI_KEY }}
+          AERODATABOX_KEY: ${{ secrets.AERODATABOX_KEY }}
+        run: python scripts/test_feeds.py ${{ inputs.day }}
+      - name: Show the report on the run page
+        run: cat test-results/report.md >> "$GITHUB_STEP_SUMMARY"
+      - name: Save results to the repo
+        run: |
+          git config user.name "feed-test"
+          git config user.email "feed-test@users.noreply.github.com"
+          git add test-results
+          git commit -m "Feed test results" || echo "nothing to commit"
+          git push
