@@ -4,7 +4,7 @@ on:
   schedule:
     # Hourly, 5 AM to 11 PM Eastern (times here are UTC). On the free AeroDataBox plan this
     # uses about 38 of 400 monthly units a day. After upgrading, change to "*/15" for every 15 minutes.
-    - cron: "7 10-23,0-4 * * *"
+    - cron: "37 10-23,0-4 * * *"
 permissions:
   contents: write
 concurrency: update-board
