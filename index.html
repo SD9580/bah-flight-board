@@ -172,9 +172,9 @@ function rng(seed){ return () => { seed |= 0; seed = seed + 0x6D2B79F5 | 0; let 
 /* ---------- sample schedule (stands in for the live feed) ---------- */
 const ROUTES = [
  ['WN','Baltimore',5,1200],['WN','Chicago-Midway',3,2310],['WN','Orlando',3,1740],['WN','Tampa',2,3120],['WN','Las Vegas',1,880],['WN','Denver',1,2650],['WN','Nashville',1,1975],
- ['DL','Atlanta',5,2040],['DL','Detroit',4,5120],['DL','New York-JFK',3,4830],['DL','New York-LaGuardia',3,5410],['DL','Minneapolis',2,2760],
- ['AA','Charlotte',5,1630],['AA','Chicago-O\'Hare',3,3270],['AA','Philadelphia',3,5790],['AA','Washington-Reagan',3,5320],['AA','Dallas/Fort Worth',2,2480],
- ['UA','Newark',4,4310],['UA','Chicago-O\'Hare',3,1905],['UA','Washington-Dulles',3,4620],['UA','Denver',1,690],
+ ['DL','Atlanta',5,2040],['DL','Detroit',4,5120],['DL','New York-JFK',3,4830],['DL','New York-LGA',3,5410],['DL','Minneapolis',2,2760],
+ ['AA','Charlotte',5,1630],['AA','Chicago-O\'Hare',3,3270],['AA','Philadelphia',3,5790],['AA','DC-Reagan',3,5320],['AA','Dallas/Ft Worth',2,2480],
+ ['UA','Newark',4,4310],['UA','Chicago-O\'Hare',3,1905],['UA','DC-Dulles',3,4620],['UA','Denver',1,690],
  ['B6','New York-JFK',4,2100],['B6','Boston',3,1160],['B6','Orlando',2,2550],['B6','Fort Lauderdale',2,1320],['B6','Fort Myers',1,2890],
  ['F9','Orlando',1,1480],['F9','Atlanta',1,3310],['MX','Charleston',1,410]
 ];

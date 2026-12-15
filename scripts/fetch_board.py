@@ -16,9 +16,9 @@ ET = ZoneInfo("America/New_York")
 APPROVED = {"AA", "B6", "DL", "F9", "MX", "SY", "UA", "WN"}
 CITY = {  # how each airport reads on the board
     "ATL": "Atlanta", "BNA": "Nashville", "BOS": "Boston", "BWI": "Baltimore", "CHS": "Charleston",
-    "CLT": "Charlotte", "DCA": "Washington-Reagan", "DEN": "Denver", "DFW": "Dallas/Fort Worth",
-    "DTW": "Detroit", "EWR": "Newark", "FLL": "Fort Lauderdale", "IAD": "Washington-Dulles",
-    "JFK": "New York-JFK", "LAS": "Las Vegas", "LAX": "Los Angeles", "LGA": "New York-LaGuardia",
+    "CLT": "Charlotte", "DCA": "DC-Reagan", "DEN": "Denver", "DFW": "Dallas/Ft Worth",
+    "DTW": "Detroit", "EWR": "Newark", "FLL": "Fort Lauderdale", "IAD": "DC-Dulles",
+    "JFK": "New York-JFK", "LAS": "Las Vegas", "LAX": "Los Angeles", "LGA": "New York-LGA",
     "MCO": "Orlando", "MDW": "Chicago-Midway", "MIA": "Miami", "MSP": "Minneapolis", "MYR": "Myrtle Beach",
     "ORD": "Chicago-O'Hare", "PHL": "Philadelphia", "PHX": "Phoenix", "RDU": "Raleigh-Durham",
     "RSW": "Fort Myers", "SJU": "San Juan", "SRQ": "Sarasota", "TPA": "Tampa",
