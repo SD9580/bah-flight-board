@@ -644,5 +644,79 @@
    "est": "2026-12-16T05:15:00Z",
    "cancelled": false
   }
+ ],
+ "trains": [
+  {
+   "no": "48",
+   "name": "Lake Shore Limited",
+   "to": "New York",
+   "sched": "2026-12-15T14:05:00Z",
+   "late": 65,
+   "live": true
+  },
+  {
+   "no": "64",
+   "name": "Maple Leaf",
+   "to": "New York",
+   "sched": "2026-12-15T17:40:00Z",
+   "late": 11,
+   "live": true
+  },
+  {
+   "no": "63",
+   "name": "Maple Leaf",
+   "to": "Toronto",
+   "sched": "2026-12-15T20:19:00Z",
+   "late": 12,
+   "live": true
+  },
+  {
+   "no": "281",
+   "name": "Empire Service",
+   "to": "Niagara Falls",
+   "sched": "2026-12-15T23:34:00Z",
+   "late": 39,
+   "live": true
+  },
+  {
+   "no": "283",
+   "name": "Empire Service",
+   "to": "Niagara Falls",
+   "sched": "2026-12-16T02:21:00Z",
+   "late": 0,
+   "live": true
+  },
+  {
+   "no": "49",
+   "name": "Lake Shore Limited",
+   "to": "Chicago",
+   "sched": "2026-12-16T05:39:00Z",
+   "late": 0,
+   "live": true
+  },
+  {
+   "no": "48",
+   "name": "Lake Shore Limited",
+   "to": "New York",
+   "sched": "2026-12-16T14:05:00Z",
+   "late": 0,
+   "live": false
+  },
+  {
+   "no": "64",
+   "name": "Maple Leaf",
+   "to": "New York",
+   "sched": "2026-12-16T17:40:00Z",
+   "late": 0,
+   "live": false
+  },
+  {
+   "no": "63",
+   "name": "Maple Leaf",
+   "to": "Toronto",
+   "sched": "2026-12-16T20:19:00Z",
+   "late": 0,
+   "live": false
+  }
  ]
 }

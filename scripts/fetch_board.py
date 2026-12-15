@@ -66,6 +66,52 @@ def build(pages, now):
             "dep": out["dep"], "arr": out["arr"]}, dropped
 
 
+# ---------- Amtrak (Buffalo-Depew), from the Amtraker community feed ----------
+TRAIN_TO = {"New York Penn": "New York", "Chicago Union": "Chicago", "Toronto Union": "Toronto", "Boston South": "Boston"}
+TIMETABLE = "data/amtrak-timetable.json"   # scheduled Depew times learned from the live feed
+
+
+def get_json(url):
+    req = urllib.request.Request(url, headers={"User-Agent": "bah-flight-board (Buffalo Airport Hotel lobby display)"})
+    with urllib.request.urlopen(req, timeout=45) as r:
+        return json.load(r)
+
+
+def trains(now):
+    """Next trains at Depew. Running trains come live; trains not yet running come from the learned timetable."""
+    base = "https://api-v3.amtraker.com/v3"
+    try:
+        table = json.load(open(TIMETABLE))
+    except Exception:
+        table = {}
+    rows = []
+    for tid in get_json(f"{base}/stations/BUF").get("BUF", {}).get("trains", []):
+        num = tid.split("-")[0]
+        for run in get_json(f"{base}/trains/{tid}").get(num, []):
+            stop = next((s for s in run.get("stations", []) if s.get("code") == "BUF"), None)
+            if run.get("trainID") != tid or not stop or not stop.get("schDep"):
+                continue
+            sch = dt.datetime.fromisoformat(stop["schDep"])
+            est = dt.datetime.fromisoformat(stop.get("dep") or stop["schDep"])
+            name, to = run.get("routeName", ""), TRAIN_TO.get(run.get("destName"), run.get("destName", ""))
+            table[num] = {"name": name, "to": to, "time": sch.astimezone(ET).strftime("%H:%M")}
+            rows.append({"no": num, "name": name, "to": to, "sched": sch.astimezone(dt.timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ"),
+                         "late": max(0, round((est - sch).total_seconds() / 60)), "live": True})
+    live = {(r["no"], r["sched"][:10]) for r in rows}
+    for num, t in table.items():   # fill in trains that have not started their run yet
+        hh, mm = map(int, t["time"].split(":"))
+        nxt = now.replace(hour=hh, minute=mm, second=0, microsecond=0)
+        if nxt <= now:
+            nxt += dt.timedelta(days=1)
+        u = nxt.astimezone(dt.timezone.utc)
+        near = any(r["no"] == num and abs((dt.datetime.fromisoformat(r["sched"].replace("Z", "+00:00")) - u).total_seconds()) < 3 * 3600 for r in rows)
+        if not near:
+            rows.append({"no": num, "name": t["name"], "to": t["to"], "sched": u.strftime("%Y-%m-%dT%H:%M:%SZ"), "late": 0, "live": False})
+    os.makedirs("data", exist_ok=True)
+    json.dump(table, open(TIMETABLE, "w"), indent=1, sort_keys=True)
+    return sorted(rows, key=lambda r: r["sched"])
+
+
 def main():
     now = dt.datetime.now(ET)
     if len(sys.argv) > 1:
@@ -83,6 +129,14 @@ def main():
     if not board["dep"] and not board["arr"]:
         sys.exit("Feed returned no airline flights; keeping the previous board.json")  # fail loudly, never publish an empty board
     os.makedirs("data", exist_ok=True)
+    try:
+        board["trains"] = trains(now)
+    except Exception as e:   # a train-feed problem must never blank the flights
+        print("Train feed failed, keeping the previous train list:", e)
+        try:
+            board["trains"] = json.load(open("data/board.json")).get("trains")
+        except Exception:
+            pass
     json.dump(board, open("data/board.json", "w"), indent=1)
     print(f"{len(board['dep'])} departures, {len(board['arr'])} arrivals kept; {dropped} rows dropped")
 

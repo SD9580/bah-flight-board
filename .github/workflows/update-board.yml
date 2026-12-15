@@ -24,6 +24,6 @@ jobs:
         run: |
           git config user.name "board-update"
           git config user.email "board-update@users.noreply.github.com"
-          git add data/board.json
+          git add data/board.json data/amtrak-timetable.json
           git commit -m "Update flight data" || echo "no change"
           git push

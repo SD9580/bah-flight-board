@@ -92,6 +92,8 @@ small{font-size:.5em;font-weight:600;margin-left:.18em;letter-spacing:.02em}
 .stitle{height:42px;display:flex;align-items:center;gap:12px;padding:0 18px;background:#221a1b;border-bottom:2px solid var(--gold)}
 .stitle svg{width:26px;height:26px;fill:none;stroke:var(--gold);stroke-width:2;flex:none}
 .stitle h2{font-size:27px;font-weight:700;letter-spacing:.1em;text-transform:uppercase}
+.stitle .rail-logo{display:none;height:26px;background:#fff;padding:3px 8px;border-radius:3px}
+.stitle .rail-logo.ok{display:block}
 .stitle em{margin-left:auto;font-family:var(--body);font-style:normal;font-size:16px;font-weight:500;color:var(--muted)}
 .trow{display:grid;grid-template-columns:132px 1fr 300px 170px;column-gap:14px;align-items:center;height:55px;padding:0 18px;border-top:1px solid var(--line)}
 .trow:nth-child(odd){background:var(--row-alt)}
@@ -114,7 +116,7 @@ small{font-size:.5em;font-weight:600;margin-left:.18em;letter-spacing:.02em}
 </style>
 <section class="strip">
   <div class="panel">
-    <div class="stitle"><svg viewBox="0 0 24 24"><rect x="5" y="3" width="14" height="14" rx="3"/><path d="M5 11h14M9 21l2-4M15 21l-2-4M9 14h.01M15 14h.01"/></svg><h2>Amtrak</h2><em>Buffalo-Depew Station</em></div>
+    <div class="stitle"><svg viewBox="0 0 24 24"><rect x="5" y="3" width="14" height="14" rx="3"/><path d="M5 11h14M9 21l2-4M15 21l-2-4M9 14h.01M15 14h.01"/></svg><h2>Amtrak</h2><img class="rail-logo" src="logos/AMTRAK.png" alt="Amtrak" onload="this.classList.add('ok');this.previousElementSibling.style.display='none'" onerror="this.remove()"><em>Buffalo-Depew Station</em></div>
     <div id="trains"></div>
   </div>
   <div class="panel">
@@ -257,7 +259,7 @@ function drawTrains(now){
   list = list.map(t => ({...t, sched:+new Date(t.sched)})).filter(t => t.sched + (t.late||0)*60e3 > now - 5*60e3).sort((a,b) => a.sched - b.sched).slice(0,3);
   document.getElementById('trains').innerHTML = list.map(t =>
     `<div class="trow"><div class="tt">${hm(t.sched)}</div><div class="tn fit"><b>${t.no}</b>${t.name}</div><div class="to">to ${t.to}</div>
-     <div class="st ${t.late ? 'warn' : 'ok'}">${t.late ? t.late + ' min late' : 'On time'}</div></div>`).join('');
+     <div class="st ${t.live === false ? 'done' : t.late >= 5 ? 'warn' : 'ok'}">${t.live === false ? 'Scheduled' : t.late >= 5 ? t.late + ' min late' : 'On time'}</div></div>`).join('');
   fit();
 }
 
@@ -293,9 +295,9 @@ async function load(){
   try {
     const r = await fetch('data/board.json', {cache:'no-store'});
     if (r.ok){ LIVE = await r.json(); const stale = Date.now() - new Date(LIVE.updated) > STALE_MINUTES*60e3, tag = document.getElementById('tag');
-      const note = stale ? 'FLIGHT DATA MAY BE OUT OF DATE' : !LIVE.trains ? 'TRAIN TIMES AND DRIVE TIME ARE SAMPLES' : '';
+      const note = stale ? 'FLIGHT DATA MAY BE OUT OF DATE' : !LIVE.trains ? 'TRAIN TIMES AND DRIVE TIME ARE SAMPLES' : !LIVE.driveMin ? 'DRIVE TIME IS A SAMPLE' : '';
       tag.textContent = note; tag.style.display = note ? '' : 'none';
-      document.getElementById('src').textContent = LIVE.source ? 'Flight data: ' + LIVE.source + '.' : ''; }
+      document.getElementById('src').textContent = (LIVE.source ? 'Flight data: ' + LIVE.source + '. ' : '') + (LIVE.trains ? 'Train status: Amtraker.' : ''); }
   } catch (e) { /* no live feed yet: keep the sample schedule */ }
 }
 scale(); addEventListener('resize', scale);

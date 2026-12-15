@@ -1,0 +1,32 @@
+{
+ "281": {
+  "name": "Empire Service",
+  "time": "18:34",
+  "to": "Niagara Falls"
+ },
+ "283": {
+  "name": "Empire Service",
+  "time": "21:21",
+  "to": "Niagara Falls"
+ },
+ "48": {
+  "name": "Lake Shore Limited",
+  "time": "09:05",
+  "to": "New York"
+ },
+ "49": {
+  "name": "Lake Shore Limited",
+  "time": "00:39",
+  "to": "Chicago"
+ },
+ "63": {
+  "name": "Maple Leaf",
+  "time": "15:19",
+  "to": "Toronto"
+ },
+ "64": {
+  "name": "Maple Leaf",
+  "time": "12:40",
+  "to": "New York"
+ }
+}
