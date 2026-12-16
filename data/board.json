@@ -1,47 +1,7 @@
 {
- "updated": "2026-12-16T14:24:22Z",
+ "updated": "2026-12-16T15:22:36Z",
  "source": "AeroDataBox",
  "dep": [
-  {
-   "type": "passenger",
-   "code": "WN",
-   "flight": "WN 2912",
-   "city": "Orlando",
-   "gate": "",
-   "sched": "2026-12-16T12:05:00Z",
-   "est": "2026-12-16T12:57:00Z",
-   "cancelled": false
-  },
-  {
-   "type": "passenger",
-   "code": "AA",
-   "flight": "AA 2359",
-   "city": "Chicago-O'Hare",
-   "gate": "",
-   "sched": "2026-12-16T12:53:00Z",
-   "est": "2026-12-16T12:59:00Z",
-   "cancelled": false
-  },
-  {
-   "type": "passenger",
-   "code": "B6",
-   "flight": "B6 216",
-   "city": "Boston",
-   "gate": "",
-   "sched": "2026-12-16T13:00:00Z",
-   "est": "2026-12-16T13:04:00Z",
-   "cancelled": false
-  },
-  {
-   "type": "passenger",
-   "code": "WN",
-   "flight": "WN 845",
-   "city": "Chicago-Midway",
-   "gate": "",
-   "sched": "2026-12-16T13:05:00Z",
-   "est": "2026-12-16T13:19:00Z",
-   "cancelled": false
-  },
   {
    "type": "passenger",
    "code": "UA",
@@ -54,22 +14,12 @@
   },
   {
    "type": "passenger",
-   "code": "WN",
-   "flight": "WN 852",
-   "city": "Tampa",
-   "gate": "",
-   "sched": "2026-12-16T13:25:00Z",
-   "est": "2026-12-16T13:33:00Z",
-   "cancelled": false
-  },
-  {
-   "type": "passenger",
    "code": "B6",
    "flight": "B6 635",
    "city": "San Juan",
    "gate": "",
    "sched": "2026-12-16T14:05:00Z",
-   "est": "2026-12-16T14:19:00Z",
+   "est": "2026-12-16T14:20:00Z",
    "cancelled": false
   },
   {
@@ -89,7 +39,7 @@
    "city": "Detroit",
    "gate": "",
    "sched": "2026-12-16T14:15:00Z",
-   "est": "2026-12-16T14:15:00Z",
+   "est": "2026-12-16T14:51:00Z",
    "cancelled": false
   },
   {
@@ -506,26 +456,6 @@
  "arr": [
   {
    "type": "passenger",
-   "code": "WN",
-   "flight": "WN 3865",
-   "city": "Baltimore",
-   "gate": "",
-   "sched": "2026-12-16T13:25:00Z",
-   "est": "2026-12-16T13:16:00Z",
-   "cancelled": false
-  },
-  {
-   "type": "passenger",
-   "code": "DL",
-   "flight": "DL 4639",
-   "city": "Detroit",
-   "gate": "",
-   "sched": "2026-12-16T13:34:00Z",
-   "est": "2026-12-16T13:34:00Z",
-   "cancelled": false
-  },
-  {
-   "type": "passenger",
    "code": "DL",
    "flight": "DL 5366",
    "city": "New York-LGA",
@@ -561,7 +491,7 @@
    "city": "Philadelphia",
    "gate": "",
    "sched": "2026-12-16T15:18:00Z",
-   "est": "2026-12-16T14:46:00Z",
+   "est": "2026-12-16T14:48:00Z",
    "cancelled": false
   },
   {
@@ -571,7 +501,7 @@
    "city": "Chicago-Midway",
    "gate": "",
    "sched": "2026-12-16T15:40:00Z",
-   "est": "2026-12-16T15:18:00Z",
+   "est": "2026-12-16T15:35:00Z",
    "cancelled": false
   },
   {
@@ -581,7 +511,7 @@
    "city": "Newark",
    "gate": "",
    "sched": "2026-12-16T15:42:00Z",
-   "est": "2026-12-16T14:51:00Z",
+   "est": "2026-12-16T15:16:00Z",
    "cancelled": false
   },
   {
@@ -591,7 +521,7 @@
    "city": "New York-JFK",
    "gate": "",
    "sched": "2026-12-16T15:43:00Z",
-   "est": "2026-12-16T15:01:00Z",
+   "est": "2026-12-16T15:05:00Z",
    "cancelled": false
   },
   {
@@ -601,7 +531,7 @@
    "city": "New York-LGA",
    "gate": "",
    "sched": "2026-12-16T15:46:00Z",
-   "est": "2026-12-16T15:40:00Z",
+   "est": "2026-12-16T15:23:00Z",
    "cancelled": false
   },
   {
@@ -611,7 +541,7 @@
    "city": "Chicago-O'Hare",
    "gate": "",
    "sched": "2026-12-16T15:56:00Z",
-   "est": "2026-12-16T15:18:00Z",
+   "est": "2026-12-16T15:21:00Z",
    "cancelled": false
   },
   {
@@ -631,7 +561,7 @@
    "city": "Detroit",
    "gate": "",
    "sched": "2026-12-16T16:24:00Z",
-   "est": "2026-12-16T15:44:00Z",
+   "est": "2026-12-16T16:01:00Z",
    "cancelled": false
   },
   {
@@ -641,7 +571,7 @@
    "city": "DC-Reagan",
    "gate": "",
    "sched": "2026-12-16T16:42:00Z",
-   "est": "2026-12-16T16:17:00Z",
+   "est": "2026-12-16T15:59:00Z",
    "cancelled": false
   },
   {
@@ -711,7 +641,7 @@
    "city": "Boston",
    "gate": "",
    "sched": "2026-12-16T18:20:00Z",
-   "est": "2026-12-16T18:20:00Z",
+   "est": "2026-12-16T17:49:00Z",
    "cancelled": false
   },
   {
@@ -721,7 +651,7 @@
    "city": "New York-LGA",
    "gate": "",
    "sched": "2026-12-16T18:29:00Z",
-   "est": "2026-12-16T18:19:00Z",
+   "est": "2026-12-16T18:50:00Z",
    "cancelled": false
   },
   {
@@ -943,6 +873,56 @@
    "sched": "2026-12-16T23:44:00Z",
    "est": "2026-12-16T23:44:00Z",
    "cancelled": false
+  },
+  {
+   "type": "passenger",
+   "code": "B6",
+   "flight": "B6 415",
+   "city": "Boston",
+   "gate": "",
+   "sched": "2026-12-17T01:04:00Z",
+   "est": "2026-12-17T01:04:00Z",
+   "cancelled": false
+  },
+  {
+   "type": "passenger",
+   "code": "B6",
+   "flight": "B6 1586",
+   "city": "Orlando",
+   "gate": "",
+   "sched": "2026-12-17T01:20:00Z",
+   "est": "2026-12-17T01:20:00Z",
+   "cancelled": false
+  },
+  {
+   "type": "passenger",
+   "code": "UA",
+   "flight": "UA 4189",
+   "city": "Chicago-O'Hare",
+   "gate": "",
+   "sched": "2026-12-17T01:44:00Z",
+   "est": "2026-12-17T01:49:00Z",
+   "cancelled": false
+  },
+  {
+   "type": "passenger",
+   "code": "WN",
+   "flight": "WN 988",
+   "city": "Denver",
+   "gate": "",
+   "sched": "2026-12-17T01:45:00Z",
+   "est": "2026-12-17T01:45:00Z",
+   "cancelled": false
+  },
+  {
+   "type": "passenger",
+   "code": "WN",
+   "flight": "WN 2042",
+   "city": "Chicago-Midway",
+   "gate": "",
+   "sched": "2026-12-17T01:50:00Z",
+   "est": "2026-12-17T01:50:00Z",
+   "cancelled": false
   }
  ],
  "trains": [
@@ -975,7 +955,7 @@
    "name": "Lake Shore Limited",
    "to": "New York",
    "sched": "2026-12-16T14:05:00Z",
-   "late": 10,
+   "late": 26,
    "live": true
   },
   {
