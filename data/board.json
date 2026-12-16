@@ -1,17 +1,7 @@
 {
- "updated": "2026-12-16T21:12:17Z",
+ "updated": "2026-12-16T22:10:35Z",
  "source": "AeroDataBox",
  "dep": [
-  {
-   "type": "passenger",
-   "code": "UA",
-   "flight": "UA 4381",
-   "city": "Chicago-O'Hare",
-   "gate": "",
-   "sched": "2026-12-16T18:53:00Z",
-   "est": "2026-12-16T19:51:00Z",
-   "cancelled": false
-  },
   {
    "type": "passenger",
    "code": "B6",
@@ -24,32 +14,12 @@
   },
   {
    "type": "passenger",
-   "code": "UA",
-   "flight": "UA 4291",
-   "city": "DC-Dulles",
-   "gate": "",
-   "sched": "2026-12-16T20:00:00Z",
-   "est": "2026-12-16T20:36:00Z",
-   "cancelled": false
-  },
-  {
-   "type": "passenger",
-   "code": "DL",
-   "flight": "DL 5296",
-   "city": "New York-JFK",
-   "gate": "",
-   "sched": "2026-12-16T20:20:00Z",
-   "est": "2026-12-16T20:29:00Z",
-   "cancelled": false
-  },
-  {
-   "type": "passenger",
    "code": "AA",
    "flight": "AA 5866",
    "city": "Philadelphia",
    "gate": "",
    "sched": "2026-12-16T20:34:00Z",
-   "est": "2026-12-16T20:53:00Z",
+   "est": "2026-12-16T20:54:00Z",
    "cancelled": false
   },
   {
@@ -114,12 +84,12 @@
   },
   {
    "type": "passenger",
-   "code": "WN",
-   "flight": "WN 854",
-   "city": "Tampa",
+   "code": "DL",
+   "flight": "DL 5796",
+   "city": "New York-LGA",
    "gate": "",
-   "sched": "2026-12-16T23:30:00Z",
-   "est": "2026-12-16T23:30:00Z",
+   "sched": "2026-12-16T23:28:00Z",
+   "est": "2026-12-16T23:28:00Z",
    "cancelled": false
   },
   {
@@ -127,6 +97,16 @@
    "code": "AA",
    "flight": "AA 3956",
    "city": "DC-Reagan",
+   "gate": "",
+   "sched": "2026-12-16T23:30:00Z",
+   "est": "2026-12-16T23:30:00Z",
+   "cancelled": false
+  },
+  {
+   "type": "passenger",
+   "code": "WN",
+   "flight": "WN 854",
+   "city": "Tampa",
    "gate": "",
    "sched": "2026-12-16T23:30:00Z",
    "est": "2026-12-16T23:30:00Z",
@@ -231,17 +211,7 @@
    "city": "New York-LGA",
    "gate": "",
    "sched": "2026-12-16T18:29:00Z",
-   "est": "2026-12-16T22:07:00Z",
-   "cancelled": false
-  },
-  {
-   "type": "passenger",
-   "code": "WN",
-   "flight": "WN 498",
-   "city": "Nashville",
-   "gate": "",
-   "sched": "2026-12-16T20:15:00Z",
-   "est": "2026-12-16T20:32:00Z",
+   "est": "2026-12-16T22:51:00Z",
    "cancelled": false
   },
   {
@@ -251,7 +221,7 @@
    "city": "Detroit",
    "gate": "",
    "sched": "2026-12-16T20:19:00Z",
-   "est": "2026-12-16T21:37:00Z",
+   "est": "2026-12-16T22:09:00Z",
    "cancelled": false
   },
   {
@@ -271,7 +241,7 @@
    "city": "Chicago-Midway",
    "gate": "",
    "sched": "2026-12-16T21:00:00Z",
-   "est": "2026-12-16T21:44:00Z",
+   "est": "2026-12-16T21:48:00Z",
    "cancelled": false
   },
   {
@@ -281,7 +251,7 @@
    "city": "Baltimore",
    "gate": "",
    "sched": "2026-12-16T21:30:00Z",
-   "est": "2026-12-16T20:59:00Z",
+   "est": "2026-12-16T22:24:00Z",
    "cancelled": false
   },
   {
@@ -301,7 +271,7 @@
    "city": "New York-LGA",
    "gate": "",
    "sched": "2026-12-16T22:30:00Z",
-   "est": "2026-12-16T23:16:00Z",
+   "est": "2026-12-16T23:18:00Z",
    "cancelled": false
   },
   {
@@ -341,7 +311,7 @@
    "city": "DC-Reagan",
    "gate": "",
    "sched": "2026-12-16T23:00:00Z",
-   "est": "2026-12-16T22:23:00Z",
+   "est": "2026-12-16T22:35:00Z",
    "cancelled": false
   },
   {
@@ -351,7 +321,7 @@
    "city": "Charlotte",
    "gate": "",
    "sched": "2026-12-16T23:07:00Z",
-   "est": "2026-12-16T22:45:00Z",
+   "est": "2026-12-16T22:59:00Z",
    "cancelled": false
   },
   {
@@ -361,7 +331,7 @@
    "city": "Chicago-O'Hare",
    "gate": "",
    "sched": "2026-12-16T23:09:00Z",
-   "est": "2026-12-16T22:39:00Z",
+   "est": "2026-12-16T22:55:00Z",
    "cancelled": false
   },
   {
@@ -371,7 +341,7 @@
    "city": "Newark",
    "gate": "",
    "sched": "2026-12-16T23:10:00Z",
-   "est": "2026-12-16T22:47:00Z",
+   "est": "2026-12-16T22:39:00Z",
    "cancelled": false
   },
   {
@@ -401,7 +371,7 @@
    "city": "Philadelphia",
    "gate": "",
    "sched": "2026-12-16T23:37:00Z",
-   "est": "2026-12-16T23:32:00Z",
+   "est": "2026-12-16T22:56:00Z",
    "cancelled": false
   },
   {
@@ -431,7 +401,7 @@
    "city": "Orlando",
    "gate": "",
    "sched": "2026-12-17T01:20:00Z",
-   "est": "2026-12-17T01:20:00Z",
+   "est": "2026-12-17T00:55:00Z",
    "cancelled": false
   },
   {
@@ -451,7 +421,7 @@
    "city": "Denver",
    "gate": "",
    "sched": "2026-12-17T01:45:00Z",
-   "est": "2026-12-17T02:17:00Z",
+   "est": "2026-12-17T02:10:00Z",
    "cancelled": false
   },
   {
@@ -461,7 +431,7 @@
    "city": "Chicago-Midway",
    "gate": "",
    "sched": "2026-12-17T01:50:00Z",
-   "est": "2026-12-17T01:50:00Z",
+   "est": "2026-12-17T01:18:00Z",
    "cancelled": false
   },
   {
@@ -521,7 +491,7 @@
    "city": "Tampa",
    "gate": "",
    "sched": "2026-12-17T03:45:00Z",
-   "est": "2026-12-17T04:32:00Z",
+   "est": "2026-12-17T04:48:00Z",
    "cancelled": false
   },
   {
@@ -541,7 +511,7 @@
    "city": "New York-LGA",
    "gate": "",
    "sched": "2026-12-17T03:56:00Z",
-   "est": "2026-12-17T04:20:00Z",
+   "est": "2026-12-17T04:46:00Z",
    "cancelled": false
   },
   {
@@ -551,7 +521,7 @@
    "city": "Denver",
    "gate": "",
    "sched": "2026-12-17T03:57:00Z",
-   "est": "2026-12-17T03:54:00Z",
+   "est": "2026-12-17T03:47:00Z",
    "cancelled": false
   },
   {
@@ -561,7 +531,7 @@
    "city": "New York-LGA",
    "gate": "",
    "sched": "2026-12-17T03:58:00Z",
-   "est": "2026-12-17T03:52:00Z",
+   "est": "2026-12-17T04:40:00Z",
    "cancelled": false
   },
   {
@@ -646,14 +616,6 @@
   }
  ],
  "trains": [
-  {
-   "no": "284",
-   "name": "Empire Service",
-   "to": "New York",
-   "sched": "2026-12-16T12:39:00Z",
-   "late": 18,
-   "live": true
-  },
   {
    "no": "48",
    "name": "Lake Shore Limited",
