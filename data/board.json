@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T08:37:19Z",
+ "updated": "2026-12-17T08:50:35Z",
  "source": "buffaloairport.com",
  "dep": [
   {
@@ -501,6 +501,16 @@
    "sched": "2026-12-17T20:27:00Z",
    "est": "2026-12-17T20:27:00Z",
    "cancelled": false
+  },
+  {
+   "type": "passenger",
+   "code": "AA",
+   "flight": "AA 5866",
+   "city": "Philadelphia",
+   "gate": "4",
+   "sched": "2026-12-17T20:41:00Z",
+   "est": "2026-12-17T20:41:00Z",
+   "cancelled": false
   }
  ],
  "arr": [
@@ -852,7 +862,7 @@
    "live": true,
    "state": "enroute",
    "arr": "2026-12-17T13:53:00Z",
-   "miles": 261.1
+   "miles": 259.9
   },
   {
    "no": "64",
