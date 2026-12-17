@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T09:43:41Z",
+ "updated": "2026-12-17T09:56:58Z",
  "source": "buffaloairport.com",
  "dep": [
   {
@@ -9,7 +9,7 @@
    "city": "Orlando",
    "gate": "15",
    "sched": "2026-12-17T10:05:00Z",
-   "est": "2026-12-17T10:05:00Z",
+   "est": "2026-12-17T09:56:00Z",
    "cancelled": false
   },
   {
@@ -531,6 +531,26 @@
    "sched": "2026-12-17T21:00:00Z",
    "est": "2026-12-17T21:00:00Z",
    "cancelled": false
+  },
+  {
+   "type": "passenger",
+   "code": "UA",
+   "flight": "UA 4418",
+   "city": "Newark",
+   "gate": "",
+   "sched": "2026-12-17T21:47:00Z",
+   "est": "2026-12-17T21:47:00Z",
+   "cancelled": false
+  },
+  {
+   "type": "passenger",
+   "code": "WN",
+   "flight": "WN 818",
+   "city": "Denver",
+   "gate": "15",
+   "sched": "2026-12-17T21:55:00Z",
+   "est": "2026-12-17T21:55:00Z",
+   "cancelled": false
   }
  ],
  "arr": [
@@ -621,7 +641,7 @@
    "city": "Fort Lauderdale",
    "gate": "7",
    "sched": "2026-12-17T15:09:00Z",
-   "est": "2026-12-17T15:09:00Z",
+   "est": "2026-12-17T15:03:00Z",
    "cancelled": false
   },
   {
@@ -863,6 +883,26 @@
    "sched": "2026-12-17T21:15:00Z",
    "est": "2026-12-17T21:15:00Z",
    "cancelled": false
+  },
+  {
+   "type": "passenger",
+   "code": "WN",
+   "flight": "WN 988",
+   "city": "Denver",
+   "gate": "16",
+   "sched": "2026-12-17T21:50:00Z",
+   "est": "2026-12-17T22:00:00Z",
+   "cancelled": false
+  },
+  {
+   "type": "passenger",
+   "code": "UA",
+   "flight": "UA 5380",
+   "city": "Chicago-O'Hare",
+   "gate": "",
+   "sched": "2026-12-17T21:54:00Z",
+   "est": "2026-12-17T21:54:00Z",
+   "cancelled": false
   }
  ],
  "trains": [
@@ -895,7 +935,7 @@
    "live": true,
    "state": "enroute",
    "arr": "2026-12-17T13:55:00Z",
-   "miles": 231.0
+   "miles": 230.4
   },
   {
    "no": "64",
