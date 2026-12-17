@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T06:36:14Z",
+ "updated": "2026-12-17T06:49:31Z",
  "source": "buffaloairport.com",
  "dep": [
   {
@@ -441,6 +441,16 @@
    "sched": "2026-12-17T18:30:00Z",
    "est": "2026-12-17T18:30:00Z",
    "cancelled": false
+  },
+  {
+   "type": "passenger",
+   "code": "UA",
+   "flight": "UA 4735",
+   "city": "Chicago-O'Hare",
+   "gate": "",
+   "sched": "2026-12-17T18:38:00Z",
+   "est": "2026-12-17T18:38:00Z",
+   "cancelled": false
   }
  ],
  "arr": [
@@ -541,7 +551,7 @@
    "city": "New York-JFK",
    "gate": "25",
    "sched": "2026-12-17T05:15:00Z",
-   "est": "2026-12-17T07:48:00Z",
+   "est": "2026-12-17T07:47:00Z",
    "cancelled": false
   },
   {
@@ -801,7 +811,7 @@
    "live": true,
    "state": "enroute",
    "arr": "2026-12-17T13:53:00Z",
-   "miles": 325.2
+   "miles": 314.0
   },
   {
    "no": "64",
