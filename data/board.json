@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T11:43:24Z",
+ "updated": "2026-12-17T11:56:39Z",
  "source": "buffaloairport.com",
  "dep": [
   {
@@ -129,7 +129,7 @@
    "city": "Chicago-O'Hare",
    "gate": "14",
    "sched": "2026-12-17T11:30:00Z",
-   "est": "2026-12-17T11:30:00Z",
+   "est": "2026-12-17T11:44:00Z",
    "cancelled": false
   },
   {
@@ -149,7 +149,7 @@
    "city": "Boston",
    "gate": "1",
    "sched": "2026-12-17T12:00:00Z",
-   "est": "2026-12-17T12:00:00Z",
+   "est": "2026-12-17T11:53:00Z",
    "cancelled": false
   },
   {
@@ -159,7 +159,7 @@
    "city": "New York-JFK",
    "gate": "25",
    "sched": "2026-12-17T12:00:00Z",
-   "est": "2026-12-17T12:00:00Z",
+   "est": "2026-12-17T11:50:00Z",
    "cancelled": false
   },
   {
@@ -621,6 +621,16 @@
    "sched": "2026-12-17T23:41:00Z",
    "est": "2026-12-17T23:41:00Z",
    "cancelled": false
+  },
+  {
+   "type": "passenger",
+   "code": "AA",
+   "flight": "AA 6058",
+   "city": "Philadelphia",
+   "gate": "4",
+   "sched": "2026-12-17T23:44:00Z",
+   "est": "2026-12-17T23:44:00Z",
+   "cancelled": false
   }
  ],
  "arr": [
@@ -661,7 +671,7 @@
    "city": "New York-LGA",
    "gate": "22",
    "sched": "2026-12-17T14:19:00Z",
-   "est": "2026-12-17T14:19:00Z",
+   "est": "2026-12-17T14:05:00Z",
    "cancelled": false
   },
   {
@@ -691,7 +701,7 @@
    "city": "New York-JFK",
    "gate": "8",
    "sched": "2026-12-17T14:59:00Z",
-   "est": "2026-12-17T14:59:00Z",
+   "est": "2026-12-17T14:48:00Z",
    "cancelled": false
   },
   {
@@ -1033,6 +1043,26 @@
    "sched": "2026-12-17T23:35:00Z",
    "est": "2026-12-17T23:40:00Z",
    "cancelled": false
+  },
+  {
+   "type": "passenger",
+   "code": "DL",
+   "flight": "DL 5250",
+   "city": "New York-JFK",
+   "gate": "23",
+   "sched": "2026-12-17T23:44:00Z",
+   "est": "2026-12-17T23:44:00Z",
+   "cancelled": false
+  },
+  {
+   "type": "passenger",
+   "code": "AA",
+   "flight": "AA 799",
+   "city": "Charlotte",
+   "gate": "6",
+   "sched": "2026-12-17T23:50:00Z",
+   "est": "2026-12-17T23:50:00Z",
+   "cancelled": false
   }
  ],
  "trains": [
@@ -1044,18 +1074,19 @@
    "late": 2,
    "live": true,
    "state": "enroute",
-   "arr": "2026-12-17T12:39:00Z"
+   "arr": "2026-12-17T12:39:00Z",
+   "miles": 19.8
   },
   {
    "no": "48",
    "name": "Lake Shore Limited",
    "to": "New York",
    "sched": "2026-12-17T14:05:00Z",
-   "late": 31,
+   "late": 36,
    "live": true,
    "state": "enroute",
-   "arr": "2026-12-17T14:26:00Z",
-   "miles": 180.1
+   "arr": "2026-12-17T14:31:00Z",
+   "miles": 171.1
   },
   {
    "no": "64",
