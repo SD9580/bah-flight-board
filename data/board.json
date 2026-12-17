@@ -1,27 +1,7 @@
 {
- "updated": "2026-12-17T15:55:15Z",
+ "updated": "2026-12-17T16:08:27Z",
  "source": "buffaloairport.com",
  "dep": [
-  {
-   "type": "passenger",
-   "code": "WN",
-   "flight": "WN 1316",
-   "city": "Phoenix",
-   "gate": "18",
-   "sched": "2026-12-17T14:05:00Z",
-   "est": "2026-12-17T14:07:00Z",
-   "cancelled": false
-  },
-  {
-   "type": "passenger",
-   "code": "WN",
-   "flight": "WN 806",
-   "city": "Nashville",
-   "gate": "15",
-   "sched": "2026-12-17T14:05:00Z",
-   "est": "2026-12-17T14:01:00Z",
-   "cancelled": false
-  },
   {
    "type": "passenger",
    "code": "B6",
@@ -99,7 +79,7 @@
    "city": "Baltimore",
    "gate": "18",
    "sched": "2026-12-17T16:00:00Z",
-   "est": "2026-12-17T16:03:00Z",
+   "est": "2026-12-17T15:59:00Z",
    "cancelled": false
   },
   {
@@ -349,7 +329,7 @@
    "city": "Baltimore",
    "gate": "16",
    "sched": "2026-12-17T22:30:00Z",
-   "est": "2026-12-17T22:30:00Z",
+   "est": "2026-12-17T22:39:00Z",
    "cancelled": false
   },
   {
@@ -581,7 +561,7 @@
    "city": "Chicago-O'Hare",
    "gate": "6",
    "sched": "2026-12-17T15:24:00Z",
-   "est": "2026-12-17T16:05:00Z",
+   "est": "2026-12-17T16:00:00Z",
    "cancelled": false
   },
   {
@@ -651,7 +631,7 @@
    "city": "New York-LGA",
    "gate": "6",
    "sched": "2026-12-17T16:22:00Z",
-   "est": "2026-12-17T15:35:00Z",
+   "est": "2026-12-17T16:10:00Z",
    "cancelled": false
   },
   {
@@ -671,7 +651,7 @@
    "city": "Orlando",
    "gate": "16",
    "sched": "2026-12-17T16:25:00Z",
-   "est": "2026-12-17T16:18:00Z",
+   "est": "2026-12-17T16:17:00Z",
    "cancelled": false
   },
   {
@@ -681,7 +661,7 @@
    "city": "DC-Reagan",
    "gate": "4",
    "sched": "2026-12-17T16:42:00Z",
-   "est": "2026-12-17T16:29:00Z",
+   "est": "2026-12-17T16:30:00Z",
    "cancelled": false
   },
   {
@@ -701,7 +681,7 @@
    "city": "Baltimore",
    "gate": "18",
    "sched": "2026-12-17T17:00:00Z",
-   "est": "2026-12-17T16:53:00Z",
+   "est": "2026-12-17T16:58:00Z",
    "cancelled": false
   },
   {
@@ -751,7 +731,7 @@
    "city": "New York-JFK",
    "gate": "25",
    "sched": "2026-12-17T19:37:00Z",
-   "est": "2026-12-17T19:37:00Z",
+   "est": "2026-12-17T19:47:00Z",
    "cancelled": false
   },
   {
@@ -811,7 +791,7 @@
    "city": "Phoenix",
    "gate": "15",
    "sched": "2026-12-17T21:15:00Z",
-   "est": "2026-12-17T21:15:00Z",
+   "est": "2026-12-17T21:00:00Z",
    "cancelled": false
   },
   {
@@ -821,7 +801,7 @@
    "city": "Denver",
    "gate": "16",
    "sched": "2026-12-17T21:50:00Z",
-   "est": "2026-12-17T21:50:00Z",
+   "est": "2026-12-17T21:59:00Z",
    "cancelled": false
   },
   {
@@ -1083,19 +1063,29 @@
    "sched": "2026-12-18T03:47:00Z",
    "est": "2026-12-18T03:47:00Z",
    "cancelled": false
+  },
+  {
+   "type": "passenger",
+   "code": "DL",
+   "flight": "DL 5846",
+   "city": "New York-LGA",
+   "gate": "20",
+   "sched": "2026-12-18T03:56:00Z",
+   "est": "2026-12-18T03:33:00Z",
+   "cancelled": false
+  },
+  {
+   "type": "passenger",
+   "code": "AA",
+   "flight": "AA 2429",
+   "city": "Charlotte",
+   "gate": "5",
+   "sched": "2026-12-18T04:06:00Z",
+   "est": "2026-12-18T04:06:00Z",
+   "cancelled": false
   }
  ],
  "trains": [
-  {
-   "no": "48",
-   "name": "Lake Shore Limited",
-   "to": "New York",
-   "sched": "2026-12-17T14:05:00Z",
-   "late": 102,
-   "live": true,
-   "state": "departed",
-   "arr": "2026-12-17T15:23:00Z"
-  },
   {
    "no": "64",
    "name": "Maple Leaf",
@@ -1105,7 +1095,7 @@
    "live": true,
    "state": "enroute",
    "arr": "2026-12-17T17:36:00Z",
-   "miles": 22.0
+   "miles": 21.7
   },
   {
    "no": "63",
@@ -1116,7 +1106,7 @@
    "live": true,
    "state": "enroute",
    "arr": "2026-12-17T20:19:00Z",
-   "miles": 228.0
+   "miles": 220.1
   },
   {
    "no": "281",
@@ -1127,7 +1117,7 @@
    "live": true,
    "state": "enroute",
    "arr": "2026-12-17T23:34:00Z",
-   "miles": 280.2
+   "miles": 275.0
   },
   {
    "no": "283",
