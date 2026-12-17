@@ -1161,9 +1161,9 @@
    "name": "Empire Service",
    "to": "New York",
    "sched": "2026-12-17T12:39:00Z",
-   "late": 4,
+   "late": 9,
    "live": true,
-   "state": "station",
+   "state": "departed",
    "arr": "2026-12-17T12:41:00Z"
   },
   {
@@ -1171,11 +1171,11 @@
    "name": "Lake Shore Limited",
    "to": "New York",
    "sched": "2026-12-17T14:05:00Z",
-   "late": 54,
+   "late": 57,
    "live": true,
    "state": "enroute",
-   "arr": "2026-12-17T14:49:00Z",
-   "miles": 135.1
+   "arr": "2026-12-17T14:52:00Z",
+   "miles": 132.1
   },
   {
    "no": "64",
@@ -1196,7 +1196,7 @@
    "live": true,
    "state": "enroute",
    "arr": "2026-12-17T20:19:00Z",
-   "miles": 282.9
+   "miles": 281.8
   },
   {
    "no": "281",
