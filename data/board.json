@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T05:22:08Z",
+ "updated": "2026-12-17T05:30:33Z",
  "source": "buffaloairport.com",
  "dep": [
   {
@@ -441,6 +441,16 @@
    "sched": "2026-12-17T17:13:00Z",
    "est": "2026-12-17T17:13:00Z",
    "cancelled": false
+  },
+  {
+   "type": "passenger",
+   "code": "AA",
+   "flight": "AA 4026",
+   "city": "Boston",
+   "gate": "5",
+   "sched": "2026-12-17T17:30:00Z",
+   "est": "2026-12-17T17:30:00Z",
+   "cancelled": false
   }
  ],
  "arr": [
@@ -501,7 +511,7 @@
    "city": "New York-LGA",
    "gate": "1",
    "sched": "2026-12-17T03:58:00Z",
-   "est": "2026-12-17T05:19:00Z",
+   "est": "2026-12-17T05:25:00Z",
    "cancelled": false
   },
   {
@@ -511,7 +521,7 @@
    "city": "Boston",
    "gate": "2",
    "sched": "2026-12-17T04:11:00Z",
-   "est": "2026-12-17T05:37:00Z",
+   "est": "2026-12-17T05:36:00Z",
    "cancelled": false
   },
   {
@@ -801,8 +811,11 @@
    "name": "Lake Shore Limited",
    "to": "Chicago",
    "sched": "2026-12-17T05:39:00Z",
-   "late": 0,
-   "live": true
+   "late": 1,
+   "live": true,
+   "state": "enroute",
+   "arr": "2026-12-17T05:36:00Z",
+   "miles": 11.2
   },
   {
    "no": "280",
@@ -826,7 +839,10 @@
    "to": "New York",
    "sched": "2026-12-17T14:05:00Z",
    "late": 0,
-   "live": true
+   "live": true,
+   "state": "enroute",
+   "arr": "2026-12-17T13:53:00Z",
+   "miles": 379.6
   },
   {
    "no": "64",
@@ -861,6 +877,7 @@
    "live": false
   }
  ],
+ "trainSource": "Intercity Rail Map",
  "games": [
   {
    "opp": "Bears",

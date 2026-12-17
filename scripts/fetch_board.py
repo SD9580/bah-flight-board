@@ -9,7 +9,7 @@ passenger airlines on the approved list are kept.
   python scripts/fetch_board.py            live pull
   python scripts/fetch_board.py raw.json   rebuild from a saved raw response (no API call)
 """
-import datetime as dt, html, json, os, re, sys, urllib.request
+import datetime as dt, html, json, math, os, re, sys, urllib.request
 from zoneinfo import ZoneInfo
 
 ET = ZoneInfo("America/New_York")
@@ -111,6 +111,98 @@ def trains(now):
     os.makedirs("data", exist_ok=True)
     json.dump(table, open(TIMETABLE, "w"), indent=1, sort_keys=True)
     return sorted(rows, key=lambda r: r["sched"])
+
+
+# ---------- Amtrak, first choice: the Intercity Rail Map (asm.transitdocs.com), which carries train positions ----------
+ASM_URL = "https://asm-backend.transitdocs.com/station/BUF"
+DEPEW = (42.907017, -78.726584)
+ASM_TO = {"NYP": "New York", "CHI": "Chicago", "NFL": "Niagara Falls", "TWO": "Toronto", "BOS": "Boston"}
+
+
+def miles_from_depew(loc):
+    if not loc or loc.get("latitude") is None:
+        return None
+    la1, lo1, la2, lo2 = map(math.radians, (DEPEW[0], DEPEW[1], loc["latitude"], loc["longitude"]))
+    a = math.sin((la2 - la1) / 2) ** 2 + math.cos(la1) * math.cos(la2) * math.sin((lo2 - lo1) / 2) ** 2
+    return round(3958.8 * 2 * math.asin(math.sqrt(a)), 1)
+
+
+def trains_live(now):
+    """Trains at Depew with where each one is: 'enroute', 'station' (arrived, not yet left) or 'departed'."""
+    z = lambda s: dt.datetime.fromtimestamp(s, dt.timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")
+    data = get_json(ASM_URL)
+    try:
+        table = json.load(open(TIMETABLE))
+    except Exception:
+        table = {}
+    rows = []
+    for group in ("incoming", "passed"):
+        for tr in data.get(group) or []:
+            stop = next((s for s in tr.get("stops", []) if s.get("code") == "BUF"), None)
+            if not stop or not stop.get("sched_depart") or stop.get("canceled") or tr.get("destination") == "BUF":
+                continue
+            arr, dep = stop.get("arrive") or {}, stop.get("depart") or {}
+            late_s = -(dep.get("variance") or 0)            # the feed counts lateness as a negative number
+            if stop["sched_depart"] + late_s < now.timestamp() - 15 * 60:
+                continue                                    # left more than 15 minutes ago
+            state = "departed" if dep.get("type") == "ACTUAL" else "station" if arr.get("type") == "ACTUAL" else "enroute"
+            num, name, to = str(tr["number"]), tr.get("name", ""), ASM_TO.get(tr.get("destination"), tr.get("destination", ""))
+            local = dt.datetime.fromtimestamp(stop["sched_depart"], ET)
+            table[num] = {"name": name, "to": to, "time": local.strftime("%H:%M")}
+            row = {"no": num, "name": name, "to": to, "sched": z(stop["sched_depart"]), "late": max(0, round(late_s / 60)),
+                   "live": True, "state": state}
+            if stop.get("sched_arrive") or arr:
+                row["arr"] = z((stop.get("sched_arrive") or stop["sched_depart"]) - (arr.get("variance") or 0))
+            if state == "enroute" and miles_from_depew(tr.get("location")) is not None:
+                row["miles"] = miles_from_depew(tr.get("location"))
+            rows.append(row)
+    for num, t in table.items():   # trains that have not started their run yet come from the learned timetable
+        hh, mm = map(int, t["time"].split(":"))
+        nxt = now.replace(hour=hh, minute=mm, second=0, microsecond=0)
+        if nxt <= now:
+            nxt += dt.timedelta(days=1)
+        u = nxt.astimezone(dt.timezone.utc)
+        near = any(r["no"] == num and abs((dt.datetime.fromisoformat(r["sched"].replace("Z", "+00:00")) - u).total_seconds()) < 3 * 3600 for r in rows)
+        if not near:
+            rows.append({"no": num, "name": t["name"], "to": t["to"], "sched": u.strftime("%Y-%m-%dT%H:%M:%SZ"), "late": 0, "live": False})
+    os.makedirs("data", exist_ok=True)
+    json.dump(table, open(TIMETABLE, "w"), indent=1, sort_keys=True)
+    return sorted(rows, key=lambda r: r["sched"])
+
+
+def best_trains(now):
+    try:
+        return trains_live(now), "Intercity Rail Map"
+    except Exception as e:
+        print("Intercity Rail Map failed, using Amtraker:", e)
+        return trains(now), "Amtraker"
+
+
+def train_near(now):
+    """True when a tracked train is due at Depew soon, is at the platform, or has only just left."""
+    try:
+        rows = json.load(open("data/board.json")).get("trains") or []
+    except Exception:
+        return False
+    for r in rows:
+        if not r.get("live") or r.get("state") == "departed":
+            continue
+        t = lambda s: dt.datetime.fromisoformat(s.replace("Z", "+00:00"))
+        dep = t(r["sched"]) + dt.timedelta(minutes=r.get("late") or 0)
+        arr = t(r["arr"]) if r.get("arr") else dep
+        if arr - dt.timedelta(minutes=30) <= now <= dep + dt.timedelta(minutes=10):
+            return True
+    return False
+
+
+def trains_only(now):
+    """Quick pass between full refreshes: re-pull trains only while one is near Depew. Prints 'changed' if it wrote."""
+    if not train_near(now):
+        return
+    board = json.load(open("data/board.json"))
+    board["trains"], board["trainSource"] = best_trains(now)
+    json.dump(board, open("data/board.json", "w"), indent=1)
+    print("changed")
 
 
 # ---------- Bills home games, from ESPN's public schedule ----------
@@ -233,6 +325,8 @@ def aerodatabox_board(now):
 
 def main():
     now = dt.datetime.now(ET)
+    if sys.argv[1:] == ["trains"]:
+        return trains_only(now)
     if len(sys.argv) > 1:   # rebuild from a saved AeroDataBox response
         board, dropped = build(json.load(open(sys.argv[1])), now)
     else:
@@ -251,7 +345,7 @@ def main():
         sys.exit("Feed returned no airline flights; keeping the previous board.json")  # fail loudly, never publish an empty board
     os.makedirs("data", exist_ok=True)
     try:
-        board["trains"] = trains(now)
+        board["trains"], board["trainSource"] = best_trains(now)
     except Exception as e:   # a train-feed problem must never blank the flights
         print("Train feed failed, keeping the previous train list:", e)
         try:

@@ -44,9 +44,19 @@ jobs:
           git commit -m "Update flight data" || echo "no change"
           git pull --rebase origin main
           git push
-      - name: Wait until the next refresh is due
+      - name: Wait until the next refresh is due (trains re-checked every 2 minutes while one is near Depew)
         if: always()
-        run: sleep $(( (REFRESH_MINUTES - 2) * 60 ))
+        run: |
+          end=$(( $(date +%s) + (REFRESH_MINUTES - 2) * 60 ))
+          while [ $(( end - $(date +%s) )) -gt 150 ]; do
+            sleep 120
+            if [ "$(python scripts/fetch_board.py trains || true)" = "changed" ]; then
+              git add data/board.json data/amtrak-timetable.json
+              git commit -qm "Update train status" || true
+              git pull -q --rebase origin main && git push -q || true
+            fi
+          done
+          left=$(( end - $(date +%s) )); [ "$left" -gt 0 ] && sleep "$left" || true
       - name: Start the next run
         if: always()
         env:
