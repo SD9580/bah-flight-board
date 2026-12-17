@@ -825,7 +825,7 @@
    "live": true,
    "state": "enroute",
    "arr": "2026-12-17T20:11:00Z",
-   "miles": 30.3
+   "miles": 26.7
   },
   {
    "no": "281",
@@ -836,7 +836,7 @@
    "live": true,
    "state": "enroute",
    "arr": "2026-12-17T23:34:00Z",
-   "miles": 194.1
+   "miles": 190.7
   },
   {
    "no": "283",
@@ -847,7 +847,7 @@
    "live": true,
    "state": "enroute",
    "arr": "2026-12-18T02:21:00Z",
-   "miles": 258.8
+   "miles": 258.3
   },
   {
    "no": "49",
