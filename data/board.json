@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T22:47:59Z",
+ "updated": "2026-12-17T23:01:14Z",
  "source": "buffaloairport.com",
  "dep": [
   {
@@ -99,7 +99,7 @@
    "city": "Orlando",
    "gate": "3",
    "sched": "2026-12-17T23:35:00Z",
-   "est": "2026-12-17T23:35:00Z",
+   "est": "2026-12-18T00:23:00Z",
    "cancelled": false
   },
   {
@@ -139,7 +139,7 @@
    "city": "Chicago-Midway",
    "gate": "18",
    "sched": "2026-12-18T00:10:00Z",
-   "est": "2026-12-18T00:22:00Z",
+   "est": "2026-12-18T00:20:00Z",
    "cancelled": false
   },
   {
@@ -199,7 +199,7 @@
    "city": "Tampa",
    "gate": "16",
    "sched": "2026-12-18T00:55:00Z",
-   "est": "2026-12-18T03:39:00Z",
+   "est": "2026-12-18T03:43:00Z",
    "cancelled": false
   },
   {
@@ -209,7 +209,7 @@
    "city": "New York-JFK",
    "gate": "8",
    "sched": "2026-12-18T01:00:00Z",
-   "est": "2026-12-18T02:37:00Z",
+   "est": "2026-12-18T02:19:00Z",
    "cancelled": false
   },
   {
@@ -270,6 +270,56 @@
    "gate": "19",
    "sched": "2026-12-18T10:35:00Z",
    "est": "2026-12-18T10:35:00Z",
+   "cancelled": false
+  },
+  {
+   "type": "passenger",
+   "code": "DL",
+   "flight": "DL 2664",
+   "city": "Atlanta",
+   "gate": "22",
+   "sched": "2026-12-18T11:00:00Z",
+   "est": "2026-12-18T11:00:00Z",
+   "cancelled": false
+  },
+  {
+   "type": "passenger",
+   "code": "DL",
+   "flight": "DL 5844",
+   "city": "New York-LGA",
+   "gate": "20",
+   "sched": "2026-12-18T11:00:00Z",
+   "est": "2026-12-18T11:00:00Z",
+   "cancelled": false
+  },
+  {
+   "type": "passenger",
+   "code": "B6",
+   "flight": "B6 85",
+   "city": "Orlando",
+   "gate": "9",
+   "sched": "2026-12-18T11:00:00Z",
+   "est": "2026-12-18T11:00:00Z",
+   "cancelled": false
+  },
+  {
+   "type": "passenger",
+   "code": "B6",
+   "flight": "B6 1901",
+   "city": "New York-JFK",
+   "gate": "8",
+   "sched": "2026-12-18T11:00:00Z",
+   "est": "2026-12-18T11:00:00Z",
+   "cancelled": false
+  },
+  {
+   "type": "passenger",
+   "code": "AA",
+   "flight": "AA 1659",
+   "city": "Charlotte",
+   "gate": "5",
+   "sched": "2026-12-18T11:01:00Z",
+   "est": "2026-12-18T11:01:00Z",
    "cancelled": false
   }
  ],
@@ -341,7 +391,7 @@
    "city": "New York-LGA",
    "gate": "5",
    "sched": "2026-12-17T22:37:00Z",
-   "est": "2026-12-17T23:02:00Z",
+   "est": "2026-12-17T23:04:00Z",
    "cancelled": false
   },
   {
@@ -371,7 +421,7 @@
    "city": "Philadelphia",
    "gate": "4",
    "sched": "2026-12-17T23:17:00Z",
-   "est": "2026-12-17T23:06:00Z",
+   "est": "2026-12-17T22:58:00Z",
    "cancelled": false
   },
   {
@@ -381,7 +431,7 @@
    "city": "Orlando",
    "gate": "16",
    "sched": "2026-12-17T23:35:00Z",
-   "est": "2026-12-17T23:47:00Z",
+   "est": "2026-12-17T23:45:00Z",
    "cancelled": false
   },
   {
@@ -401,7 +451,7 @@
    "city": "Charlotte",
    "gate": "6",
    "sched": "2026-12-17T23:50:00Z",
-   "est": "2026-12-18T00:42:00Z",
+   "est": "2026-12-18T00:45:00Z",
    "cancelled": false
   },
   {
@@ -411,7 +461,7 @@
    "city": "New York-JFK",
    "gate": "8",
    "sched": "2026-12-17T23:58:00Z",
-   "est": "2026-12-18T01:47:00Z",
+   "est": "2026-12-18T01:34:00Z",
    "cancelled": false
   },
   {
@@ -421,7 +471,7 @@
    "city": "Detroit",
    "gate": "25",
    "sched": "2026-12-18T00:00:00Z",
-   "est": "2026-12-17T23:41:00Z",
+   "est": "2026-12-17T23:55:00Z",
    "cancelled": false
   },
   {
@@ -431,7 +481,7 @@
    "city": "DC-Dulles",
    "gate": "12",
    "sched": "2026-12-18T00:05:00Z",
-   "est": "2026-12-17T23:51:00Z",
+   "est": "2026-12-18T00:06:00Z",
    "cancelled": false
   },
   {
@@ -511,7 +561,7 @@
    "city": "Chicago-O'Hare",
    "gate": "12",
    "sched": "2026-12-18T01:47:00Z",
-   "est": "2026-12-18T01:41:00Z",
+   "est": "2026-12-18T01:47:00Z",
    "cancelled": false
   },
   {
@@ -601,7 +651,7 @@
    "city": "Orlando",
    "gate": "16",
    "sched": "2026-12-18T04:25:00Z",
-   "est": "2026-12-18T05:11:00Z",
+   "est": "2026-12-18T05:14:00Z",
    "cancelled": false
   },
   {
@@ -863,10 +913,10 @@
   }
  ],
  "weather": {
-  "temp": 38,
-  "desc": "Mostly Cloudy",
-  "at": "2026-12-17T21:54:00Z",
+  "temp": 37,
+  "desc": "Cloudy",
+  "at": "2026-12-17T22:40:00Z",
   "wind": "S 7 mph",
-  "feels": 33
+  "feels": 32
  }
 }
