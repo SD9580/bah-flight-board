@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T21:41:17Z",
+ "updated": "2026-12-17T21:54:34Z",
  "source": "buffaloairport.com",
  "dep": [
   {
@@ -10,16 +10,6 @@
    "gate": "12",
    "sched": "2026-12-17T18:38:00Z",
    "est": "2026-12-17T20:10:00Z",
-   "cancelled": false
-  },
-  {
-   "type": "passenger",
-   "code": "UA",
-   "flight": "UA 4291",
-   "city": "DC-Dulles",
-   "gate": "14",
-   "sched": "2026-12-17T19:50:00Z",
-   "est": "2026-12-17T19:45:00Z",
    "cancelled": false
   },
   {
@@ -286,16 +276,6 @@
  "arr": [
   {
    "type": "passenger",
-   "code": "UA",
-   "flight": "UA 6047",
-   "city": "Chicago-O'Hare",
-   "gate": "12",
-   "sched": "2026-12-17T18:03:00Z",
-   "est": "2026-12-17T19:46:00Z",
-   "cancelled": false
-  },
-  {
-   "type": "passenger",
    "code": "AA",
    "flight": "AA 3962",
    "city": "Charlotte",
@@ -461,7 +441,7 @@
    "city": "Charlotte",
    "gate": "6",
    "sched": "2026-12-17T23:50:00Z",
-   "est": "2026-12-18T00:54:00Z",
+   "est": "2026-12-18T00:42:00Z",
    "cancelled": false
   },
   {
@@ -531,7 +511,7 @@
    "city": "DC-Reagan",
    "gate": "4",
    "sched": "2026-12-18T00:39:00Z",
-   "est": "2026-12-18T00:39:00Z",
+   "est": "2026-12-18T00:47:00Z",
    "cancelled": false
   },
   {
@@ -541,7 +521,7 @@
    "city": "Baltimore",
    "gate": "21",
    "sched": "2026-12-18T00:40:00Z",
-   "est": "2026-12-18T00:48:00Z",
+   "est": "2026-12-18T00:44:00Z",
    "cancelled": false
   },
   {
@@ -581,7 +561,7 @@
    "city": "Chicago-Midway",
    "gate": "19",
    "sched": "2026-12-18T02:15:00Z",
-   "est": "2026-12-18T02:24:00Z",
+   "est": "2026-12-18T02:27:00Z",
    "cancelled": false
   },
   {
@@ -681,7 +661,7 @@
    "city": "Miami",
    "gate": "4",
    "sched": "2026-12-18T04:49:00Z",
-   "est": "2026-12-18T05:10:00Z",
+   "est": "2026-12-18T05:29:00Z",
    "cancelled": false
   },
   {
@@ -765,7 +745,7 @@
    "live": true,
    "state": "enroute",
    "arr": "2026-12-17T23:34:00Z",
-   "miles": 128.6
+   "miles": 89.1
   },
   {
    "no": "283",
@@ -776,7 +756,7 @@
    "live": true,
    "state": "enroute",
    "arr": "2026-12-18T02:21:00Z",
-   "miles": 253.4
+   "miles": 231.2
   },
   {
    "no": "49",
@@ -787,7 +767,7 @@
    "live": true,
    "state": "enroute",
    "arr": "2026-12-18T05:29:00Z",
-   "miles": 282.4
+   "miles": 267.0
   },
   {
    "no": "280",
