@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T13:29:14Z",
+ "updated": "2026-12-17T13:42:37Z",
  "source": "buffaloairport.com",
  "dep": [
   {
@@ -9,7 +9,7 @@
    "city": "Baltimore",
    "gate": "16",
    "sched": "2026-12-17T11:00:00Z",
-   "est": "2026-12-17T13:25:00Z",
+   "est": "2026-12-17T13:28:00Z",
    "cancelled": false
   },
   {
@@ -20,16 +20,6 @@
    "gate": "14",
    "sched": "2026-12-17T11:30:00Z",
    "est": "2026-12-17T11:44:00Z",
-   "cancelled": false
-  },
-  {
-   "type": "passenger",
-   "code": "AA",
-   "flight": "AA 4447",
-   "city": "Chicago-O'Hare",
-   "gate": "2",
-   "sched": "2026-12-17T11:35:00Z",
-   "est": "2026-12-17T11:30:00Z",
    "cancelled": false
   },
   {
@@ -147,7 +137,7 @@
    "code": "DL",
    "flight": "DL 5366",
    "city": "New York-LGA",
-   "gate": "22",
+   "gate": "23",
    "sched": "2026-12-17T15:00:00Z",
    "est": "2026-12-17T15:00:00Z",
    "cancelled": false
@@ -449,7 +439,7 @@
    "city": "Baltimore",
    "gate": "16",
    "sched": "2026-12-17T22:30:00Z",
-   "est": "2026-12-17T22:40:00Z",
+   "est": "2026-12-17T22:30:00Z",
    "cancelled": false
   },
   {
@@ -659,7 +649,7 @@
    "code": "DL",
    "flight": "DL 5366",
    "city": "New York-LGA",
-   "gate": "22",
+   "gate": "23",
    "sched": "2026-12-17T14:19:00Z",
    "est": "2026-12-17T13:44:00Z",
    "cancelled": false
@@ -671,7 +661,7 @@
    "city": "DC-Dulles",
    "gate": "12",
    "sched": "2026-12-17T14:45:00Z",
-   "est": "2026-12-17T14:30:00Z",
+   "est": "2026-12-17T14:45:00Z",
    "cancelled": false
   },
   {
@@ -681,7 +671,7 @@
    "city": "Chicago-O'Hare",
    "gate": "14",
    "sched": "2026-12-17T14:47:00Z",
-   "est": "2026-12-17T14:42:00Z",
+   "est": "2026-12-17T15:13:00Z",
    "cancelled": false
   },
   {
@@ -711,7 +701,7 @@
    "city": "Chicago-O'Hare",
    "gate": "6",
    "sched": "2026-12-17T15:24:00Z",
-   "est": "2026-12-17T15:17:00Z",
+   "est": "2026-12-17T15:15:00Z",
    "cancelled": false
   },
   {
@@ -811,7 +801,7 @@
    "city": "DC-Reagan",
    "gate": "4",
    "sched": "2026-12-17T16:42:00Z",
-   "est": "2026-12-17T16:42:00Z",
+   "est": "2026-12-17T16:41:00Z",
    "cancelled": false
   },
   {
@@ -951,7 +941,7 @@
    "city": "Denver",
    "gate": "16",
    "sched": "2026-12-17T21:50:00Z",
-   "est": "2026-12-17T22:00:00Z",
+   "est": "2026-12-17T21:50:00Z",
    "cancelled": false
   },
   {
@@ -1151,11 +1141,11 @@
    "name": "Lake Shore Limited",
    "to": "New York",
    "sched": "2026-12-17T14:05:00Z",
-   "late": 63,
+   "late": 69,
    "live": true,
    "state": "enroute",
-   "arr": "2026-12-17T14:58:00Z",
-   "miles": 96.3
+   "arr": "2026-12-17T15:04:00Z",
+   "miles": 91.1
   },
   {
    "no": "64",
@@ -1166,7 +1156,7 @@
    "live": true,
    "state": "enroute",
    "arr": "2026-12-17T17:36:00Z",
-   "miles": 60.7
+   "miles": 62.7
   },
   {
    "no": "63",
@@ -1177,7 +1167,7 @@
    "live": true,
    "state": "enroute",
    "arr": "2026-12-17T20:19:00Z",
-   "miles": 264.0
+   "miles": 259.4
   },
   {
    "no": "281",
