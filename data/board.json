@@ -1,37 +1,7 @@
 {
- "updated": "2026-12-17T05:30:33Z",
+ "updated": "2026-12-17T05:56:33Z",
  "source": "buffaloairport.com",
  "dep": [
-  {
-   "type": "passenger",
-   "code": "AA",
-   "flight": "AA 1542",
-   "city": "Charlotte",
-   "gate": "5",
-   "sched": "2026-12-16T23:52:00Z",
-   "est": "2026-12-17T03:40:00Z",
-   "cancelled": false
-  },
-  {
-   "type": "passenger",
-   "code": "DL",
-   "flight": "DL 5250",
-   "city": "New York-JFK",
-   "gate": "23",
-   "sched": "2026-12-17T00:24:00Z",
-   "est": "2026-12-17T03:46:00Z",
-   "cancelled": false
-  },
-  {
-   "type": "passenger",
-   "code": "DL",
-   "flight": "DL 5298",
-   "city": "Detroit",
-   "gate": "20",
-   "sched": "2026-12-17T00:40:00Z",
-   "est": "2026-12-17T03:31:00Z",
-   "cancelled": false
-  },
   {
    "type": "passenger",
    "code": "WN",
@@ -451,19 +421,19 @@
    "sched": "2026-12-17T17:30:00Z",
    "est": "2026-12-17T17:30:00Z",
    "cancelled": false
-  }
- ],
- "arr": [
+  },
   {
    "type": "passenger",
    "code": "WN",
-   "flight": "WN 4611",
-   "city": "Orlando",
-   "gate": "15",
-   "sched": "2026-12-17T03:25:00Z",
-   "est": "2026-12-17T03:32:00Z",
+   "flight": "WN 1655",
+   "city": "Tampa",
+   "gate": "18",
+   "sched": "2026-12-17T17:40:00Z",
+   "est": "2026-12-17T17:40:00Z",
    "cancelled": false
-  },
+  }
+ ],
+ "arr": [
   {
    "type": "passenger",
    "code": "WN",
@@ -472,16 +442,6 @@
    "gate": "16",
    "sched": "2026-12-17T03:50:00Z",
    "est": "2026-12-17T04:20:00Z",
-   "cancelled": false
-  },
-  {
-   "type": "passenger",
-   "code": "AA",
-   "flight": "AA 2401",
-   "city": "Dallas/Ft Worth",
-   "gate": "5",
-   "sched": "2026-12-17T03:52:00Z",
-   "est": "2026-12-17T03:56:00Z",
    "cancelled": false
   },
   {
@@ -521,7 +481,7 @@
    "city": "Boston",
    "gate": "2",
    "sched": "2026-12-17T04:11:00Z",
-   "est": "2026-12-17T05:36:00Z",
+   "est": "2026-12-17T05:42:00Z",
    "cancelled": false
   },
   {
@@ -811,11 +771,10 @@
    "name": "Lake Shore Limited",
    "to": "Chicago",
    "sched": "2026-12-17T05:39:00Z",
-   "late": 1,
+   "late": 10,
    "live": true,
-   "state": "enroute",
-   "arr": "2026-12-17T05:36:00Z",
-   "miles": 11.2
+   "state": "departed",
+   "arr": "2026-12-17T05:38:00Z"
   },
   {
    "no": "280",
@@ -842,7 +801,7 @@
    "live": true,
    "state": "enroute",
    "arr": "2026-12-17T13:53:00Z",
-   "miles": 379.6
+   "miles": 362.6
   },
   {
    "no": "64",
@@ -873,6 +832,14 @@
    "name": "Empire Service",
    "to": "Niagara Falls",
    "sched": "2026-12-18T02:21:00Z",
+   "late": 0,
+   "live": false
+  },
+  {
+   "no": "49",
+   "name": "Lake Shore Limited",
+   "to": "Chicago",
+   "sched": "2026-12-18T05:39:00Z",
    "late": 0,
    "live": false
   }
