@@ -116,7 +116,7 @@ small{font-size:.5em;font-weight:600;margin-left:.18em;letter-spacing:.02em}
 .trow .tn{color:#d9d2c6}
 .trow .to{font-size:28px;font-weight:500;color:#d9d2c6;white-space:nowrap}
 .trow .st{font-size:28px}
-.game{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,.95fr) minmax(0,1fr);height:166px}
+.game{display:grid;grid-template-columns:minmax(0,1.35fr) minmax(0,.9fr) minmax(0,.95fr);height:166px}
 .game>div{padding:12px 20px 0;border-left:1px solid var(--line)}
 .game>div:first-child{border-left:0}
 .lab{font-family:var(--body);font-size:15px;font-weight:600;letter-spacing:.12em;text-transform:uppercase;color:var(--muted)}
@@ -325,7 +325,12 @@ function drawGame(now){
   document.getElementById('teamTitle').textContent = team.name + ' Game Day';
   document.getElementById('teamVenue').textContent = team.venue;
   document.getElementById('countLab').textContent = team.lab;
-  document.getElementById('match').innerHTML = g.opp ? `${team.name} <span>vs</span> ${g.opp}` : 'Season complete';
+  const m = document.getElementById('match'), text = g.opp ? `${team.name} <span>vs</span> ${g.opp}` : 'Season complete';
+  if (m.dataset.text !== text) {            // long matchups (Sabres vs Golden Knights) shrink to stay inside their column
+    m.dataset.text = text; m.innerHTML = text; m.style.fontSize = '';
+    let s = parseFloat(getComputedStyle(m).fontSize);
+    while (m.scrollWidth > m.clientWidth && s > 28) { s -= 1; m.style.fontSize = s + 'px'; }
+  }
   document.getElementById('tv').textContent = g.tv || '';
   document.getElementById('drive').innerHTML = drive + '<i>min</i>';
   if (!k){ document.getElementById('when').textContent = g.when || 'Date to be announced'; document.getElementById('count').textContent = 'TBA'; document.getElementById('leave').textContent = 'Live traffic on game day'; return; }
