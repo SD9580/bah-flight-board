@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T23:14:32Z",
+ "updated": "2026-12-17T23:27:50Z",
  "source": "buffaloairport.com",
  "dep": [
   {
@@ -69,7 +69,7 @@
    "city": "New York-LGA",
    "gate": "5",
    "sched": "2026-12-17T23:07:00Z",
-   "est": "2026-12-17T23:27:00Z",
+   "est": "2026-12-17T23:32:00Z",
    "cancelled": false
   },
   {
@@ -79,7 +79,7 @@
    "city": "New York-LGA",
    "gate": "23",
    "sched": "2026-12-17T23:25:00Z",
-   "est": "2026-12-17T23:25:00Z",
+   "est": "2026-12-17T23:21:00Z",
    "cancelled": false
   },
   {
@@ -109,7 +109,7 @@
    "city": "Atlanta",
    "gate": "25",
    "sched": "2026-12-17T23:41:00Z",
-   "est": "2026-12-17T23:41:00Z",
+   "est": "2026-12-17T23:36:00Z",
    "cancelled": false
   },
   {
@@ -189,7 +189,7 @@
    "city": "Tampa",
    "gate": "16",
    "sched": "2026-12-18T00:55:00Z",
-   "est": "2026-12-18T03:52:00Z",
+   "est": "2026-12-18T03:51:00Z",
    "cancelled": false
   },
   {
@@ -219,7 +219,7 @@
    "city": "DC-Reagan",
    "gate": "4",
    "sched": "2026-12-18T01:09:00Z",
-   "est": "2026-12-18T01:09:00Z",
+   "est": "2026-12-18T01:39:00Z",
    "cancelled": false
   },
   {
@@ -341,19 +341,19 @@
    "sched": "2026-12-18T11:12:00Z",
    "est": "2026-12-18T11:12:00Z",
    "cancelled": false
+  },
+  {
+   "type": "passenger",
+   "code": "AA",
+   "flight": "AA 4447",
+   "city": "Chicago-O'Hare",
+   "gate": "3",
+   "sched": "2026-12-18T11:24:00Z",
+   "est": "2026-12-18T11:24:00Z",
+   "cancelled": false
   }
  ],
  "arr": [
-  {
-   "type": "passenger",
-   "code": "WN",
-   "flight": "WN 2871",
-   "city": "Phoenix",
-   "gate": "16",
-   "sched": "2026-12-17T21:15:00Z",
-   "est": "2026-12-17T21:13:00Z",
-   "cancelled": false
-  },
   {
    "type": "passenger",
    "code": "WN",
@@ -461,7 +461,7 @@
    "city": "Charlotte",
    "gate": "6",
    "sched": "2026-12-17T23:50:00Z",
-   "est": "2026-12-18T00:51:00Z",
+   "est": "2026-12-18T00:45:00Z",
    "cancelled": false
   },
   {
@@ -481,7 +481,7 @@
    "city": "Detroit",
    "gate": "25",
    "sched": "2026-12-18T00:00:00Z",
-   "est": "2026-12-17T23:55:00Z",
+   "est": "2026-12-18T00:07:00Z",
    "cancelled": false
   },
   {
@@ -531,7 +531,7 @@
    "city": "DC-Reagan",
    "gate": "4",
    "sched": "2026-12-18T00:39:00Z",
-   "est": "2026-12-18T00:45:00Z",
+   "est": "2026-12-18T01:09:00Z",
    "cancelled": false
   },
   {
@@ -551,7 +551,7 @@
    "city": "Fort Myers",
    "gate": "7",
    "sched": "2026-12-18T01:22:00Z",
-   "est": "2026-12-18T01:56:00Z",
+   "est": "2026-12-18T02:03:00Z",
    "cancelled": false
   },
   {
@@ -621,7 +621,7 @@
    "city": "Dallas/Ft Worth",
    "gate": "6",
    "sched": "2026-12-18T03:47:00Z",
-   "est": "2026-12-18T05:35:00Z",
+   "est": "2026-12-18T06:21:00Z",
    "cancelled": false
   },
   {
@@ -711,7 +711,7 @@
    "city": "Orlando",
    "gate": "9",
    "sched": "2026-12-18T04:56:00Z",
-   "est": "2026-12-18T04:56:00Z",
+   "est": "2026-12-18T04:53:00Z",
    "cancelled": false
   },
   {
@@ -751,7 +751,7 @@
    "city": "Tampa",
    "gate": "18",
    "sched": "2026-12-18T06:05:00Z",
-   "est": "2026-12-18T06:16:00Z",
+   "est": "2026-12-18T06:18:00Z",
    "cancelled": false
   }
  ],
@@ -775,7 +775,7 @@
    "live": true,
    "state": "enroute",
    "arr": "2026-12-18T02:21:00Z",
-   "miles": 158.4
+   "miles": 154.7
   },
   {
    "no": "49",
@@ -924,7 +924,7 @@
  "weather": {
   "temp": 37,
   "desc": "Cloudy",
-  "at": "2026-12-17T22:40:00Z",
+  "at": "2026-12-17T23:05:00Z",
   "wind": "S 7 mph",
   "feels": 32
  }
