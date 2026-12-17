@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T08:10:46Z",
+ "updated": "2026-12-17T08:24:00Z",
  "source": "buffaloairport.com",
  "dep": [
   {
@@ -19,7 +19,7 @@
    "city": "Tampa",
    "gate": "21",
    "sched": "2026-12-17T10:20:00Z",
-   "est": "2026-12-17T10:20:00Z",
+   "est": "2026-12-17T13:50:00Z",
    "cancelled": false
   },
   {
@@ -267,7 +267,7 @@
    "code": "UA",
    "flight": "UA 4935",
    "city": "DC-Dulles",
-   "gate": "",
+   "gate": "12",
    "sched": "2026-12-17T15:20:00Z",
    "est": "2026-12-17T15:20:00Z",
    "cancelled": false
@@ -277,7 +277,7 @@
    "code": "UA",
    "flight": "UA 5223",
    "city": "Chicago-O'Hare",
-   "gate": "",
+   "gate": "14",
    "sched": "2026-12-17T15:42:00Z",
    "est": "2026-12-17T15:42:00Z",
    "cancelled": false
@@ -447,7 +447,7 @@
    "code": "UA",
    "flight": "UA 4735",
    "city": "Chicago-O'Hare",
-   "gate": "",
+   "gate": "12",
    "sched": "2026-12-17T18:38:00Z",
    "est": "2026-12-17T18:38:00Z",
    "cancelled": false
@@ -467,7 +467,7 @@
    "code": "UA",
    "flight": "UA 4291",
    "city": "DC-Dulles",
-   "gate": "",
+   "gate": "12",
    "sched": "2026-12-17T19:50:00Z",
    "est": "2026-12-17T19:50:00Z",
    "cancelled": false
@@ -480,6 +480,16 @@
    "gate": "16",
    "sched": "2026-12-17T20:05:00Z",
    "est": "2026-12-17T20:10:00Z",
+   "cancelled": false
+  },
+  {
+   "type": "passenger",
+   "code": "DL",
+   "flight": "DL 5296",
+   "city": "New York-JFK",
+   "gate": "25",
+   "sched": "2026-12-17T20:20:00Z",
+   "est": "2026-12-17T20:20:00Z",
    "cancelled": false
   }
  ],
@@ -549,7 +559,7 @@
    "code": "UA",
    "flight": "UA 4322",
    "city": "DC-Dulles",
-   "gate": "",
+   "gate": "12",
    "sched": "2026-12-17T14:45:00Z",
    "est": "2026-12-17T14:45:00Z",
    "cancelled": false
@@ -559,7 +569,7 @@
    "code": "UA",
    "flight": "UA 4633",
    "city": "Chicago-O'Hare",
-   "gate": "",
+   "gate": "14",
    "sched": "2026-12-17T14:47:00Z",
    "est": "2026-12-17T14:47:00Z",
    "cancelled": false
@@ -719,7 +729,7 @@
    "code": "UA",
    "flight": "UA 6047",
    "city": "Chicago-O'Hare",
-   "gate": "",
+   "gate": "12",
    "sched": "2026-12-17T18:03:00Z",
    "est": "2026-12-17T18:03:00Z",
    "cancelled": false
@@ -739,7 +749,7 @@
    "code": "UA",
    "flight": "UA 4335",
    "city": "DC-Dulles",
-   "gate": "",
+   "gate": "12",
    "sched": "2026-12-17T19:15:00Z",
    "est": "2026-12-17T19:15:00Z",
    "cancelled": false
@@ -772,6 +782,26 @@
    "gate": "5",
    "sched": "2026-12-17T19:57:00Z",
    "est": "2026-12-17T19:57:00Z",
+   "cancelled": false
+  },
+  {
+   "type": "passenger",
+   "code": "AA",
+   "flight": "AA 5866",
+   "city": "Philadelphia",
+   "gate": "4",
+   "sched": "2026-12-17T20:11:00Z",
+   "est": "2026-12-17T20:11:00Z",
+   "cancelled": false
+  },
+  {
+   "type": "passenger",
+   "code": "WN",
+   "flight": "WN 498",
+   "city": "Nashville",
+   "gate": "18",
+   "sched": "2026-12-17T20:15:00Z",
+   "est": "2026-12-17T20:20:00Z",
    "cancelled": false
   }
  ],
