@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T17:53:52Z",
+ "updated": "2026-12-17T17:55:22Z",
  "source": "buffaloairport.com",
  "dep": [
   {
@@ -561,7 +561,7 @@
    "city": "New York-LGA",
    "gate": "23",
    "sched": "2026-12-17T18:29:00Z",
-   "est": "2026-12-17T17:56:00Z",
+   "est": "2026-12-17T17:50:00Z",
    "cancelled": false
   },
   {
@@ -1065,7 +1065,7 @@
    "live": true,
    "state": "enroute",
    "arr": "2026-12-17T20:19:00Z",
-   "miles": 131.0
+   "miles": 129.8
   },
   {
    "no": "281",
