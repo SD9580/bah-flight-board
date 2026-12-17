@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T12:23:05Z",
+ "updated": "2026-12-17T12:36:19Z",
  "source": "buffaloairport.com",
  "dep": [
   {
@@ -10,16 +10,6 @@
    "gate": "21",
    "sched": "2026-12-17T10:20:00Z",
    "est": "2026-12-17T10:46:00Z",
-   "cancelled": false
-  },
-  {
-   "type": "passenger",
-   "code": "UA",
-   "flight": "UA 3618",
-   "city": "Newark",
-   "gate": "12",
-   "sched": "2026-12-17T10:30:00Z",
-   "est": "2026-12-17T10:27:00Z",
    "cancelled": false
   },
   {
@@ -631,6 +621,16 @@
    "sched": "2026-12-18T00:10:00Z",
    "est": "2026-12-18T00:15:00Z",
    "cancelled": false
+  },
+  {
+   "type": "passenger",
+   "code": "DL",
+   "flight": "DL 5250",
+   "city": "New York-JFK",
+   "gate": "23",
+   "sched": "2026-12-18T00:24:00Z",
+   "est": "2026-12-18T00:24:00Z",
+   "cancelled": false
   }
  ],
  "arr": [
@@ -641,7 +641,7 @@
    "city": "Baltimore",
    "gate": "18",
    "sched": "2026-12-17T13:20:00Z",
-   "est": "2026-12-17T13:11:00Z",
+   "est": "2026-12-17T13:17:00Z",
    "cancelled": false
   },
   {
@@ -651,7 +651,7 @@
    "city": "Tampa",
    "gate": "15",
    "sched": "2026-12-17T13:30:00Z",
-   "est": "2026-12-17T13:09:00Z",
+   "est": "2026-12-17T13:14:00Z",
    "cancelled": false
   },
   {
@@ -661,7 +661,7 @@
    "city": "Detroit",
    "gate": "25",
    "sched": "2026-12-17T13:34:00Z",
-   "est": "2026-12-17T13:01:00Z",
+   "est": "2026-12-17T13:20:00Z",
    "cancelled": false
   },
   {
@@ -711,7 +711,7 @@
    "city": "Fort Lauderdale",
    "gate": "7",
    "sched": "2026-12-17T15:09:00Z",
-   "est": "2026-12-17T15:04:00Z",
+   "est": "2026-12-17T15:05:00Z",
    "cancelled": false
   },
   {
@@ -721,7 +721,7 @@
    "city": "Chicago-O'Hare",
    "gate": "6",
    "sched": "2026-12-17T15:24:00Z",
-   "est": "2026-12-17T15:24:00Z",
+   "est": "2026-12-17T15:17:00Z",
    "cancelled": false
   },
   {
@@ -771,7 +771,7 @@
    "city": "Atlanta",
    "gate": "25",
    "sched": "2026-12-17T16:05:00Z",
-   "est": "2026-12-17T15:53:00Z",
+   "est": "2026-12-17T15:47:00Z",
    "cancelled": false
   },
   {
@@ -841,7 +841,7 @@
    "city": "Baltimore",
    "gate": "18",
    "sched": "2026-12-17T17:00:00Z",
-   "est": "2026-12-17T17:00:00Z",
+   "est": "2026-12-17T16:47:00Z",
    "cancelled": false
   },
   {
