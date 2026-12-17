@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T07:44:10Z",
+ "updated": "2026-12-17T07:57:29Z",
  "source": "buffaloairport.com",
  "dep": [
   {
@@ -461,6 +461,16 @@
    "sched": "2026-12-17T19:15:00Z",
    "est": "2026-12-17T19:15:00Z",
    "cancelled": false
+  },
+  {
+   "type": "passenger",
+   "code": "UA",
+   "flight": "UA 4291",
+   "city": "DC-Dulles",
+   "gate": "",
+   "sched": "2026-12-17T19:50:00Z",
+   "est": "2026-12-17T19:50:00Z",
+   "cancelled": false
   }
  ],
  "arr": [
@@ -481,7 +491,7 @@
    "city": "New York-JFK",
    "gate": "25",
    "sched": "2026-12-17T05:15:00Z",
-   "est": "2026-12-17T08:08:00Z",
+   "est": "2026-12-17T08:05:00Z",
    "cancelled": false
   },
   {
@@ -742,6 +752,16 @@
    "gate": "25",
    "sched": "2026-12-17T19:37:00Z",
    "est": "2026-12-17T19:37:00Z",
+   "cancelled": false
+  },
+  {
+   "type": "passenger",
+   "code": "AA",
+   "flight": "AA 3962",
+   "city": "Charlotte",
+   "gate": "5",
+   "sched": "2026-12-17T19:57:00Z",
+   "est": "2026-12-17T19:57:00Z",
    "cancelled": false
   }
  ],
