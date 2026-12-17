@@ -1,17 +1,7 @@
 {
- "updated": "2026-12-17T15:15:29Z",
+ "updated": "2026-12-17T15:28:46Z",
  "source": "buffaloairport.com",
  "dep": [
-  {
-   "type": "passenger",
-   "code": "WN",
-   "flight": "WN 1355",
-   "city": "Baltimore",
-   "gate": "16",
-   "sched": "2026-12-17T11:00:00Z",
-   "est": "2026-12-17T13:28:00Z",
-   "cancelled": false
-  },
   {
    "type": "passenger",
    "code": "WN",
@@ -69,7 +59,7 @@
    "city": "DC-Dulles",
    "gate": "12",
    "sched": "2026-12-17T15:20:00Z",
-   "est": "2026-12-17T15:20:00Z",
+   "est": "2026-12-17T15:19:00Z",
    "cancelled": false
   },
   {
@@ -109,7 +99,7 @@
    "city": "Baltimore",
    "gate": "18",
    "sched": "2026-12-17T16:00:00Z",
-   "est": "2026-12-17T16:00:00Z",
+   "est": "2026-12-17T16:04:00Z",
    "cancelled": false
   },
   {
@@ -439,7 +429,7 @@
    "city": "Chicago-Midway",
    "gate": "18",
    "sched": "2026-12-18T00:10:00Z",
-   "est": "2026-12-18T00:17:00Z",
+   "est": "2026-12-18T00:19:00Z",
    "cancelled": false
   },
   {
@@ -537,16 +527,6 @@
   {
    "type": "passenger",
    "code": "WN",
-   "flight": "WN 1316",
-   "city": "Baltimore",
-   "gate": "18",
-   "sched": "2026-12-17T13:20:00Z",
-   "est": "2026-12-17T13:13:00Z",
-   "cancelled": false
-  },
-  {
-   "type": "passenger",
-   "code": "WN",
    "flight": "WN 714",
    "city": "Tampa",
    "gate": "15",
@@ -591,7 +571,7 @@
    "city": "Chicago-O'Hare",
    "gate": "14",
    "sched": "2026-12-17T14:47:00Z",
-   "est": "2026-12-17T15:10:00Z",
+   "est": "2026-12-17T15:15:00Z",
    "cancelled": false
   },
   {
@@ -621,7 +601,7 @@
    "city": "Chicago-O'Hare",
    "gate": "6",
    "sched": "2026-12-17T15:24:00Z",
-   "est": "2026-12-17T16:07:00Z",
+   "est": "2026-12-17T16:06:00Z",
    "cancelled": false
   },
   {
@@ -631,7 +611,7 @@
    "city": "Chicago-Midway",
    "gate": "18",
    "sched": "2026-12-17T15:25:00Z",
-   "est": "2026-12-17T15:24:00Z",
+   "est": "2026-12-17T15:29:00Z",
    "cancelled": false
   },
   {
@@ -641,7 +621,7 @@
    "city": "Charlotte",
    "gate": "5",
    "sched": "2026-12-17T15:40:00Z",
-   "est": "2026-12-17T15:31:00Z",
+   "est": "2026-12-17T15:24:00Z",
    "cancelled": false
   },
   {
@@ -651,7 +631,7 @@
    "city": "New York-JFK",
    "gate": "23",
    "sched": "2026-12-17T15:43:00Z",
-   "est": "2026-12-17T15:17:00Z",
+   "est": "2026-12-17T15:20:00Z",
    "cancelled": false
   },
   {
@@ -661,7 +641,7 @@
    "city": "Philadelphia",
    "gate": "4",
    "sched": "2026-12-17T15:56:00Z",
-   "est": "2026-12-17T15:39:00Z",
+   "est": "2026-12-17T15:40:00Z",
    "cancelled": false
   },
   {
@@ -691,7 +671,7 @@
    "city": "New York-LGA",
    "gate": "6",
    "sched": "2026-12-17T16:22:00Z",
-   "est": "2026-12-17T15:37:00Z",
+   "est": "2026-12-17T15:35:00Z",
    "cancelled": false
   },
   {
@@ -731,7 +711,7 @@
    "city": "Boston",
    "gate": "5",
    "sched": "2026-12-17T17:00:00Z",
-   "est": "2026-12-17T16:50:00Z",
+   "est": "2026-12-17T16:36:00Z",
    "cancelled": false
   },
   {
@@ -839,7 +819,7 @@
    "code": "UA",
    "flight": "UA 4459",
    "city": "Newark",
-   "gate": "",
+   "gate": "12",
    "sched": "2026-12-17T21:04:00Z",
    "est": "2026-12-17T21:04:00Z",
    "cancelled": false
@@ -869,7 +849,7 @@
    "code": "UA",
    "flight": "UA 5380",
    "city": "Chicago-O'Hare",
-   "gate": "",
+   "gate": "12",
    "sched": "2026-12-17T21:54:00Z",
    "est": "2026-12-17T21:54:00Z",
    "cancelled": false
@@ -941,7 +921,7 @@
    "city": "Orlando",
    "gate": "16",
    "sched": "2026-12-17T23:35:00Z",
-   "est": "2026-12-17T23:42:00Z",
+   "est": "2026-12-17T23:44:00Z",
    "cancelled": false
   },
   {
@@ -989,7 +969,7 @@
    "code": "UA",
    "flight": "UA 4823",
    "city": "DC-Dulles",
-   "gate": "",
+   "gate": "12",
    "sched": "2026-12-18T00:05:00Z",
    "est": "2026-12-18T00:05:00Z",
    "cancelled": false
@@ -1041,7 +1021,7 @@
    "city": "Baltimore",
    "gate": "",
    "sched": "2026-12-18T00:40:00Z",
-   "est": "2026-12-18T00:59:00Z",
+   "est": "2026-12-18T01:06:00Z",
    "cancelled": false
   },
   {
@@ -1069,7 +1049,7 @@
    "code": "UA",
    "flight": "UA 6043",
    "city": "Chicago-O'Hare",
-   "gate": "",
+   "gate": "12",
    "sched": "2026-12-18T01:47:00Z",
    "est": "2026-12-18T01:47:00Z",
    "cancelled": false
@@ -1113,9 +1093,8 @@
    "sched": "2026-12-17T14:05:00Z",
    "late": 88,
    "live": true,
-   "state": "enroute",
-   "arr": "2026-12-17T15:23:00Z",
-   "miles": 0.4
+   "state": "station",
+   "arr": "2026-12-17T15:23:00Z"
   },
   {
    "no": "64",
@@ -1126,7 +1105,7 @@
    "live": true,
    "state": "enroute",
    "arr": "2026-12-17T17:36:00Z",
-   "miles": 28.3
+   "miles": 27.6
   },
   {
    "no": "63",
@@ -1137,7 +1116,7 @@
    "live": true,
    "state": "enroute",
    "arr": "2026-12-17T20:19:00Z",
-   "miles": 247.5
+   "miles": 244.0
   },
   {
    "no": "281",
@@ -1147,7 +1126,8 @@
    "late": 2,
    "live": true,
    "state": "enroute",
-   "arr": "2026-12-17T23:34:00Z"
+   "arr": "2026-12-17T23:34:00Z",
+   "miles": 285.6
   },
   {
    "no": "283",
