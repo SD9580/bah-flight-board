@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T14:09:08Z",
+ "updated": "2026-12-17T14:22:22Z",
  "source": "buffaloairport.com",
  "dep": [
   {
@@ -10,16 +10,6 @@
    "gate": "16",
    "sched": "2026-12-17T11:00:00Z",
    "est": "2026-12-17T13:28:00Z",
-   "cancelled": false
-  },
-  {
-   "type": "passenger",
-   "code": "WN",
-   "flight": "WN 845",
-   "city": "Chicago-Midway",
-   "gate": "18",
-   "sched": "2026-12-17T12:20:00Z",
-   "est": "2026-12-17T12:19:00Z",
    "cancelled": false
   },
   {
@@ -661,7 +651,7 @@
    "city": "Chicago-Midway",
    "gate": "18",
    "sched": "2026-12-17T15:25:00Z",
-   "est": "2026-12-17T15:11:00Z",
+   "est": "2026-12-17T15:23:00Z",
    "cancelled": false
   },
   {
@@ -671,7 +661,7 @@
    "city": "Charlotte",
    "gate": "5",
    "sched": "2026-12-17T15:40:00Z",
-   "est": "2026-12-17T15:37:00Z",
+   "est": "2026-12-17T15:31:00Z",
    "cancelled": false
   },
   {
@@ -681,7 +671,7 @@
    "city": "New York-JFK",
    "gate": "23",
    "sched": "2026-12-17T15:43:00Z",
-   "est": "2026-12-17T15:18:00Z",
+   "est": "2026-12-17T15:15:00Z",
    "cancelled": false
   },
   {
@@ -741,7 +731,7 @@
    "city": "Orlando",
    "gate": "16",
    "sched": "2026-12-17T16:25:00Z",
-   "est": "2026-12-17T16:10:00Z",
+   "est": "2026-12-17T16:16:00Z",
    "cancelled": false
   },
   {
@@ -1103,6 +1093,16 @@
    "sched": "2026-12-18T01:47:00Z",
    "est": "2026-12-18T01:47:00Z",
    "cancelled": false
+  },
+  {
+   "type": "passenger",
+   "code": "WN",
+   "flight": "WN 2042",
+   "city": "Chicago-Midway",
+   "gate": "",
+   "sched": "2026-12-18T02:15:00Z",
+   "est": "2026-12-18T02:15:00Z",
+   "cancelled": false
   }
  ],
  "trains": [
@@ -1115,7 +1115,7 @@
    "live": true,
    "state": "enroute",
    "arr": "2026-12-17T15:14:00Z",
-   "miles": 78.8
+   "miles": 60.2
   },
   {
    "no": "64",
@@ -1126,7 +1126,7 @@
    "live": true,
    "state": "enroute",
    "arr": "2026-12-17T17:36:00Z",
-   "miles": 63.2
+   "miles": 64.1
   },
   {
    "no": "63",
@@ -1137,7 +1137,7 @@
    "live": true,
    "state": "enroute",
    "arr": "2026-12-17T20:19:00Z",
-   "miles": 252.5
+   "miles": 253.3
   },
   {
    "no": "281",
