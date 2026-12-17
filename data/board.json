@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T10:10:17Z",
+ "updated": "2026-12-17T10:23:34Z",
  "source": "buffaloairport.com",
  "dep": [
   {
@@ -561,7 +561,7 @@
    "city": "Baltimore",
    "gate": "18",
    "sched": "2026-12-17T13:20:00Z",
-   "est": "2026-12-17T13:20:00Z",
+   "est": "2026-12-17T13:04:00Z",
    "cancelled": false
   },
   {
@@ -915,7 +915,7 @@
    "live": true,
    "state": "enroute",
    "arr": "2026-12-17T14:02:00Z",
-   "miles": 227.8
+   "miles": 218.8
   },
   {
    "no": "64",
