@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T11:30:09Z",
+ "updated": "2026-12-17T11:43:24Z",
  "source": "buffaloairport.com",
  "dep": [
   {
@@ -139,7 +139,7 @@
    "city": "Chicago-O'Hare",
    "gate": "2",
    "sched": "2026-12-17T11:35:00Z",
-   "est": "2026-12-17T11:35:00Z",
+   "est": "2026-12-17T11:30:00Z",
    "cancelled": false
   },
   {
@@ -591,6 +591,36 @@
    "sched": "2026-12-17T23:25:00Z",
    "est": "2026-12-17T23:25:00Z",
    "cancelled": false
+  },
+  {
+   "type": "passenger",
+   "code": "F9",
+   "flight": "F9 1691",
+   "city": "Orlando",
+   "gate": "3",
+   "sched": "2026-12-17T23:35:00Z",
+   "est": "2026-12-17T23:35:00Z",
+   "cancelled": false
+  },
+  {
+   "type": "passenger",
+   "code": "WN",
+   "flight": "WN 3097",
+   "city": "Orlando",
+   "gate": "18",
+   "sched": "2026-12-17T23:35:00Z",
+   "est": "2026-12-17T23:35:00Z",
+   "cancelled": false
+  },
+  {
+   "type": "passenger",
+   "code": "DL",
+   "flight": "DL 2050",
+   "city": "Atlanta",
+   "gate": "25",
+   "sched": "2026-12-17T23:41:00Z",
+   "est": "2026-12-17T23:41:00Z",
+   "cancelled": false
   }
  ],
  "arr": [
@@ -651,7 +681,7 @@
    "city": "Chicago-O'Hare",
    "gate": "14",
    "sched": "2026-12-17T14:47:00Z",
-   "est": "2026-12-17T14:47:00Z",
+   "est": "2026-12-17T14:45:00Z",
    "cancelled": false
   },
   {
@@ -992,6 +1022,16 @@
    "gate": "4",
    "sched": "2026-12-17T23:17:00Z",
    "est": "2026-12-17T23:17:00Z",
+   "cancelled": false
+  },
+  {
+   "type": "passenger",
+   "code": "WN",
+   "flight": "WN 1481",
+   "city": "Orlando",
+   "gate": "16",
+   "sched": "2026-12-17T23:35:00Z",
+   "est": "2026-12-17T23:40:00Z",
    "cancelled": false
   }
  ],
