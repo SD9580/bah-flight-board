@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T19:54:51Z",
+ "updated": "2026-12-17T20:08:11Z",
  "source": "buffaloairport.com",
  "dep": [
   {
@@ -19,7 +19,7 @@
    "city": "Chicago-O'Hare",
    "gate": "12",
    "sched": "2026-12-17T18:38:00Z",
-   "est": "2026-12-17T19:55:00Z",
+   "est": "2026-12-17T20:23:00Z",
    "cancelled": false
   },
   {
@@ -269,7 +269,7 @@
    "city": "Tampa",
    "gate": "16",
    "sched": "2026-12-18T00:55:00Z",
-   "est": "2026-12-18T02:45:00Z",
+   "est": "2026-12-18T02:43:00Z",
    "cancelled": false
   },
   {
@@ -431,7 +431,7 @@
    "city": "Chicago-O'Hare",
    "gate": "12",
    "sched": "2026-12-17T21:54:00Z",
-   "est": "2026-12-17T21:49:00Z",
+   "est": "2026-12-17T22:02:00Z",
    "cancelled": false
   },
   {
@@ -451,7 +451,7 @@
    "city": "Atlanta",
    "gate": "25",
    "sched": "2026-12-17T22:36:00Z",
-   "est": "2026-12-17T22:23:00Z",
+   "est": "2026-12-17T22:18:00Z",
    "cancelled": false
   },
   {
@@ -461,7 +461,7 @@
    "city": "New York-LGA",
    "gate": "4",
    "sched": "2026-12-17T22:37:00Z",
-   "est": "2026-12-17T22:37:00Z",
+   "est": "2026-12-17T22:42:00Z",
    "cancelled": false
   },
   {
@@ -581,7 +581,7 @@
    "city": "Las Vegas",
    "gate": "15",
    "sched": "2026-12-18T00:15:00Z",
-   "est": "2026-12-18T02:05:00Z",
+   "est": "2026-12-18T02:03:00Z",
    "cancelled": false
   },
   {
@@ -601,7 +601,7 @@
    "city": "Baltimore",
    "gate": "",
    "sched": "2026-12-18T00:40:00Z",
-   "est": "2026-12-18T00:57:00Z",
+   "est": "2026-12-18T00:37:00Z",
    "cancelled": false
   },
   {
@@ -641,7 +641,7 @@
    "city": "Chicago-Midway",
    "gate": "",
    "sched": "2026-12-18T02:15:00Z",
-   "est": "2026-12-18T02:15:00Z",
+   "est": "2026-12-18T02:20:00Z",
    "cancelled": false
   },
   {
@@ -681,7 +681,7 @@
    "city": "Dallas/Ft Worth",
    "gate": "6",
    "sched": "2026-12-18T03:47:00Z",
-   "est": "2026-12-18T03:47:00Z",
+   "est": "2026-12-18T04:52:00Z",
    "cancelled": false
   },
   {
@@ -721,7 +721,7 @@
    "city": "Orlando",
    "gate": "",
    "sched": "2026-12-18T04:25:00Z",
-   "est": "2026-12-18T04:49:00Z",
+   "est": "2026-12-18T04:38:00Z",
    "cancelled": false
   },
   {
@@ -811,7 +811,7 @@
    "city": "Tampa",
    "gate": "",
    "sched": "2026-12-18T06:05:00Z",
-   "est": "2026-12-18T06:12:00Z",
+   "est": "2026-12-18T06:15:00Z",
    "cancelled": false
   }
  ],
