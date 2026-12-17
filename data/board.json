@@ -763,9 +763,8 @@
    "sched": "2026-12-17T23:34:00Z",
    "late": 0,
    "live": true,
-   "state": "enroute",
-   "arr": "2026-12-17T23:21:00Z",
-   "miles": 1.5
+   "state": "station",
+   "arr": "2026-12-17T23:18:00Z"
   },
   {
    "no": "283",
@@ -776,7 +775,7 @@
    "live": true,
    "state": "enroute",
    "arr": "2026-12-18T02:21:00Z",
-   "miles": 164.2
+   "miles": 161.1
   },
   {
    "no": "49",
