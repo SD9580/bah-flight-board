@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T14:48:55Z",
+ "updated": "2026-12-17T15:02:14Z",
  "source": "buffaloairport.com",
  "dep": [
   {
@@ -79,7 +79,7 @@
    "city": "New York-LGA",
    "gate": "23",
    "sched": "2026-12-17T15:00:00Z",
-   "est": "2026-12-17T15:00:00Z",
+   "est": "2026-12-17T14:55:00Z",
    "cancelled": false
   },
   {
@@ -139,7 +139,7 @@
    "city": "Chicago-O'Hare",
    "gate": "6",
    "sched": "2026-12-17T16:10:00Z",
-   "est": "2026-12-17T16:10:00Z",
+   "est": "2026-12-17T16:25:00Z",
    "cancelled": false
   },
   {
@@ -459,7 +459,7 @@
    "city": "Chicago-Midway",
    "gate": "18",
    "sched": "2026-12-18T00:10:00Z",
-   "est": "2026-12-18T00:14:00Z",
+   "est": "2026-12-18T00:17:00Z",
    "cancelled": false
   },
   {
@@ -641,7 +641,7 @@
    "city": "Chicago-O'Hare",
    "gate": "6",
    "sched": "2026-12-17T15:24:00Z",
-   "est": "2026-12-17T15:59:00Z",
+   "est": "2026-12-17T16:05:00Z",
    "cancelled": false
   },
   {
@@ -681,7 +681,7 @@
    "city": "Philadelphia",
    "gate": "4",
    "sched": "2026-12-17T15:56:00Z",
-   "est": "2026-12-17T15:25:00Z",
+   "est": "2026-12-17T15:45:00Z",
    "cancelled": false
   },
   {
@@ -701,7 +701,7 @@
    "city": "Boston",
    "gate": "8",
    "sched": "2026-12-17T16:15:00Z",
-   "est": "2026-12-17T16:15:00Z",
+   "est": "2026-12-17T16:16:00Z",
    "cancelled": false
   },
   {
@@ -711,7 +711,7 @@
    "city": "New York-LGA",
    "gate": "6",
    "sched": "2026-12-17T16:22:00Z",
-   "est": "2026-12-17T15:24:00Z",
+   "est": "2026-12-17T15:37:00Z",
    "cancelled": false
   },
   {
@@ -721,7 +721,7 @@
    "city": "Detroit",
    "gate": "23",
    "sched": "2026-12-17T16:24:00Z",
-   "est": "2026-12-17T16:10:00Z",
+   "est": "2026-12-17T16:13:00Z",
    "cancelled": false
   },
   {
@@ -771,7 +771,7 @@
    "city": "Chicago-O'Hare",
    "gate": "12",
    "sched": "2026-12-17T18:03:00Z",
-   "est": "2026-12-17T18:03:00Z",
+   "est": "2026-12-17T18:00:00Z",
    "cancelled": false
   },
   {
@@ -961,7 +961,7 @@
    "city": "Orlando",
    "gate": "16",
    "sched": "2026-12-17T23:35:00Z",
-   "est": "2026-12-17T23:39:00Z",
+   "est": "2026-12-17T23:42:00Z",
    "cancelled": false
   },
   {
@@ -1061,7 +1061,7 @@
    "city": "Baltimore",
    "gate": "",
    "sched": "2026-12-18T00:40:00Z",
-   "est": "2026-12-18T00:52:00Z",
+   "est": "2026-12-18T00:58:00Z",
    "cancelled": false
   },
   {
@@ -1102,6 +1102,16 @@
    "gate": "",
    "sched": "2026-12-18T02:15:00Z",
    "est": "2026-12-18T02:15:00Z",
+   "cancelled": false
+  },
+  {
+   "type": "passenger",
+   "code": "AA",
+   "flight": "AA 4743",
+   "city": "Boston",
+   "gate": "1",
+   "sched": "2026-12-18T02:58:00Z",
+   "est": "2026-12-18T02:58:00Z",
    "cancelled": false
   }
  ],
