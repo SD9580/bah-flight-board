@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T05:56:33Z",
+ "updated": "2026-12-17T06:09:50Z",
  "source": "buffaloairport.com",
  "dep": [
   {
@@ -451,17 +451,7 @@
    "city": "New York-LGA",
    "gate": "20",
    "sched": "2026-12-17T03:56:00Z",
-   "est": "2026-12-17T07:13:00Z",
-   "cancelled": false
-  },
-  {
-   "type": "passenger",
-   "code": "UA",
-   "flight": "UA 264",
-   "city": "Denver",
-   "gate": "10",
-   "sched": "2026-12-17T03:57:00Z",
-   "est": "2026-12-17T03:51:00Z",
+   "est": "2026-12-17T07:03:00Z",
    "cancelled": false
   },
   {
@@ -763,19 +753,19 @@
    "sched": "2026-12-17T17:00:00Z",
    "est": "2026-12-17T17:00:00Z",
    "cancelled": false
+  },
+  {
+   "type": "passenger",
+   "code": "UA",
+   "flight": "UA 6047",
+   "city": "Chicago-O'Hare",
+   "gate": "",
+   "sched": "2026-12-17T18:03:00Z",
+   "est": "2026-12-17T18:03:00Z",
+   "cancelled": false
   }
  ],
  "trains": [
-  {
-   "no": "49",
-   "name": "Lake Shore Limited",
-   "to": "Chicago",
-   "sched": "2026-12-17T05:39:00Z",
-   "late": 10,
-   "live": true,
-   "state": "departed",
-   "arr": "2026-12-17T05:38:00Z"
-  },
   {
    "no": "280",
    "name": "Empire Service",
@@ -801,7 +791,7 @@
    "live": true,
    "state": "enroute",
    "arr": "2026-12-17T13:53:00Z",
-   "miles": 362.6
+   "miles": 345.3
   },
   {
    "no": "64",
