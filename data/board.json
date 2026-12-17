@@ -7,7 +7,7 @@
    "code": "WN",
    "flight": "WN 2912",
    "city": "Orlando",
-   "gate": "",
+   "gate": "15",
    "sched": "2026-12-17T10:05:00Z",
    "est": "2026-12-17T10:05:00Z",
    "cancelled": false
@@ -17,7 +17,7 @@
    "code": "WN",
    "flight": "WN 852",
    "city": "Tampa",
-   "gate": "",
+   "gate": "21",
    "sched": "2026-12-17T10:20:00Z",
    "est": "2026-12-17T10:20:00Z",
    "cancelled": false
@@ -27,7 +27,7 @@
    "code": "UA",
    "flight": "UA 3618",
    "city": "Newark",
-   "gate": "",
+   "gate": "12",
    "sched": "2026-12-17T10:30:00Z",
    "est": "2026-12-17T10:30:00Z",
    "cancelled": false
@@ -37,7 +37,7 @@
    "code": "AA",
    "flight": "AA 4192",
    "city": "DC-Reagan",
-   "gate": "",
+   "gate": "3",
    "sched": "2026-12-17T10:45:00Z",
    "est": "2026-12-17T10:45:00Z",
    "cancelled": false
@@ -47,7 +47,7 @@
    "code": "DL",
    "flight": "DL 2664",
    "city": "Atlanta",
-   "gate": "",
+   "gate": "22",
    "sched": "2026-12-17T11:00:00Z",
    "est": "2026-12-17T11:00:00Z",
    "cancelled": false
@@ -57,7 +57,7 @@
    "code": "B6",
    "flight": "B6 85",
    "city": "Orlando",
-   "gate": "",
+   "gate": "7",
    "sched": "2026-12-17T11:00:00Z",
    "est": "2026-12-17T11:00:00Z",
    "cancelled": false
@@ -67,7 +67,7 @@
    "code": "B6",
    "flight": "B6 1901",
    "city": "New York-JFK",
-   "gate": "",
+   "gate": "8",
    "sched": "2026-12-17T11:00:00Z",
    "est": "2026-12-17T11:00:00Z",
    "cancelled": false
@@ -77,7 +77,7 @@
    "code": "WN",
    "flight": "WN 1355",
    "city": "Baltimore",
-   "gate": "",
+   "gate": "16",
    "sched": "2026-12-17T11:00:00Z",
    "est": "2026-12-17T11:00:00Z",
    "cancelled": false
@@ -87,7 +87,7 @@
    "code": "AA",
    "flight": "AA 1659",
    "city": "Charlotte",
-   "gate": "",
+   "gate": "6",
    "sched": "2026-12-17T11:01:00Z",
    "est": "2026-12-17T11:01:00Z",
    "cancelled": false
@@ -97,7 +97,7 @@
    "code": "AA",
    "flight": "AA 3012",
    "city": "Chicago-O'Hare",
-   "gate": "",
+   "gate": "4",
    "sched": "2026-12-17T11:04:00Z",
    "est": "2026-12-17T11:04:00Z",
    "cancelled": false
@@ -107,7 +107,7 @@
    "code": "DL",
    "flight": "DL 1721",
    "city": "Detroit",
-   "gate": "",
+   "gate": "23",
    "sched": "2026-12-17T11:10:00Z",
    "est": "2026-12-17T11:10:00Z",
    "cancelled": false
@@ -117,7 +117,7 @@
    "code": "UA",
    "flight": "UA 4447",
    "city": "Chicago-O'Hare",
-   "gate": "",
+   "gate": "14",
    "sched": "2026-12-17T11:30:00Z",
    "est": "2026-12-17T11:30:00Z",
    "cancelled": false
@@ -127,7 +127,7 @@
    "code": "AA",
    "flight": "AA 4447",
    "city": "Chicago-O'Hare",
-   "gate": "",
+   "gate": "2",
    "sched": "2026-12-17T11:35:00Z",
    "est": "2026-12-17T11:35:00Z",
    "cancelled": false
@@ -137,7 +137,7 @@
    "code": "DL",
    "flight": "DL 5284",
    "city": "New York-JFK",
-   "gate": "",
+   "gate": "25",
    "sched": "2026-12-17T12:00:00Z",
    "est": "2026-12-17T12:00:00Z",
    "cancelled": false
@@ -147,7 +147,7 @@
    "code": "B6",
    "flight": "B6 865",
    "city": "Fort Lauderdale",
-   "gate": "",
+   "gate": "9",
    "sched": "2026-12-17T12:00:00Z",
    "est": "2026-12-17T12:00:00Z",
    "cancelled": false
@@ -157,7 +157,7 @@
    "code": "AA",
    "flight": "AA 4788",
    "city": "Boston",
-   "gate": "",
+   "gate": "1",
    "sched": "2026-12-17T12:00:00Z",
    "est": "2026-12-17T12:00:00Z",
    "cancelled": false
@@ -167,7 +167,7 @@
    "code": "AA",
    "flight": "AA 2405",
    "city": "Dallas/Ft Worth",
-   "gate": "",
+   "gate": "5",
    "sched": "2026-12-17T12:08:00Z",
    "est": "2026-12-17T12:08:00Z",
    "cancelled": false
@@ -177,7 +177,7 @@
    "code": "WN",
    "flight": "WN 845",
    "city": "Chicago-Midway",
-   "gate": "",
+   "gate": "18",
    "sched": "2026-12-17T12:20:00Z",
    "est": "2026-12-17T12:20:00Z",
    "cancelled": false
@@ -187,7 +187,7 @@
    "code": "WN",
    "flight": "WN 827",
    "city": "Baltimore",
-   "gate": "",
+   "gate": "21",
    "sched": "2026-12-17T13:05:00Z",
    "est": "2026-12-17T13:05:00Z",
    "cancelled": false
@@ -197,7 +197,7 @@
    "code": "UA",
    "flight": "UA 1727",
    "city": "Denver",
-   "gate": "",
+   "gate": "10",
    "sched": "2026-12-17T13:15:00Z",
    "est": "2026-12-17T13:15:00Z",
    "cancelled": false
@@ -207,7 +207,7 @@
    "code": "WN",
    "flight": "WN 806",
    "city": "Nashville",
-   "gate": "",
+   "gate": "16",
    "sched": "2026-12-17T14:05:00Z",
    "est": "2026-12-17T14:05:00Z",
    "cancelled": false
@@ -217,7 +217,7 @@
    "code": "WN",
    "flight": "WN 1316",
    "city": "Phoenix",
-   "gate": "",
+   "gate": "18",
    "sched": "2026-12-17T14:05:00Z",
    "est": "2026-12-17T14:05:00Z",
    "cancelled": false
@@ -227,7 +227,7 @@
    "code": "B6",
    "flight": "B6 216",
    "city": "Boston",
-   "gate": "",
+   "gate": "19",
    "sched": "2026-12-17T14:10:00Z",
    "est": "2026-12-17T14:10:00Z",
    "cancelled": false
@@ -237,7 +237,7 @@
    "code": "DL",
    "flight": "DL 4639",
    "city": "Detroit",
-   "gate": "",
+   "gate": "25",
    "sched": "2026-12-17T14:15:00Z",
    "est": "2026-12-17T14:15:00Z",
    "cancelled": false
@@ -247,7 +247,7 @@
    "code": "DL",
    "flight": "DL 5366",
    "city": "New York-LGA",
-   "gate": "",
+   "gate": "22",
    "sched": "2026-12-17T15:00:00Z",
    "est": "2026-12-17T15:00:00Z",
    "cancelled": false
@@ -269,7 +269,7 @@
    "code": "WN",
    "flight": "WN 4611",
    "city": "Orlando",
-   "gate": "",
+   "gate": "15",
    "sched": "2026-12-17T03:20:00Z",
    "est": "2026-12-17T03:28:00Z",
    "cancelled": false
@@ -279,7 +279,7 @@
    "code": "WN",
    "flight": "WN 4229",
    "city": "Tampa",
-   "gate": "",
+   "gate": "16",
    "sched": "2026-12-17T03:45:00Z",
    "est": "2026-12-17T04:16:00Z",
    "cancelled": false
@@ -289,7 +289,7 @@
    "code": "AA",
    "flight": "AA 2401",
    "city": "Dallas/Ft Worth",
-   "gate": "",
+   "gate": "5",
    "sched": "2026-12-17T03:52:00Z",
    "est": "2026-12-17T03:49:00Z",
    "cancelled": false
@@ -299,7 +299,7 @@
    "code": "DL",
    "flight": "DL 5846",
    "city": "New York-LGA",
-   "gate": "",
+   "gate": "20",
    "sched": "2026-12-17T03:56:00Z",
    "est": "2026-12-17T07:16:00Z",
    "cancelled": false
@@ -309,7 +309,7 @@
    "code": "UA",
    "flight": "UA 264",
    "city": "Denver",
-   "gate": "",
+   "gate": "10",
    "sched": "2026-12-17T03:57:00Z",
    "est": "2026-12-17T03:45:00Z",
    "cancelled": false
@@ -319,7 +319,7 @@
    "code": "AA",
    "flight": "AA 4736",
    "city": "New York-LGA",
-   "gate": "",
+   "gate": "1",
    "sched": "2026-12-17T03:58:00Z",
    "est": "2026-12-17T05:15:00Z",
    "cancelled": false
@@ -329,7 +329,7 @@
    "code": "AA",
    "flight": "AA 4743",
    "city": "Boston",
-   "gate": "",
+   "gate": "2",
    "sched": "2026-12-17T04:11:00Z",
    "est": "2026-12-17T05:33:00Z",
    "cancelled": false
@@ -339,7 +339,7 @@
    "code": "UA",
    "flight": "UA 3413",
    "city": "Newark",
-   "gate": "",
+   "gate": "12",
    "sched": "2026-12-17T04:34:00Z",
    "est": "2026-12-17T04:55:00Z",
    "cancelled": false
@@ -349,7 +349,7 @@
    "code": "AA",
    "flight": "AA 3660",
    "city": "DC-Reagan",
-   "gate": "",
+   "gate": "3",
    "sched": "2026-12-17T04:54:00Z",
    "est": "2026-12-17T04:28:00Z",
    "cancelled": false
@@ -359,7 +359,7 @@
    "code": "B6",
    "flight": "B6 866",
    "city": "Fort Lauderdale",
-   "gate": "",
+   "gate": "19",
    "sched": "2026-12-17T04:57:00Z",
    "est": "2026-12-17T04:53:00Z",
    "cancelled": false
@@ -369,7 +369,7 @@
    "code": "B6",
    "flight": "B6 1602",
    "city": "New York-JFK",
-   "gate": "",
+   "gate": "8",
    "sched": "2026-12-17T04:59:00Z",
    "est": "2026-12-17T04:34:00Z",
    "cancelled": false
@@ -379,7 +379,7 @@
    "code": "DL",
    "flight": "DL 1872",
    "city": "Detroit",
-   "gate": "",
+   "gate": "23",
    "sched": "2026-12-17T05:01:00Z",
    "est": "2026-12-17T04:39:00Z",
    "cancelled": false
@@ -389,7 +389,7 @@
    "code": "DL",
    "flight": "DL 2334",
    "city": "Atlanta",
-   "gate": "",
+   "gate": "22",
    "sched": "2026-12-17T05:04:00Z",
    "est": "2026-12-17T04:37:00Z",
    "cancelled": false
@@ -399,7 +399,7 @@
    "code": "DL",
    "flight": "DL 5264",
    "city": "New York-JFK",
-   "gate": "",
+   "gate": "25",
    "sched": "2026-12-17T05:15:00Z",
    "est": "2026-12-17T04:26:00Z",
    "cancelled": false
@@ -409,7 +409,7 @@
    "code": "WN",
    "flight": "WN 1316",
    "city": "Baltimore",
-   "gate": "",
+   "gate": "18",
    "sched": "2026-12-17T13:20:00Z",
    "est": "2026-12-17T13:20:00Z",
    "cancelled": false
@@ -419,7 +419,7 @@
    "code": "WN",
    "flight": "WN 714",
    "city": "Tampa",
-   "gate": "",
+   "gate": "16",
    "sched": "2026-12-17T13:30:00Z",
    "est": "2026-12-17T13:10:00Z",
    "cancelled": false
@@ -429,7 +429,7 @@
    "code": "DL",
    "flight": "DL 4639",
    "city": "Detroit",
-   "gate": "",
+   "gate": "25",
    "sched": "2026-12-17T13:34:00Z",
    "est": "2026-12-17T13:34:00Z",
    "cancelled": false
@@ -439,7 +439,7 @@
    "code": "DL",
    "flight": "DL 5366",
    "city": "New York-LGA",
-   "gate": "",
+   "gate": "22",
    "sched": "2026-12-17T14:19:00Z",
    "est": "2026-12-17T14:17:00Z",
    "cancelled": false
@@ -469,7 +469,7 @@
    "code": "B6",
    "flight": "B6 2086",
    "city": "Fort Lauderdale",
-   "gate": "",
+   "gate": "7",
    "sched": "2026-12-17T14:59:00Z",
    "est": "2026-12-17T14:41:00Z",
    "cancelled": false
@@ -479,7 +479,7 @@
    "code": "B6",
    "flight": "B6 2902",
    "city": "New York-JFK",
-   "gate": "",
+   "gate": "8",
    "sched": "2026-12-17T14:59:00Z",
    "est": "2026-12-17T14:59:00Z",
    "cancelled": false
@@ -489,7 +489,7 @@
    "code": "B6",
    "flight": "B6 2086",
    "city": "Miami",
-   "gate": "",
+   "gate": "7",
    "sched": "2026-12-17T15:09:00Z",
    "est": "2026-12-17T15:09:00Z",
    "cancelled": false
@@ -499,7 +499,7 @@
    "code": "AA",
    "flight": "AA 4969",
    "city": "Chicago-O'Hare",
-   "gate": "",
+   "gate": "6",
    "sched": "2026-12-17T15:24:00Z",
    "est": "2026-12-17T15:18:00Z",
    "cancelled": false
@@ -509,7 +509,7 @@
    "code": "WN",
    "flight": "WN 1538",
    "city": "Chicago-Midway",
-   "gate": "",
+   "gate": "18",
    "sched": "2026-12-17T15:25:00Z",
    "est": "2026-12-17T15:05:00Z",
    "cancelled": false
@@ -595,5 +595,6 @@
    "when": "Week 18, weekend of January 9\u201310",
    "tv": "Kickoff time not yet set by the NFL"
   }
- ]
+ ],
+ "gateSource": "buffaloairport.com"
 }

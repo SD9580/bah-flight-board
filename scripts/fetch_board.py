@@ -8,7 +8,7 @@ are kept. The key comes from the AERODATABOX_KEY environment variable.
   python scripts/fetch_board.py            live pull
   python scripts/fetch_board.py raw.json   rebuild from a saved raw response (no API call)
 """
-import datetime as dt, json, os, sys, urllib.request
+import datetime as dt, html, json, os, re, sys, urllib.request
 from zoneinfo import ZoneInfo
 
 ET = ZoneInfo("America/New_York")
@@ -138,6 +138,41 @@ def games(now):
             break
     return sorted(out, key=lambda g: g["date"])
 
+# ---------- Gates, read from the flight listing the airport shows on buffaloairport.com ----------
+GATE_URL = ("https://tracker.flightview.com/FVAccess3/tools/fids/fidsDefault.asp"
+            "?accCustId=BuffaloAirportWeb&fidsId=20001&fidsInit={}")
+
+
+def gate_rows(page):
+    """[(flight 'AA 1542', scheduled local time, gate)] from one listing page (the airport's FlightView widget)."""
+    rows = []
+    for r in re.split(r'<div role="row"', page)[1:]:
+        cell = lambda n: re.search(r'flightValue\s+c%d[^"]*">(.*?)</div>' % n, r, re.S)
+        flt, when, gate = cell(3), re.search(r"c6\"><!--dtDateTime\((\d{4}-\d\d-\d\d),(\d\d:\d\d)", r), cell(9)
+        m = flt and re.fullmatch(r"([A-Z0-9]{2})(\d+)", flt.group(1).strip())
+        if not (m and when and gate):
+            continue
+        g = html.unescape(re.sub(r"<[^>]+>", "", gate.group(1))).split("-")[-1].strip()   # 'Term. M - 23' -> '23'
+        if re.fullmatch(r"[A-Z]?\d{1,2}[A-Z]?", g):
+            rows.append((f"{m.group(1)} {m.group(2)}", dt.datetime.fromisoformat(f"{when.group(1)}T{when.group(2)}").replace(tzinfo=ET), g))
+    return rows
+
+
+def add_gates(board):
+    """Fill in gates where the airport's listing has the same flight within 90 minutes of our scheduled time."""
+    n = 0
+    for d, view in (("dep", "departures"), ("arr", "arrivals")):
+        req = urllib.request.Request(GATE_URL.format(view), headers={"User-Agent": "bah-flight-board (Buffalo Airport Hotel lobby display)"})
+        with urllib.request.urlopen(req, timeout=45) as r:
+            listing = gate_rows(r.read().decode("utf-8", "replace"))
+        for row in board[d]:
+            t = dt.datetime.fromisoformat(row["sched"].replace("Z", "+00:00"))
+            near = [(abs((w - t).total_seconds()), g) for f, w, g in listing if f == row["flight"] and abs((w - t).total_seconds()) <= 5400]
+            if near and not row["gate"]:
+                row["gate"] = min(near)[1]
+                n += 1
+    return n
+
 
 def main():
     now = dt.datetime.now(ET)
@@ -172,6 +207,13 @@ def main():
             board["games"] = json.load(open("data/board.json")).get("games")
         except Exception:
             pass
+    if len(sys.argv) == 1:
+        try:
+            got = add_gates(board)
+            board["gateSource"] = "buffaloairport.com"
+            print(f"gates found for {got} of {len(board['dep']) + len(board['arr'])} flights")
+        except Exception as e:   # no gates is fine: the column just stays blank
+            print("Gate listing failed, leaving gates blank:", e)
     json.dump(board, open("data/board.json", "w"), indent=1)
     print(f"{len(board['dep'])} departures, {len(board['arr'])} arrivals kept; {dropped} rows dropped")
 

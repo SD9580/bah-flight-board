@@ -300,7 +300,7 @@ async function load(){
     if (r.ok){ LIVE = await r.json(); const stale = Date.now() - new Date(LIVE.updated) > STALE_MINUTES*60e3, tag = document.getElementById('tag');
       const note = stale ? 'FLIGHT DATA MAY BE OUT OF DATE' : !LIVE.trains ? 'TRAIN TIMES AND DRIVE TIME ARE SAMPLES' : !LIVE.driveMin ? 'DRIVE TIME IS A SAMPLE' : '';
       tag.textContent = note; tag.style.display = note ? '' : 'none';
-      document.getElementById('src').textContent = (LIVE.source ? 'Flight data: ' + LIVE.source + '. ' : '') + (LIVE.trains ? 'Train status: Amtraker.' : ''); }
+      document.getElementById('src').textContent = (LIVE.source ? 'Flight data: ' + LIVE.source + '. ' : '') + (LIVE.gateSource ? 'Gates: ' + LIVE.gateSource + '. ' : '') + (LIVE.trains ? 'Train status: Amtraker.' : ''); }
   } catch (e) { /* no live feed yet: keep the sample schedule */ }
 }
 scale(); addEventListener('resize', scale);
