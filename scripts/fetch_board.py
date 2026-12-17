@@ -228,10 +228,12 @@ def weather(now):
 
 
 # ---------- Bills home games, from ESPN's public schedule ----------
-def games(now):
+def games(now, sport="football/nfl", label="Kickoff"):
+    """Upcoming Buffalo home games from ESPN's schedule for one team (Bills by default)."""
     out = []
-    for season in (now.year, now.year - 1):   # the season that started last fall runs into January
-        url = f"https://site.api.espn.com/apis/site/v2/sports/football/nfl/teams/buf/schedule?season={season}"
+    seasons = (now.year, now.year - 1) if sport == "football/nfl" else (None,)   # NFL seasons are named for the fall they start
+    for season in seasons:
+        url = f"https://site.api.espn.com/apis/site/v2/sports/{sport}/teams/buf/schedule" + (f"?season={season}" if season else "")
         for e in get_json(url).get("events", []):
             c = e["competitions"][0]
             home = next(x for x in c["competitors"] if x["homeAway"] == "home")["team"]
@@ -239,19 +241,19 @@ def games(now):
             when = dt.datetime.fromisoformat(e["date"].replace("Z", "+00:00"))
             if home.get("abbreviation") != "BUF" or when < now - dt.timedelta(hours=5):
                 continue
-            tv = ", ".join(b.get("media", {}).get("shortName", "") for b in c.get("broadcasts", []) if b.get("media"))
+            tv = ", ".join([b.get("media", {}).get("shortName", "") for b in c.get("broadcasts", []) if b.get("media")][:3])
             g = {"opp": away.get("shortDisplayName") or away.get("displayName", ""), "date": e["date"]}
             if c.get("timeValid"):
                 g.update(k=when.strftime("%Y-%m-%dT%H:%M:%SZ"), tv=("On " + tv) if tv else "")
-            else:   # opponent and week are set, kickoff is not
+            else:   # opponent is set, start time is not
                 wk = (e.get("week") or {}).get("number")
                 local = when.astimezone(ET)
                 g.update(k=None, when=f"Week {wk}, weekend of {local:%B} {local.day - 1}\u2013{local.day}" if wk else "Date to be set",
-                         tv="Kickoff time not yet set by the NFL")
+                         tv=f"{label} time not yet set")
             out.append(g)
         if out:
             break
-    return sorted(out, key=lambda g: g["date"])
+    return sorted(out, key=lambda g: g["date"])[:12]
 
 # ---------- Flights as the airport itself lists them on buffaloairport.com (its FlightView widget) ----------
 LISTING_URL = ("https://tracker.flightview.com/FVAccess3/tools/fids/fidsDefault.asp"
@@ -380,6 +382,14 @@ def main():
         print("Bills schedule failed, keeping the previous list:", e)
         try:
             board["games"] = json.load(open("data/board.json")).get("games")
+        except Exception:
+            pass
+    try:
+        board["sabres"] = games(now, "hockey/nhl", "Puck drop")
+    except Exception as e:
+        print("Sabres schedule failed, keeping the previous list:", e)
+        try:
+            board["sabres"] = json.load(open("data/board.json")).get("sabres")
         except Exception:
             pass
     try:

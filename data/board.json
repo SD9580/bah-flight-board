@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T18:08:36Z",
+ "updated": "2026-12-17T18:12:12Z",
  "source": "buffaloairport.com",
  "dep": [
   {
@@ -1015,7 +1015,7 @@
    "live": true,
    "state": "enroute",
    "arr": "2026-12-17T20:19:00Z",
-   "miles": 129.8
+   "miles": 124.8
   },
   {
    "no": "281",
@@ -1096,7 +1096,81 @@
    "date": "2027-01-10T05:00Z",
    "k": null,
    "when": "Week 18, weekend of January 9\u201310",
-   "tv": "Kickoff time not yet set by the NFL"
+   "tv": "Kickoff time not yet set"
+  }
+ ],
+ "sabres": [
+  {
+   "opp": "Canadiens",
+   "date": "2026-12-19T00:30Z",
+   "k": "2026-12-19T00:30:00Z",
+   "tv": "On Disney+, ESPN+, Hulu"
+  },
+  {
+   "opp": "Kings",
+   "date": "2026-12-20T23:00Z",
+   "k": "2026-12-20T23:00:00Z",
+   "tv": "On MSGB, ABTV, NHL Net"
+  },
+  {
+   "opp": "Devils",
+   "date": "2026-12-27T00:00Z",
+   "k": "2026-12-27T00:00:00Z",
+   "tv": "On ESPN+, MSG, MSGB"
+  },
+  {
+   "opp": "Red Wings",
+   "date": "2026-12-29T00:00Z",
+   "k": "2026-12-29T00:00:00Z",
+   "tv": "On ESPN+, MSGB, DSN"
+  },
+  {
+   "opp": "Jets",
+   "date": "2027-01-05T00:30Z",
+   "k": "2027-01-05T00:30:00Z",
+   "tv": "On MSGB"
+  },
+  {
+   "opp": "Hurricanes",
+   "date": "2027-01-10T00:00Z",
+   "k": "2027-01-10T00:00:00Z",
+   "tv": "On MSGB, CARNHL"
+  },
+  {
+   "opp": "Devils",
+   "date": "2027-01-13T00:00Z",
+   "k": "2027-01-13T00:00:00Z",
+   "tv": "On MSGSN, MSGB"
+  },
+  {
+   "opp": "Avalanche",
+   "date": "2027-01-15T00:30Z",
+   "k": "2027-01-15T00:30:00Z",
+   "tv": "On MSGB, Altitude 2 Sports"
+  },
+  {
+   "opp": "Predators",
+   "date": "2027-01-17T00:00Z",
+   "k": "2027-01-17T00:00:00Z",
+   "tv": "On Scripps Sports, MSGB"
+  },
+  {
+   "opp": "Canadiens",
+   "date": "2027-01-18T19:00Z",
+   "k": "2027-01-18T19:00:00Z",
+   "tv": "On MSGB"
+  },
+  {
+   "opp": "Kraken",
+   "date": "2027-01-22T00:00Z",
+   "k": "2027-01-22T00:00:00Z",
+   "tv": "On MSGB, KONG, Prime Video (Local)"
+  },
+  {
+   "opp": "Islanders",
+   "date": "2027-02-04T00:00Z",
+   "k": "2027-02-04T00:00:00Z",
+   "tv": "On MSGSN, MSGB"
   }
  ],
  "weather": {

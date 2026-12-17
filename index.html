@@ -116,7 +116,7 @@ small{font-size:.5em;font-weight:600;margin-left:.18em;letter-spacing:.02em}
 .trow .tn{color:#d9d2c6}
 .trow .to{font-size:28px;font-weight:500;color:#d9d2c6;white-space:nowrap}
 .trow .st{font-size:28px}
-.game{display:grid;grid-template-columns:1.2fr .95fr 1fr;height:166px}
+.game{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,.95fr) minmax(0,1fr);height:166px}
 .game>div{padding:12px 20px 0;border-left:1px solid var(--line)}
 .game>div:first-child{border-left:0}
 .lab{font-family:var(--body);font-size:15px;font-weight:600;letter-spacing:.12em;text-transform:uppercase;color:var(--muted)}
@@ -134,10 +134,10 @@ small{font-size:.5em;font-weight:600;margin-left:.18em;letter-spacing:.02em}
     <div id="trains"></div>
   </div>
   <div class="panel">
-    <div class="stitle"><svg viewBox="0 0 24 24"><ellipse cx="12" cy="12" rx="10" ry="6" transform="rotate(-35 12 12)"/><path d="M9 15l6-6M10.5 11.5l2 2M12.5 9.5l2 2"/></svg><img class="team-logo" src="logos/BILLS.svg" alt="Buffalo Bills" onload="this.classList.add('ok');this.previousElementSibling.style.display='none'" onerror="this.remove()"><h2>Bills Game Day</h2><em>Highmark Stadium, Orchard Park</em></div>
+    <div class="stitle"><svg viewBox="0 0 24 24"><ellipse cx="12" cy="12" rx="10" ry="6" transform="rotate(-35 12 12)"/><path d="M9 15l6-6M10.5 11.5l2 2M12.5 9.5l2 2"/></svg><img class="team-logo" id="teamLogo" src="logos/BILLS.svg" alt="" onload="this.classList.add('ok');this.previousElementSibling.style.display='none'" onerror="this.classList.remove('ok')"><h2 id="teamTitle">Bills Game Day</h2><em id="teamVenue">Highmark Stadium, Orchard Park</em></div>
     <div class="game">
       <div><div class="lab">Next home game</div><div class="match" id="match"></div><div class="sub" id="when"></div></div>
-      <div><div class="lab">Kickoff in</div><div class="big" id="count"></div><div class="sub" id="tv"></div></div>
+      <div><div class="lab" id="countLab">Kickoff in</div><div class="big" id="count"></div><div class="sub" id="tv"></div></div>
       <div><div class="lab">Drive from hotel</div><div class="big" id="drive"></div><div class="sub" id="leave"></div></div>
     </div>
   </div>
@@ -305,11 +305,27 @@ function drawTrains(now){
   fit();
 }
 
-/* ---------- Bills ---------- */
+/* ---------- Game day: the card alternates between the Bills and the Sabres ---------- */
+const GAME_CARD_SECONDS = 15;     // how long each team stays on the card
+const TEAMS = [
+  {name:'Bills',  key:'games',  logo:'logos/BILLS.svg',  venue:'Highmark Stadium, Orchard Park',   lab:'Kickoff in',   lead:60, drive:() => (LIVE && LIVE.driveMin) || 24},
+  {name:'Sabres', key:'sabres', logo:'logos/SABRES.svg', venue:'KeyBank Center, Downtown Buffalo', lab:'Puck drop in', lead:45, drive:() => (LIVE && LIVE.driveMinSabres) || 18}
+];
+function nextGame(team, now){
+  const list = team.key === 'games' ? ((LIVE && LIVE.games) || GAMES) : ((LIVE && LIVE.sabres) || []);
+  return list.find(x => !x.k || now < +new Date(x.k) + 4*3600e3);
+}
 function drawGame(now){
-  const games = (LIVE && LIVE.games) || GAMES, g = games.find(x => !x.k || now < +new Date(x.k) + 4*3600e3) || {opp:'', k:null, tv:'Schedule to be announced'};
-  const k = g.k ? +new Date(g.k) : null, drive = (LIVE && LIVE.driveMin) || 24;
-  document.getElementById('match').innerHTML = g.opp ? `Bills <span>vs</span> ${g.opp}` : 'Season complete';
+  const live = TEAMS.filter(t => nextGame(t, now)), pool = live.length ? live : [TEAMS[0]];
+  const team = pool[Math.floor(now / (GAME_CARD_SECONDS*1000)) % pool.length];
+  const g = nextGame(team, now) || {opp:'', k:null, tv:'Schedule to be announced'};
+  const k = g.k ? +new Date(g.k) : null, drive = team.drive();
+  const logo = document.getElementById('teamLogo');
+  if (logo.getAttribute('src') !== team.logo) logo.src = team.logo;
+  document.getElementById('teamTitle').textContent = team.name + ' Game Day';
+  document.getElementById('teamVenue').textContent = team.venue;
+  document.getElementById('countLab').textContent = team.lab;
+  document.getElementById('match').innerHTML = g.opp ? `${team.name} <span>vs</span> ${g.opp}` : 'Season complete';
   document.getElementById('tv').textContent = g.tv || '';
   document.getElementById('drive').innerHTML = drive + '<i>min</i>';
   if (!k){ document.getElementById('when').textContent = g.when || 'Date to be announced'; document.getElementById('count').textContent = 'TBA'; document.getElementById('leave').textContent = 'Live traffic on game day'; return; }
@@ -318,7 +334,7 @@ function drawGame(now){
   document.getElementById('count').innerHTML = s <= 0 ? 'Game on' :
     (s >= 86400 ? Math.floor(s/86400) + '<i>d</i>' : '') + String(Math.floor(s%86400/3600)).padStart(2,'0') + '<i>h</i>' + String(Math.floor(s%3600/60)).padStart(2,'0') + '<i>m</i>' +
     (s < 86400 ? String(s%60).padStart(2,'0') + '<i>s</i>' : '');
-  document.getElementById('leave').innerHTML = `<b>${(LIVE && LIVE.traffic) || 'Light traffic'}</b><br>Leave the hotel by ${pf.format(k - (60 + drive)*60e3)}`;
+  document.getElementById('leave').innerHTML = `<b>${(LIVE && LIVE.traffic) || 'Light traffic'}</b><br>Leave the hotel by ${pf.format(k - (team.lead + drive)*60e3)}`;
 }
 
 /* ---------- run ---------- */
