@@ -390,16 +390,16 @@ setTimeout(() => location.reload(), 6*3600e3);   // fresh start a few times a da
   const c = document.getElementById('snow');
   if (!SNOW || matchMedia('(prefers-reduced-motion: reduce)').matches) { c.remove(); return; }
   const g = c.getContext('2d'), W = 1920, H = 1080, rnd = (a, b) => a + Math.random() * (b - a);
-  const flakes = Array.from({length: 140}, () => {
+  const flakes = Array.from({length: 105}, () => {
     const depth = Math.random();                       // 0 = far (small, slow, faint), 1 = near
-    return {x: rnd(0, W), y: rnd(0, H), r: 2 + depth * 4, v: 26 + depth * 54, a: .45 + depth * .5,
+    return {x: rnd(0, W), y: rnd(0, H), r: 1.8 + depth * 3.4, v: 26 + depth * 54, a: .38 + depth * .45,
             sway: rnd(8, 26), phase: rnd(0, 6.28), rate: rnd(.3, .9)};
   });
   let last = performance.now();
   function frame(t){
     const dt = Math.min(.1, (t - last) / 1000); last = t;
     g.clearRect(0, 0, W, H);
-    g.fillStyle = '#fff'; g.shadowColor = 'rgba(255,255,255,.9)'; g.shadowBlur = 6;
+    g.fillStyle = '#fff'; g.shadowColor = 'rgba(255,255,255,.9)'; g.shadowBlur = 4;
     for (const f of flakes) {
       f.y += f.v * dt; f.phase += f.rate * dt;
       if (f.y > H + 6) { f.y = -6; f.x = rnd(0, W); }
