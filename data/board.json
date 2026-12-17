@@ -871,11 +871,11 @@
    "name": "Empire Service",
    "to": "New York",
    "sched": "2026-12-17T09:45:00Z",
-   "late": 2,
+   "late": 0,
    "live": true,
    "state": "enroute",
    "arr": "2026-12-17T09:45:00Z",
-   "miles": 7.6
+   "miles": 6.2
   },
   {
    "no": "284",
@@ -896,7 +896,7 @@
    "live": true,
    "state": "enroute",
    "arr": "2026-12-17T13:53:00Z",
-   "miles": 236.6
+   "miles": 234.9
   },
   {
    "no": "64",
