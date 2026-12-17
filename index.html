@@ -260,8 +260,10 @@ const TRAIN_BOARDING_MIN = 10, TRAIN_ALL_ABOARD_MIN = 2, TRAIN_ARRIVING_MIN = 4,
 function trainStatus(t, now){
   const mins = (t.sched + (t.late||0)*60e3 - now) / 60e3, arr = t.arr ? (new Date(t.arr) - now) / 60e3 : null;
   if (t.live === false) return ['done', 'Scheduled'];
-  if (t.state === 'departed' || mins <= 0) return ['done', 'Departed'];
-  if (t.state === 'station' || (arr !== null && arr <= 0)) return mins <= TRAIN_ALL_ABOARD_MIN ? ['last', 'All aboard'] : ['go', 'Boarding'];
+  if (t.state === 'departed') return ['done', 'Departed'];
+  if (t.state === 'station') return mins <= TRAIN_ALL_ABOARD_MIN ? ['last', 'All aboard'] : ['go', 'Boarding'];   // at the platform until the feed says it left
+  if (mins <= 0) return ['done', 'Departed'];
+  if (arr !== null && arr <= 0) return mins <= TRAIN_ALL_ABOARD_MIN ? ['last', 'All aboard'] : ['go', 'Boarding'];
   if (arr !== null) {
     if (arr <= TRAIN_ARRIVING_MIN || (t.miles != null && t.miles <= TRAIN_ARRIVING_MILES)) return ['go', 'Arriving'];
   } else {
