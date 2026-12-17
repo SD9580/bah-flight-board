@@ -1,47 +1,7 @@
 {
- "updated": "2026-12-17T18:21:52Z",
+ "updated": "2026-12-17T18:35:06Z",
  "source": "buffaloairport.com",
  "dep": [
-  {
-   "type": "passenger",
-   "code": "AA",
-   "flight": "AA 4969",
-   "city": "Chicago-O'Hare",
-   "gate": "6",
-   "sched": "2026-12-17T16:10:00Z",
-   "est": "2026-12-17T16:33:00Z",
-   "cancelled": false
-  },
-  {
-   "type": "passenger",
-   "code": "AA",
-   "flight": "AA 5868",
-   "city": "Philadelphia",
-   "gate": "4",
-   "sched": "2026-12-17T16:24:00Z",
-   "est": "2026-12-17T16:16:00Z",
-   "cancelled": false
-  },
-  {
-   "type": "passenger",
-   "code": "DL",
-   "flight": "DL 5426",
-   "city": "New York-JFK",
-   "gate": "23",
-   "sched": "2026-12-17T16:24:00Z",
-   "est": "2026-12-17T16:15:00Z",
-   "cancelled": false
-  },
-  {
-   "type": "passenger",
-   "code": "AA",
-   "flight": "AA 1203",
-   "city": "Charlotte",
-   "gate": "5",
-   "sched": "2026-12-17T16:25:00Z",
-   "est": "2026-12-17T16:18:00Z",
-   "cancelled": false
-  },
   {
    "type": "passenger",
    "code": "AA",
@@ -169,7 +129,7 @@
    "city": "Baltimore",
    "gate": "16",
    "sched": "2026-12-17T20:05:00Z",
-   "est": "2026-12-17T20:05:00Z",
+   "est": "2026-12-17T20:08:00Z",
    "cancelled": false
   },
   {
@@ -446,16 +406,6 @@
   },
   {
    "type": "passenger",
-   "code": "WN",
-   "flight": "WN 2779",
-   "city": "Orlando",
-   "gate": "16",
-   "sched": "2026-12-17T16:25:00Z",
-   "est": "2026-12-17T16:15:00Z",
-   "cancelled": false
-  },
-  {
-   "type": "passenger",
    "code": "AA",
    "flight": "AA 5661",
    "city": "DC-Reagan",
@@ -511,7 +461,7 @@
    "city": "DC-Dulles",
    "gate": "14",
    "sched": "2026-12-17T19:15:00Z",
-   "est": "2026-12-17T19:17:00Z",
+   "est": "2026-12-17T19:07:00Z",
    "cancelled": false
   },
   {
@@ -521,7 +471,7 @@
    "city": "Baltimore",
    "gate": "16",
    "sched": "2026-12-17T19:25:00Z",
-   "est": "2026-12-17T19:20:00Z",
+   "est": "2026-12-17T19:28:00Z",
    "cancelled": false
   },
   {
@@ -531,7 +481,7 @@
    "city": "New York-JFK",
    "gate": "25",
    "sched": "2026-12-17T19:37:00Z",
-   "est": "2026-12-17T19:56:00Z",
+   "est": "2026-12-17T19:49:00Z",
    "cancelled": false
   },
   {
@@ -1005,7 +955,7 @@
    "live": true,
    "state": "enroute",
    "arr": "2026-12-17T20:19:00Z",
-   "miles": 109.3
+   "miles": 98.8
   },
   {
    "no": "281",
@@ -1016,7 +966,7 @@
    "live": true,
    "state": "enroute",
    "arr": "2026-12-17T23:34:00Z",
-   "miles": 253.3
+   "miles": 244.5
   },
   {
    "no": "283",
@@ -1026,7 +976,8 @@
    "late": 2,
    "live": true,
    "state": "enroute",
-   "arr": "2026-12-18T02:21:00Z"
+   "arr": "2026-12-18T02:21:00Z",
+   "miles": 284.5
   },
   {
    "no": "49",
@@ -1166,8 +1117,8 @@
  "weather": {
   "temp": 37,
   "desc": "Clear",
-  "at": "2026-12-17T17:55:00Z",
-  "wind": "S 8 mph",
+  "at": "2026-12-17T18:15:00Z",
+  "wind": "SW 9 mph",
   "feels": 31
  }
 }
