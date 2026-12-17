@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T21:54:34Z",
+ "updated": "2026-12-17T22:07:48Z",
  "source": "buffaloairport.com",
  "dep": [
   {
@@ -89,7 +89,7 @@
    "city": "Denver",
    "gate": "16",
    "sched": "2026-12-17T21:55:00Z",
-   "est": "2026-12-17T21:55:00Z",
+   "est": "2026-12-17T22:02:00Z",
    "cancelled": false
   },
   {
@@ -99,7 +99,7 @@
    "city": "Baltimore",
    "gate": "15",
    "sched": "2026-12-17T22:30:00Z",
-   "est": "2026-12-17T22:53:00Z",
+   "est": "2026-12-17T22:58:00Z",
    "cancelled": false
   },
   {
@@ -117,7 +117,7 @@
    "code": "AA",
    "flight": "AA 4496",
    "city": "New York-LGA",
-   "gate": "4",
+   "gate": "5",
    "sched": "2026-12-17T23:07:00Z",
    "est": "2026-12-17T23:17:00Z",
    "cancelled": false
@@ -239,7 +239,7 @@
    "city": "Tampa",
    "gate": "16",
    "sched": "2026-12-18T00:55:00Z",
-   "est": "2026-12-18T02:42:00Z",
+   "est": "2026-12-18T02:47:00Z",
    "cancelled": false
   },
   {
@@ -271,19 +271,29 @@
    "sched": "2026-12-18T01:09:00Z",
    "est": "2026-12-18T01:09:00Z",
    "cancelled": false
-  }
- ],
- "arr": [
+  },
   {
    "type": "passenger",
    "code": "AA",
-   "flight": "AA 3962",
-   "city": "Charlotte",
-   "gate": "5",
-   "sched": "2026-12-17T19:57:00Z",
-   "est": "2026-12-17T19:38:00Z",
+   "flight": "AA 3733",
+   "city": "Miami",
+   "gate": "4",
+   "sched": "2026-12-18T10:00:00Z",
+   "est": "2026-12-18T10:00:00Z",
    "cancelled": false
   },
+  {
+   "type": "passenger",
+   "code": "WN",
+   "flight": "WN 852",
+   "city": "Tampa",
+   "gate": "15",
+   "sched": "2026-12-18T10:05:00Z",
+   "est": "2026-12-18T10:05:00Z",
+   "cancelled": false
+  }
+ ],
+ "arr": [
   {
    "type": "passenger",
    "code": "AA",
@@ -341,7 +351,7 @@
    "city": "Denver",
    "gate": "15",
    "sched": "2026-12-17T21:50:00Z",
-   "est": "2026-12-17T22:13:00Z",
+   "est": "2026-12-17T22:18:00Z",
    "cancelled": false
   },
   {
@@ -351,7 +361,7 @@
    "city": "Chicago-O'Hare",
    "gate": "12",
    "sched": "2026-12-17T21:54:00Z",
-   "est": "2026-12-17T22:00:00Z",
+   "est": "2026-12-17T21:59:00Z",
    "cancelled": false
   },
   {
@@ -361,7 +371,7 @@
    "city": "New York-LGA",
    "gate": "23",
    "sched": "2026-12-17T22:30:00Z",
-   "est": "2026-12-17T22:00:00Z",
+   "est": "2026-12-17T22:07:00Z",
    "cancelled": false
   },
   {
@@ -379,9 +389,9 @@
    "code": "AA",
    "flight": "AA 4474",
    "city": "New York-LGA",
-   "gate": "4",
+   "gate": "5",
    "sched": "2026-12-17T22:37:00Z",
-   "est": "2026-12-17T23:02:00Z",
+   "est": "2026-12-17T23:01:00Z",
    "cancelled": false
   },
   {
@@ -411,7 +421,7 @@
    "city": "Philadelphia",
    "gate": "4",
    "sched": "2026-12-17T23:17:00Z",
-   "est": "2026-12-17T22:51:00Z",
+   "est": "2026-12-17T22:47:00Z",
    "cancelled": false
   },
   {
@@ -501,7 +511,7 @@
    "city": "Las Vegas",
    "gate": "15",
    "sched": "2026-12-18T00:15:00Z",
-   "est": "2026-12-18T02:02:00Z",
+   "est": "2026-12-18T02:07:00Z",
    "cancelled": false
   },
   {
@@ -511,7 +521,7 @@
    "city": "DC-Reagan",
    "gate": "4",
    "sched": "2026-12-18T00:39:00Z",
-   "est": "2026-12-18T00:47:00Z",
+   "est": "2026-12-18T00:54:00Z",
    "cancelled": false
   },
   {
@@ -521,7 +531,7 @@
    "city": "Baltimore",
    "gate": "21",
    "sched": "2026-12-18T00:40:00Z",
-   "est": "2026-12-18T00:44:00Z",
+   "est": "2026-12-18T00:46:00Z",
    "cancelled": false
   },
   {
@@ -745,7 +755,7 @@
    "live": true,
    "state": "enroute",
    "arr": "2026-12-17T23:34:00Z",
-   "miles": 89.1
+   "miles": 74.8
   },
   {
    "no": "283",
@@ -756,7 +766,7 @@
    "live": true,
    "state": "enroute",
    "arr": "2026-12-18T02:21:00Z",
-   "miles": 231.2
+   "miles": 221.5
   },
   {
    "no": "49",
@@ -767,7 +777,7 @@
    "live": true,
    "state": "enroute",
    "arr": "2026-12-18T05:29:00Z",
-   "miles": 267.0
+   "miles": 260.7
   },
   {
    "no": "280",
