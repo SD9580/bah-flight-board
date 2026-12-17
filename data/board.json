@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T09:56:58Z",
+ "updated": "2026-12-17T10:10:17Z",
  "source": "buffaloairport.com",
  "dep": [
   {
@@ -556,16 +556,6 @@
  "arr": [
   {
    "type": "passenger",
-   "code": "DL",
-   "flight": "DL 5264",
-   "city": "New York-JFK",
-   "gate": "25",
-   "sched": "2026-12-17T05:15:00Z",
-   "est": "2026-12-17T08:06:00Z",
-   "cancelled": false
-  },
-  {
-   "type": "passenger",
    "code": "WN",
    "flight": "WN 1316",
    "city": "Baltimore",
@@ -907,16 +897,6 @@
  ],
  "trains": [
   {
-   "no": "280",
-   "name": "Empire Service",
-   "to": "New York",
-   "sched": "2026-12-17T09:45:00Z",
-   "late": 1,
-   "live": true,
-   "state": "departed",
-   "arr": "2026-12-17T09:43:00Z"
-  },
-  {
    "no": "284",
    "name": "Empire Service",
    "to": "New York",
@@ -931,11 +911,11 @@
    "name": "Lake Shore Limited",
    "to": "New York",
    "sched": "2026-12-17T14:05:00Z",
-   "late": 0,
+   "late": 7,
    "live": true,
    "state": "enroute",
-   "arr": "2026-12-17T13:55:00Z",
-   "miles": 230.4
+   "arr": "2026-12-17T14:02:00Z",
+   "miles": 227.8
   },
   {
    "no": "64",
