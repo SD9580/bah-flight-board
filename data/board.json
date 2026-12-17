@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T09:03:52Z",
+ "updated": "2026-12-17T09:17:08Z",
  "source": "buffaloairport.com",
  "dep": [
   {
@@ -197,7 +197,7 @@
    "code": "WN",
    "flight": "WN 827",
    "city": "Baltimore",
-   "gate": "15",
+   "gate": "21",
    "sched": "2026-12-17T13:05:00Z",
    "est": "2026-12-17T13:05:00Z",
    "cancelled": false
@@ -227,7 +227,7 @@
    "code": "WN",
    "flight": "WN 806",
    "city": "Nashville",
-   "gate": "16",
+   "gate": "15",
    "sched": "2026-12-17T14:05:00Z",
    "est": "2026-12-17T14:05:00Z",
    "cancelled": false
@@ -537,16 +537,6 @@
   {
    "type": "passenger",
    "code": "DL",
-   "flight": "DL 5846",
-   "city": "New York-LGA",
-   "gate": "20",
-   "sched": "2026-12-17T03:56:00Z",
-   "est": "2026-12-17T07:14:00Z",
-   "cancelled": false
-  },
-  {
-   "type": "passenger",
-   "code": "DL",
    "flight": "DL 5264",
    "city": "New York-JFK",
    "gate": "25",
@@ -569,7 +559,7 @@
    "code": "WN",
    "flight": "WN 714",
    "city": "Tampa",
-   "gate": "16",
+   "gate": "15",
    "sched": "2026-12-17T13:30:00Z",
    "est": "2026-12-17T13:18:00Z",
    "cancelled": false
@@ -852,6 +842,26 @@
    "gate": "16",
    "sched": "2026-12-17T20:25:00Z",
    "est": "2026-12-17T20:25:00Z",
+   "cancelled": false
+  },
+  {
+   "type": "passenger",
+   "code": "UA",
+   "flight": "UA 4459",
+   "city": "Newark",
+   "gate": "",
+   "sched": "2026-12-17T21:04:00Z",
+   "est": "2026-12-17T21:04:00Z",
+   "cancelled": false
+  },
+  {
+   "type": "passenger",
+   "code": "WN",
+   "flight": "WN 2871",
+   "city": "Phoenix",
+   "gate": "15",
+   "sched": "2026-12-17T21:15:00Z",
+   "est": "2026-12-17T21:15:00Z",
    "cancelled": false
   }
  ],
