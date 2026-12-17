@@ -1,17 +1,7 @@
 {
- "updated": "2026-12-17T23:41:02Z",
+ "updated": "2026-12-17T23:54:14Z",
  "source": "buffaloairport.com",
  "dep": [
-  {
-   "type": "passenger",
-   "code": "UA",
-   "flight": "UA 4418",
-   "city": "Newark",
-   "gate": "12",
-   "sched": "2026-12-17T21:47:00Z",
-   "est": "2026-12-17T21:39:00Z",
-   "cancelled": false
-  },
   {
    "type": "passenger",
    "code": "WN",
@@ -79,7 +69,7 @@
    "city": "Orlando",
    "gate": "18",
    "sched": "2026-12-17T23:35:00Z",
-   "est": "2026-12-18T00:32:00Z",
+   "est": "2026-12-18T00:36:00Z",
    "cancelled": false
   },
   {
@@ -411,7 +401,7 @@
    "city": "Tampa",
    "gate": "18",
    "sched": "2026-12-17T22:55:00Z",
-   "est": "2026-12-17T23:52:00Z",
+   "est": "2026-12-17T23:56:00Z",
    "cancelled": false
   },
   {
@@ -431,7 +421,7 @@
    "city": "Orlando",
    "gate": "16",
    "sched": "2026-12-17T23:35:00Z",
-   "est": "2026-12-17T23:44:00Z",
+   "est": "2026-12-17T23:43:00Z",
    "cancelled": false
   },
   {
@@ -521,7 +511,7 @@
    "city": "DC-Reagan",
    "gate": "4",
    "sched": "2026-12-18T00:39:00Z",
-   "est": "2026-12-18T01:09:00Z",
+   "est": "2026-12-18T01:10:00Z",
    "cancelled": false
   },
   {
@@ -531,7 +521,7 @@
    "city": "Baltimore",
    "gate": "21",
    "sched": "2026-12-18T00:40:00Z",
-   "est": "2026-12-18T00:47:00Z",
+   "est": "2026-12-18T00:55:00Z",
    "cancelled": false
   },
   {
@@ -651,7 +641,7 @@
    "city": "Orlando",
    "gate": "16",
    "sched": "2026-12-18T04:25:00Z",
-   "est": "2026-12-18T05:09:00Z",
+   "est": "2026-12-18T05:12:00Z",
    "cancelled": false
   },
   {
@@ -741,21 +731,11 @@
    "city": "Tampa",
    "gate": "18",
    "sched": "2026-12-18T06:05:00Z",
-   "est": "2026-12-18T06:18:00Z",
+   "est": "2026-12-18T06:17:00Z",
    "cancelled": false
   }
  ],
  "trains": [
-  {
-   "no": "281",
-   "name": "Empire Service",
-   "to": "Niagara Falls",
-   "sched": "2026-12-17T23:34:00Z",
-   "late": 0,
-   "live": true,
-   "state": "station",
-   "arr": "2026-12-17T23:18:00Z"
-  },
   {
    "no": "283",
    "name": "Empire Service",
@@ -765,7 +745,7 @@
    "live": true,
    "state": "enroute",
    "arr": "2026-12-18T02:21:00Z",
-   "miles": 136.3
+   "miles": 129.8
   },
   {
    "no": "49",
@@ -922,8 +902,8 @@
  "weather": {
   "temp": 37,
   "desc": "Cloudy",
-  "at": "2026-12-17T23:20:00Z",
-  "wind": "S 6 mph",
-  "feels": 33
+  "at": "2026-12-17T23:35:00Z",
+  "wind": "S 7 mph",
+  "feels": 32
  }
 }
