@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T14:35:42Z",
+ "updated": "2026-12-17T14:48:55Z",
  "source": "buffaloairport.com",
  "dep": [
   {
@@ -641,7 +641,7 @@
    "city": "Chicago-O'Hare",
    "gate": "6",
    "sched": "2026-12-17T15:24:00Z",
-   "est": "2026-12-17T15:47:00Z",
+   "est": "2026-12-17T15:59:00Z",
    "cancelled": false
   },
   {
@@ -681,7 +681,7 @@
    "city": "Philadelphia",
    "gate": "4",
    "sched": "2026-12-17T15:56:00Z",
-   "est": "2026-12-17T15:33:00Z",
+   "est": "2026-12-17T15:25:00Z",
    "cancelled": false
   },
   {
@@ -701,7 +701,7 @@
    "city": "Boston",
    "gate": "8",
    "sched": "2026-12-17T16:15:00Z",
-   "est": "2026-12-17T16:08:00Z",
+   "est": "2026-12-17T16:15:00Z",
    "cancelled": false
   },
   {
@@ -711,7 +711,7 @@
    "city": "New York-LGA",
    "gate": "6",
    "sched": "2026-12-17T16:22:00Z",
-   "est": "2026-12-17T15:34:00Z",
+   "est": "2026-12-17T15:24:00Z",
    "cancelled": false
   },
   {
