@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T06:09:50Z",
+ "updated": "2026-12-17T06:23:00Z",
  "source": "buffaloairport.com",
  "dep": [
   {
@@ -436,16 +436,6 @@
  "arr": [
   {
    "type": "passenger",
-   "code": "WN",
-   "flight": "WN 4229",
-   "city": "Tampa",
-   "gate": "16",
-   "sched": "2026-12-17T03:50:00Z",
-   "est": "2026-12-17T04:20:00Z",
-   "cancelled": false
-  },
-  {
-   "type": "passenger",
    "code": "DL",
    "flight": "DL 5846",
    "city": "New York-LGA",
@@ -541,7 +531,7 @@
    "city": "New York-JFK",
    "gate": "25",
    "sched": "2026-12-17T05:15:00Z",
-   "est": "2026-12-17T07:13:00Z",
+   "est": "2026-12-17T07:28:00Z",
    "cancelled": false
   },
   {
@@ -791,7 +781,7 @@
    "live": true,
    "state": "enroute",
    "arr": "2026-12-17T13:53:00Z",
-   "miles": 345.3
+   "miles": 338.3
   },
   {
    "no": "64",
