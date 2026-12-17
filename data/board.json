@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T07:29:24Z",
+ "updated": "2026-12-17T07:44:10Z",
  "source": "buffaloairport.com",
  "dep": [
   {
@@ -476,16 +476,6 @@
   },
   {
    "type": "passenger",
-   "code": "AA",
-   "flight": "AA 4743",
-   "city": "Boston",
-   "gate": "2",
-   "sched": "2026-12-17T04:11:00Z",
-   "est": "2026-12-17T05:42:00Z",
-   "cancelled": false
-  },
-  {
-   "type": "passenger",
    "code": "DL",
    "flight": "DL 5264",
    "city": "New York-JFK",
@@ -743,6 +733,16 @@
    "sched": "2026-12-17T19:25:00Z",
    "est": "2026-12-17T19:30:00Z",
    "cancelled": false
+  },
+  {
+   "type": "passenger",
+   "code": "DL",
+   "flight": "DL 5296",
+   "city": "New York-JFK",
+   "gate": "25",
+   "sched": "2026-12-17T19:37:00Z",
+   "est": "2026-12-17T19:37:00Z",
+   "cancelled": false
   }
  ],
  "trains": [
@@ -771,7 +771,7 @@
    "live": true,
    "state": "enroute",
    "arr": "2026-12-17T13:53:00Z",
-   "miles": 262.5
+   "miles": 261.2
   },
   {
    "no": "64",
