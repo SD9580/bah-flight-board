@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T10:36:46Z",
+ "updated": "2026-12-17T10:50:25Z",
  "source": "buffaloairport.com",
  "dep": [
   {
@@ -19,7 +19,7 @@
    "city": "Tampa",
    "gate": "21",
    "sched": "2026-12-17T10:20:00Z",
-   "est": "2026-12-17T11:00:00Z",
+   "est": "2026-12-17T10:46:00Z",
    "cancelled": false
   },
   {
@@ -39,7 +39,7 @@
    "city": "DC-Reagan",
    "gate": "3",
    "sched": "2026-12-17T10:45:00Z",
-   "est": "2026-12-17T10:45:00Z",
+   "est": "2026-12-17T10:37:00Z",
    "cancelled": false
   },
   {
@@ -119,7 +119,7 @@
    "city": "Detroit",
    "gate": "23",
    "sched": "2026-12-17T11:10:00Z",
-   "est": "2026-12-17T11:10:00Z",
+   "est": "2026-12-17T11:05:00Z",
    "cancelled": false
   },
   {
@@ -591,7 +591,7 @@
    "city": "Tampa",
    "gate": "15",
    "sched": "2026-12-17T13:30:00Z",
-   "est": "2026-12-17T13:18:00Z",
+   "est": "2026-12-17T13:14:00Z",
    "cancelled": false
   },
   {
@@ -933,6 +933,26 @@
    "sched": "2026-12-17T22:36:00Z",
    "est": "2026-12-17T22:23:00Z",
    "cancelled": false
+  },
+  {
+   "type": "passenger",
+   "code": "AA",
+   "flight": "AA 4474",
+   "city": "New York-LGA",
+   "gate": "4",
+   "sched": "2026-12-17T22:37:00Z",
+   "est": "2026-12-17T22:37:00Z",
+   "cancelled": false
+  },
+  {
+   "type": "passenger",
+   "code": "F9",
+   "flight": "F9 1692",
+   "city": "Orlando",
+   "gate": "3",
+   "sched": "2026-12-17T22:40:00Z",
+   "est": "2026-12-17T22:40:00Z",
+   "cancelled": false
   }
  ],
  "trains": [
@@ -951,11 +971,11 @@
    "name": "Lake Shore Limited",
    "to": "New York",
    "sched": "2026-12-17T14:05:00Z",
-   "late": 13,
+   "late": 19,
    "live": true,
    "state": "enroute",
-   "arr": "2026-12-17T14:08:00Z",
-   "miles": 209.2
+   "arr": "2026-12-17T14:14:00Z",
+   "miles": 204.0
   },
   {
    "no": "64",
