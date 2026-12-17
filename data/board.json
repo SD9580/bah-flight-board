@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T20:21:41Z",
+ "updated": "2026-12-17T20:34:55Z",
  "source": "buffaloairport.com",
  "dep": [
   {
@@ -49,7 +49,7 @@
    "city": "Baltimore",
    "gate": "16",
    "sched": "2026-12-17T20:05:00Z",
-   "est": "2026-12-17T20:16:00Z",
+   "est": "2026-12-17T21:28:00Z",
    "cancelled": false
   },
   {
@@ -59,7 +59,7 @@
    "city": "New York-JFK",
    "gate": "25",
    "sched": "2026-12-17T20:20:00Z",
-   "est": "2026-12-17T20:39:00Z",
+   "est": "2026-12-17T20:22:00Z",
    "cancelled": false
   },
   {
@@ -69,7 +69,7 @@
    "city": "Charlotte",
    "gate": "5",
    "sched": "2026-12-17T20:27:00Z",
-   "est": "2026-12-17T20:27:00Z",
+   "est": "2026-12-17T20:22:00Z",
    "cancelled": false
   },
   {
@@ -79,7 +79,7 @@
    "city": "Philadelphia",
    "gate": "4",
    "sched": "2026-12-17T20:41:00Z",
-   "est": "2026-12-17T20:41:00Z",
+   "est": "2026-12-17T20:28:00Z",
    "cancelled": false
   },
   {
@@ -89,7 +89,7 @@
    "city": "Las Vegas",
    "gate": "18",
    "sched": "2026-12-17T20:55:00Z",
-   "est": "2026-12-17T21:21:00Z",
+   "est": "2026-12-17T21:22:00Z",
    "cancelled": false
   },
   {
@@ -119,7 +119,7 @@
    "city": "Denver",
    "gate": "15",
    "sched": "2026-12-17T21:55:00Z",
-   "est": "2026-12-17T21:58:00Z",
+   "est": "2026-12-17T21:57:00Z",
    "cancelled": false
   },
   {
@@ -269,7 +269,7 @@
    "city": "Tampa",
    "gate": "16",
    "sched": "2026-12-18T00:55:00Z",
-   "est": "2026-12-18T02:43:00Z",
+   "est": "2026-12-18T02:46:00Z",
    "cancelled": false
   },
   {
@@ -312,16 +312,6 @@
    "gate": "12",
    "sched": "2026-12-17T18:03:00Z",
    "est": "2026-12-17T19:46:00Z",
-   "cancelled": false
-  },
-  {
-   "type": "passenger",
-   "code": "DL",
-   "flight": "DL 5820",
-   "city": "New York-LGA",
-   "gate": "23",
-   "sched": "2026-12-17T18:29:00Z",
-   "est": "2026-12-17T17:50:00Z",
    "cancelled": false
   },
   {
@@ -381,7 +371,7 @@
    "city": "Nashville",
    "gate": "18",
    "sched": "2026-12-17T20:15:00Z",
-   "est": "2026-12-17T20:41:00Z",
+   "est": "2026-12-17T20:42:00Z",
    "cancelled": false
   },
   {
@@ -401,7 +391,7 @@
    "city": "Newark",
    "gate": "12",
    "sched": "2026-12-17T21:04:00Z",
-   "est": "2026-12-17T20:26:00Z",
+   "est": "2026-12-17T20:30:00Z",
    "cancelled": false
   },
   {
@@ -411,7 +401,7 @@
    "city": "Phoenix",
    "gate": "15",
    "sched": "2026-12-17T21:15:00Z",
-   "est": "2026-12-17T21:18:00Z",
+   "est": "2026-12-17T21:17:00Z",
    "cancelled": false
   },
   {
@@ -581,7 +571,7 @@
    "city": "Las Vegas",
    "gate": "15",
    "sched": "2026-12-18T00:15:00Z",
-   "est": "2026-12-18T02:03:00Z",
+   "est": "2026-12-18T02:06:00Z",
    "cancelled": false
   },
   {
@@ -721,7 +711,7 @@
    "city": "Orlando",
    "gate": "",
    "sched": "2026-12-18T04:25:00Z",
-   "est": "2026-12-18T04:47:00Z",
+   "est": "2026-12-18T04:46:00Z",
    "cancelled": false
   },
   {
@@ -817,16 +807,6 @@
  ],
  "trains": [
   {
-   "no": "63",
-   "name": "Maple Leaf",
-   "to": "Toronto",
-   "sched": "2026-12-17T20:19:00Z",
-   "late": 0,
-   "live": true,
-   "state": "station",
-   "arr": "2026-12-17T20:05:00Z"
-  },
-  {
    "no": "281",
    "name": "Empire Service",
    "to": "Niagara Falls",
@@ -835,7 +815,7 @@
    "live": true,
    "state": "enroute",
    "arr": "2026-12-17T23:34:00Z",
-   "miles": 166.7
+   "miles": 160.4
   },
   {
    "no": "283",
@@ -846,7 +826,7 @@
    "live": true,
    "state": "enroute",
    "arr": "2026-12-18T02:21:00Z",
-   "miles": 254.4
+   "miles": 255.3
   },
   {
    "no": "49",
@@ -992,10 +972,10 @@
   }
  ],
  "weather": {
-  "temp": 37,
-  "desc": "Mostly Clear",
-  "at": "2026-12-17T19:15:00Z",
+  "temp": 39,
+  "desc": "Mostly Cloudy",
+  "at": "2026-12-17T20:10:00Z",
   "wind": "S 8 mph",
-  "feels": 31
+  "feels": 34
  }
 }
