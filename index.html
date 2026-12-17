@@ -22,11 +22,13 @@ html,body{height:100%;background:#040303;overflow:hidden}
 body{font-family:var(--display);color:var(--text);font-variant-numeric:tabular-nums}
 #stage{position:absolute;left:0;top:0;width:1920px;height:1080px;transform-origin:0 0;background:var(--board);display:flex;flex-direction:column}
 small{font-size:.5em;font-weight:600;margin-left:.18em;letter-spacing:.02em}
+#snow{position:absolute;inset:0;width:1920px;height:1080px;pointer-events:none;z-index:5}
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
 </style>
 </head>
 <body>
 <div id="stage">
+<canvas id="snow" width="1920" height="1080" aria-hidden="true"></canvas>
 
 <style>
 .top{height:112px;flex:none;background:#e9e7e3;border-bottom:4px solid var(--gold);display:flex;align-items:center;padding:0 32px;gap:22px;color:#1d1718}
@@ -145,6 +147,7 @@ small{font-size:.5em;font-weight:600;margin-left:.18em;letter-spacing:.02em}
 const TZ = 'America/New_York';
 const SORT = 'city';          // 'city' = A to Z like most US airports, 'time' = soonest first
 const ROWS = 10, PAGE_SECONDS = 12;
+const SNOW = true;             // gentle snowfall over the board; set to false to turn it off
 const STALE_MINUTES = 45;     // flag the board if flight data is older than this (drop to 20 once it refreshes every 15 minutes)
 const DEP_WINDOW = [-30, 180]; // minutes around now: 30 min after departure, 3 h ahead
 const ARR_WINDOW = [-30, 120];
@@ -328,6 +331,32 @@ refresh(false); setInterval(() => refresh(true), PAGE_SECONDS*1000);
 load().then(() => refresh(false)); setInterval(load, 60000);
 if (document.fonts && document.fonts.ready) document.fonts.ready.then(() => refresh(false));
 setTimeout(() => location.reload(), 6*3600e3);   // fresh start a few times a day, as the kitchen boards do
+
+// ---------- Snowfall: a light layer drawn over the board, faint enough that the rows stay readable ----------
+(function(){
+  const c = document.getElementById('snow');
+  if (!SNOW || matchMedia('(prefers-reduced-motion: reduce)').matches) { c.remove(); return; }
+  const g = c.getContext('2d'), W = 1920, H = 1080, rnd = (a, b) => a + Math.random() * (b - a);
+  const flakes = Array.from({length: 90}, () => {
+    const depth = Math.random();                       // 0 = far (small, slow, faint), 1 = near
+    return {x: rnd(0, W), y: rnd(0, H), r: 1.2 + depth * 2.6, v: 22 + depth * 48, a: .16 + depth * .34,
+            sway: rnd(8, 26), phase: rnd(0, 6.28), rate: rnd(.3, .9)};
+  });
+  let last = performance.now();
+  function frame(t){
+    const dt = Math.min(.1, (t - last) / 1000); last = t;
+    g.clearRect(0, 0, W, H);
+    g.fillStyle = '#fff';
+    for (const f of flakes) {
+      f.y += f.v * dt; f.phase += f.rate * dt;
+      if (f.y > H + 6) { f.y = -6; f.x = rnd(0, W); }
+      g.globalAlpha = f.a;
+      g.beginPath(); g.arc(f.x + Math.sin(f.phase) * f.sway, f.y, f.r, 0, 6.2832); g.fill();
+    }
+    requestAnimationFrame(frame);
+  }
+  requestAnimationFrame(frame);
+})();
 </script>
 </body>
 </html>
