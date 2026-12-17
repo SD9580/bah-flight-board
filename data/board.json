@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T14:22:22Z",
+ "updated": "2026-12-17T14:35:42Z",
  "source": "buffaloairport.com",
  "dep": [
   {
@@ -69,7 +69,7 @@
    "city": "Detroit",
    "gate": "25",
    "sched": "2026-12-17T14:15:00Z",
-   "est": "2026-12-17T14:15:00Z",
+   "est": "2026-12-17T14:24:00Z",
    "cancelled": false
   },
   {
@@ -129,7 +129,7 @@
    "city": "Baltimore",
    "gate": "18",
    "sched": "2026-12-17T16:00:00Z",
-   "est": "2026-12-17T16:00:00Z",
+   "est": "2026-12-17T16:01:00Z",
    "cancelled": false
   },
   {
@@ -339,7 +339,7 @@
    "city": "Las Vegas",
    "gate": "18",
    "sched": "2026-12-17T20:55:00Z",
-   "est": "2026-12-17T21:00:00Z",
+   "est": "2026-12-17T20:55:00Z",
    "cancelled": false
   },
   {
@@ -459,7 +459,7 @@
    "city": "Chicago-Midway",
    "gate": "18",
    "sched": "2026-12-18T00:10:00Z",
-   "est": "2026-12-18T00:10:00Z",
+   "est": "2026-12-18T00:14:00Z",
    "cancelled": false
   },
   {
@@ -631,7 +631,7 @@
    "city": "Fort Lauderdale",
    "gate": "7",
    "sched": "2026-12-17T15:09:00Z",
-   "est": "2026-12-17T15:11:00Z",
+   "est": "2026-12-17T15:06:00Z",
    "cancelled": false
   },
   {
@@ -641,7 +641,7 @@
    "city": "Chicago-O'Hare",
    "gate": "6",
    "sched": "2026-12-17T15:24:00Z",
-   "est": "2026-12-17T15:15:00Z",
+   "est": "2026-12-17T15:47:00Z",
    "cancelled": false
   },
   {
@@ -651,7 +651,7 @@
    "city": "Chicago-Midway",
    "gate": "18",
    "sched": "2026-12-17T15:25:00Z",
-   "est": "2026-12-17T15:23:00Z",
+   "est": "2026-12-17T15:26:00Z",
    "cancelled": false
   },
   {
@@ -671,7 +671,7 @@
    "city": "New York-JFK",
    "gate": "23",
    "sched": "2026-12-17T15:43:00Z",
-   "est": "2026-12-17T15:15:00Z",
+   "est": "2026-12-17T15:17:00Z",
    "cancelled": false
   },
   {
@@ -711,7 +711,7 @@
    "city": "New York-LGA",
    "gate": "6",
    "sched": "2026-12-17T16:22:00Z",
-   "est": "2026-12-17T15:36:00Z",
+   "est": "2026-12-17T15:34:00Z",
    "cancelled": false
   },
   {
@@ -721,7 +721,7 @@
    "city": "Detroit",
    "gate": "23",
    "sched": "2026-12-17T16:24:00Z",
-   "est": "2026-12-17T16:04:00Z",
+   "est": "2026-12-17T16:10:00Z",
    "cancelled": false
   },
   {
@@ -841,7 +841,7 @@
    "city": "Nashville",
    "gate": "18",
    "sched": "2026-12-17T20:15:00Z",
-   "est": "2026-12-17T20:20:00Z",
+   "est": "2026-12-17T20:15:00Z",
    "cancelled": false
   },
   {
@@ -961,7 +961,7 @@
    "city": "Orlando",
    "gate": "16",
    "sched": "2026-12-17T23:35:00Z",
-   "est": "2026-12-17T23:35:00Z",
+   "est": "2026-12-17T23:39:00Z",
    "cancelled": false
   },
   {
@@ -1061,7 +1061,7 @@
    "city": "Baltimore",
    "gate": "",
    "sched": "2026-12-18T00:40:00Z",
-   "est": "2026-12-18T00:59:00Z",
+   "est": "2026-12-18T00:52:00Z",
    "cancelled": false
   },
   {
@@ -1115,7 +1115,7 @@
    "live": true,
    "state": "enroute",
    "arr": "2026-12-17T15:14:00Z",
-   "miles": 60.2
+   "miles": 42.7
   },
   {
    "no": "64",
@@ -1126,7 +1126,7 @@
    "live": true,
    "state": "enroute",
    "arr": "2026-12-17T17:36:00Z",
-   "miles": 64.1
+   "miles": 58.0
   },
   {
    "no": "63",
@@ -1137,7 +1137,7 @@
    "live": true,
    "state": "enroute",
    "arr": "2026-12-17T20:19:00Z",
-   "miles": 253.3
+   "miles": 253.7
   },
   {
    "no": "281",
