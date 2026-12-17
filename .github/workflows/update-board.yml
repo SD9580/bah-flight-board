@@ -17,9 +17,9 @@ concurrency:
   cancel-in-progress: false
 
 env:
-  # Minutes between refreshes. 60 uses about 38 of AeroDataBox's 400 free units a day.
-  # After upgrading the AeroDataBox plan, change to 15.
-  REFRESH_MINUTES: 60
+  # Minutes between refreshes. Flights come from the airport's own listing, which uses no API units;
+  # AeroDataBox (2 units a pull, 400 free a month) is only the backup when that listing fails.
+  REFRESH_MINUTES: 15
 
 jobs:
   update:
@@ -30,17 +30,11 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
-      - name: Pull flights, trains and games (5 AM to 11 PM Eastern)
+      - name: Pull flights, trains and games
         continue-on-error: true
         env:
           AERODATABOX_KEY: ${{ secrets.AERODATABOX_KEY }}
-        run: |
-          hour=$(TZ=America/New_York date +%-H)
-          if [ "$hour" -ge 5 ] && [ "$hour" -le 23 ]; then
-            python scripts/fetch_board.py
-          else
-            echo "Overnight: no pull this hour."
-          fi
+        run: python scripts/fetch_board.py
       - name: Publish
         continue-on-error: true
         run: |

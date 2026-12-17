@@ -1,9 +1,10 @@
 #!/usr/bin/env python3
-"""Refresh data/board.json for the BAH lobby board from AeroDataBox.
+"""Refresh data/board.json for the BAH lobby board.
 
-One request per run (2 API units): BUF arrivals and departures from 90 minutes
-ago to 10.5 hours ahead. Only scheduled passenger airlines on the approved list
-are kept. The key comes from the AERODATABOX_KEY environment variable.
+Flights, times, statuses and gates come from the listing the airport shows on
+buffaloairport.com. If that fails, one AeroDataBox request is used instead
+(2 API units; key in the AERODATABOX_KEY environment variable). Only scheduled
+passenger airlines on the approved list are kept.
 
   python scripts/fetch_board.py            live pull
   python scripts/fetch_board.py raw.json   rebuild from a saved raw response (no API call)
@@ -138,56 +139,114 @@ def games(now):
             break
     return sorted(out, key=lambda g: g["date"])
 
-# ---------- Gates, read from the flight listing the airport shows on buffaloairport.com ----------
-GATE_URL = ("https://tracker.flightview.com/FVAccess3/tools/fids/fidsDefault.asp"
-            "?accCustId=BuffaloAirportWeb&fidsId=20001&fidsInit={}")
+# ---------- Flights as the airport itself lists them on buffaloairport.com (its FlightView widget) ----------
+LISTING_URL = ("https://tracker.flightview.com/FVAccess3/tools/fids/fidsDefault.asp"
+               "?accCustId=BuffaloAirportWeb&fidsId=20001&fidsInit={}")
+UA = {"User-Agent": "bah-flight-board (Buffalo Airport Hotel lobby display)"}
 
 
-def gate_rows(page):
-    """[(flight 'AA 1542', scheduled local time, gate)] from one listing page (the airport's FlightView widget)."""
+def listing_rows(page):
+    """One dict per flight row of a listing page: flight, far airport, city, scheduled, updated, status, gate."""
     rows = []
     for r in re.split(r'<div role="row"', page)[1:]:
-        cell = lambda n: re.search(r'flightValue\s+c%d[^"]*">(.*?)</div>' % n, r, re.S)
-        flt, when, gate = cell(3), re.search(r"c6\"><!--dtDateTime\((\d{4}-\d\d-\d\d),(\d\d:\d\d)", r), cell(9)
-        m = flt and re.fullmatch(r"([A-Z0-9]{2})(\d+)", flt.group(1).strip())
-        if not (m and when and gate):
+        def cell(n):
+            m = re.search(r'flightValue\s+c%d([^"]*)">(.*?)</div>' % n, r, re.S)
+            return (m.group(1).strip(), m.group(2)) if m else ("", "")
+        def when(n):
+            m = re.search(r"dtDateTime\((\d{4}-\d\d-\d\d),(\d\d:\d\d)", cell(n)[1])
+            return dt.datetime.fromisoformat(f"{m.group(1)}T{m.group(2)}").replace(tzinfo=ET) if m else None
+        text = lambda s: html.unescape(re.sub(r"<!--.*?-->|<[^>]+>", "", s, flags=re.S)).replace("\xa0", " ").strip()
+        flt = re.fullmatch(r"([A-Z0-9]{2})(\d+)", text(cell(3)[1]))
+        ends = re.search(r"ffDtNm\('[^']*','[^']*','[^']*','(\w*)','(\w*)'", r)
+        if not (flt and when(6)):
             continue
-        g = html.unescape(re.sub(r"<[^>]+>", "", gate.group(1))).split("-")[-1].strip()   # 'Term. M - 23' -> '23'
-        if re.fullmatch(r"[A-Z]?\d{1,2}[A-Z]?", g):
-            rows.append((f"{m.group(1)} {m.group(2)}", dt.datetime.fromisoformat(f"{when.group(1)}T{when.group(2)}").replace(tzinfo=ET), g))
+        gate = text(cell(9)[1]).split("-")[-1].strip()   # 'Term. M - 23' -> '23'
+        rows.append({"code": flt.group(1), "flight": f"{flt.group(1)} {flt.group(2)}",
+                     "ends": ends.groups() if ends else ("", ""), "place": text(cell(4)[1]).split(",")[0],
+                     "sched": when(6), "upd": when(7), "status": (cell(8)[0] + " " + text(cell(8)[1])).lower(),
+                     "gate": gate if re.fullmatch(r"[A-Z]?\d{1,2}[A-Z]?", gate) else ""})
     return rows
 
 
+def fetch_listing(view):
+    with urllib.request.urlopen(urllib.request.Request(LISTING_URL.format(view), headers=UA), timeout=45) as r:
+        return listing_rows(r.read().decode("utf-8", "replace"))
+
+
+def airport_board(now, pages=None):
+    """The board built from the airport's own listing: same flights, times, statuses and gates its website shows."""
+    z = lambda t: t.astimezone(dt.timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")
+    out, dropped = {"dep": [], "arr": []}, 0
+    for d, view in (("dep", "departures"), ("arr", "arrivals")):
+        listing = listing_rows(pages[view]) if pages else fetch_listing(view)
+        if len(listing) < 5:
+            raise ValueError(f"airport {view} listing has only {len(listing)} rows")
+        seen = set()
+        for f in listing:
+            est = f["upd"] or f["sched"]
+            recent = max(f["sched"], est) >= now - dt.timedelta(hours=2) and f["sched"] <= now + dt.timedelta(hours=12)
+            if f["code"] not in APPROVED or not recent or (f["flight"], f["sched"]) in seen:
+                dropped += 1
+                continue
+            seen.add((f["flight"], f["sched"]))
+            far = f["ends"][1 if d == "dep" else 0]
+            row = {"type": "passenger", "code": f["code"], "flight": f["flight"], "city": CITY.get(far, f["place"] or far),
+                   "gate": f["gate"], "sched": z(f["sched"]), "est": z(est), "cancelled": "cancel" in f["status"]}
+            if "divert" in f["status"]:
+                row.update(status="Diverted", statusClass="warn")
+            out[d].append(row)
+        out[d].sort(key=lambda r: r["sched"])
+    return {"updated": z(now), "source": "buffaloairport.com", "dep": out["dep"], "arr": out["arr"]}, dropped
+
+
 def add_gates(board):
-    """Fill in gates where the airport's listing has the same flight within 90 minutes of our scheduled time."""
+    """Backup path only: fill gates into an AeroDataBox board where the airport lists the same flight within 90 minutes."""
     n = 0
     for d, view in (("dep", "departures"), ("arr", "arrivals")):
-        req = urllib.request.Request(GATE_URL.format(view), headers={"User-Agent": "bah-flight-board (Buffalo Airport Hotel lobby display)"})
-        with urllib.request.urlopen(req, timeout=45) as r:
-            listing = gate_rows(r.read().decode("utf-8", "replace"))
+        listing = fetch_listing(view)
         for row in board[d]:
             t = dt.datetime.fromisoformat(row["sched"].replace("Z", "+00:00"))
-            near = [(abs((w - t).total_seconds()), g) for f, w, g in listing if f == row["flight"] and abs((w - t).total_seconds()) <= 5400]
+            near = [(abs((f["sched"] - t).total_seconds()), f["gate"]) for f in listing
+                    if f["flight"] == row["flight"] and f["gate"] and abs((f["sched"] - t).total_seconds()) <= 5400]
             if near and not row["gate"]:
                 row["gate"] = min(near)[1]
                 n += 1
     return n
 
 
+def aerodatabox_board(now):
+    a, b = now - dt.timedelta(minutes=90), now + dt.timedelta(minutes=630)
+    url = ("https://aerodatabox.p.rapidapi.com/flights/airports/iata/BUF/"
+           f"{a:%Y-%m-%dT%H:%M}/{b:%Y-%m-%dT%H:%M}"
+           "?withLeg=true&direction=Both&withCancelled=true&withCodeshared=false&withCargo=false&withPrivate=false&withLocation=false")
+    req = urllib.request.Request(url, headers={"X-RapidAPI-Key": os.environ["AERODATABOX_KEY"],
+                                               "X-RapidAPI-Host": "aerodatabox.p.rapidapi.com"})
+    with urllib.request.urlopen(req, timeout=60) as r:
+        board, dropped = build([json.load(r)], now)
+    try:
+        if add_gates(board):
+            board["gateSource"] = "buffaloairport.com"
+    except Exception as e:
+        print("Gate listing failed, leaving gates blank:", e)
+    return board, dropped
+
+
 def main():
     now = dt.datetime.now(ET)
-    if len(sys.argv) > 1:
-        pages = json.load(open(sys.argv[1]))
+    if len(sys.argv) > 1:   # rebuild from a saved AeroDataBox response
+        board, dropped = build(json.load(open(sys.argv[1])), now)
     else:
-        a, b = now - dt.timedelta(minutes=90), now + dt.timedelta(minutes=630)
-        url = ("https://aerodatabox.p.rapidapi.com/flights/airports/iata/BUF/"
-               f"{a:%Y-%m-%dT%H:%M}/{b:%Y-%m-%dT%H:%M}"
-               "?withLeg=true&direction=Both&withCancelled=true&withCodeshared=false&withCargo=false&withPrivate=false&withLocation=false")
-        req = urllib.request.Request(url, headers={"X-RapidAPI-Key": os.environ["AERODATABOX_KEY"],
-                                                   "X-RapidAPI-Host": "aerodatabox.p.rapidapi.com"})
-        with urllib.request.urlopen(req, timeout=60) as r:
-            pages = [json.load(r)]
-    board, dropped = build(pages, now)
+        try:   # first choice: the airport's own listing (no API units)
+            board, dropped = airport_board(now)
+        except Exception as e:   # backup: AeroDataBox (2 units)
+            print("Airport listing failed:", e)
+            try:   # the backup costs API units, so use it at most about once an hour
+                last = dt.datetime.fromisoformat(json.load(open("data/board.json"))["updated"].replace("Z", "+00:00"))
+            except Exception:
+                last = None
+            if last and now - last < dt.timedelta(minutes=55):
+                sys.exit("Keeping the current board; the AeroDataBox backup runs once the data is 55 minutes old")
+            board, dropped = aerodatabox_board(now)
     if not board["dep"] and not board["arr"]:
         sys.exit("Feed returned no airline flights; keeping the previous board.json")  # fail loudly, never publish an empty board
     os.makedirs("data", exist_ok=True)
@@ -207,15 +266,8 @@ def main():
             board["games"] = json.load(open("data/board.json")).get("games")
         except Exception:
             pass
-    if len(sys.argv) == 1:
-        try:
-            got = add_gates(board)
-            board["gateSource"] = "buffaloairport.com"
-            print(f"gates found for {got} of {len(board['dep']) + len(board['arr'])} flights")
-        except Exception as e:   # no gates is fine: the column just stays blank
-            print("Gate listing failed, leaving gates blank:", e)
     json.dump(board, open("data/board.json", "w"), indent=1)
-    print(f"{len(board['dep'])} departures, {len(board['arr'])} arrivals kept; {dropped} rows dropped")
+    print(f"{board['source']}: {len(board['dep'])} departures, {len(board['arr'])} arrivals kept; {dropped} rows dropped")
 
 
 if __name__ == "__main__":
