@@ -205,6 +205,28 @@ def trains_only(now):
     print("changed")
 
 
+# ---------- Weather at the airport: the National Weather Service's latest observation for station KBUF ----------
+WEATHER_URL = "https://api.weather.gov/stations/KBUF/observations/latest"
+COMPASS = ["N", "NE", "E", "SE", "S", "SW", "W", "NW"]
+
+
+def weather(now):
+    p = get_json(WEATHER_URL)["properties"]
+    val = lambda k: (p.get(k) or {}).get("value")
+    if val("temperature") is None:
+        raise ValueError("observation has no temperature")
+    f = lambda c: round(c * 9 / 5 + 32)
+    w = {"temp": f(val("temperature")), "desc": p.get("textDescription") or "", "at": p["timestamp"].replace("+00:00", "Z")}
+    mph = round(val("windSpeed") / 1.609344) if val("windSpeed") is not None else None
+    if mph is not None:
+        calm = mph < 3 or val("windDirection") is None
+        w["wind"] = "Calm" if calm else f"{COMPASS[round(val('windDirection') / 45) % 8]} {mph} mph"
+    feels = val("windChill") if val("windChill") is not None else val("heatIndex")
+    if feels is not None and abs(f(feels) - w["temp"]) >= 3:
+        w["feels"] = f(feels)
+    return w
+
+
 # ---------- Bills home games, from ESPN's public schedule ----------
 def games(now):
     out = []
@@ -358,6 +380,14 @@ def main():
         print("Bills schedule failed, keeping the previous list:", e)
         try:
             board["games"] = json.load(open("data/board.json")).get("games")
+        except Exception:
+            pass
+    try:
+        board["weather"] = weather(now)
+    except Exception as e:
+        print("Weather pull failed:", e)
+        try:
+            board["weather"] = json.load(open("data/board.json")).get("weather")
         except Exception:
             pass
     json.dump(board, open("data/board.json", "w"), indent=1)

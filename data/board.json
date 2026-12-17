@@ -1,17 +1,7 @@
 {
- "updated": "2026-12-17T17:42:03Z",
+ "updated": "2026-12-17T17:53:52Z",
  "source": "buffaloairport.com",
  "dep": [
-  {
-   "type": "passenger",
-   "code": "B6",
-   "flight": "B6 716",
-   "city": "Boston",
-   "gate": "8",
-   "sched": "2026-12-17T15:50:00Z",
-   "est": "2026-12-17T15:36:00Z",
-   "cancelled": false
-  },
   {
    "type": "passenger",
    "code": "B6",
@@ -169,7 +159,7 @@
    "city": "Chicago-O'Hare",
    "gate": "12",
    "sched": "2026-12-17T18:38:00Z",
-   "est": "2026-12-17T19:15:00Z",
+   "est": "2026-12-17T19:35:00Z",
    "cancelled": false
   },
   {
@@ -187,7 +177,7 @@
    "code": "UA",
    "flight": "UA 4291",
    "city": "DC-Dulles",
-   "gate": "12",
+   "gate": "14",
    "sched": "2026-12-17T19:50:00Z",
    "est": "2026-12-17T19:50:00Z",
    "cancelled": false
@@ -269,7 +259,7 @@
    "city": "Denver",
    "gate": "15",
    "sched": "2026-12-17T21:55:00Z",
-   "est": "2026-12-17T21:55:00Z",
+   "est": "2026-12-17T21:57:00Z",
    "cancelled": false
   },
   {
@@ -329,7 +319,7 @@
    "city": "Orlando",
    "gate": "18",
    "sched": "2026-12-17T23:35:00Z",
-   "est": "2026-12-17T23:47:00Z",
+   "est": "2026-12-18T00:07:00Z",
    "cancelled": false
   },
   {
@@ -466,16 +456,6 @@
   },
   {
    "type": "passenger",
-   "code": "DL",
-   "flight": "DL 5223",
-   "city": "New York-JFK",
-   "gate": "23",
-   "sched": "2026-12-17T15:43:00Z",
-   "est": "2026-12-17T15:20:00Z",
-   "cancelled": false
-  },
-  {
-   "type": "passenger",
    "code": "AA",
    "flight": "AA 5868",
    "city": "Philadelphia",
@@ -571,7 +551,7 @@
    "city": "Chicago-O'Hare",
    "gate": "12",
    "sched": "2026-12-17T18:03:00Z",
-   "est": "2026-12-17T19:06:00Z",
+   "est": "2026-12-17T19:21:00Z",
    "cancelled": false
   },
   {
@@ -581,7 +561,7 @@
    "city": "New York-LGA",
    "gate": "23",
    "sched": "2026-12-17T18:29:00Z",
-   "est": "2026-12-17T17:52:00Z",
+   "est": "2026-12-17T17:56:00Z",
    "cancelled": false
   },
   {
@@ -589,9 +569,9 @@
    "code": "UA",
    "flight": "UA 4335",
    "city": "DC-Dulles",
-   "gate": "12",
+   "gate": "14",
    "sched": "2026-12-17T19:15:00Z",
-   "est": "2026-12-17T19:15:00Z",
+   "est": "2026-12-17T19:02:00Z",
    "cancelled": false
   },
   {
@@ -671,7 +651,7 @@
    "city": "Phoenix",
    "gate": "15",
    "sched": "2026-12-17T21:15:00Z",
-   "est": "2026-12-17T21:15:00Z",
+   "est": "2026-12-17T21:17:00Z",
    "cancelled": false
   },
   {
@@ -741,7 +721,7 @@
    "city": "Tampa",
    "gate": "18",
    "sched": "2026-12-17T22:55:00Z",
-   "est": "2026-12-17T23:07:00Z",
+   "est": "2026-12-17T23:27:00Z",
    "cancelled": false
   },
   {
@@ -1168,5 +1148,12 @@
    "when": "Week 18, weekend of January 9\u201310",
    "tv": "Kickoff time not yet set by the NFL"
   }
- ]
+ ],
+ "weather": {
+  "temp": 37,
+  "desc": "Clear",
+  "at": "2026-12-17T17:30:00Z",
+  "wind": "S 10 mph",
+  "feels": 30
+ }
 }
