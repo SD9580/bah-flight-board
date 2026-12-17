@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T08:50:35Z",
+ "updated": "2026-12-17T09:03:52Z",
  "source": "buffaloairport.com",
  "dep": [
   {
@@ -511,6 +511,26 @@
    "sched": "2026-12-17T20:41:00Z",
    "est": "2026-12-17T20:41:00Z",
    "cancelled": false
+  },
+  {
+   "type": "passenger",
+   "code": "WN",
+   "flight": "WN 498",
+   "city": "Las Vegas",
+   "gate": "18",
+   "sched": "2026-12-17T20:55:00Z",
+   "est": "2026-12-17T21:00:00Z",
+   "cancelled": false
+  },
+  {
+   "type": "passenger",
+   "code": "WN",
+   "flight": "WN 1353",
+   "city": "Chicago-Midway",
+   "gate": "16",
+   "sched": "2026-12-17T21:00:00Z",
+   "est": "2026-12-17T21:00:00Z",
+   "cancelled": false
   }
  ],
  "arr": [
@@ -841,9 +861,11 @@
    "name": "Empire Service",
    "to": "New York",
    "sched": "2026-12-17T09:45:00Z",
-   "late": 0,
+   "late": 2,
    "live": true,
-   "state": "enroute"
+   "state": "enroute",
+   "arr": "2026-12-17T09:45:00Z",
+   "miles": 19.5
   },
   {
    "no": "284",
@@ -862,7 +884,7 @@
    "live": true,
    "state": "enroute",
    "arr": "2026-12-17T13:53:00Z",
-   "miles": 259.9
+   "miles": 254.9
   },
   {
    "no": "64",
