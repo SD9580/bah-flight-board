@@ -70,6 +70,7 @@ small{font-size:.5em;font-weight:600;margin-left:.18em;letter-spacing:.02em}
 .st{font-size:32px;font-weight:700;white-space:nowrap;overflow:hidden;line-height:44px}
 .st.ok{color:var(--ok)} .st.warn{color:var(--warn)} .st.bad{color:var(--bad)} .st.done{color:var(--muted);font-weight:600}
 .st.go{color:#06140c;background:var(--ok);border-radius:4px;text-align:center;animation:pulse 1.6s infinite}
+.st.last{color:#1a1200;background:var(--warn);border-radius:4px;text-align:center;animation:pulse 1s infinite}
 @keyframes pulse{50%{opacity:.55}}
 .row.gone .city,.row.gone .time,.row.gone .flt{color:var(--muted)}
 .row.cx .city,.row.cx .time{color:var(--muted);text-decoration:line-through;text-decoration-thickness:2px}
@@ -253,6 +254,16 @@ function fit(){
 /* ---------- Amtrak (sample timetable until the live feed is connected) ---------- */
 const TRAINS = [[280,'Empire Service','New York',275],[48,'Lake Shore Limited','New York / Boston',535],[284,'Empire Service','New York',464],[64,'Maple Leaf','New York',805],
   [281,'Empire Service','Niagara Falls',915],[63,'Maple Leaf','Toronto',985],[283,'Empire Service','Niagara Falls',1265],[49,'Lake Shore Limited','Chicago',1439]];
+// Boarding and All aboard are worked out from the clock and the train's expected departure, not sent by Amtrak.
+const TRAIN_BOARDING_MIN = 10, TRAIN_ALL_ABOARD_MIN = 2;
+function trainStatus(t, now){
+  const mins = (t.sched + (t.late||0)*60e3 - now) / 60e3;
+  if (t.live === false) return ['done', 'Scheduled'];
+  if (mins <= 0) return ['done', 'Departed'];
+  if (mins <= TRAIN_ALL_ABOARD_MIN) return ['last', 'All aboard'];
+  if (mins <= TRAIN_BOARDING_MIN) return ['go', 'Boarding'];
+  return t.late >= 5 ? ['warn', t.late + ' min late'] : ['ok', 'On time'];
+}
 function drawTrains(now){
   let list = LIVE && LIVE.trains;
   if (!list){
@@ -262,7 +273,7 @@ function drawTrains(now){
   list = list.map(t => ({...t, sched:+new Date(t.sched)})).filter(t => t.sched + (t.late||0)*60e3 > now - 5*60e3).sort((a,b) => a.sched - b.sched).slice(0,3);
   document.getElementById('trains').innerHTML = list.map(t =>
     `<div class="trow"><div class="tt">${hm(t.sched)}</div><div class="tn fit"><b>${t.no}</b>${t.name}</div><div class="to">to ${t.to}</div>
-     <div class="st ${t.live === false ? 'done' : t.late >= 5 ? 'warn' : 'ok'}">${t.live === false ? 'Scheduled' : t.late >= 5 ? t.late + ' min late' : 'On time'}</div></div>`).join('');
+     <div class="st ${trainStatus(t, now)[0]}">${trainStatus(t, now)[1]}</div></div>`).join('');
   fit();
 }
 
