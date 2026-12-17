@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T07:16:07Z",
+ "updated": "2026-12-17T07:29:24Z",
  "source": "buffaloairport.com",
  "dep": [
   {
@@ -471,17 +471,7 @@
    "city": "New York-LGA",
    "gate": "20",
    "sched": "2026-12-17T03:56:00Z",
-   "est": "2026-12-17T07:17:00Z",
-   "cancelled": false
-  },
-  {
-   "type": "passenger",
-   "code": "AA",
-   "flight": "AA 4736",
-   "city": "New York-LGA",
-   "gate": "1",
-   "sched": "2026-12-17T03:58:00Z",
-   "est": "2026-12-17T05:25:00Z",
+   "est": "2026-12-17T07:14:00Z",
    "cancelled": false
   },
   {
@@ -743,6 +733,16 @@
    "sched": "2026-12-17T19:15:00Z",
    "est": "2026-12-17T19:15:00Z",
    "cancelled": false
+  },
+  {
+   "type": "passenger",
+   "code": "WN",
+   "flight": "WN 298",
+   "city": "Baltimore",
+   "gate": "16",
+   "sched": "2026-12-17T19:25:00Z",
+   "est": "2026-12-17T19:30:00Z",
+   "cancelled": false
   }
  ],
  "trains": [
@@ -771,7 +771,7 @@
    "live": true,
    "state": "enroute",
    "arr": "2026-12-17T13:53:00Z",
-   "miles": 278.8
+   "miles": 262.5
   },
   {
    "no": "64",
