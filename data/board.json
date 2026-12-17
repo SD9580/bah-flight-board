@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T08:24:00Z",
+ "updated": "2026-12-17T08:37:19Z",
  "source": "buffaloairport.com",
  "dep": [
   {
@@ -19,7 +19,7 @@
    "city": "Tampa",
    "gate": "21",
    "sched": "2026-12-17T10:20:00Z",
-   "est": "2026-12-17T13:50:00Z",
+   "est": "2026-12-17T11:00:00Z",
    "cancelled": false
   },
   {
@@ -89,7 +89,7 @@
    "city": "Baltimore",
    "gate": "16",
    "sched": "2026-12-17T11:00:00Z",
-   "est": "2026-12-17T11:00:00Z",
+   "est": "2026-12-17T13:50:00Z",
    "cancelled": false
   },
   {
@@ -197,7 +197,7 @@
    "code": "WN",
    "flight": "WN 827",
    "city": "Baltimore",
-   "gate": "21",
+   "gate": "15",
    "sched": "2026-12-17T13:05:00Z",
    "est": "2026-12-17T13:05:00Z",
    "cancelled": false
@@ -491,6 +491,16 @@
    "sched": "2026-12-17T20:20:00Z",
    "est": "2026-12-17T20:20:00Z",
    "cancelled": false
+  },
+  {
+   "type": "passenger",
+   "code": "AA",
+   "flight": "AA 3962",
+   "city": "Charlotte",
+   "gate": "5",
+   "sched": "2026-12-17T20:27:00Z",
+   "est": "2026-12-17T20:27:00Z",
+   "cancelled": false
   }
  ],
  "arr": [
@@ -531,7 +541,7 @@
    "city": "Tampa",
    "gate": "16",
    "sched": "2026-12-17T13:30:00Z",
-   "est": "2026-12-17T13:30:00Z",
+   "est": "2026-12-17T13:18:00Z",
    "cancelled": false
   },
   {
@@ -803,6 +813,16 @@
    "sched": "2026-12-17T20:15:00Z",
    "est": "2026-12-17T20:20:00Z",
    "cancelled": false
+  },
+  {
+   "type": "passenger",
+   "code": "WN",
+   "flight": "WN 246",
+   "city": "Chicago-Midway",
+   "gate": "16",
+   "sched": "2026-12-17T20:25:00Z",
+   "est": "2026-12-17T20:25:00Z",
+   "cancelled": false
   }
  ],
  "trains": [
@@ -812,7 +832,8 @@
    "to": "New York",
    "sched": "2026-12-17T09:45:00Z",
    "late": 0,
-   "live": false
+   "live": true,
+   "state": "enroute"
   },
   {
    "no": "284",
@@ -831,7 +852,7 @@
    "live": true,
    "state": "enroute",
    "arr": "2026-12-17T13:53:00Z",
-   "miles": 261.2
+   "miles": 261.1
   },
   {
    "no": "64",
