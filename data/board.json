@@ -1,17 +1,7 @@
 {
- "updated": "2026-12-17T16:21:40Z",
+ "updated": "2026-12-17T16:35:15Z",
  "source": "buffaloairport.com",
  "dep": [
-  {
-   "type": "passenger",
-   "code": "DL",
-   "flight": "DL 4639",
-   "city": "Detroit",
-   "gate": "25",
-   "sched": "2026-12-17T14:15:00Z",
-   "est": "2026-12-17T14:24:00Z",
-   "cancelled": false
-  },
   {
    "type": "passenger",
    "code": "DL",
@@ -79,7 +69,7 @@
    "city": "Chicago-O'Hare",
    "gate": "6",
    "sched": "2026-12-17T16:10:00Z",
-   "est": "2026-12-17T16:31:00Z",
+   "est": "2026-12-17T16:33:00Z",
    "cancelled": false
   },
   {
@@ -129,7 +119,7 @@
    "city": "New York-JFK",
    "gate": "8",
    "sched": "2026-12-17T17:05:00Z",
-   "est": "2026-12-17T17:05:00Z",
+   "est": "2026-12-17T17:07:00Z",
    "cancelled": false
   },
   {
@@ -319,7 +309,7 @@
    "city": "Baltimore",
    "gate": "16",
    "sched": "2026-12-17T22:30:00Z",
-   "est": "2026-12-17T22:40:00Z",
+   "est": "2026-12-17T22:41:00Z",
    "cancelled": false
   },
   {
@@ -641,7 +631,7 @@
    "city": "DC-Reagan",
    "gate": "4",
    "sched": "2026-12-17T16:42:00Z",
-   "est": "2026-12-17T16:28:00Z",
+   "est": "2026-12-17T16:24:00Z",
    "cancelled": false
   },
   {
@@ -651,7 +641,7 @@
    "city": "Boston",
    "gate": "5",
    "sched": "2026-12-17T17:00:00Z",
-   "est": "2026-12-17T16:36:00Z",
+   "est": "2026-12-17T16:33:00Z",
    "cancelled": false
   },
   {
@@ -671,7 +661,7 @@
    "city": "Chicago-O'Hare",
    "gate": "12",
    "sched": "2026-12-17T18:03:00Z",
-   "est": "2026-12-17T18:15:00Z",
+   "est": "2026-12-17T18:51:00Z",
    "cancelled": false
   },
   {
@@ -681,7 +671,7 @@
    "city": "New York-LGA",
    "gate": "23",
    "sched": "2026-12-17T18:29:00Z",
-   "est": "2026-12-17T18:24:00Z",
+   "est": "2026-12-17T18:11:00Z",
    "cancelled": false
   },
   {
@@ -711,7 +701,7 @@
    "city": "New York-JFK",
    "gate": "25",
    "sched": "2026-12-17T19:37:00Z",
-   "est": "2026-12-17T19:47:00Z",
+   "est": "2026-12-17T19:59:00Z",
    "cancelled": false
   },
   {
@@ -781,7 +771,7 @@
    "city": "Denver",
    "gate": "16",
    "sched": "2026-12-17T21:50:00Z",
-   "est": "2026-12-17T22:00:00Z",
+   "est": "2026-12-17T22:01:00Z",
    "cancelled": false
   },
   {
@@ -1073,6 +1063,16 @@
    "sched": "2026-12-18T04:09:00Z",
    "est": "2026-12-18T04:09:00Z",
    "cancelled": false
+  },
+  {
+   "type": "passenger",
+   "code": "WN",
+   "flight": "WN 4611",
+   "city": "Orlando",
+   "gate": "",
+   "sched": "2026-12-18T04:25:00Z",
+   "est": "2026-12-18T04:25:00Z",
+   "cancelled": false
   }
  ],
  "trains": [
@@ -1096,7 +1096,7 @@
    "live": true,
    "state": "enroute",
    "arr": "2026-12-17T20:19:00Z",
-   "miles": 209.1
+   "miles": 197.9
   },
   {
    "no": "281",
@@ -1107,7 +1107,7 @@
    "live": true,
    "state": "enroute",
    "arr": "2026-12-17T23:34:00Z",
-   "miles": 266.9
+   "miles": 260.8
   },
   {
    "no": "283",
