@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T06:47:15Z",
+ "updated": "2026-12-18T07:00:35Z",
  "source": "buffaloairport.com",
  "dep": [
   {
@@ -481,6 +481,16 @@
    "sched": "2026-12-18T18:38:00Z",
    "est": "2026-12-18T18:38:00Z",
    "cancelled": false
+  },
+  {
+   "type": "passenger",
+   "code": "B6",
+   "flight": "B6 1085",
+   "city": "Orlando",
+   "gate": "8",
+   "sched": "2026-12-18T18:55:00Z",
+   "est": "2026-12-18T18:55:00Z",
+   "cancelled": false
   }
  ],
  "arr": [
@@ -522,16 +532,6 @@
    "gate": "15",
    "sched": "2026-12-18T04:50:00Z",
    "est": "2026-12-18T05:02:00Z",
-   "cancelled": false
-  },
-  {
-   "type": "passenger",
-   "code": "AA",
-   "flight": "AA 4408",
-   "city": "Chicago-O'Hare",
-   "gate": "3",
-   "sched": "2026-12-18T04:56:00Z",
-   "est": "2026-12-18T04:23:00Z",
    "cancelled": false
   },
   {
@@ -863,6 +863,16 @@
    "sched": "2026-12-18T18:29:00Z",
    "est": "2026-12-18T18:24:00Z",
    "cancelled": false
+  },
+  {
+   "type": "passenger",
+   "code": "WN",
+   "flight": "WN 498",
+   "city": "Nashville",
+   "gate": "18",
+   "sched": "2026-12-18T18:55:00Z",
+   "est": "2026-12-18T19:00:00Z",
+   "cancelled": false
   }
  ],
  "trains": [
@@ -891,7 +901,7 @@
    "live": true,
    "state": "enroute",
    "arr": "2026-12-18T13:53:00Z",
-   "miles": 318.2
+   "miles": 307.8
   },
   {
    "no": "64",
@@ -1025,10 +1035,10 @@
   }
  ],
  "weather": {
-  "temp": 34,
-  "desc": "Mostly Cloudy",
-  "at": "2026-12-18T06:00:00Z",
+  "temp": 36,
+  "desc": "Light Snow",
+  "at": "2026-12-18T06:45:00Z",
   "wind": "S 11 mph",
-  "feels": 25
+  "feels": 28
  }
 }
