@@ -841,9 +841,9 @@
    "name": "Maple Leaf",
    "to": "Toronto",
    "sched": "2026-12-18T20:19:00Z",
-   "late": 21,
+   "late": 23,
    "live": true,
-   "state": "station",
+   "state": "departed",
    "arr": "2026-12-18T20:38:00Z"
   },
   {
@@ -855,7 +855,7 @@
    "live": true,
    "state": "enroute",
    "arr": "2026-12-18T23:34:00Z",
-   "miles": 150.9
+   "miles": 150.7
   },
   {
    "no": "283",
@@ -866,7 +866,7 @@
    "live": true,
    "state": "enroute",
    "arr": "2026-12-19T02:21:00Z",
-   "miles": 253.4
+   "miles": 253.8
   },
   {
    "no": "49",
