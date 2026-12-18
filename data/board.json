@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T09:14:13Z",
+ "updated": "2026-12-18T09:27:32Z",
  "source": "buffaloairport.com",
  "dep": [
   {
@@ -297,7 +297,7 @@
    "code": "UA",
    "flight": "UA 4935",
    "city": "DC-Dulles",
-   "gate": "",
+   "gate": "12",
    "sched": "2026-12-18T15:20:00Z",
    "est": "2026-12-18T15:20:00Z",
    "cancelled": false
@@ -307,7 +307,7 @@
    "code": "UA",
    "flight": "UA 5223",
    "city": "Chicago-O'Hare",
-   "gate": "",
+   "gate": "14",
    "sched": "2026-12-18T15:42:00Z",
    "est": "2026-12-18T15:42:00Z",
    "cancelled": false
@@ -477,7 +477,7 @@
    "code": "UA",
    "flight": "UA 4735",
    "city": "Chicago-O'Hare",
-   "gate": "",
+   "gate": "12",
    "sched": "2026-12-18T18:38:00Z",
    "est": "2026-12-18T18:38:00Z",
    "cancelled": false
@@ -517,7 +517,7 @@
    "code": "UA",
    "flight": "UA 4291",
    "city": "DC-Dulles",
-   "gate": "",
+   "gate": "12",
    "sched": "2026-12-18T19:50:00Z",
    "est": "2026-12-18T19:50:00Z",
    "cancelled": false
@@ -584,16 +584,6 @@
   }
  ],
  "arr": [
-  {
-   "type": "passenger",
-   "code": "B6",
-   "flight": "B6 866",
-   "city": "Fort Lauderdale",
-   "gate": "8",
-   "sched": "2026-12-18T01:43:00Z",
-   "est": "2026-12-18T07:22:00Z",
-   "cancelled": false
-  },
   {
    "type": "passenger",
    "code": "B6",
@@ -669,7 +659,7 @@
    "code": "UA",
    "flight": "UA 4322",
    "city": "DC-Dulles",
-   "gate": "",
+   "gate": "12",
    "sched": "2026-12-18T14:45:00Z",
    "est": "2026-12-18T14:45:00Z",
    "cancelled": false
@@ -679,7 +669,7 @@
    "code": "UA",
    "flight": "UA 4633",
    "city": "Chicago-O'Hare",
-   "gate": "",
+   "gate": "14",
    "sched": "2026-12-18T14:47:00Z",
    "est": "2026-12-18T14:47:00Z",
    "cancelled": false
@@ -849,7 +839,7 @@
    "code": "UA",
    "flight": "UA 6047",
    "city": "Chicago-O'Hare",
-   "gate": "",
+   "gate": "12",
    "sched": "2026-12-18T18:03:00Z",
    "est": "2026-12-18T18:03:00Z",
    "cancelled": false
@@ -889,7 +879,7 @@
    "code": "UA",
    "flight": "UA 4335",
    "city": "DC-Dulles",
-   "gate": "",
+   "gate": "12",
    "sched": "2026-12-18T19:15:00Z",
    "est": "2026-12-18T19:15:00Z",
    "cancelled": false
@@ -995,7 +985,7 @@
    "live": true,
    "state": "enroute",
    "arr": "2026-12-18T09:45:00Z",
-   "miles": 8.8
+   "miles": 8.1
   },
   {
    "no": "284",
@@ -1016,7 +1006,7 @@
    "live": true,
    "state": "enroute",
    "arr": "2026-12-18T13:53:00Z",
-   "miles": 228.1
+   "miles": 227.5
   },
   {
    "no": "64",
