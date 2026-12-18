@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T04:07:07Z",
+ "updated": "2026-12-18T04:20:25Z",
  "source": "buffaloairport.com",
  "dep": [
   {
@@ -371,29 +371,19 @@
    "sched": "2026-12-18T16:00:00Z",
    "est": "2026-12-18T16:00:00Z",
    "cancelled": false
-  }
- ],
- "arr": [
+  },
   {
    "type": "passenger",
    "code": "AA",
-   "flight": "AA 6308",
+   "flight": "AA 4969",
    "city": "Chicago-O'Hare",
-   "gate": "5",
-   "sched": "2026-12-18T00:12:00Z",
-   "est": "2026-12-18T02:17:00Z",
+   "gate": "6",
+   "sched": "2026-12-18T16:10:00Z",
+   "est": "2026-12-18T16:10:00Z",
    "cancelled": false
-  },
-  {
-   "type": "passenger",
-   "code": "B6",
-   "flight": "B6 866",
-   "city": "Fort Lauderdale",
-   "gate": "8",
-   "sched": "2026-12-18T01:43:00Z",
-   "est": "2026-12-18T02:42:00Z",
-   "cancelled": false
-  },
+  }
+ ],
+ "arr": [
   {
    "type": "passenger",
    "code": "UA",
@@ -471,7 +461,7 @@
    "city": "Charlotte",
    "gate": "5",
    "sched": "2026-12-18T04:06:00Z",
-   "est": "2026-12-18T04:08:00Z",
+   "est": "2026-12-18T04:10:00Z",
    "cancelled": false
   },
   {
@@ -521,7 +511,7 @@
    "city": "Baltimore",
    "gate": "15",
    "sched": "2026-12-18T04:50:00Z",
-   "est": "2026-12-18T04:54:00Z",
+   "est": "2026-12-18T04:58:00Z",
    "cancelled": false
   },
   {
@@ -531,7 +521,7 @@
    "city": "Chicago-O'Hare",
    "gate": "3",
    "sched": "2026-12-18T04:56:00Z",
-   "est": "2026-12-18T04:23:00Z",
+   "est": "2026-12-18T04:24:00Z",
    "cancelled": false
   },
   {
@@ -551,7 +541,7 @@
    "city": "Detroit",
    "gate": "23",
    "sched": "2026-12-18T05:01:00Z",
-   "est": "2026-12-18T04:48:00Z",
+   "est": "2026-12-18T05:09:00Z",
    "cancelled": false
   },
   {
@@ -571,7 +561,7 @@
    "city": "New York-JFK",
    "gate": "25",
    "sched": "2026-12-18T05:15:00Z",
-   "est": "2026-12-18T04:40:00Z",
+   "est": "2026-12-18T05:13:00Z",
    "cancelled": false
   },
   {
@@ -581,7 +571,7 @@
    "city": "Tampa",
    "gate": "18",
    "sched": "2026-12-18T06:05:00Z",
-   "est": "2026-12-18T05:59:00Z",
+   "est": "2026-12-18T06:02:00Z",
    "cancelled": false
   },
   {
@@ -763,6 +753,16 @@
    "sched": "2026-12-18T16:05:00Z",
    "est": "2026-12-18T15:53:00Z",
    "cancelled": false
+  },
+  {
+   "type": "passenger",
+   "code": "B6",
+   "flight": "B6 715",
+   "city": "Boston",
+   "gate": "7",
+   "sched": "2026-12-18T16:15:00Z",
+   "est": "2026-12-18T16:15:00Z",
+   "cancelled": false
   }
  ],
  "trains": [
@@ -775,7 +775,7 @@
    "live": true,
    "state": "enroute",
    "arr": "2026-12-18T05:29:00Z",
-   "miles": 71.2
+   "miles": 60.4
   },
   {
    "no": "280",
@@ -802,7 +802,7 @@
    "live": true,
    "state": "enroute",
    "arr": "2026-12-18T13:53:00Z",
-   "miles": 453.9
+   "miles": 442.7
   },
   {
    "no": "64",
@@ -930,8 +930,8 @@
  "weather": {
   "temp": 34,
   "desc": "Mostly Cloudy",
-  "at": "2026-12-18T03:20:00Z",
-  "wind": "S 10 mph",
-  "feels": 26
+  "at": "2026-12-18T03:54:00Z",
+  "wind": "S 9 mph",
+  "feels": 27
  }
 }
