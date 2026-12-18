@@ -1,17 +1,7 @@
 {
- "updated": "2026-12-18T17:55:16Z",
+ "updated": "2026-12-18T18:08:36Z",
  "source": "buffaloairport.com",
  "dep": [
-  {
-   "type": "passenger",
-   "code": "B6",
-   "flight": "B6 2085",
-   "city": "Fort Lauderdale",
-   "gate": "8",
-   "sched": "2026-12-18T16:00:00Z",
-   "est": "2026-12-18T16:08:00Z",
-   "cancelled": false
-  },
   {
    "type": "passenger",
    "code": "AA",
@@ -209,7 +199,7 @@
    "city": "New York-JFK",
    "gate": "23",
    "sched": "2026-12-18T20:17:00Z",
-   "est": "2026-12-18T20:50:00Z",
+   "est": "2026-12-18T21:05:00Z",
    "cancelled": false
   },
   {
@@ -219,7 +209,7 @@
    "city": "Chicago-Midway",
    "gate": "18",
    "sched": "2026-12-18T20:25:00Z",
-   "est": "2026-12-18T20:53:00Z",
+   "est": "2026-12-18T21:02:00Z",
    "cancelled": false
   },
   {
@@ -299,7 +289,7 @@
    "city": "Baltimore",
    "gate": "15",
    "sched": "2026-12-18T22:40:00Z",
-   "est": "2026-12-18T22:45:00Z",
+   "est": "2026-12-18T22:40:00Z",
    "cancelled": false
   },
   {
@@ -349,7 +339,7 @@
    "city": "Tampa",
    "gate": "18",
    "sched": "2026-12-18T23:40:00Z",
-   "est": "2026-12-18T23:48:00Z",
+   "est": "2026-12-19T00:09:00Z",
    "cancelled": false
   },
   {
@@ -476,36 +466,6 @@
   },
   {
    "type": "passenger",
-   "code": "AA",
-   "flight": "AA 5868",
-   "city": "Philadelphia",
-   "gate": "4",
-   "sched": "2026-12-18T15:56:00Z",
-   "est": "2026-12-18T16:08:00Z",
-   "cancelled": false
-  },
-  {
-   "type": "passenger",
-   "code": "WN",
-   "flight": "WN 1323",
-   "city": "Orlando",
-   "gate": "16",
-   "sched": "2026-12-18T16:00:00Z",
-   "est": "2026-12-18T15:58:00Z",
-   "cancelled": false
-  },
-  {
-   "type": "passenger",
-   "code": "DL",
-   "flight": "DL 1384",
-   "city": "Atlanta",
-   "gate": "25",
-   "sched": "2026-12-18T16:05:00Z",
-   "est": "2026-12-18T15:52:00Z",
-   "cancelled": false
-  },
-  {
-   "type": "passenger",
    "code": "B6",
    "flight": "B6 715",
    "city": "Boston",
@@ -581,7 +541,7 @@
    "city": "Chicago-O'Hare",
    "gate": "12",
    "sched": "2026-12-18T18:03:00Z",
-   "est": "2026-12-18T18:06:00Z",
+   "est": "2026-12-18T18:04:00Z",
    "cancelled": false
   },
   {
@@ -621,7 +581,7 @@
    "city": "DC-Dulles",
    "gate": "12",
    "sched": "2026-12-18T19:15:00Z",
-   "est": "2026-12-18T19:02:00Z",
+   "est": "2026-12-18T19:17:00Z",
    "cancelled": false
   },
   {
@@ -641,7 +601,7 @@
    "city": "New York-JFK",
    "gate": "23",
    "sched": "2026-12-18T19:37:00Z",
-   "est": "2026-12-18T20:31:00Z",
+   "est": "2026-12-18T20:37:00Z",
    "cancelled": false
   },
   {
@@ -651,7 +611,7 @@
    "city": "Baltimore",
    "gate": "18",
    "sched": "2026-12-18T19:50:00Z",
-   "est": "2026-12-18T20:18:00Z",
+   "est": "2026-12-18T20:27:00Z",
    "cancelled": false
   },
   {
@@ -661,7 +621,7 @@
    "city": "Charlotte",
    "gate": "5",
    "sched": "2026-12-18T19:57:00Z",
-   "est": "2026-12-18T19:54:00Z",
+   "est": "2026-12-18T19:49:00Z",
    "cancelled": false
   },
   {
@@ -731,7 +691,7 @@
    "city": "Orlando",
    "gate": "15",
    "sched": "2026-12-18T21:55:00Z",
-   "est": "2026-12-18T22:05:00Z",
+   "est": "2026-12-18T21:52:00Z",
    "cancelled": false
   },
   {
@@ -791,7 +751,7 @@
    "city": "Phoenix",
    "gate": "18",
    "sched": "2026-12-18T23:00:00Z",
-   "est": "2026-12-18T23:08:00Z",
+   "est": "2026-12-18T23:29:00Z",
    "cancelled": false
   },
   {
@@ -1117,25 +1077,15 @@
  ],
  "trains": [
   {
-   "no": "64",
-   "name": "Maple Leaf",
-   "to": "New York",
-   "sched": "2026-12-18T17:40:00Z",
-   "late": 6,
-   "live": true,
-   "state": "departed",
-   "arr": "2026-12-18T17:42:00Z"
-  },
-  {
    "no": "63",
    "name": "Maple Leaf",
    "to": "Toronto",
    "sched": "2026-12-18T20:19:00Z",
-   "late": 9,
+   "late": 18,
    "live": true,
    "state": "enroute",
-   "arr": "2026-12-18T20:26:00Z",
-   "miles": 157.6
+   "arr": "2026-12-18T20:35:00Z",
+   "miles": 147.4
   },
   {
    "no": "281",
@@ -1296,8 +1246,8 @@
  "weather": {
   "temp": 37,
   "desc": "Cloudy",
-  "at": "2026-12-18T17:15:00Z",
-  "wind": "W 10 mph",
-  "feels": 30
+  "at": "2026-12-18T17:50:00Z",
+  "wind": "W 14 mph",
+  "feels": 29
  }
 }
