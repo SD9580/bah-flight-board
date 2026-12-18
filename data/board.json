@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T03:00:14Z",
+ "updated": "2026-12-18T03:13:33Z",
  "source": "buffaloairport.com",
  "dep": [
   {
@@ -29,7 +29,7 @@
    "city": "Tampa",
    "gate": "16",
    "sched": "2026-12-18T00:55:00Z",
-   "est": "2026-12-18T03:51:00Z",
+   "est": "2026-12-18T03:52:00Z",
    "cancelled": false
   },
   {
@@ -39,17 +39,7 @@
    "city": "New York-JFK",
    "gate": "8",
    "sched": "2026-12-18T01:00:00Z",
-   "est": "2026-12-18T02:49:00Z",
-   "cancelled": false
-  },
-  {
-   "type": "passenger",
-   "code": "B6",
-   "flight": "B6 491",
-   "city": "Los Angeles",
-   "gate": "7",
-   "sched": "2026-12-18T01:05:00Z",
-   "est": "2026-12-18T00:54:00Z",
+   "est": "2026-12-18T02:50:00Z",
    "cancelled": false
   },
   {
@@ -376,16 +366,6 @@
   },
   {
    "type": "passenger",
-   "code": "AA",
-   "flight": "AA 3956",
-   "city": "DC-Reagan",
-   "gate": "4",
-   "sched": "2026-12-18T00:39:00Z",
-   "est": "2026-12-18T01:08:00Z",
-   "cancelled": false
-  },
-  {
-   "type": "passenger",
    "code": "B6",
    "flight": "B6 2050",
    "city": "Fort Myers",
@@ -431,7 +411,7 @@
    "city": "Boston",
    "gate": "1",
    "sched": "2026-12-18T02:58:00Z",
-   "est": "2026-12-18T02:48:00Z",
+   "est": "2026-12-18T03:08:00Z",
    "cancelled": false
   },
   {
@@ -441,7 +421,7 @@
    "city": "New York-LGA",
    "gate": "2",
    "sched": "2026-12-18T03:07:00Z",
-   "est": "2026-12-18T02:39:00Z",
+   "est": "2026-12-18T03:03:00Z",
    "cancelled": false
   },
   {
@@ -501,7 +481,7 @@
    "city": "Orlando",
    "gate": "16",
    "sched": "2026-12-18T04:25:00Z",
-   "est": "2026-12-18T05:06:00Z",
+   "est": "2026-12-18T05:05:00Z",
    "cancelled": false
   },
   {
@@ -521,7 +501,7 @@
    "city": "Miami",
    "gate": "4",
    "sched": "2026-12-18T04:49:00Z",
-   "est": "2026-12-18T05:57:00Z",
+   "est": "2026-12-18T06:21:00Z",
    "cancelled": false
   },
   {
@@ -541,7 +521,7 @@
    "city": "Chicago-O'Hare",
    "gate": "3",
    "sched": "2026-12-18T04:56:00Z",
-   "est": "2026-12-18T04:28:00Z",
+   "est": "2026-12-18T04:19:00Z",
    "cancelled": false
   },
   {
@@ -693,6 +673,26 @@
    "sched": "2026-12-18T14:59:00Z",
    "est": "2026-12-18T14:59:00Z",
    "cancelled": false
+  },
+  {
+   "type": "passenger",
+   "code": "WN",
+   "flight": "WN 1051",
+   "city": "Chicago-Midway",
+   "gate": "18",
+   "sched": "2026-12-18T15:05:00Z",
+   "est": "2026-12-18T15:05:00Z",
+   "cancelled": false
+  },
+  {
+   "type": "passenger",
+   "code": "B6",
+   "flight": "B6 2086",
+   "city": "Fort Lauderdale",
+   "gate": "8",
+   "sched": "2026-12-18T15:09:00Z",
+   "est": "2026-12-18T15:09:00Z",
+   "cancelled": false
   }
  ],
  "trains": [
@@ -705,7 +705,7 @@
    "live": true,
    "state": "enroute",
    "arr": "2026-12-18T05:29:00Z",
-   "miles": 129.7
+   "miles": 127.1
   },
   {
    "no": "280",
