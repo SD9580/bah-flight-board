@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T00:20:50Z",
+ "updated": "2026-12-18T00:34:01Z",
  "source": "buffaloairport.com",
  "dep": [
   {
@@ -89,7 +89,7 @@
    "city": "Chicago-Midway",
    "gate": "18",
    "sched": "2026-12-18T00:10:00Z",
-   "est": "2026-12-18T00:19:00Z",
+   "est": "2026-12-18T00:26:00Z",
    "cancelled": false
   },
   {
@@ -149,7 +149,7 @@
    "city": "Tampa",
    "gate": "16",
    "sched": "2026-12-18T00:55:00Z",
-   "est": "2026-12-18T03:50:00Z",
+   "est": "2026-12-18T03:51:00Z",
    "cancelled": false
   },
   {
@@ -387,16 +387,6 @@
   {
    "type": "passenger",
    "code": "DL",
-   "flight": "DL 5796",
-   "city": "New York-LGA",
-   "gate": "23",
-   "sched": "2026-12-17T22:30:00Z",
-   "est": "2026-12-17T22:04:00Z",
-   "cancelled": false
-  },
-  {
-   "type": "passenger",
-   "code": "DL",
    "flight": "DL 2050",
    "city": "Atlanta",
    "gate": "25",
@@ -481,7 +471,7 @@
    "city": "New York-JFK",
    "gate": "8",
    "sched": "2026-12-17T23:58:00Z",
-   "est": "2026-12-18T01:41:00Z",
+   "est": "2026-12-18T01:55:00Z",
    "cancelled": false
   },
   {
@@ -611,7 +601,7 @@
    "city": "New York-LGA",
    "gate": "2",
    "sched": "2026-12-18T03:07:00Z",
-   "est": "2026-12-18T03:07:00Z",
+   "est": "2026-12-18T02:36:00Z",
    "cancelled": false
   },
   {
@@ -691,7 +681,7 @@
    "city": "Miami",
    "gate": "4",
    "sched": "2026-12-18T04:49:00Z",
-   "est": "2026-12-18T05:29:00Z",
+   "est": "2026-12-18T05:40:00Z",
    "cancelled": false
   },
   {
@@ -763,6 +753,16 @@
    "sched": "2026-12-18T06:05:00Z",
    "est": "2026-12-18T06:16:00Z",
    "cancelled": false
+  },
+  {
+   "type": "passenger",
+   "code": "B6",
+   "flight": "B6 492",
+   "city": "Los Angeles",
+   "gate": "8",
+   "sched": "2026-12-18T12:25:00Z",
+   "est": "2026-12-18T12:25:00Z",
+   "cancelled": false
   }
  ],
  "trains": [
@@ -775,7 +775,7 @@
    "live": true,
    "state": "enroute",
    "arr": "2026-12-18T02:21:00Z",
-   "miles": 113.5
+   "miles": 101.6
   },
   {
    "no": "49",
@@ -786,7 +786,7 @@
    "live": true,
    "state": "enroute",
    "arr": "2026-12-18T05:29:00Z",
-   "miles": 249.1
+   "miles": 242.4
   },
   {
    "no": "280",
@@ -932,7 +932,7 @@
  "weather": {
   "temp": 36,
   "desc": "Cloudy",
-  "at": "2026-12-17T23:55:00Z",
+  "at": "2026-12-18T00:10:00Z",
   "wind": "S 6 mph",
   "feels": 31
  }
