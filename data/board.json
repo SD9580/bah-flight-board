@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T15:28:17Z",
+ "updated": "2026-12-18T15:41:36Z",
  "source": "buffaloairport.com",
  "dep": [
   {
@@ -109,7 +109,7 @@
    "city": "Boston",
    "gate": "7",
    "sched": "2026-12-18T15:50:00Z",
-   "est": "2026-12-18T15:50:00Z",
+   "est": "2026-12-18T15:37:00Z",
    "cancelled": false
   },
   {
@@ -189,7 +189,7 @@
    "city": "Detroit",
    "gate": "23",
    "sched": "2026-12-18T17:05:00Z",
-   "est": "2026-12-18T17:05:00Z",
+   "est": "2026-12-18T17:13:00Z",
    "cancelled": false
   },
   {
@@ -269,7 +269,7 @@
    "city": "Orlando",
    "gate": "8",
    "sched": "2026-12-18T18:55:00Z",
-   "est": "2026-12-18T19:00:00Z",
+   "est": "2026-12-18T19:02:00Z",
    "cancelled": false
   },
   {
@@ -289,7 +289,7 @@
    "city": "Las Vegas",
    "gate": "18",
    "sched": "2026-12-18T19:30:00Z",
-   "est": "2026-12-18T19:30:00Z",
+   "est": "2026-12-18T19:36:00Z",
    "cancelled": false
   },
   {
@@ -359,7 +359,7 @@
    "city": "Dallas",
    "gate": "16",
    "sched": "2026-12-18T21:10:00Z",
-   "est": "2026-12-18T21:17:00Z",
+   "est": "2026-12-18T21:10:00Z",
    "cancelled": false
   },
   {
@@ -586,26 +586,6 @@
   },
   {
    "type": "passenger",
-   "code": "DL",
-   "flight": "DL 4639",
-   "city": "Detroit",
-   "gate": "25",
-   "sched": "2026-12-18T13:34:00Z",
-   "est": "2026-12-18T13:40:00Z",
-   "cancelled": false
-  },
-  {
-   "type": "passenger",
-   "code": "WN",
-   "flight": "WN 714",
-   "city": "Tampa",
-   "gate": "16",
-   "sched": "2026-12-18T13:40:00Z",
-   "est": "2026-12-18T13:23:00Z",
-   "cancelled": false
-  },
-  {
-   "type": "passenger",
    "code": "F9",
    "flight": "F9 1244",
    "city": "Tampa",
@@ -691,7 +671,7 @@
    "city": "Charlotte",
    "gate": "5",
    "sched": "2026-12-18T15:40:00Z",
-   "est": "2026-12-18T15:44:00Z",
+   "est": "2026-12-18T15:46:00Z",
    "cancelled": false
   },
   {
@@ -701,7 +681,7 @@
    "city": "New York-JFK",
    "gate": "25",
    "sched": "2026-12-18T15:43:00Z",
-   "est": "2026-12-18T17:53:00Z",
+   "est": "2026-12-18T17:57:00Z",
    "cancelled": false
   },
   {
@@ -711,7 +691,7 @@
    "city": "Philadelphia",
    "gate": "4",
    "sched": "2026-12-18T15:56:00Z",
-   "est": "2026-12-18T15:39:00Z",
+   "est": "2026-12-18T15:40:00Z",
    "cancelled": false
   },
   {
@@ -721,7 +701,7 @@
    "city": "Orlando",
    "gate": "16",
    "sched": "2026-12-18T16:00:00Z",
-   "est": "2026-12-18T15:59:00Z",
+   "est": "2026-12-18T15:57:00Z",
    "cancelled": false
   },
   {
@@ -751,7 +731,7 @@
    "city": "Detroit",
    "gate": "23",
    "sched": "2026-12-18T16:24:00Z",
-   "est": "2026-12-18T16:03:00Z",
+   "est": "2026-12-18T16:48:00Z",
    "cancelled": false
   },
   {
@@ -761,7 +741,7 @@
    "city": "New York-LGA",
    "gate": "5",
    "sched": "2026-12-18T16:26:00Z",
-   "est": "2026-12-18T15:55:00Z",
+   "est": "2026-12-18T15:51:00Z",
    "cancelled": false
   },
   {
@@ -781,7 +761,7 @@
    "city": "DC-Reagan",
    "gate": "4",
    "sched": "2026-12-18T16:48:00Z",
-   "est": "2026-12-18T17:04:00Z",
+   "est": "2026-12-18T17:03:00Z",
    "cancelled": false
   },
   {
@@ -801,7 +781,7 @@
    "city": "Boston",
    "gate": "6",
    "sched": "2026-12-18T17:00:00Z",
-   "est": "2026-12-18T16:56:00Z",
+   "est": "2026-12-18T16:46:00Z",
    "cancelled": false
   },
   {
@@ -821,7 +801,7 @@
    "city": "Orlando",
    "gate": "8",
    "sched": "2026-12-18T18:04:00Z",
-   "est": "2026-12-18T18:13:00Z",
+   "est": "2026-12-18T18:17:00Z",
    "cancelled": false
   },
   {
@@ -841,7 +821,7 @@
    "city": "Nashville",
    "gate": "18",
    "sched": "2026-12-18T18:55:00Z",
-   "est": "2026-12-18T18:49:00Z",
+   "est": "2026-12-18T19:01:00Z",
    "cancelled": false
   },
   {
@@ -921,7 +901,7 @@
    "city": "Chicago-Midway",
    "gate": "16",
    "sched": "2026-12-18T20:35:00Z",
-   "est": "2026-12-18T20:42:00Z",
+   "est": "2026-12-18T20:35:00Z",
    "cancelled": false
   },
   {
@@ -961,7 +941,7 @@
    "city": "Orlando",
    "gate": "15",
    "sched": "2026-12-18T21:55:00Z",
-   "est": "2026-12-18T21:59:00Z",
+   "est": "2026-12-18T21:58:00Z",
    "cancelled": false
   },
   {
@@ -1193,6 +1173,16 @@
    "sched": "2026-12-19T03:07:00Z",
    "est": "2026-12-19T03:07:00Z",
    "cancelled": false
+  },
+  {
+   "type": "passenger",
+   "code": "WN",
+   "flight": "WN 4229",
+   "city": "Tampa",
+   "gate": "",
+   "sched": "2026-12-19T03:35:00Z",
+   "est": "2026-12-19T03:35:00Z",
+   "cancelled": false
   }
  ],
  "trains": [
@@ -1205,7 +1195,7 @@
    "live": true,
    "state": "enroute",
    "arr": "2026-12-18T17:36:00Z",
-   "miles": 28.2
+   "miles": 24.2
   },
   {
    "no": "63",
@@ -1216,7 +1206,7 @@
    "live": true,
    "state": "enroute",
    "arr": "2026-12-18T20:19:00Z",
-   "miles": 253.5
+   "miles": 249.2
   },
   {
    "no": "281",
@@ -1227,7 +1217,7 @@
    "live": true,
    "state": "enroute",
    "arr": "2026-12-18T23:34:00Z",
-   "miles": 285.5
+   "miles": 283.9
   },
   {
    "no": "283",
