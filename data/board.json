@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T10:34:38Z",
+ "updated": "2026-12-18T10:48:15Z",
  "source": "buffaloairport.com",
  "dep": [
   {
@@ -109,7 +109,7 @@
    "city": "Detroit",
    "gate": "23",
    "sched": "2026-12-18T11:10:00Z",
-   "est": "2026-12-18T11:10:00Z",
+   "est": "2026-12-18T11:05:00Z",
    "cancelled": false
   },
   {
@@ -611,6 +611,26 @@
    "sched": "2026-12-18T22:15:00Z",
    "est": "2026-12-18T22:15:00Z",
    "cancelled": false
+  },
+  {
+   "type": "passenger",
+   "code": "UA",
+   "flight": "UA 5595",
+   "city": "Chicago-O'Hare",
+   "gate": "",
+   "sched": "2026-12-18T22:35:00Z",
+   "est": "2026-12-18T22:35:00Z",
+   "cancelled": false
+  },
+  {
+   "type": "passenger",
+   "code": "WN",
+   "flight": "WN 1481",
+   "city": "Baltimore",
+   "gate": "15",
+   "sched": "2026-12-18T22:40:00Z",
+   "est": "2026-12-18T22:40:00Z",
+   "cancelled": false
   }
  ],
  "arr": [
@@ -721,7 +741,7 @@
    "city": "Chicago-Midway",
    "gate": "18",
    "sched": "2026-12-18T15:05:00Z",
-   "est": "2026-12-18T15:05:00Z",
+   "est": "2026-12-18T14:58:00Z",
    "cancelled": false
   },
   {
@@ -961,7 +981,7 @@
    "city": "Chicago-O'Hare",
    "gate": "",
    "sched": "2026-12-18T20:00:00Z",
-   "est": "2026-12-18T20:00:00Z",
+   "est": "2026-12-18T20:08:00Z",
    "cancelled": false
   },
   {
@@ -1032,6 +1052,46 @@
    "gate": "23",
    "sched": "2026-12-18T22:30:00Z",
    "est": "2026-12-18T22:22:00Z",
+   "cancelled": false
+  },
+  {
+   "type": "passenger",
+   "code": "DL",
+   "flight": "DL 2050",
+   "city": "Atlanta",
+   "gate": "25",
+   "sched": "2026-12-18T22:36:00Z",
+   "est": "2026-12-18T22:23:00Z",
+   "cancelled": false
+  },
+  {
+   "type": "passenger",
+   "code": "AA",
+   "flight": "AA 4474",
+   "city": "New York-LGA",
+   "gate": "5",
+   "sched": "2026-12-18T22:37:00Z",
+   "est": "2026-12-18T22:37:00Z",
+   "cancelled": false
+  },
+  {
+   "type": "passenger",
+   "code": "WN",
+   "flight": "WN 988",
+   "city": "Denver",
+   "gate": "16",
+   "sched": "2026-12-18T22:45:00Z",
+   "est": "2026-12-18T22:45:00Z",
+   "cancelled": false
+  },
+  {
+   "type": "passenger",
+   "code": "F9",
+   "flight": "F9 1408",
+   "city": "Atlanta",
+   "gate": "3",
+   "sched": "2026-12-18T22:48:00Z",
+   "est": "2026-12-18T22:48:00Z",
    "cancelled": false
   }
  ],
