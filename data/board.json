@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T11:14:55Z",
+ "updated": "2026-12-18T11:28:11Z",
  "source": "buffaloairport.com",
  "dep": [
   {
@@ -119,7 +119,7 @@
    "city": "New York-LGA",
    "gate": "2",
    "sched": "2026-12-18T11:12:00Z",
-   "est": "2026-12-18T11:12:00Z",
+   "est": "2026-12-18T11:22:00Z",
    "cancelled": false
   },
   {
@@ -129,7 +129,7 @@
    "city": "Chicago-O'Hare",
    "gate": "3",
    "sched": "2026-12-18T11:24:00Z",
-   "est": "2026-12-18T11:24:00Z",
+   "est": "2026-12-18T11:17:00Z",
    "cancelled": false
   },
   {
@@ -641,6 +641,16 @@
    "sched": "2026-12-18T23:07:00Z",
    "est": "2026-12-18T23:07:00Z",
    "cancelled": false
+  },
+  {
+   "type": "passenger",
+   "code": "DL",
+   "flight": "DL 5796",
+   "city": "New York-LGA",
+   "gate": "23",
+   "sched": "2026-12-18T23:28:00Z",
+   "est": "2026-12-18T23:28:00Z",
+   "cancelled": false
   }
  ],
  "arr": [
@@ -701,7 +711,7 @@
    "city": "Tampa",
    "gate": "3",
    "sched": "2026-12-18T13:52:00Z",
-   "est": "2026-12-18T13:28:00Z",
+   "est": "2026-12-18T13:35:00Z",
    "cancelled": false
   },
   {
@@ -741,7 +751,7 @@
    "city": "New York-JFK",
    "gate": "7",
    "sched": "2026-12-18T14:59:00Z",
-   "est": "2026-12-18T14:59:00Z",
+   "est": "2026-12-18T14:51:00Z",
    "cancelled": false
   },
   {
@@ -1123,6 +1133,16 @@
    "sched": "2026-12-18T23:11:00Z",
    "est": "2026-12-18T23:11:00Z",
    "cancelled": false
+  },
+  {
+   "type": "passenger",
+   "code": "AA",
+   "flight": "AA 5853",
+   "city": "Philadelphia",
+   "gate": "5",
+   "sched": "2026-12-18T23:17:00Z",
+   "est": "2026-12-18T23:17:00Z",
+   "cancelled": false
   }
  ],
  "trains": [
@@ -1145,7 +1165,7 @@
    "live": true,
    "state": "enroute",
    "arr": "2026-12-18T13:53:00Z",
-   "miles": 164.5
+   "miles": 145.6
   },
   {
    "no": "64",
