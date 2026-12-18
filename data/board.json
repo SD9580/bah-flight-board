@@ -1,17 +1,7 @@
 {
- "updated": "2026-12-18T12:21:31Z",
+ "updated": "2026-12-18T12:34:49Z",
  "source": "buffaloairport.com",
  "dep": [
-  {
-   "type": "passenger",
-   "code": "UA",
-   "flight": "UA 4171",
-   "city": "Newark",
-   "gate": "14",
-   "sched": "2026-12-18T10:30:00Z",
-   "est": "2026-12-18T10:28:00Z",
-   "cancelled": false
-  },
   {
    "type": "passenger",
    "code": "WN",
@@ -209,7 +199,7 @@
    "city": "Denver",
    "gate": "18",
    "sched": "2026-12-18T13:35:00Z",
-   "est": "2026-12-18T13:52:00Z",
+   "est": "2026-12-18T13:58:00Z",
    "cancelled": false
   },
   {
@@ -691,6 +681,16 @@
    "sched": "2026-12-19T00:01:00Z",
    "est": "2026-12-19T00:01:00Z",
    "cancelled": false
+  },
+  {
+   "type": "passenger",
+   "code": "WN",
+   "flight": "WN 830",
+   "city": "Chicago-Midway",
+   "gate": "15",
+   "sched": "2026-12-19T00:25:00Z",
+   "est": "2026-12-19T00:25:00Z",
+   "cancelled": false
   }
  ],
  "arr": [
@@ -711,7 +711,7 @@
    "city": "Baltimore",
    "gate": "18",
    "sched": "2026-12-18T12:55:00Z",
-   "est": "2026-12-18T13:12:00Z",
+   "est": "2026-12-18T13:18:00Z",
    "cancelled": false
   },
   {
@@ -731,7 +731,7 @@
    "city": "Detroit",
    "gate": "25",
    "sched": "2026-12-18T13:34:00Z",
-   "est": "2026-12-18T12:53:00Z",
+   "est": "2026-12-18T13:18:00Z",
    "cancelled": false
   },
   {
@@ -741,7 +741,7 @@
    "city": "Tampa",
    "gate": "16",
    "sched": "2026-12-18T13:40:00Z",
-   "est": "2026-12-18T13:16:00Z",
+   "est": "2026-12-18T13:22:00Z",
    "cancelled": false
   },
   {
@@ -761,7 +761,7 @@
    "city": "New York-LGA",
    "gate": "23",
    "sched": "2026-12-18T14:19:00Z",
-   "est": "2026-12-18T14:09:00Z",
+   "est": "2026-12-18T14:01:00Z",
    "cancelled": false
   },
   {
@@ -811,7 +811,7 @@
    "city": "Fort Lauderdale",
    "gate": "8",
    "sched": "2026-12-18T15:09:00Z",
-   "est": "2026-12-18T15:03:00Z",
+   "est": "2026-12-18T14:56:00Z",
    "cancelled": false
   },
   {
@@ -821,7 +821,7 @@
    "city": "Chicago-O'Hare",
    "gate": "6",
    "sched": "2026-12-18T15:17:00Z",
-   "est": "2026-12-18T15:17:00Z",
+   "est": "2026-12-18T15:05:00Z",
    "cancelled": false
   },
   {
@@ -881,7 +881,7 @@
    "city": "Boston",
    "gate": "7",
    "sched": "2026-12-18T16:15:00Z",
-   "est": "2026-12-18T16:15:00Z",
+   "est": "2026-12-18T16:11:00Z",
    "cancelled": false
   },
   {
@@ -1243,6 +1243,26 @@
    "sched": "2026-12-19T00:12:00Z",
    "est": "2026-12-19T00:12:00Z",
    "cancelled": false
+  },
+  {
+   "type": "passenger",
+   "code": "AA",
+   "flight": "AA 3956",
+   "city": "DC-Reagan",
+   "gate": "6",
+   "sched": "2026-12-19T00:28:00Z",
+   "est": "2026-12-19T00:28:00Z",
+   "cancelled": false
+  },
+  {
+   "type": "passenger",
+   "code": "DL",
+   "flight": "DL 5250",
+   "city": "New York-JFK",
+   "gate": "23",
+   "sched": "2026-12-19T00:28:00Z",
+   "est": "2026-12-19T00:28:00Z",
+   "cancelled": false
   }
  ],
  "trains": [
@@ -1431,8 +1451,8 @@
  "weather": {
   "temp": 34,
   "desc": "Light Snow and Fog/Mist",
-  "at": "2026-12-18T11:55:00Z",
-  "wind": "S 8 mph",
+  "at": "2026-12-18T12:05:00Z",
+  "wind": "SW 8 mph",
   "feels": 27
  }
 }
