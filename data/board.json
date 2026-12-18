@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T14:21:12Z",
+ "updated": "2026-12-18T14:34:29Z",
  "source": "buffaloairport.com",
  "dep": [
   {
@@ -49,7 +49,7 @@
    "city": "DC-Reagan",
    "gate": "4",
    "sched": "2026-12-18T14:01:00Z",
-   "est": "2026-12-18T15:20:00Z",
+   "est": "2026-12-18T15:41:00Z",
    "cancelled": false
   },
   {
@@ -59,7 +59,7 @@
    "city": "Detroit",
    "gate": "25",
    "sched": "2026-12-18T14:15:00Z",
-   "est": "2026-12-18T14:15:00Z",
+   "est": "2026-12-18T14:23:00Z",
    "cancelled": false
   },
   {
@@ -69,7 +69,7 @@
    "city": "Fort Myers",
    "gate": "16",
    "sched": "2026-12-18T14:20:00Z",
-   "est": "2026-12-18T14:20:00Z",
+   "est": "2026-12-18T14:22:00Z",
    "cancelled": false
   },
   {
@@ -309,7 +309,7 @@
    "city": "Las Vegas",
    "gate": "18",
    "sched": "2026-12-18T19:30:00Z",
-   "est": "2026-12-18T19:36:00Z",
+   "est": "2026-12-18T19:37:00Z",
    "cancelled": false
   },
   {
@@ -329,7 +329,7 @@
    "city": "Baltimore",
    "gate": "16",
    "sched": "2026-12-18T20:05:00Z",
-   "est": "2026-12-18T20:18:00Z",
+   "est": "2026-12-18T20:09:00Z",
    "cancelled": false
   },
   {
@@ -527,7 +527,7 @@
    "code": "DL",
    "flight": "DL 4120",
    "city": "Detroit",
-   "gate": "",
+   "gate": "23",
    "sched": "2026-12-19T00:40:00Z",
    "est": "2026-12-19T00:40:00Z",
    "cancelled": false
@@ -577,7 +577,7 @@
    "code": "DL",
    "flight": "DL 5250",
    "city": "New York-JFK",
-   "gate": "23",
+   "gate": "25",
    "sched": "2026-12-19T01:08:00Z",
    "est": "2026-12-19T01:08:00Z",
    "cancelled": false
@@ -621,7 +621,7 @@
    "city": "DC-Reagan",
    "gate": "4",
    "sched": "2026-12-18T13:26:00Z",
-   "est": "2026-12-18T15:17:00Z",
+   "est": "2026-12-18T15:13:00Z",
    "cancelled": false
   },
   {
@@ -731,7 +731,7 @@
    "city": "Charlotte",
    "gate": "5",
    "sched": "2026-12-18T15:40:00Z",
-   "est": "2026-12-18T15:38:00Z",
+   "est": "2026-12-18T15:49:00Z",
    "cancelled": false
   },
   {
@@ -801,7 +801,7 @@
    "city": "New York-LGA",
    "gate": "5",
    "sched": "2026-12-18T16:26:00Z",
-   "est": "2026-12-18T15:46:00Z",
+   "est": "2026-12-18T15:38:00Z",
    "cancelled": false
   },
   {
@@ -821,7 +821,7 @@
    "city": "DC-Reagan",
    "gate": "4",
    "sched": "2026-12-18T16:48:00Z",
-   "est": "2026-12-18T17:00:00Z",
+   "est": "2026-12-18T16:59:00Z",
    "cancelled": false
   },
   {
@@ -831,7 +831,7 @@
    "city": "Fort Myers",
    "gate": "16",
    "sched": "2026-12-18T16:55:00Z",
-   "est": "2026-12-18T16:44:00Z",
+   "est": "2026-12-18T16:43:00Z",
    "cancelled": false
   },
   {
@@ -881,7 +881,7 @@
    "city": "Nashville",
    "gate": "18",
    "sched": "2026-12-18T18:55:00Z",
-   "est": "2026-12-18T19:01:00Z",
+   "est": "2026-12-18T19:02:00Z",
    "cancelled": false
   },
   {
@@ -901,7 +901,7 @@
    "city": "Dallas",
    "gate": "16",
    "sched": "2026-12-18T19:25:00Z",
-   "est": "2026-12-18T19:38:00Z",
+   "est": "2026-12-18T19:29:00Z",
    "cancelled": false
   },
   {
@@ -1119,7 +1119,7 @@
    "code": "DL",
    "flight": "DL 4010",
    "city": "Detroit",
-   "gate": "",
+   "gate": "23",
    "sched": "2026-12-19T00:00:00Z",
    "est": "2026-12-18T23:42:00Z",
    "cancelled": false
@@ -1159,7 +1159,7 @@
    "code": "DL",
    "flight": "DL 5250",
    "city": "New York-JFK",
-   "gate": "23",
+   "gate": "25",
    "sched": "2026-12-19T00:28:00Z",
    "est": "2026-12-19T00:28:00Z",
    "cancelled": false
@@ -1187,16 +1187,6 @@
  ],
  "trains": [
   {
-   "no": "48",
-   "name": "Lake Shore Limited",
-   "to": "New York",
-   "sched": "2026-12-18T14:05:00Z",
-   "late": 4,
-   "live": true,
-   "state": "departed",
-   "arr": "2026-12-18T13:49:00Z"
-  },
-  {
    "no": "64",
    "name": "Maple Leaf",
    "to": "New York",
@@ -1205,7 +1195,7 @@
    "live": true,
    "state": "enroute",
    "arr": "2026-12-18T17:36:00Z",
-   "miles": 64.3
+   "miles": 61.8
   },
   {
    "no": "63",
@@ -1216,7 +1206,7 @@
    "live": true,
    "state": "enroute",
    "arr": "2026-12-18T20:19:00Z",
-   "miles": 254.7
+   "miles": 255.4
   },
   {
    "no": "281",
@@ -1368,8 +1358,8 @@
  "weather": {
   "temp": 34,
   "desc": "Light Rain and Light Snow",
-  "at": "2026-12-18T13:35:00Z",
-  "wind": "W 10 mph",
+  "at": "2026-12-18T13:54:00Z",
+  "wind": "W 11 mph",
   "feels": 26
  }
 }
