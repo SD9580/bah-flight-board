@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T13:14:39Z",
+ "updated": "2026-12-18T13:27:57Z",
  "source": "buffaloairport.com",
  "dep": [
   {
@@ -10,16 +10,6 @@
    "gate": "2",
    "sched": "2026-12-18T11:12:00Z",
    "est": "2026-12-18T11:29:00Z",
-   "cancelled": false
-  },
-  {
-   "type": "passenger",
-   "code": "AA",
-   "flight": "AA 4447",
-   "city": "Chicago-O'Hare",
-   "gate": "3",
-   "sched": "2026-12-18T11:24:00Z",
-   "est": "2026-12-18T11:17:00Z",
    "cancelled": false
   },
   {
@@ -109,7 +99,7 @@
    "city": "Denver",
    "gate": "10",
    "sched": "2026-12-18T13:15:00Z",
-   "est": "2026-12-18T13:15:00Z",
+   "est": "2026-12-18T13:13:00Z",
    "cancelled": false
   },
   {
@@ -119,7 +109,7 @@
    "city": "Denver",
    "gate": "18",
    "sched": "2026-12-18T13:35:00Z",
-   "est": "2026-12-18T13:56:00Z",
+   "est": "2026-12-18T13:57:00Z",
    "cancelled": false
   },
   {
@@ -259,7 +249,7 @@
    "city": "New York-JFK",
    "gate": "23",
    "sched": "2026-12-18T16:24:00Z",
-   "est": "2026-12-18T17:35:00Z",
+   "est": "2026-12-18T18:35:00Z",
    "cancelled": false
   },
   {
@@ -469,7 +459,7 @@
    "city": "Dallas",
    "gate": "16",
    "sched": "2026-12-18T21:10:00Z",
-   "est": "2026-12-18T21:10:00Z",
+   "est": "2026-12-18T21:11:00Z",
    "cancelled": false
   },
   {
@@ -487,7 +477,7 @@
    "code": "UA",
    "flight": "UA 4418",
    "city": "Newark",
-   "gate": "",
+   "gate": "12",
    "sched": "2026-12-18T21:47:00Z",
    "est": "2026-12-18T21:47:00Z",
    "cancelled": false
@@ -497,7 +487,7 @@
    "code": "UA",
    "flight": "UA 3773",
    "city": "DC-Dulles",
-   "gate": "",
+   "gate": "14",
    "sched": "2026-12-18T22:15:00Z",
    "est": "2026-12-18T22:15:00Z",
    "cancelled": false
@@ -507,7 +497,7 @@
    "code": "UA",
    "flight": "UA 5595",
    "city": "Chicago-O'Hare",
-   "gate": "",
+   "gate": "14",
    "sched": "2026-12-18T22:35:00Z",
    "est": "2026-12-18T22:35:00Z",
    "cancelled": false
@@ -671,6 +661,16 @@
    "sched": "2026-12-19T01:08:00Z",
    "est": "2026-12-19T01:08:00Z",
    "cancelled": false
+  },
+  {
+   "type": "passenger",
+   "code": "AA",
+   "flight": "AA 3711",
+   "city": "DC-Reagan",
+   "gate": "6",
+   "sched": "2026-12-19T01:18:00Z",
+   "est": "2026-12-19T01:18:00Z",
+   "cancelled": false
   }
  ],
  "arr": [
@@ -691,7 +691,7 @@
    "city": "Baltimore",
    "gate": "18",
    "sched": "2026-12-18T12:55:00Z",
-   "est": "2026-12-18T13:16:00Z",
+   "est": "2026-12-18T13:14:00Z",
    "cancelled": false
   },
   {
@@ -711,7 +711,7 @@
    "city": "Detroit",
    "gate": "25",
    "sched": "2026-12-18T13:34:00Z",
-   "est": "2026-12-18T13:39:00Z",
+   "est": "2026-12-18T13:36:00Z",
    "cancelled": false
   },
   {
@@ -721,7 +721,7 @@
    "city": "Tampa",
    "gate": "16",
    "sched": "2026-12-18T13:40:00Z",
-   "est": "2026-12-18T13:22:00Z",
+   "est": "2026-12-18T13:23:00Z",
    "cancelled": false
   },
   {
@@ -771,7 +771,7 @@
    "city": "New York-JFK",
    "gate": "7",
    "sched": "2026-12-18T14:59:00Z",
-   "est": "2026-12-18T15:02:00Z",
+   "est": "2026-12-18T14:53:00Z",
    "cancelled": false
   },
   {
@@ -801,7 +801,7 @@
    "city": "Chicago-O'Hare",
    "gate": "6",
    "sched": "2026-12-18T15:17:00Z",
-   "est": "2026-12-18T15:03:00Z",
+   "est": "2026-12-18T15:10:00Z",
    "cancelled": false
   },
   {
@@ -821,7 +821,7 @@
    "city": "New York-JFK",
    "gate": "23",
    "sched": "2026-12-18T15:43:00Z",
-   "est": "2026-12-18T16:58:00Z",
+   "est": "2026-12-18T17:58:00Z",
    "cancelled": false
   },
   {
@@ -841,7 +841,7 @@
    "city": "Orlando",
    "gate": "16",
    "sched": "2026-12-18T16:00:00Z",
-   "est": "2026-12-18T15:46:00Z",
+   "est": "2026-12-18T15:57:00Z",
    "cancelled": false
   },
   {
@@ -851,7 +851,7 @@
    "city": "Atlanta",
    "gate": "25",
    "sched": "2026-12-18T16:05:00Z",
-   "est": "2026-12-18T15:53:00Z",
+   "est": "2026-12-18T15:48:00Z",
    "cancelled": false
   },
   {
@@ -1041,7 +1041,7 @@
    "city": "Chicago-Midway",
    "gate": "16",
    "sched": "2026-12-18T20:35:00Z",
-   "est": "2026-12-18T20:35:00Z",
+   "est": "2026-12-18T20:36:00Z",
    "cancelled": false
   },
   {
@@ -1059,7 +1059,7 @@
    "code": "UA",
    "flight": "UA 4459",
    "city": "Newark",
-   "gate": "",
+   "gate": "12",
    "sched": "2026-12-18T21:04:00Z",
    "est": "2026-12-18T21:04:00Z",
    "cancelled": false
@@ -1081,7 +1081,7 @@
    "city": "Orlando",
    "gate": "15",
    "sched": "2026-12-18T21:55:00Z",
-   "est": "2026-12-18T21:55:00Z",
+   "est": "2026-12-18T21:56:00Z",
    "cancelled": false
   },
   {
