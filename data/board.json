@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T09:00:52Z",
+ "updated": "2026-12-18T09:14:13Z",
  "source": "buffaloairport.com",
  "dep": [
   {
@@ -529,7 +529,7 @@
    "city": "Baltimore",
    "gate": "16",
    "sched": "2026-12-18T20:05:00Z",
-   "est": "2026-12-18T20:05:00Z",
+   "est": "2026-12-18T20:10:00Z",
    "cancelled": false
   },
   {
@@ -571,6 +571,16 @@
    "sched": "2026-12-18T20:41:00Z",
    "est": "2026-12-18T20:41:00Z",
    "cancelled": false
+  },
+  {
+   "type": "passenger",
+   "code": "WN",
+   "flight": "WN 1472",
+   "city": "Dallas",
+   "gate": "16",
+   "sched": "2026-12-18T21:10:00Z",
+   "est": "2026-12-18T21:10:00Z",
+   "cancelled": false
   }
  ],
  "arr": [
@@ -601,7 +611,7 @@
    "city": "Baltimore",
    "gate": "18",
    "sched": "2026-12-18T12:55:00Z",
-   "est": "2026-12-18T12:55:00Z",
+   "est": "2026-12-18T12:39:00Z",
    "cancelled": false
   },
   {
@@ -641,7 +651,7 @@
    "city": "Tampa",
    "gate": "3",
    "sched": "2026-12-18T13:52:00Z",
-   "est": "2026-12-18T13:52:00Z",
+   "est": "2026-12-18T13:35:00Z",
    "cancelled": false
   },
   {
@@ -891,7 +901,7 @@
    "city": "Dallas",
    "gate": "16",
    "sched": "2026-12-18T19:25:00Z",
-   "est": "2026-12-18T19:25:00Z",
+   "est": "2026-12-18T19:30:00Z",
    "cancelled": false
   },
   {
@@ -963,6 +973,16 @@
    "sched": "2026-12-18T20:55:00Z",
    "est": "2026-12-18T20:55:00Z",
    "cancelled": false
+  },
+  {
+   "type": "passenger",
+   "code": "UA",
+   "flight": "UA 4459",
+   "city": "Newark",
+   "gate": "",
+   "sched": "2026-12-18T21:04:00Z",
+   "est": "2026-12-18T21:04:00Z",
+   "cancelled": false
   }
  ],
  "trains": [
@@ -975,15 +995,17 @@
    "live": true,
    "state": "enroute",
    "arr": "2026-12-18T09:45:00Z",
-   "miles": 20.4
+   "miles": 12.6
   },
   {
    "no": "284",
    "name": "Empire Service",
    "to": "New York",
    "sched": "2026-12-18T12:39:00Z",
-   "late": 0,
-   "live": false
+   "late": 2,
+   "live": true,
+   "state": "enroute",
+   "arr": "2026-12-18T12:39:00Z"
   },
   {
    "no": "48",
@@ -994,7 +1016,7 @@
    "live": true,
    "state": "enroute",
    "arr": "2026-12-18T13:53:00Z",
-   "miles": 243.2
+   "miles": 231.7
   },
   {
    "no": "64",
@@ -1002,31 +1024,39 @@
    "to": "New York",
    "sched": "2026-12-18T17:40:00Z",
    "late": 0,
-   "live": false
+   "live": true,
+   "state": "enroute",
+   "arr": "2026-12-18T17:36:00Z"
   },
   {
    "no": "63",
    "name": "Maple Leaf",
    "to": "Toronto",
    "sched": "2026-12-18T20:19:00Z",
-   "late": 0,
-   "live": false
+   "late": 2,
+   "live": true,
+   "state": "enroute",
+   "arr": "2026-12-18T20:19:00Z"
   },
   {
    "no": "281",
    "name": "Empire Service",
    "to": "Niagara Falls",
    "sched": "2026-12-18T23:34:00Z",
-   "late": 0,
-   "live": false
+   "late": 2,
+   "live": true,
+   "state": "enroute",
+   "arr": "2026-12-18T23:34:00Z"
   },
   {
    "no": "283",
    "name": "Empire Service",
    "to": "Niagara Falls",
    "sched": "2026-12-19T02:21:00Z",
-   "late": 0,
-   "live": false
+   "late": 2,
+   "live": true,
+   "state": "enroute",
+   "arr": "2026-12-19T02:21:00Z"
   },
   {
    "no": "49",
@@ -1034,7 +1064,19 @@
    "to": "Chicago",
    "sched": "2026-12-19T05:39:00Z",
    "late": 0,
-   "live": false
+   "live": true,
+   "state": "enroute",
+   "arr": "2026-12-19T05:29:00Z"
+  },
+  {
+   "no": "48",
+   "name": "Lake Shore Limited",
+   "to": "New York",
+   "sched": "2026-12-19T14:05:00Z",
+   "late": 0,
+   "live": true,
+   "state": "enroute",
+   "arr": "2026-12-19T13:53:00Z"
   }
  ],
  "trainSource": "Intercity Rail Map",
