@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T14:47:46Z",
+ "updated": "2026-12-18T15:01:08Z",
  "source": "buffaloairport.com",
  "dep": [
   {
@@ -89,7 +89,7 @@
    "city": "New York-LGA",
    "gate": "23",
    "sched": "2026-12-18T15:00:00Z",
-   "est": "2026-12-18T15:00:00Z",
+   "est": "2026-12-18T14:59:00Z",
    "cancelled": false
   },
   {
@@ -169,7 +169,7 @@
    "city": "New York-JFK",
    "gate": "25",
    "sched": "2026-12-18T16:24:00Z",
-   "est": "2026-12-18T19:05:00Z",
+   "est": "2026-12-18T18:45:00Z",
    "cancelled": false
   },
   {
@@ -309,7 +309,7 @@
    "city": "Las Vegas",
    "gate": "18",
    "sched": "2026-12-18T19:30:00Z",
-   "est": "2026-12-18T19:37:00Z",
+   "est": "2026-12-18T19:36:00Z",
    "cancelled": false
   },
   {
@@ -621,7 +621,7 @@
    "city": "DC-Reagan",
    "gate": "4",
    "sched": "2026-12-18T13:26:00Z",
-   "est": "2026-12-18T15:14:00Z",
+   "est": "2026-12-18T15:16:00Z",
    "cancelled": false
   },
   {
@@ -681,7 +681,7 @@
    "city": "Chicago-O'Hare",
    "gate": "14",
    "sched": "2026-12-18T14:47:00Z",
-   "est": "2026-12-18T14:45:00Z",
+   "est": "2026-12-18T14:49:00Z",
    "cancelled": false
   },
   {
@@ -691,7 +691,7 @@
    "city": "New York-JFK",
    "gate": "7",
    "sched": "2026-12-18T14:59:00Z",
-   "est": "2026-12-18T14:51:00Z",
+   "est": "2026-12-18T14:55:00Z",
    "cancelled": false
   },
   {
@@ -701,7 +701,7 @@
    "city": "Chicago-Midway",
    "gate": "18",
    "sched": "2026-12-18T15:05:00Z",
-   "est": "2026-12-18T15:01:00Z",
+   "est": "2026-12-18T15:03:00Z",
    "cancelled": false
   },
   {
@@ -751,7 +751,7 @@
    "city": "Philadelphia",
    "gate": "4",
    "sched": "2026-12-18T15:56:00Z",
-   "est": "2026-12-18T15:32:00Z",
+   "est": "2026-12-18T15:41:00Z",
    "cancelled": false
   },
   {
@@ -781,7 +781,7 @@
    "city": "Boston",
    "gate": "7",
    "sched": "2026-12-18T16:15:00Z",
-   "est": "2026-12-18T16:10:00Z",
+   "est": "2026-12-18T16:05:00Z",
    "cancelled": false
   },
   {
@@ -791,7 +791,7 @@
    "city": "Detroit",
    "gate": "23",
    "sched": "2026-12-18T16:24:00Z",
-   "est": "2026-12-18T16:20:00Z",
+   "est": "2026-12-18T16:03:00Z",
    "cancelled": false
   },
   {
@@ -801,7 +801,7 @@
    "city": "New York-LGA",
    "gate": "5",
    "sched": "2026-12-18T16:26:00Z",
-   "est": "2026-12-18T15:38:00Z",
+   "est": "2026-12-18T15:51:00Z",
    "cancelled": false
   },
   {
@@ -831,7 +831,7 @@
    "city": "Fort Myers",
    "gate": "16",
    "sched": "2026-12-18T16:55:00Z",
-   "est": "2026-12-18T16:43:00Z",
+   "est": "2026-12-18T16:45:00Z",
    "cancelled": false
   },
   {
@@ -881,7 +881,7 @@
    "city": "Nashville",
    "gate": "18",
    "sched": "2026-12-18T18:55:00Z",
-   "est": "2026-12-18T19:02:00Z",
+   "est": "2026-12-18T19:01:00Z",
    "cancelled": false
   },
   {
@@ -1203,6 +1203,26 @@
    "sched": "2026-12-19T02:47:00Z",
    "est": "2026-12-19T02:47:00Z",
    "cancelled": false
+  },
+  {
+   "type": "passenger",
+   "code": "AA",
+   "flight": "AA 4743",
+   "city": "Boston",
+   "gate": "2",
+   "sched": "2026-12-19T02:58:00Z",
+   "est": "2026-12-19T02:58:00Z",
+   "cancelled": false
+  },
+  {
+   "type": "passenger",
+   "code": "WN",
+   "flight": "WN 4469",
+   "city": "Las Vegas",
+   "gate": "",
+   "sched": "2026-12-19T03:00:00Z",
+   "est": "2026-12-19T03:00:00Z",
+   "cancelled": false
   }
  ],
  "trains": [
@@ -1215,7 +1235,7 @@
    "live": true,
    "state": "enroute",
    "arr": "2026-12-18T17:36:00Z",
-   "miles": 51.1
+   "miles": 45.1
   },
   {
    "no": "63",
