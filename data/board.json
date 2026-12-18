@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T16:35:21Z",
+ "updated": "2026-12-18T16:48:40Z",
  "source": "buffaloairport.com",
  "dep": [
   {
@@ -10,16 +10,6 @@
    "gate": "4",
    "sched": "2026-12-18T14:01:00Z",
    "est": "2026-12-18T15:50:00Z",
-   "cancelled": false
-  },
-  {
-   "type": "passenger",
-   "code": "F9",
-   "flight": "F9 1243",
-   "city": "Tampa",
-   "gate": "3",
-   "sched": "2026-12-18T14:47:00Z",
-   "est": "2026-12-18T14:39:00Z",
    "cancelled": false
   },
   {
@@ -99,7 +89,7 @@
    "city": "Philadelphia",
    "gate": "4",
    "sched": "2026-12-18T16:24:00Z",
-   "est": "2026-12-18T16:34:00Z",
+   "est": "2026-12-18T16:39:00Z",
    "cancelled": false
   },
   {
@@ -129,7 +119,7 @@
    "city": "Baltimore",
    "gate": "16",
    "sched": "2026-12-18T16:35:00Z",
-   "est": "2026-12-18T16:35:00Z",
+   "est": "2026-12-18T16:39:00Z",
    "cancelled": false
   },
   {
@@ -249,7 +239,7 @@
    "city": "Las Vegas",
    "gate": "18",
    "sched": "2026-12-18T19:30:00Z",
-   "est": "2026-12-18T19:34:00Z",
+   "est": "2026-12-18T19:35:00Z",
    "cancelled": false
   },
   {
@@ -369,7 +359,7 @@
    "city": "Baltimore",
    "gate": "15",
    "sched": "2026-12-18T22:40:00Z",
-   "est": "2026-12-18T22:43:00Z",
+   "est": "2026-12-18T22:40:00Z",
    "cancelled": false
   },
   {
@@ -621,7 +611,7 @@
    "city": "New York-JFK",
    "gate": "25",
    "sched": "2026-12-18T15:43:00Z",
-   "est": "2026-12-18T17:44:00Z",
+   "est": "2026-12-18T17:47:00Z",
    "cancelled": false
   },
   {
@@ -691,7 +681,7 @@
    "city": "Baltimore",
    "gate": "18",
    "sched": "2026-12-18T16:40:00Z",
-   "est": "2026-12-18T16:35:00Z",
+   "est": "2026-12-18T16:34:00Z",
    "cancelled": false
   },
   {
@@ -711,7 +701,7 @@
    "city": "Fort Myers",
    "gate": "16",
    "sched": "2026-12-18T16:55:00Z",
-   "est": "2026-12-18T16:46:00Z",
+   "est": "2026-12-18T16:50:00Z",
    "cancelled": false
   },
   {
@@ -721,7 +711,7 @@
    "city": "Boston",
    "gate": "5",
    "sched": "2026-12-18T17:00:00Z",
-   "est": "2026-12-18T16:49:00Z",
+   "est": "2026-12-18T16:45:00Z",
    "cancelled": false
   },
   {
@@ -731,7 +721,7 @@
    "city": "Chicago-O'Hare",
    "gate": "12",
    "sched": "2026-12-18T18:03:00Z",
-   "est": "2026-12-18T18:00:00Z",
+   "est": "2026-12-18T18:15:00Z",
    "cancelled": false
   },
   {
@@ -761,7 +751,7 @@
    "city": "Nashville",
    "gate": "18",
    "sched": "2026-12-18T18:55:00Z",
-   "est": "2026-12-18T18:59:00Z",
+   "est": "2026-12-18T19:00:00Z",
    "cancelled": false
   },
   {
@@ -801,7 +791,7 @@
    "city": "Baltimore",
    "gate": "18",
    "sched": "2026-12-18T19:50:00Z",
-   "est": "2026-12-18T19:42:00Z",
+   "est": "2026-12-18T19:47:00Z",
    "cancelled": false
   },
   {
@@ -881,7 +871,7 @@
    "city": "Orlando",
    "gate": "15",
    "sched": "2026-12-18T21:55:00Z",
-   "est": "2026-12-18T22:03:00Z",
+   "est": "2026-12-18T21:57:00Z",
    "cancelled": false
   },
   {
@@ -1173,6 +1163,26 @@
    "sched": "2026-12-19T04:17:00Z",
    "est": "2026-12-19T03:52:00Z",
    "cancelled": false
+  },
+  {
+   "type": "passenger",
+   "code": "AA",
+   "flight": "AA 4408",
+   "city": "Chicago-O'Hare",
+   "gate": "3",
+   "sched": "2026-12-19T04:42:00Z",
+   "est": "2026-12-19T04:42:00Z",
+   "cancelled": false
+  },
+  {
+   "type": "passenger",
+   "code": "B6",
+   "flight": "B6 1602",
+   "city": "New York-JFK",
+   "gate": "7",
+   "sched": "2026-12-19T04:47:00Z",
+   "est": "2026-12-19T04:47:00Z",
+   "cancelled": false
   }
  ],
  "trains": [
@@ -1196,7 +1206,7 @@
    "live": true,
    "state": "enroute",
    "arr": "2026-12-18T20:19:00Z",
-   "miles": 209.8
+   "miles": 196.6
   },
   {
    "no": "281",
@@ -1207,7 +1217,7 @@
    "live": true,
    "state": "enroute",
    "arr": "2026-12-18T23:34:00Z",
-   "miles": 262.0
+   "miles": 258.3
   },
   {
    "no": "283",
@@ -1349,8 +1359,8 @@
  "weather": {
   "temp": 36,
   "desc": "Cloudy",
-  "at": "2026-12-18T16:15:00Z",
-  "wind": "W 14 mph",
-  "feels": 27
+  "at": "2026-12-18T16:30:00Z",
+  "wind": "W 10 mph",
+  "feels": 28
  }
 }
