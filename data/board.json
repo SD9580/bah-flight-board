@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T09:54:40Z",
+ "updated": "2026-12-18T10:08:01Z",
  "source": "buffaloairport.com",
  "dep": [
   {
@@ -9,7 +9,7 @@
    "city": "Miami",
    "gate": "4",
    "sched": "2026-12-18T10:00:00Z",
-   "est": "2026-12-18T10:00:00Z",
+   "est": "2026-12-18T09:55:00Z",
    "cancelled": false
   },
   {
@@ -19,7 +19,7 @@
    "city": "Tampa",
    "gate": "15",
    "sched": "2026-12-18T10:05:00Z",
-   "est": "2026-12-18T10:05:00Z",
+   "est": "2026-12-18T09:58:00Z",
    "cancelled": false
   },
   {
@@ -1003,19 +1003,19 @@
    "sched": "2026-12-18T21:52:00Z",
    "est": "2026-12-18T21:52:00Z",
    "cancelled": false
+  },
+  {
+   "type": "passenger",
+   "code": "WN",
+   "flight": "WN 1481",
+   "city": "Orlando",
+   "gate": "15",
+   "sched": "2026-12-18T21:55:00Z",
+   "est": "2026-12-18T21:55:00Z",
+   "cancelled": false
   }
  ],
  "trains": [
-  {
-   "no": "280",
-   "name": "Empire Service",
-   "to": "New York",
-   "sched": "2026-12-18T09:45:00Z",
-   "late": 0,
-   "live": true,
-   "state": "departed",
-   "arr": "2026-12-18T09:41:00Z"
-  },
   {
    "no": "284",
    "name": "Empire Service",
@@ -1035,7 +1035,7 @@
    "live": true,
    "state": "enroute",
    "arr": "2026-12-18T13:53:00Z",
-   "miles": 203.9
+   "miles": 201.4
   },
   {
    "no": "64",
