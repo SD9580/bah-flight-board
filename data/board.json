@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T22:36:39Z",
+ "updated": "2026-12-18T22:49:55Z",
  "source": "buffaloairport.com",
  "dep": [
   {
@@ -20,16 +20,6 @@
    "gate": "15",
    "sched": "2026-12-18T20:25:00Z",
    "est": "2026-12-18T21:36:00Z",
-   "cancelled": false
-  },
-  {
-   "type": "passenger",
-   "code": "AA",
-   "flight": "AA 5866",
-   "city": "Philadelphia",
-   "gate": "4",
-   "sched": "2026-12-18T20:41:00Z",
-   "est": "2026-12-18T20:30:00Z",
    "cancelled": false
   },
   {
@@ -281,6 +271,16 @@
    "sched": "2026-12-19T10:30:00Z",
    "est": "2026-12-19T10:30:00Z",
    "cancelled": false
+  },
+  {
+   "type": "passenger",
+   "code": "WN",
+   "flight": "WN 1355",
+   "city": "Baltimore",
+   "gate": "21",
+   "sched": "2026-12-19T10:45:00Z",
+   "est": "2026-12-19T10:45:00Z",
+   "cancelled": false
   }
  ],
  "arr": [
@@ -391,7 +391,7 @@
    "city": "Atlanta",
    "gate": "3",
    "sched": "2026-12-18T22:48:00Z",
-   "est": "2026-12-18T22:40:00Z",
+   "est": "2026-12-18T22:45:00Z",
    "cancelled": false
   },
   {
@@ -411,7 +411,7 @@
    "city": "Chicago-O'Hare",
    "gate": "6",
    "sched": "2026-12-18T23:11:00Z",
-   "est": "2026-12-18T22:54:00Z",
+   "est": "2026-12-18T22:52:00Z",
    "cancelled": false
   },
   {
@@ -431,7 +431,7 @@
    "city": "Charlotte",
    "gate": "5",
    "sched": "2026-12-18T23:50:00Z",
-   "est": "2026-12-18T23:39:00Z",
+   "est": "2026-12-18T23:48:00Z",
    "cancelled": false
   },
   {
@@ -481,7 +481,7 @@
    "city": "Boston",
    "gate": "8",
    "sched": "2026-12-19T00:12:00Z",
-   "est": "2026-12-18T23:59:00Z",
+   "est": "2026-12-18T23:53:00Z",
    "cancelled": false
   },
   {
@@ -531,7 +531,7 @@
    "city": "Chicago-Midway",
    "gate": "21",
    "sched": "2026-12-19T02:35:00Z",
-   "est": "2026-12-19T02:52:00Z",
+   "est": "2026-12-19T02:47:00Z",
    "cancelled": false
   },
   {
@@ -581,7 +581,7 @@
    "city": "Tampa",
    "gate": "15",
    "sched": "2026-12-19T03:35:00Z",
-   "est": "2026-12-19T03:38:00Z",
+   "est": "2026-12-19T03:36:00Z",
    "cancelled": false
   },
   {
@@ -731,11 +731,11 @@
    "name": "Empire Service",
    "to": "Niagara Falls",
    "sched": "2026-12-18T23:34:00Z",
-   "late": 2,
+   "late": 8,
    "live": true,
    "state": "enroute",
-   "arr": "2026-12-18T23:34:00Z",
-   "miles": 64.5
+   "arr": "2026-12-18T23:42:00Z",
+   "miles": 57.6
   },
   {
    "no": "283",
@@ -746,7 +746,7 @@
    "live": true,
    "state": "enroute",
    "arr": "2026-12-19T02:21:00Z",
-   "miles": 193.5
+   "miles": 177.5
   },
   {
    "no": "49",
@@ -757,7 +757,7 @@
    "live": true,
    "state": "enroute",
    "arr": "2026-12-19T05:29:00Z",
-   "miles": 252.9
+   "miles": 253.0
   },
   {
    "no": "280",
