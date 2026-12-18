@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T10:21:20Z",
+ "updated": "2026-12-18T10:34:38Z",
  "source": "buffaloairport.com",
  "dep": [
   {
@@ -29,7 +29,7 @@
    "city": "Newark",
    "gate": "14",
    "sched": "2026-12-18T10:30:00Z",
-   "est": "2026-12-18T10:30:00Z",
+   "est": "2026-12-18T10:28:00Z",
    "cancelled": false
   },
   {
@@ -39,7 +39,7 @@
    "city": "Orlando",
    "gate": "19",
    "sched": "2026-12-18T10:35:00Z",
-   "est": "2026-12-18T10:35:00Z",
+   "est": "2026-12-18T10:27:00Z",
    "cancelled": false
   },
   {
@@ -49,7 +49,7 @@
    "city": "Atlanta",
    "gate": "22",
    "sched": "2026-12-18T11:00:00Z",
-   "est": "2026-12-18T11:00:00Z",
+   "est": "2026-12-18T10:55:00Z",
    "cancelled": false
   },
   {
@@ -1023,6 +1023,16 @@
    "sched": "2026-12-18T21:55:00Z",
    "est": "2026-12-18T21:55:00Z",
    "cancelled": false
+  },
+  {
+   "type": "passenger",
+   "code": "DL",
+   "flight": "DL 5796",
+   "city": "New York-LGA",
+   "gate": "23",
+   "sched": "2026-12-18T22:30:00Z",
+   "est": "2026-12-18T22:22:00Z",
+   "cancelled": false
   }
  ],
  "trains": [
@@ -1045,7 +1055,7 @@
    "live": true,
    "state": "enroute",
    "arr": "2026-12-18T13:53:00Z",
-   "miles": 190.6
+   "miles": 180.1
   },
   {
    "no": "64",
