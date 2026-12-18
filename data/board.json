@@ -1,17 +1,7 @@
 {
- "updated": "2026-12-18T15:01:08Z",
+ "updated": "2026-12-18T15:14:42Z",
  "source": "buffaloairport.com",
  "dep": [
-  {
-   "type": "passenger",
-   "code": "WN",
-   "flight": "WN 827",
-   "city": "Baltimore",
-   "gate": "21",
-   "sched": "2026-12-18T13:10:00Z",
-   "est": "2026-12-18T13:05:00Z",
-   "cancelled": false
-  },
   {
    "type": "passenger",
    "code": "UA",
@@ -109,7 +99,7 @@
    "city": "Chicago-O'Hare",
    "gate": "14",
    "sched": "2026-12-18T15:42:00Z",
-   "est": "2026-12-18T15:42:00Z",
+   "est": "2026-12-18T16:00:00Z",
    "cancelled": false
   },
   {
@@ -479,7 +469,7 @@
    "city": "Tampa",
    "gate": "18",
    "sched": "2026-12-18T23:40:00Z",
-   "est": "2026-12-18T23:56:00Z",
+   "est": "2026-12-18T23:43:00Z",
    "cancelled": false
   },
   {
@@ -596,32 +586,12 @@
  "arr": [
   {
    "type": "passenger",
-   "code": "B6",
-   "flight": "B6 492",
-   "city": "Los Angeles",
-   "gate": "8",
-   "sched": "2026-12-18T12:25:00Z",
-   "est": "2026-12-18T13:04:00Z",
-   "cancelled": false
-  },
-  {
-   "type": "passenger",
-   "code": "WN",
-   "flight": "WN 1316",
-   "city": "Baltimore",
-   "gate": "18",
-   "sched": "2026-12-18T12:55:00Z",
-   "est": "2026-12-18T13:14:00Z",
-   "cancelled": false
-  },
-  {
-   "type": "passenger",
    "code": "AA",
    "flight": "AA 5018",
    "city": "DC-Reagan",
    "gate": "4",
    "sched": "2026-12-18T13:26:00Z",
-   "est": "2026-12-18T15:16:00Z",
+   "est": "2026-12-18T15:19:00Z",
    "cancelled": false
   },
   {
@@ -671,7 +641,7 @@
    "city": "DC-Dulles",
    "gate": "12",
    "sched": "2026-12-18T14:45:00Z",
-   "est": "2026-12-18T15:02:00Z",
+   "est": "2026-12-18T15:00:00Z",
    "cancelled": false
   },
   {
@@ -701,7 +671,7 @@
    "city": "Chicago-Midway",
    "gate": "18",
    "sched": "2026-12-18T15:05:00Z",
-   "est": "2026-12-18T15:03:00Z",
+   "est": "2026-12-18T15:01:00Z",
    "cancelled": false
   },
   {
@@ -711,7 +681,7 @@
    "city": "Fort Lauderdale",
    "gate": "8",
    "sched": "2026-12-18T15:09:00Z",
-   "est": "2026-12-18T15:01:00Z",
+   "est": "2026-12-18T15:15:00Z",
    "cancelled": false
   },
   {
@@ -721,7 +691,7 @@
    "city": "Chicago-O'Hare",
    "gate": "6",
    "sched": "2026-12-18T15:17:00Z",
-   "est": "2026-12-18T15:06:00Z",
+   "est": "2026-12-18T15:07:00Z",
    "cancelled": false
   },
   {
@@ -731,7 +701,7 @@
    "city": "Charlotte",
    "gate": "5",
    "sched": "2026-12-18T15:40:00Z",
-   "est": "2026-12-18T15:41:00Z",
+   "est": "2026-12-18T15:44:00Z",
    "cancelled": false
   },
   {
@@ -751,7 +721,7 @@
    "city": "Philadelphia",
    "gate": "4",
    "sched": "2026-12-18T15:56:00Z",
-   "est": "2026-12-18T15:41:00Z",
+   "est": "2026-12-18T15:40:00Z",
    "cancelled": false
   },
   {
@@ -761,7 +731,7 @@
    "city": "Orlando",
    "gate": "16",
    "sched": "2026-12-18T16:00:00Z",
-   "est": "2026-12-18T15:51:00Z",
+   "est": "2026-12-18T15:59:00Z",
    "cancelled": false
   },
   {
@@ -781,7 +751,7 @@
    "city": "Boston",
    "gate": "7",
    "sched": "2026-12-18T16:15:00Z",
-   "est": "2026-12-18T16:05:00Z",
+   "est": "2026-12-18T16:10:00Z",
    "cancelled": false
   },
   {
@@ -821,7 +791,7 @@
    "city": "DC-Reagan",
    "gate": "4",
    "sched": "2026-12-18T16:48:00Z",
-   "est": "2026-12-18T16:59:00Z",
+   "est": "2026-12-18T17:04:00Z",
    "cancelled": false
   },
   {
@@ -841,7 +811,7 @@
    "city": "Boston",
    "gate": "6",
    "sched": "2026-12-18T17:00:00Z",
-   "est": "2026-12-18T17:00:00Z",
+   "est": "2026-12-18T16:56:00Z",
    "cancelled": false
   },
   {
@@ -851,7 +821,7 @@
    "city": "Chicago-O'Hare",
    "gate": "12",
    "sched": "2026-12-18T18:03:00Z",
-   "est": "2026-12-18T18:03:00Z",
+   "est": "2026-12-18T17:56:00Z",
    "cancelled": false
   },
   {
@@ -1061,7 +1031,7 @@
    "city": "Phoenix",
    "gate": "18",
    "sched": "2026-12-18T23:00:00Z",
-   "est": "2026-12-18T23:16:00Z",
+   "est": "2026-12-18T23:03:00Z",
    "cancelled": false
   },
   {
@@ -1223,6 +1193,16 @@
    "sched": "2026-12-19T03:00:00Z",
    "est": "2026-12-19T03:00:00Z",
    "cancelled": false
+  },
+  {
+   "type": "passenger",
+   "code": "AA",
+   "flight": "AA 4772",
+   "city": "New York-LGA",
+   "gate": "1",
+   "sched": "2026-12-19T03:07:00Z",
+   "est": "2026-12-19T03:07:00Z",
+   "cancelled": false
   }
  ],
  "trains": [
@@ -1235,7 +1215,7 @@
    "live": true,
    "state": "enroute",
    "arr": "2026-12-18T17:36:00Z",
-   "miles": 45.1
+   "miles": 33.4
   },
   {
    "no": "63",
@@ -1396,10 +1376,10 @@
   }
  ],
  "weather": {
-  "temp": 34,
+  "temp": 35,
   "desc": "Light Rain and Light Snow",
-  "at": "2026-12-18T13:54:00Z",
-  "wind": "W 11 mph",
-  "feels": 26
+  "at": "2026-12-18T14:37:00Z",
+  "wind": "W 9 mph",
+  "feels": 28
  }
 }
