@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T03:13:33Z",
+ "updated": "2026-12-18T03:27:10Z",
  "source": "buffaloairport.com",
  "dep": [
   {
@@ -341,6 +341,16 @@
    "sched": "2026-12-18T15:00:00Z",
    "est": "2026-12-18T15:00:00Z",
    "cancelled": false
+  },
+  {
+   "type": "passenger",
+   "code": "UA",
+   "flight": "UA 4935",
+   "city": "DC-Dulles",
+   "gate": "",
+   "sched": "2026-12-18T15:20:00Z",
+   "est": "2026-12-18T15:20:00Z",
+   "cancelled": false
   }
  ],
  "arr": [
@@ -451,7 +461,7 @@
    "city": "New York-LGA",
    "gate": "20",
    "sched": "2026-12-18T03:56:00Z",
-   "est": "2026-12-18T03:24:00Z",
+   "est": "2026-12-18T03:27:00Z",
    "cancelled": false
   },
   {
@@ -491,7 +501,7 @@
    "city": "New York-JFK",
    "gate": "11",
    "sched": "2026-12-18T04:47:00Z",
-   "est": "2026-12-18T04:36:00Z",
+   "est": "2026-12-18T04:30:00Z",
    "cancelled": false
   },
   {
@@ -521,7 +531,7 @@
    "city": "Chicago-O'Hare",
    "gate": "3",
    "sched": "2026-12-18T04:56:00Z",
-   "est": "2026-12-18T04:19:00Z",
+   "est": "2026-12-18T04:25:00Z",
    "cancelled": false
   },
   {
@@ -551,7 +561,7 @@
    "city": "Atlanta",
    "gate": "22",
    "sched": "2026-12-18T05:04:00Z",
-   "est": "2026-12-18T04:59:00Z",
+   "est": "2026-12-18T05:01:00Z",
    "cancelled": false
   },
   {
@@ -693,6 +703,16 @@
    "sched": "2026-12-18T15:09:00Z",
    "est": "2026-12-18T15:09:00Z",
    "cancelled": false
+  },
+  {
+   "type": "passenger",
+   "code": "AA",
+   "flight": "AA 4969",
+   "city": "Chicago-O'Hare",
+   "gate": "6",
+   "sched": "2026-12-18T15:17:00Z",
+   "est": "2026-12-18T15:17:00Z",
+   "cancelled": false
   }
  ],
  "trains": [
@@ -705,7 +725,7 @@
    "live": true,
    "state": "enroute",
    "arr": "2026-12-18T05:29:00Z",
-   "miles": 127.1
+   "miles": 112.1
   },
   {
    "no": "280",
