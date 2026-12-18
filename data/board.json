@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T07:40:45Z",
+ "updated": "2026-12-18T07:54:20Z",
  "source": "buffaloairport.com",
  "dep": [
   {
@@ -511,6 +511,16 @@
    "sched": "2026-12-18T19:30:00Z",
    "est": "2026-12-18T19:35:00Z",
    "cancelled": false
+  },
+  {
+   "type": "passenger",
+   "code": "UA",
+   "flight": "UA 4291",
+   "city": "DC-Dulles",
+   "gate": "",
+   "sched": "2026-12-18T19:50:00Z",
+   "est": "2026-12-18T19:50:00Z",
+   "cancelled": false
   }
  ],
  "arr": [
@@ -561,7 +571,7 @@
    "city": "Los Angeles",
    "gate": "8",
    "sched": "2026-12-18T12:25:00Z",
-   "est": "2026-12-18T12:32:00Z",
+   "est": "2026-12-18T12:38:00Z",
    "cancelled": false
   },
   {
@@ -873,6 +883,16 @@
    "sched": "2026-12-18T19:37:00Z",
    "est": "2026-12-18T19:37:00Z",
    "cancelled": false
+  },
+  {
+   "type": "passenger",
+   "code": "WN",
+   "flight": "WN 298",
+   "city": "Baltimore",
+   "gate": "18",
+   "sched": "2026-12-18T19:50:00Z",
+   "est": "2026-12-18T20:00:00Z",
+   "cancelled": false
   }
  ],
  "trains": [
@@ -901,7 +921,7 @@
    "live": true,
    "state": "enroute",
    "arr": "2026-12-18T13:53:00Z",
-   "miles": 262.7
+   "miles": 261.2
   },
   {
    "no": "64",
@@ -1035,10 +1055,10 @@
   }
  ],
  "weather": {
-  "temp": 34,
+  "temp": 36,
   "desc": "Cloudy",
-  "at": "2026-12-18T07:13:00Z",
-  "wind": "S 8 mph",
-  "feels": 27
+  "at": "2026-12-18T07:30:00Z",
+  "wind": "S 9 mph",
+  "feels": 29
  }
 }
