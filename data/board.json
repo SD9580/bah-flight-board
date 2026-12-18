@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T08:47:33Z",
+ "updated": "2026-12-18T09:00:52Z",
  "source": "buffaloairport.com",
  "dep": [
   {
@@ -591,7 +591,7 @@
    "city": "Los Angeles",
    "gate": "8",
    "sched": "2026-12-18T12:25:00Z",
-   "est": "2026-12-18T13:00:00Z",
+   "est": "2026-12-18T13:05:00Z",
    "cancelled": false
   },
   {
@@ -631,7 +631,7 @@
    "city": "Tampa",
    "gate": "16",
    "sched": "2026-12-18T13:40:00Z",
-   "est": "2026-12-18T13:40:00Z",
+   "est": "2026-12-18T13:29:00Z",
    "cancelled": false
   },
   {
@@ -953,6 +953,16 @@
    "sched": "2026-12-18T20:35:00Z",
    "est": "2026-12-18T20:35:00Z",
    "cancelled": false
+  },
+  {
+   "type": "passenger",
+   "code": "WN",
+   "flight": "WN 1158",
+   "city": "Tampa",
+   "gate": "18",
+   "sched": "2026-12-18T20:55:00Z",
+   "est": "2026-12-18T20:55:00Z",
+   "cancelled": false
   }
  ],
  "trains": [
@@ -961,9 +971,11 @@
    "name": "Empire Service",
    "to": "New York",
    "sched": "2026-12-18T09:45:00Z",
-   "late": 0,
+   "late": 2,
    "live": true,
-   "state": "enroute"
+   "state": "enroute",
+   "arr": "2026-12-18T09:45:00Z",
+   "miles": 20.4
   },
   {
    "no": "284",
@@ -982,7 +994,7 @@
    "live": true,
    "state": "enroute",
    "arr": "2026-12-18T13:53:00Z",
-   "miles": 258.4
+   "miles": 243.2
   },
   {
    "no": "64",
