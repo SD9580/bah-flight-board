@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T10:08:01Z",
+ "updated": "2026-12-18T10:21:20Z",
  "source": "buffaloairport.com",
  "dep": [
   {
@@ -601,6 +601,16 @@
    "sched": "2026-12-18T21:47:00Z",
    "est": "2026-12-18T21:47:00Z",
    "cancelled": false
+  },
+  {
+   "type": "passenger",
+   "code": "UA",
+   "flight": "UA 3773",
+   "city": "DC-Dulles",
+   "gate": "",
+   "sched": "2026-12-18T22:15:00Z",
+   "est": "2026-12-18T22:15:00Z",
+   "cancelled": false
   }
  ],
  "arr": [
@@ -1035,7 +1045,7 @@
    "live": true,
    "state": "enroute",
    "arr": "2026-12-18T13:53:00Z",
-   "miles": 201.4
+   "miles": 190.6
   },
   {
    "no": "64",
@@ -1198,7 +1208,9 @@
  ],
  "weather": {
   "temp": 36,
-  "desc": "Cloudy",
-  "at": "2026-12-18T09:15:00Z"
+  "desc": "Light Snow",
+  "at": "2026-12-18T10:00:00Z",
+  "wind": "S 14 mph",
+  "feels": 27
  }
 }
