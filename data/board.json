@@ -1,57 +1,7 @@
 {
- "updated": "2026-12-18T12:48:06Z",
+ "updated": "2026-12-18T13:01:24Z",
  "source": "buffaloairport.com",
  "dep": [
-  {
-   "type": "passenger",
-   "code": "DL",
-   "flight": "DL 2664",
-   "city": "Atlanta",
-   "gate": "22",
-   "sched": "2026-12-18T11:00:00Z",
-   "est": "2026-12-18T10:55:00Z",
-   "cancelled": false
-  },
-  {
-   "type": "passenger",
-   "code": "DL",
-   "flight": "DL 5844",
-   "city": "New York-LGA",
-   "gate": "20",
-   "sched": "2026-12-18T11:00:00Z",
-   "est": "2026-12-18T10:48:00Z",
-   "cancelled": false
-  },
-  {
-   "type": "passenger",
-   "code": "B6",
-   "flight": "B6 85",
-   "city": "Orlando",
-   "gate": "9",
-   "sched": "2026-12-18T11:00:00Z",
-   "est": "2026-12-18T10:48:00Z",
-   "cancelled": false
-  },
-  {
-   "type": "passenger",
-   "code": "B6",
-   "flight": "B6 1901",
-   "city": "New York-JFK",
-   "gate": "8",
-   "sched": "2026-12-18T11:00:00Z",
-   "est": "2026-12-18T10:52:00Z",
-   "cancelled": false
-  },
-  {
-   "type": "passenger",
-   "code": "AA",
-   "flight": "AA 1659",
-   "city": "Charlotte",
-   "gate": "5",
-   "sched": "2026-12-18T11:01:00Z",
-   "est": "2026-12-18T10:51:00Z",
-   "cancelled": false
-  },
   {
    "type": "passenger",
    "code": "WN",
@@ -129,7 +79,7 @@
    "city": "San Juan",
    "gate": "7",
    "sched": "2026-12-18T12:00:00Z",
-   "est": "2026-12-18T12:00:00Z",
+   "est": "2026-12-18T12:11:00Z",
    "cancelled": false
   },
   {
@@ -189,7 +139,7 @@
    "city": "Denver",
    "gate": "18",
    "sched": "2026-12-18T13:35:00Z",
-   "est": "2026-12-18T13:58:00Z",
+   "est": "2026-12-18T13:51:00Z",
    "cancelled": false
   },
   {
@@ -701,6 +651,26 @@
    "sched": "2026-12-19T00:47:00Z",
    "est": "2026-12-19T00:47:00Z",
    "cancelled": false
+  },
+  {
+   "type": "passenger",
+   "code": "UA",
+   "flight": "UA 4270",
+   "city": "DC-Dulles",
+   "gate": "",
+   "sched": "2026-12-19T00:52:00Z",
+   "est": "2026-12-19T00:52:00Z",
+   "cancelled": false
+  },
+  {
+   "type": "passenger",
+   "code": "B6",
+   "flight": "B6 501",
+   "city": "New York-JFK",
+   "gate": "7",
+   "sched": "2026-12-19T01:00:00Z",
+   "est": "2026-12-19T01:00:00Z",
+   "cancelled": false
   }
  ],
  "arr": [
@@ -721,7 +691,7 @@
    "city": "Baltimore",
    "gate": "18",
    "sched": "2026-12-18T12:55:00Z",
-   "est": "2026-12-18T13:18:00Z",
+   "est": "2026-12-18T13:11:00Z",
    "cancelled": false
   },
   {
@@ -741,7 +711,7 @@
    "city": "Detroit",
    "gate": "25",
    "sched": "2026-12-18T13:34:00Z",
-   "est": "2026-12-18T13:33:00Z",
+   "est": "2026-12-18T13:39:00Z",
    "cancelled": false
   },
   {
@@ -771,7 +741,7 @@
    "city": "New York-LGA",
    "gate": "23",
    "sched": "2026-12-18T14:19:00Z",
-   "est": "2026-12-18T14:05:00Z",
+   "est": "2026-12-18T13:59:00Z",
    "cancelled": false
   },
   {
@@ -971,7 +941,7 @@
    "city": "Orlando",
    "gate": "8",
    "sched": "2026-12-18T18:04:00Z",
-   "est": "2026-12-18T18:20:00Z",
+   "est": "2026-12-18T18:15:00Z",
    "cancelled": false
   },
   {
@@ -1277,16 +1247,6 @@
  ],
  "trains": [
   {
-   "no": "284",
-   "name": "Empire Service",
-   "to": "New York",
-   "sched": "2026-12-18T12:39:00Z",
-   "late": 7,
-   "live": true,
-   "state": "departed",
-   "arr": "2026-12-18T12:41:00Z"
-  },
-  {
    "no": "48",
    "name": "Lake Shore Limited",
    "to": "New York",
@@ -1295,7 +1255,7 @@
    "live": true,
    "state": "enroute",
    "arr": "2026-12-18T13:45:00Z",
-   "miles": 65.0
+   "miles": 50.3
   },
   {
    "no": "64",
@@ -1316,7 +1276,7 @@
    "live": true,
    "state": "enroute",
    "arr": "2026-12-18T20:19:00Z",
-   "miles": 282.9
+   "miles": 279.5
   },
   {
    "no": "281",
@@ -1466,10 +1426,10 @@
   }
  ],
  "weather": {
-  "temp": 34,
-  "desc": "Light Snow and Fog/Mist",
-  "at": "2026-12-18T12:05:00Z",
-  "wind": "SW 8 mph",
-  "feels": 27
+  "temp": 36,
+  "desc": "Light Rain and Light Snow",
+  "at": "2026-12-18T12:45:00Z",
+  "wind": "W 8 mph",
+  "feels": 29
  }
 }
