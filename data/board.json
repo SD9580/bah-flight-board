@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T05:53:50Z",
+ "updated": "2026-12-18T06:07:09Z",
  "source": "buffaloairport.com",
  "dep": [
   {
@@ -477,16 +477,6 @@
   {
    "type": "passenger",
    "code": "UA",
-   "flight": "UA 6043",
-   "city": "Chicago-O'Hare",
-   "gate": "12",
-   "sched": "2026-12-18T01:47:00Z",
-   "est": "2026-12-18T03:54:00Z",
-   "cancelled": false
-  },
-  {
-   "type": "passenger",
-   "code": "UA",
    "flight": "UA 310",
    "city": "Denver",
    "gate": "10",
@@ -502,16 +492,6 @@
    "gate": "6",
    "sched": "2026-12-18T03:47:00Z",
    "est": "2026-12-18T06:13:00Z",
-   "cancelled": false
-  },
-  {
-   "type": "passenger",
-   "code": "DL",
-   "flight": "DL 5846",
-   "city": "New York-LGA",
-   "gate": "20",
-   "sched": "2026-12-18T03:56:00Z",
-   "est": "2026-12-18T03:24:00Z",
    "cancelled": false
   },
   {
@@ -631,7 +611,7 @@
    "city": "Tampa",
    "gate": "18",
    "sched": "2026-12-18T06:05:00Z",
-   "est": "2026-12-18T06:03:00Z",
+   "est": "2026-12-18T06:01:00Z",
    "cancelled": false
   },
   {
@@ -883,19 +863,29 @@
    "sched": "2026-12-18T17:00:00Z",
    "est": "2026-12-18T17:00:00Z",
    "cancelled": false
+  },
+  {
+   "type": "passenger",
+   "code": "UA",
+   "flight": "UA 6047",
+   "city": "Chicago-O'Hare",
+   "gate": "",
+   "sched": "2026-12-18T18:03:00Z",
+   "est": "2026-12-18T18:03:00Z",
+   "cancelled": false
+  },
+  {
+   "type": "passenger",
+   "code": "B6",
+   "flight": "B6 1086",
+   "city": "Orlando",
+   "gate": "8",
+   "sched": "2026-12-18T18:04:00Z",
+   "est": "2026-12-18T18:04:00Z",
+   "cancelled": false
   }
  ],
  "trains": [
-  {
-   "no": "49",
-   "name": "Lake Shore Limited",
-   "to": "Chicago",
-   "sched": "2026-12-18T05:39:00Z",
-   "late": 8,
-   "live": true,
-   "state": "departed",
-   "arr": "2026-12-18T05:21:00Z"
-  },
   {
    "no": "280",
    "name": "Empire Service",
@@ -921,7 +911,7 @@
    "live": true,
    "state": "enroute",
    "arr": "2026-12-18T13:53:00Z",
-   "miles": 367.0
+   "miles": 351.9
   },
   {
    "no": "64",
