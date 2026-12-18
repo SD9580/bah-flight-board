@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T01:40:23Z",
+ "updated": "2026-12-18T01:53:41Z",
  "source": "buffaloairport.com",
  "dep": [
   {
@@ -20,26 +20,6 @@
    "gate": "18",
    "sched": "2026-12-17T23:35:00Z",
    "est": "2026-12-18T00:34:00Z",
-   "cancelled": false
-  },
-  {
-   "type": "passenger",
-   "code": "DL",
-   "flight": "DL 2050",
-   "city": "Atlanta",
-   "gate": "25",
-   "sched": "2026-12-17T23:41:00Z",
-   "est": "2026-12-17T23:33:00Z",
-   "cancelled": false
-  },
-  {
-   "type": "passenger",
-   "code": "AA",
-   "flight": "AA 6058",
-   "city": "Philadelphia",
-   "gate": "4",
-   "sched": "2026-12-17T23:44:00Z",
-   "est": "2026-12-17T23:31:00Z",
    "cancelled": false
   },
   {
@@ -386,26 +366,6 @@
   },
   {
    "type": "passenger",
-   "code": "WN",
-   "flight": "WN 1481",
-   "city": "Orlando",
-   "gate": "16",
-   "sched": "2026-12-17T23:35:00Z",
-   "est": "2026-12-17T23:43:00Z",
-   "cancelled": false
-  },
-  {
-   "type": "passenger",
-   "code": "DL",
-   "flight": "DL 5250",
-   "city": "New York-JFK",
-   "gate": "23",
-   "sched": "2026-12-17T23:44:00Z",
-   "est": "2026-12-17T23:31:00Z",
-   "cancelled": false
-  },
-  {
-   "type": "passenger",
    "code": "AA",
    "flight": "AA 799",
    "city": "Charlotte",
@@ -451,7 +411,7 @@
    "city": "Chicago-O'Hare",
    "gate": "5",
    "sched": "2026-12-18T00:12:00Z",
-   "est": "2026-12-18T02:21:00Z",
+   "est": "2026-12-18T02:20:00Z",
    "cancelled": false
   },
   {
@@ -521,7 +481,7 @@
    "city": "Chicago-O'Hare",
    "gate": "12",
    "sched": "2026-12-18T01:47:00Z",
-   "est": "2026-12-18T02:06:00Z",
+   "est": "2026-12-18T03:36:00Z",
    "cancelled": false
   },
   {
@@ -541,7 +501,7 @@
    "city": "Boston",
    "gate": "1",
    "sched": "2026-12-18T02:58:00Z",
-   "est": "2026-12-18T02:37:00Z",
+   "est": "2026-12-18T02:43:00Z",
    "cancelled": false
   },
   {
@@ -551,7 +511,7 @@
    "city": "New York-LGA",
    "gate": "2",
    "sched": "2026-12-18T03:07:00Z",
-   "est": "2026-12-18T02:36:00Z",
+   "est": "2026-12-18T02:34:00Z",
    "cancelled": false
   },
   {
@@ -561,7 +521,7 @@
    "city": "Denver",
    "gate": "10",
    "sched": "2026-12-18T03:45:00Z",
-   "est": "2026-12-18T04:35:00Z",
+   "est": "2026-12-18T04:37:00Z",
    "cancelled": false
   },
   {
@@ -611,7 +571,7 @@
    "city": "Orlando",
    "gate": "16",
    "sched": "2026-12-18T04:25:00Z",
-   "est": "2026-12-18T04:56:00Z",
+   "est": "2026-12-18T04:54:00Z",
    "cancelled": false
   },
   {
@@ -752,6 +712,16 @@
    "gate": "16",
    "sched": "2026-12-18T13:40:00Z",
    "est": "2026-12-18T13:40:00Z",
+   "cancelled": false
+  },
+  {
+   "type": "passenger",
+   "code": "F9",
+   "flight": "F9 1244",
+   "city": "Tampa",
+   "gate": "3",
+   "sched": "2026-12-18T13:52:00Z",
+   "est": "2026-12-18T13:52:00Z",
    "cancelled": false
   }
  ],
