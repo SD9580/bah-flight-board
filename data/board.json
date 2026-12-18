@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T15:41:36Z",
+ "updated": "2026-12-18T15:55:07Z",
  "source": "buffaloairport.com",
  "dep": [
   {
@@ -29,7 +29,7 @@
    "city": "DC-Reagan",
    "gate": "4",
    "sched": "2026-12-18T14:01:00Z",
-   "est": "2026-12-18T15:41:00Z",
+   "est": "2026-12-18T15:50:00Z",
    "cancelled": false
   },
   {
@@ -79,7 +79,7 @@
    "city": "DC-Dulles",
    "gate": "12",
    "sched": "2026-12-18T15:20:00Z",
-   "est": "2026-12-18T15:44:00Z",
+   "est": "2026-12-18T15:39:00Z",
    "cancelled": false
   },
   {
@@ -99,7 +99,7 @@
    "city": "Phoenix",
    "gate": "18",
    "sched": "2026-12-18T15:45:00Z",
-   "est": "2026-12-18T15:45:00Z",
+   "est": "2026-12-18T15:42:00Z",
    "cancelled": false
   },
   {
@@ -289,7 +289,7 @@
    "city": "Las Vegas",
    "gate": "18",
    "sched": "2026-12-18T19:30:00Z",
-   "est": "2026-12-18T19:36:00Z",
+   "est": "2026-12-18T19:37:00Z",
    "cancelled": false
   },
   {
@@ -569,7 +569,7 @@
    "city": "DC-Reagan",
    "gate": "6",
    "sched": "2026-12-19T01:18:00Z",
-   "est": "2026-12-19T01:18:00Z",
+   "est": "2026-12-19T01:41:00Z",
    "cancelled": false
   }
  ],
@@ -582,16 +582,6 @@
    "gate": "4",
    "sched": "2026-12-18T13:26:00Z",
    "est": "2026-12-18T15:18:00Z",
-   "cancelled": false
-  },
-  {
-   "type": "passenger",
-   "code": "F9",
-   "flight": "F9 1244",
-   "city": "Tampa",
-   "gate": "3",
-   "sched": "2026-12-18T13:52:00Z",
-   "est": "2026-12-18T13:39:00Z",
    "cancelled": false
   },
   {
@@ -671,7 +661,7 @@
    "city": "Charlotte",
    "gate": "5",
    "sched": "2026-12-18T15:40:00Z",
-   "est": "2026-12-18T15:46:00Z",
+   "est": "2026-12-18T15:47:00Z",
    "cancelled": false
   },
   {
@@ -731,7 +721,7 @@
    "city": "Detroit",
    "gate": "23",
    "sched": "2026-12-18T16:24:00Z",
-   "est": "2026-12-18T16:48:00Z",
+   "est": "2026-12-18T16:27:00Z",
    "cancelled": false
   },
   {
@@ -741,7 +731,7 @@
    "city": "New York-LGA",
    "gate": "5",
    "sched": "2026-12-18T16:26:00Z",
-   "est": "2026-12-18T15:51:00Z",
+   "est": "2026-12-18T15:55:00Z",
    "cancelled": false
   },
   {
@@ -751,7 +741,7 @@
    "city": "Baltimore",
    "gate": "18",
    "sched": "2026-12-18T16:40:00Z",
-   "est": "2026-12-18T16:34:00Z",
+   "est": "2026-12-18T16:33:00Z",
    "cancelled": false
   },
   {
@@ -821,7 +811,7 @@
    "city": "Nashville",
    "gate": "18",
    "sched": "2026-12-18T18:55:00Z",
-   "est": "2026-12-18T19:01:00Z",
+   "est": "2026-12-18T19:02:00Z",
    "cancelled": false
   },
   {
@@ -1091,7 +1081,7 @@
    "city": "DC-Reagan",
    "gate": "6",
    "sched": "2026-12-19T00:28:00Z",
-   "est": "2026-12-19T00:28:00Z",
+   "est": "2026-12-19T01:11:00Z",
    "cancelled": false
   },
   {
@@ -1183,6 +1173,26 @@
    "sched": "2026-12-19T03:35:00Z",
    "est": "2026-12-19T03:35:00Z",
    "cancelled": false
+  },
+  {
+   "type": "passenger",
+   "code": "UA",
+   "flight": "UA 310",
+   "city": "Denver",
+   "gate": "",
+   "sched": "2026-12-19T03:45:00Z",
+   "est": "2026-12-19T03:45:00Z",
+   "cancelled": false
+  },
+  {
+   "type": "passenger",
+   "code": "AA",
+   "flight": "AA 2401",
+   "city": "Dallas/Ft Worth",
+   "gate": "6",
+   "sched": "2026-12-19T03:48:00Z",
+   "est": "2026-12-19T03:48:00Z",
+   "cancelled": false
   }
  ],
  "trains": [
@@ -1195,7 +1205,7 @@
    "live": true,
    "state": "enroute",
    "arr": "2026-12-18T17:36:00Z",
-   "miles": 24.2
+   "miles": 22.0
   },
   {
    "no": "63",
@@ -1206,7 +1216,7 @@
    "live": true,
    "state": "enroute",
    "arr": "2026-12-18T20:19:00Z",
-   "miles": 249.2
+   "miles": 242.3
   },
   {
    "no": "281",
@@ -1217,7 +1227,7 @@
    "live": true,
    "state": "enroute",
    "arr": "2026-12-18T23:34:00Z",
-   "miles": 283.9
+   "miles": 281.1
   },
   {
    "no": "283",
@@ -1359,8 +1369,8 @@
  "weather": {
   "temp": 35,
   "desc": "Light Rain and Light Snow",
-  "at": "2026-12-18T14:37:00Z",
-  "wind": "W 9 mph",
-  "feels": 28
+  "at": "2026-12-18T14:54:00Z",
+  "wind": "W 10 mph",
+  "feels": 27
  }
 }
