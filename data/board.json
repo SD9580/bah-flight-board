@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T04:47:18Z",
+ "updated": "2026-12-18T05:00:35Z",
  "source": "buffaloairport.com",
  "dep": [
   {
@@ -10,16 +10,6 @@
    "gate": "16",
    "sched": "2026-12-18T00:55:00Z",
    "est": "2026-12-18T03:44:00Z",
-   "cancelled": false
-  },
-  {
-   "type": "passenger",
-   "code": "B6",
-   "flight": "B6 501",
-   "city": "New York-JFK",
-   "gate": "8",
-   "sched": "2026-12-18T01:00:00Z",
-   "est": "2026-12-18T02:50:00Z",
    "cancelled": false
   },
   {
@@ -411,6 +401,16 @@
    "sched": "2026-12-18T16:35:00Z",
    "est": "2026-12-18T16:35:00Z",
    "cancelled": false
+  },
+  {
+   "type": "passenger",
+   "code": "AA",
+   "flight": "AA 4404",
+   "city": "New York-LGA",
+   "gate": "5",
+   "sched": "2026-12-18T16:56:00Z",
+   "est": "2026-12-18T16:56:00Z",
+   "cancelled": false
   }
  ],
  "arr": [
@@ -531,7 +531,7 @@
    "city": "Baltimore",
    "gate": "15",
    "sched": "2026-12-18T04:50:00Z",
-   "est": "2026-12-18T04:58:00Z",
+   "est": "2026-12-18T05:03:00Z",
    "cancelled": false
   },
   {
@@ -813,6 +813,36 @@
    "sched": "2026-12-18T16:40:00Z",
    "est": "2026-12-18T16:40:00Z",
    "cancelled": false
+  },
+  {
+   "type": "passenger",
+   "code": "AA",
+   "flight": "AA 3987",
+   "city": "DC-Reagan",
+   "gate": "4",
+   "sched": "2026-12-18T16:48:00Z",
+   "est": "2026-12-18T16:48:00Z",
+   "cancelled": false
+  },
+  {
+   "type": "passenger",
+   "code": "WN",
+   "flight": "WN 3656",
+   "city": "Fort Myers",
+   "gate": "16",
+   "sched": "2026-12-18T16:55:00Z",
+   "est": "2026-12-18T16:55:00Z",
+   "cancelled": false
+  },
+  {
+   "type": "passenger",
+   "code": "AA",
+   "flight": "AA 4079",
+   "city": "Boston",
+   "gate": "6",
+   "sched": "2026-12-18T17:00:00Z",
+   "est": "2026-12-18T17:00:00Z",
+   "cancelled": false
   }
  ],
  "trains": [
@@ -825,7 +855,7 @@
    "live": true,
    "state": "enroute",
    "arr": "2026-12-18T05:19:00Z",
-   "miles": 31.2
+   "miles": 27.7
   },
   {
    "no": "280",
@@ -852,7 +882,7 @@
    "live": true,
    "state": "enroute",
    "arr": "2026-12-18T13:53:00Z",
-   "miles": 402.3
+   "miles": 398.7
   },
   {
    "no": "64",
