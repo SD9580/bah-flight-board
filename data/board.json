@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T06:33:59Z",
+ "updated": "2026-12-18T06:47:15Z",
  "source": "buffaloairport.com",
  "dep": [
   {
@@ -471,19 +471,19 @@
    "sched": "2026-12-18T17:40:00Z",
    "est": "2026-12-18T17:40:00Z",
    "cancelled": false
-  }
- ],
- "arr": [
+  },
   {
    "type": "passenger",
    "code": "UA",
-   "flight": "UA 310",
-   "city": "Denver",
-   "gate": "10",
-   "sched": "2026-12-18T03:45:00Z",
-   "est": "2026-12-18T04:35:00Z",
+   "flight": "UA 4735",
+   "city": "Chicago-O'Hare",
+   "gate": "",
+   "sched": "2026-12-18T18:38:00Z",
+   "est": "2026-12-18T18:38:00Z",
    "cancelled": false
-  },
+  }
+ ],
+ "arr": [
   {
    "type": "passenger",
    "code": "AA",
@@ -506,22 +506,12 @@
   },
   {
    "type": "passenger",
-   "code": "B6",
-   "flight": "B6 1602",
-   "city": "New York-JFK",
-   "gate": "11",
-   "sched": "2026-12-18T04:47:00Z",
-   "est": "2026-12-18T04:29:00Z",
-   "cancelled": false
-  },
-  {
-   "type": "passenger",
    "code": "AA",
    "flight": "AA 3765",
    "city": "Miami",
    "gate": "4",
    "sched": "2026-12-18T04:49:00Z",
-   "est": "2026-12-18T06:28:00Z",
+   "est": "2026-12-18T06:32:00Z",
    "cancelled": false
   },
   {
@@ -901,7 +891,7 @@
    "live": true,
    "state": "enroute",
    "arr": "2026-12-18T13:53:00Z",
-   "miles": 333.3
+   "miles": 318.2
   },
   {
    "no": "64",
