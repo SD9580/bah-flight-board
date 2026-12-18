@@ -1,27 +1,7 @@
 {
- "updated": "2026-12-18T13:27:57Z",
+ "updated": "2026-12-18T13:41:16Z",
  "source": "buffaloairport.com",
  "dep": [
-  {
-   "type": "passenger",
-   "code": "AA",
-   "flight": "AA 4619",
-   "city": "New York-LGA",
-   "gate": "2",
-   "sched": "2026-12-18T11:12:00Z",
-   "est": "2026-12-18T11:29:00Z",
-   "cancelled": false
-  },
-  {
-   "type": "passenger",
-   "code": "UA",
-   "flight": "UA 4681",
-   "city": "Chicago-O'Hare",
-   "gate": "12",
-   "sched": "2026-12-18T11:30:00Z",
-   "est": "2026-12-18T11:27:00Z",
-   "cancelled": false
-  },
   {
    "type": "passenger",
    "code": "AA",
@@ -389,7 +369,7 @@
    "city": "Las Vegas",
    "gate": "18",
    "sched": "2026-12-18T19:30:00Z",
-   "est": "2026-12-18T19:35:00Z",
+   "est": "2026-12-18T19:42:00Z",
    "cancelled": false
   },
   {
@@ -459,7 +439,7 @@
    "city": "Dallas",
    "gate": "16",
    "sched": "2026-12-18T21:10:00Z",
-   "est": "2026-12-18T21:11:00Z",
+   "est": "2026-12-18T21:27:00Z",
    "cancelled": false
   },
   {
@@ -559,7 +539,7 @@
    "city": "Tampa",
    "gate": "18",
    "sched": "2026-12-18T23:40:00Z",
-   "est": "2026-12-18T23:40:00Z",
+   "est": "2026-12-18T23:57:00Z",
    "cancelled": false
   },
   {
@@ -701,7 +681,7 @@
    "city": "DC-Reagan",
    "gate": "4",
    "sched": "2026-12-18T13:26:00Z",
-   "est": "2026-12-18T15:01:00Z",
+   "est": "2026-12-18T15:03:00Z",
    "cancelled": false
   },
   {
@@ -731,7 +711,7 @@
    "city": "Tampa",
    "gate": "3",
    "sched": "2026-12-18T13:52:00Z",
-   "est": "2026-12-18T13:35:00Z",
+   "est": "2026-12-18T13:41:00Z",
    "cancelled": false
   },
   {
@@ -751,7 +731,7 @@
    "city": "DC-Dulles",
    "gate": "12",
    "sched": "2026-12-18T14:45:00Z",
-   "est": "2026-12-18T14:30:00Z",
+   "est": "2026-12-18T14:45:00Z",
    "cancelled": false
   },
   {
@@ -761,7 +741,7 @@
    "city": "Chicago-O'Hare",
    "gate": "14",
    "sched": "2026-12-18T14:47:00Z",
-   "est": "2026-12-18T14:52:00Z",
+   "est": "2026-12-18T14:34:00Z",
    "cancelled": false
   },
   {
@@ -781,7 +761,7 @@
    "city": "Chicago-Midway",
    "gate": "18",
    "sched": "2026-12-18T15:05:00Z",
-   "est": "2026-12-18T14:58:00Z",
+   "est": "2026-12-18T14:54:00Z",
    "cancelled": false
   },
   {
@@ -801,7 +781,7 @@
    "city": "Chicago-O'Hare",
    "gate": "6",
    "sched": "2026-12-18T15:17:00Z",
-   "est": "2026-12-18T15:10:00Z",
+   "est": "2026-12-18T15:14:00Z",
    "cancelled": false
   },
   {
@@ -841,7 +821,7 @@
    "city": "Orlando",
    "gate": "16",
    "sched": "2026-12-18T16:00:00Z",
-   "est": "2026-12-18T15:57:00Z",
+   "est": "2026-12-18T16:00:00Z",
    "cancelled": false
   },
   {
@@ -881,7 +861,7 @@
    "city": "New York-LGA",
    "gate": "5",
    "sched": "2026-12-18T16:26:00Z",
-   "est": "2026-12-18T16:26:00Z",
+   "est": "2026-12-18T15:46:00Z",
    "cancelled": false
   },
   {
@@ -961,7 +941,7 @@
    "city": "Nashville",
    "gate": "18",
    "sched": "2026-12-18T18:55:00Z",
-   "est": "2026-12-18T19:00:00Z",
+   "est": "2026-12-18T19:07:00Z",
    "cancelled": false
   },
   {
@@ -1041,7 +1021,7 @@
    "city": "Chicago-Midway",
    "gate": "16",
    "sched": "2026-12-18T20:35:00Z",
-   "est": "2026-12-18T20:36:00Z",
+   "est": "2026-12-18T20:52:00Z",
    "cancelled": false
   },
   {
@@ -1081,7 +1061,7 @@
    "city": "Orlando",
    "gate": "15",
    "sched": "2026-12-18T21:55:00Z",
-   "est": "2026-12-18T21:56:00Z",
+   "est": "2026-12-18T21:57:00Z",
    "cancelled": false
   },
   {
@@ -1141,7 +1121,7 @@
    "city": "Phoenix",
    "gate": "18",
    "sched": "2026-12-18T23:00:00Z",
-   "est": "2026-12-18T23:00:00Z",
+   "est": "2026-12-18T23:17:00Z",
    "cancelled": false
   },
   {
@@ -1242,6 +1222,16 @@
    "gate": "23",
    "sched": "2026-12-19T00:28:00Z",
    "est": "2026-12-19T00:28:00Z",
+   "cancelled": false
+  },
+  {
+   "type": "passenger",
+   "code": "UA",
+   "flight": "UA 354",
+   "city": "Chicago-O'Hare",
+   "gate": "",
+   "sched": "2026-12-19T01:35:00Z",
+   "est": "2026-12-19T01:35:00Z",
    "cancelled": false
   }
  ],
@@ -1427,10 +1417,10 @@
   }
  ],
  "weather": {
-  "temp": 36,
+  "temp": 35,
   "desc": "Light Rain and Light Snow",
-  "at": "2026-12-18T12:45:00Z",
-  "wind": "W 8 mph",
-  "feels": 29
+  "at": "2026-12-18T13:01:00Z",
+  "wind": "W 9 mph",
+  "feels": 28
  }
 }
