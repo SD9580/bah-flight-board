@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T07:54:20Z",
+ "updated": "2026-12-18T08:07:41Z",
  "source": "buffaloairport.com",
  "dep": [
   {
@@ -521,6 +521,16 @@
    "sched": "2026-12-18T19:50:00Z",
    "est": "2026-12-18T19:50:00Z",
    "cancelled": false
+  },
+  {
+   "type": "passenger",
+   "code": "WN",
+   "flight": "WN 2381",
+   "city": "Baltimore",
+   "gate": "16",
+   "sched": "2026-12-18T20:05:00Z",
+   "est": "2026-12-18T20:05:00Z",
+   "cancelled": false
   }
  ],
  "arr": [
@@ -552,16 +562,6 @@
    "gate": "4",
    "sched": "2026-12-18T04:49:00Z",
    "est": "2026-12-18T06:32:00Z",
-   "cancelled": false
-  },
-  {
-   "type": "passenger",
-   "code": "WN",
-   "flight": "WN 4229",
-   "city": "Tampa",
-   "gate": "18",
-   "sched": "2026-12-18T06:05:00Z",
-   "est": "2026-12-18T06:01:00Z",
    "cancelled": false
   },
   {
@@ -891,6 +891,26 @@
    "city": "Baltimore",
    "gate": "18",
    "sched": "2026-12-18T19:50:00Z",
+   "est": "2026-12-18T20:00:00Z",
+   "cancelled": false
+  },
+  {
+   "type": "passenger",
+   "code": "AA",
+   "flight": "AA 3962",
+   "city": "Charlotte",
+   "gate": "5",
+   "sched": "2026-12-18T19:57:00Z",
+   "est": "2026-12-18T19:57:00Z",
+   "cancelled": false
+  },
+  {
+   "type": "passenger",
+   "code": "UA",
+   "flight": "UA 3811",
+   "city": "Chicago-O'Hare",
+   "gate": "",
+   "sched": "2026-12-18T20:00:00Z",
    "est": "2026-12-18T20:00:00Z",
    "cancelled": false
   }
