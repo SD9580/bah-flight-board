@@ -731,11 +731,11 @@
    "name": "Empire Service",
    "to": "Niagara Falls",
    "sched": "2026-12-18T02:21:00Z",
-   "late": 4,
+   "late": 7,
    "live": true,
    "state": "enroute",
-   "arr": "2026-12-18T02:25:00Z",
-   "miles": 37.7
+   "arr": "2026-12-18T02:28:00Z",
+   "miles": 35.2
   },
   {
    "no": "49",
