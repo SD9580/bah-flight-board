@@ -1,27 +1,7 @@
 {
- "updated": "2026-12-18T15:55:07Z",
+ "updated": "2026-12-18T16:08:43Z",
  "source": "buffaloairport.com",
  "dep": [
-  {
-   "type": "passenger",
-   "code": "WN",
-   "flight": "WN 1316",
-   "city": "Denver",
-   "gate": "18",
-   "sched": "2026-12-18T13:35:00Z",
-   "est": "2026-12-18T13:59:00Z",
-   "cancelled": false
-  },
-  {
-   "type": "passenger",
-   "code": "B6",
-   "flight": "B6 216",
-   "city": "Boston",
-   "gate": "8",
-   "sched": "2026-12-18T14:00:00Z",
-   "est": "2026-12-18T13:50:00Z",
-   "cancelled": false
-  },
   {
    "type": "passenger",
    "code": "AA",
@@ -89,7 +69,7 @@
    "city": "Chicago-O'Hare",
    "gate": "14",
    "sched": "2026-12-18T15:42:00Z",
-   "est": "2026-12-18T16:00:00Z",
+   "est": "2026-12-18T15:55:00Z",
    "cancelled": false
   },
   {
@@ -129,7 +109,7 @@
    "city": "Chicago-O'Hare",
    "gate": "6",
    "sched": "2026-12-18T16:10:00Z",
-   "est": "2026-12-18T16:10:00Z",
+   "est": "2026-12-18T16:04:00Z",
    "cancelled": false
   },
   {
@@ -309,7 +289,7 @@
    "city": "Baltimore",
    "gate": "16",
    "sched": "2026-12-18T20:05:00Z",
-   "est": "2026-12-18T20:09:00Z",
+   "est": "2026-12-18T20:07:00Z",
    "cancelled": false
   },
   {
@@ -459,7 +439,7 @@
    "city": "Tampa",
    "gate": "18",
    "sched": "2026-12-18T23:40:00Z",
-   "est": "2026-12-18T23:44:00Z",
+   "est": "2026-12-18T23:46:00Z",
    "cancelled": false
   },
   {
@@ -691,7 +671,7 @@
    "city": "Orlando",
    "gate": "16",
    "sched": "2026-12-18T16:00:00Z",
-   "est": "2026-12-18T15:57:00Z",
+   "est": "2026-12-18T15:58:00Z",
    "cancelled": false
   },
   {
@@ -701,7 +681,7 @@
    "city": "Atlanta",
    "gate": "25",
    "sched": "2026-12-18T16:05:00Z",
-   "est": "2026-12-18T15:51:00Z",
+   "est": "2026-12-18T15:52:00Z",
    "cancelled": false
   },
   {
@@ -751,7 +731,7 @@
    "city": "DC-Reagan",
    "gate": "4",
    "sched": "2026-12-18T16:48:00Z",
-   "est": "2026-12-18T17:03:00Z",
+   "est": "2026-12-18T17:05:00Z",
    "cancelled": false
   },
   {
@@ -761,7 +741,7 @@
    "city": "Fort Myers",
    "gate": "16",
    "sched": "2026-12-18T16:55:00Z",
-   "est": "2026-12-18T16:45:00Z",
+   "est": "2026-12-18T16:47:00Z",
    "cancelled": false
   },
   {
@@ -791,7 +771,7 @@
    "city": "Orlando",
    "gate": "8",
    "sched": "2026-12-18T18:04:00Z",
-   "est": "2026-12-18T18:17:00Z",
+   "est": "2026-12-18T18:10:00Z",
    "cancelled": false
   },
   {
@@ -831,7 +811,7 @@
    "city": "Dallas",
    "gate": "16",
    "sched": "2026-12-18T19:25:00Z",
-   "est": "2026-12-18T19:29:00Z",
+   "est": "2026-12-18T19:27:00Z",
    "cancelled": false
   },
   {
@@ -851,7 +831,7 @@
    "city": "Baltimore",
    "gate": "18",
    "sched": "2026-12-18T19:50:00Z",
-   "est": "2026-12-18T19:50:00Z",
+   "est": "2026-12-18T19:42:00Z",
    "cancelled": false
   },
   {
@@ -901,7 +881,7 @@
    "city": "Tampa",
    "gate": "18",
    "sched": "2026-12-18T20:55:00Z",
-   "est": "2026-12-18T20:55:00Z",
+   "est": "2026-12-18T20:44:00Z",
    "cancelled": false
   },
   {
@@ -991,7 +971,7 @@
    "city": "Phoenix",
    "gate": "18",
    "sched": "2026-12-18T23:00:00Z",
-   "est": "2026-12-18T23:04:00Z",
+   "est": "2026-12-18T23:06:00Z",
    "cancelled": false
   },
   {
@@ -1193,6 +1173,16 @@
    "sched": "2026-12-19T03:48:00Z",
    "est": "2026-12-19T03:48:00Z",
    "cancelled": false
+  },
+  {
+   "type": "passenger",
+   "code": "AA",
+   "flight": "AA 2429",
+   "city": "Charlotte",
+   "gate": "5",
+   "sched": "2026-12-19T04:06:00Z",
+   "est": "2026-12-19T04:06:00Z",
+   "cancelled": false
   }
  ],
  "trains": [
@@ -1205,7 +1195,7 @@
    "live": true,
    "state": "enroute",
    "arr": "2026-12-18T17:36:00Z",
-   "miles": 22.0
+   "miles": 21.7
   },
   {
    "no": "63",
@@ -1216,7 +1206,7 @@
    "live": true,
    "state": "enroute",
    "arr": "2026-12-18T20:19:00Z",
-   "miles": 242.3
+   "miles": 231.7
   },
   {
    "no": "281",
@@ -1227,7 +1217,7 @@
    "live": true,
    "state": "enroute",
    "arr": "2026-12-18T23:34:00Z",
-   "miles": 281.1
+   "miles": 275.4
   },
   {
    "no": "283",
