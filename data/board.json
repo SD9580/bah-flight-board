@@ -766,7 +766,7 @@
    "live": true,
    "state": "enroute",
    "arr": "2026-12-19T02:21:00Z",
-   "miles": 140.3
+   "miles": 136.5
   },
   {
    "no": "49",
@@ -818,6 +818,14 @@
    "name": "Maple Leaf",
    "to": "Toronto",
    "sched": "2026-12-19T20:19:00Z",
+   "late": 0,
+   "live": false
+  },
+  {
+   "no": "281",
+   "name": "Empire Service",
+   "to": "Niagara Falls",
+   "sched": "2026-12-19T23:34:00Z",
    "late": 0,
    "live": false
   }
