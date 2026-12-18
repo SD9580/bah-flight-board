@@ -1,17 +1,7 @@
 {
- "updated": "2026-12-18T05:40:37Z",
+ "updated": "2026-12-18T05:53:50Z",
  "source": "buffaloairport.com",
  "dep": [
-  {
-   "type": "passenger",
-   "code": "WN",
-   "flight": "WN 854",
-   "city": "Tampa",
-   "gate": "16",
-   "sched": "2026-12-18T00:55:00Z",
-   "est": "2026-12-18T03:44:00Z",
-   "cancelled": false
-  },
   {
    "type": "passenger",
    "code": "AA",
@@ -901,7 +891,7 @@
    "name": "Lake Shore Limited",
    "to": "Chicago",
    "sched": "2026-12-18T05:39:00Z",
-   "late": 4,
+   "late": 8,
    "live": true,
    "state": "departed",
    "arr": "2026-12-18T05:21:00Z"
@@ -931,7 +921,7 @@
    "live": true,
    "state": "enroute",
    "arr": "2026-12-18T13:53:00Z",
-   "miles": 369.4
+   "miles": 367.0
   },
   {
    "no": "64",
@@ -1066,8 +1056,8 @@
  ],
  "weather": {
   "temp": 34,
-  "desc": "Mostly Cloudy",
-  "at": "2026-12-18T04:55:00Z",
+  "desc": "Partly Cloudy",
+  "at": "2026-12-18T05:30:00Z",
   "wind": "S 8 mph",
   "feels": 27
  }
