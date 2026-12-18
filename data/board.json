@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T21:16:24Z",
+ "updated": "2026-12-18T21:29:40Z",
  "source": "buffaloairport.com",
  "dep": [
   {
@@ -79,7 +79,7 @@
    "city": "Dallas",
    "gate": "16",
    "sched": "2026-12-18T21:10:00Z",
-   "est": "2026-12-18T21:13:00Z",
+   "est": "2026-12-18T21:18:00Z",
    "cancelled": false
   },
   {
@@ -289,7 +289,7 @@
    "city": "DC-Reagan",
    "gate": "6",
    "sched": "2026-12-19T01:18:00Z",
-   "est": "2026-12-19T01:28:00Z",
+   "est": "2026-12-19T01:18:00Z",
    "cancelled": false
   }
  ],
@@ -381,7 +381,7 @@
    "city": "Newark",
    "gate": "14",
    "sched": "2026-12-18T21:04:00Z",
-   "est": "2026-12-18T21:21:00Z",
+   "est": "2026-12-18T21:27:00Z",
    "cancelled": false
   },
   {
@@ -431,7 +431,7 @@
    "city": "New York-LGA",
    "gate": "5",
    "sched": "2026-12-18T22:37:00Z",
-   "est": "2026-12-18T22:09:00Z",
+   "est": "2026-12-18T22:08:00Z",
    "cancelled": false
   },
   {
@@ -471,7 +471,7 @@
    "city": "Chicago-O'Hare",
    "gate": "6",
    "sched": "2026-12-18T23:11:00Z",
-   "est": "2026-12-18T23:10:00Z",
+   "est": "2026-12-18T23:05:00Z",
    "cancelled": false
   },
   {
@@ -569,7 +569,7 @@
    "code": "UA",
    "flight": "UA 354",
    "city": "Chicago-O'Hare",
-   "gate": "",
+   "gate": "12",
    "sched": "2026-12-19T01:35:00Z",
    "est": "2026-12-19T01:35:00Z",
    "cancelled": false
@@ -591,7 +591,7 @@
    "city": "Chicago-Midway",
    "gate": "21",
    "sched": "2026-12-19T02:35:00Z",
-   "est": "2026-12-19T02:47:00Z",
+   "est": "2026-12-19T02:45:00Z",
    "cancelled": false
   },
   {
@@ -641,7 +641,7 @@
    "city": "Tampa",
    "gate": "15",
    "sched": "2026-12-19T03:35:00Z",
-   "est": "2026-12-19T03:35:00Z",
+   "est": "2026-12-19T03:41:00Z",
    "cancelled": false
   },
   {
@@ -679,7 +679,7 @@
    "code": "UA",
    "flight": "UA 4186",
    "city": "Newark",
-   "gate": "",
+   "gate": "14",
    "sched": "2026-12-19T04:09:00Z",
    "est": "2026-12-19T04:09:00Z",
    "cancelled": false
@@ -731,7 +731,7 @@
    "city": "Baltimore",
    "gate": "16",
    "sched": "2026-12-19T04:50:00Z",
-   "est": "2026-12-19T04:54:00Z",
+   "est": "2026-12-19T04:57:00Z",
    "cancelled": false
   },
   {
@@ -795,7 +795,7 @@
    "live": true,
    "state": "enroute",
    "arr": "2026-12-18T23:34:00Z",
-   "miles": 130.7
+   "miles": 129.8
   },
   {
    "no": "283",
@@ -806,7 +806,7 @@
    "live": true,
    "state": "enroute",
    "arr": "2026-12-19T02:21:00Z",
-   "miles": 253.5
+   "miles": 244.9
   },
   {
    "no": "49",
@@ -817,7 +817,7 @@
    "live": true,
    "state": "enroute",
    "arr": "2026-12-19T05:29:00Z",
-   "miles": 281.0
+   "miles": 275.4
   },
   {
    "no": "280",
@@ -955,6 +955,6 @@
  "weather": {
   "temp": 36,
   "desc": "Mostly Cloudy",
-  "at": "2026-12-18T20:55:00Z"
+  "at": "2026-12-18T21:05:00Z"
  }
 }
