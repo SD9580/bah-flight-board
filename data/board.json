@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T19:41:59Z",
+ "updated": "2026-12-18T19:55:18Z",
  "source": "buffaloairport.com",
  "dep": [
   {
@@ -49,7 +49,7 @@
    "city": "Las Vegas",
    "gate": "18",
    "sched": "2026-12-18T19:30:00Z",
-   "est": "2026-12-18T19:42:00Z",
+   "est": "2026-12-18T19:45:00Z",
    "cancelled": false
   },
   {
@@ -59,7 +59,7 @@
    "city": "DC-Dulles",
    "gate": "12",
    "sched": "2026-12-18T19:50:00Z",
-   "est": "2026-12-18T19:50:00Z",
+   "est": "2026-12-18T19:40:00Z",
    "cancelled": false
   },
   {
@@ -89,7 +89,7 @@
    "city": "Chicago-Midway",
    "gate": "18",
    "sched": "2026-12-18T20:25:00Z",
-   "est": "2026-12-18T21:22:00Z",
+   "est": "2026-12-18T21:34:00Z",
    "cancelled": false
   },
   {
@@ -137,7 +137,7 @@
    "code": "UA",
    "flight": "UA 4418",
    "city": "Newark",
-   "gate": "12",
+   "gate": "14",
    "sched": "2026-12-18T21:47:00Z",
    "est": "2026-12-18T21:47:00Z",
    "cancelled": false
@@ -169,7 +169,7 @@
    "city": "Baltimore",
    "gate": "15",
    "sched": "2026-12-18T22:40:00Z",
-   "est": "2026-12-18T22:40:00Z",
+   "est": "2026-12-18T22:59:00Z",
    "cancelled": false
   },
   {
@@ -219,7 +219,7 @@
    "city": "Tampa",
    "gate": "18",
    "sched": "2026-12-18T23:40:00Z",
-   "est": "2026-12-19T00:20:00Z",
+   "est": "2026-12-19T00:22:00Z",
    "cancelled": false
   },
   {
@@ -329,21 +329,11 @@
    "city": "DC-Reagan",
    "gate": "6",
    "sched": "2026-12-19T01:18:00Z",
-   "est": "2026-12-19T01:41:00Z",
+   "est": "2026-12-19T01:28:00Z",
    "cancelled": false
   }
  ],
  "arr": [
-  {
-   "type": "passenger",
-   "code": "DL",
-   "flight": "DL 5223",
-   "city": "New York-JFK",
-   "gate": "25",
-   "sched": "2026-12-18T15:43:00Z",
-   "est": "2026-12-18T17:49:00Z",
-   "cancelled": false
-  },
   {
    "type": "passenger",
    "code": "UA",
@@ -421,7 +411,7 @@
    "city": "Baltimore",
    "gate": "18",
    "sched": "2026-12-18T19:50:00Z",
-   "est": "2026-12-18T20:47:00Z",
+   "est": "2026-12-18T20:59:00Z",
    "cancelled": false
   },
   {
@@ -431,7 +421,7 @@
    "city": "Charlotte",
    "gate": "5",
    "sched": "2026-12-18T19:57:00Z",
-   "est": "2026-12-18T19:47:00Z",
+   "est": "2026-12-18T19:44:00Z",
    "cancelled": false
   },
   {
@@ -441,7 +431,7 @@
    "city": "Chicago-O'Hare",
    "gate": "",
    "sched": "2026-12-18T20:00:00Z",
-   "est": "2026-12-18T20:55:00Z",
+   "est": "2026-12-18T21:10:00Z",
    "cancelled": false
   },
   {
@@ -479,9 +469,9 @@
    "code": "UA",
    "flight": "UA 4459",
    "city": "Newark",
-   "gate": "12",
+   "gate": "14",
    "sched": "2026-12-18T21:04:00Z",
-   "est": "2026-12-18T21:13:00Z",
+   "est": "2026-12-18T21:34:00Z",
    "cancelled": false
   },
   {
@@ -501,7 +491,7 @@
    "city": "Orlando",
    "gate": "15",
    "sched": "2026-12-18T21:55:00Z",
-   "est": "2026-12-18T21:58:00Z",
+   "est": "2026-12-18T22:19:00Z",
    "cancelled": false
   },
   {
@@ -561,7 +551,7 @@
    "city": "Phoenix",
    "gate": "18",
    "sched": "2026-12-18T23:00:00Z",
-   "est": "2026-12-18T23:40:00Z",
+   "est": "2026-12-18T23:41:00Z",
    "cancelled": false
   },
   {
@@ -651,7 +641,7 @@
    "city": "DC-Reagan",
    "gate": "6",
    "sched": "2026-12-19T00:28:00Z",
-   "est": "2026-12-19T01:11:00Z",
+   "est": "2026-12-19T00:58:00Z",
    "cancelled": false
   },
   {
@@ -661,7 +651,7 @@
    "city": "New York-JFK",
    "gate": "23",
    "sched": "2026-12-19T00:28:00Z",
-   "est": "2026-12-19T00:17:00Z",
+   "est": "2026-12-19T00:50:00Z",
    "cancelled": false
   },
   {
@@ -691,7 +681,7 @@
    "city": "Chicago-Midway",
    "gate": "",
    "sched": "2026-12-19T02:35:00Z",
-   "est": "2026-12-19T02:43:00Z",
+   "est": "2026-12-19T02:44:00Z",
    "cancelled": false
   },
   {
@@ -891,11 +881,11 @@
    "name": "Maple Leaf",
    "to": "Toronto",
    "sched": "2026-12-18T20:19:00Z",
-   "late": 16,
+   "late": 22,
    "live": true,
    "state": "enroute",
-   "arr": "2026-12-18T20:33:00Z",
-   "miles": 65.3
+   "arr": "2026-12-18T20:41:00Z",
+   "miles": 55.8
   },
   {
    "no": "281",
@@ -906,7 +896,7 @@
    "live": true,
    "state": "enroute",
    "arr": "2026-12-18T23:34:00Z",
-   "miles": 203.6
+   "miles": 188.3
   },
   {
    "no": "283",
@@ -917,7 +907,7 @@
    "live": true,
    "state": "enroute",
    "arr": "2026-12-19T02:21:00Z",
-   "miles": 259.7
+   "miles": 256.5
   },
   {
    "no": "49",
