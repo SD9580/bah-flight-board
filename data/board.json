@@ -1,27 +1,7 @@
 {
- "updated": "2026-12-18T21:43:14Z",
+ "updated": "2026-12-18T21:56:35Z",
  "source": "buffaloairport.com",
  "dep": [
-  {
-   "type": "passenger",
-   "code": "WN",
-   "flight": "WN 498",
-   "city": "Las Vegas",
-   "gate": "18",
-   "sched": "2026-12-18T19:30:00Z",
-   "est": "2026-12-18T19:45:00Z",
-   "cancelled": false
-  },
-  {
-   "type": "passenger",
-   "code": "UA",
-   "flight": "UA 4291",
-   "city": "DC-Dulles",
-   "gate": "12",
-   "sched": "2026-12-18T19:50:00Z",
-   "est": "2026-12-18T19:40:00Z",
-   "cancelled": false
-  },
   {
    "type": "passenger",
    "code": "WN",
@@ -109,7 +89,7 @@
    "city": "DC-Dulles",
    "gate": "",
    "sched": "2026-12-18T22:15:00Z",
-   "est": "2026-12-18T22:15:00Z",
+   "est": "2026-12-18T21:47:00Z",
    "cancelled": false
   },
   {
@@ -149,7 +129,7 @@
    "city": "New York-LGA",
    "gate": "23",
    "sched": "2026-12-18T23:28:00Z",
-   "est": "2026-12-18T23:55:00Z",
+   "est": "2026-12-18T23:45:00Z",
    "cancelled": false
   },
   {
@@ -381,7 +361,7 @@
    "city": "Chicago-O'Hare",
    "gate": "12",
    "sched": "2026-12-18T21:52:00Z",
-   "est": "2026-12-18T21:41:00Z",
+   "est": "2026-12-18T21:45:00Z",
    "cancelled": false
   },
   {
@@ -401,7 +381,7 @@
    "city": "New York-LGA",
    "gate": "23",
    "sched": "2026-12-18T22:30:00Z",
-   "est": "2026-12-18T23:30:00Z",
+   "est": "2026-12-18T23:19:00Z",
    "cancelled": false
   },
   {
@@ -421,7 +401,7 @@
    "city": "New York-LGA",
    "gate": "5",
    "sched": "2026-12-18T22:37:00Z",
-   "est": "2026-12-18T22:09:00Z",
+   "est": "2026-12-18T22:11:00Z",
    "cancelled": false
   },
   {
@@ -461,7 +441,7 @@
    "city": "Chicago-O'Hare",
    "gate": "6",
    "sched": "2026-12-18T23:11:00Z",
-   "est": "2026-12-18T23:05:00Z",
+   "est": "2026-12-18T22:56:00Z",
    "cancelled": false
   },
   {
@@ -481,7 +461,7 @@
    "city": "Charlotte",
    "gate": "5",
    "sched": "2026-12-18T23:50:00Z",
-   "est": "2026-12-18T23:43:00Z",
+   "est": "2026-12-18T23:37:00Z",
    "cancelled": false
   },
   {
@@ -561,7 +541,7 @@
    "city": "Chicago-O'Hare",
    "gate": "12",
    "sched": "2026-12-19T01:35:00Z",
-   "est": "2026-12-19T01:35:00Z",
+   "est": "2026-12-19T01:34:00Z",
    "cancelled": false
   },
   {
@@ -785,7 +765,7 @@
    "live": true,
    "state": "enroute",
    "arr": "2026-12-18T23:34:00Z",
-   "miles": 115.7
+   "miles": 99.8
   },
   {
    "no": "283",
@@ -796,7 +776,7 @@
    "live": true,
    "state": "enroute",
    "arr": "2026-12-19T02:21:00Z",
-   "miles": 238.3
+   "miles": 226.4
   },
   {
    "no": "49",
@@ -807,7 +787,7 @@
    "live": true,
    "state": "enroute",
    "arr": "2026-12-19T05:29:00Z",
-   "miles": 267.5
+   "miles": 260.8
   },
   {
    "no": "280",
@@ -943,8 +923,10 @@
   }
  ],
  "weather": {
-  "temp": 36,
+  "temp": 34,
   "desc": "Cloudy",
-  "at": "2026-12-18T21:15:00Z"
+  "at": "2026-12-18T21:30:00Z",
+  "wind": "W 16 mph",
+  "feels": 24
  }
 }
