@@ -1,17 +1,7 @@
 {
- "updated": "2026-12-18T23:03:10Z",
+ "updated": "2026-12-18T23:16:28Z",
  "source": "buffaloairport.com",
  "dep": [
-  {
-   "type": "passenger",
-   "code": "DL",
-   "flight": "DL 5296",
-   "city": "New York-JFK",
-   "gate": "23",
-   "sched": "2026-12-18T20:17:00Z",
-   "est": "2026-12-18T21:10:00Z",
-   "cancelled": false
-  },
   {
    "type": "passenger",
    "code": "WN",
@@ -79,7 +69,7 @@
    "city": "Baltimore",
    "gate": "18",
    "sched": "2026-12-18T22:40:00Z",
-   "est": "2026-12-18T23:07:00Z",
+   "est": "2026-12-18T23:09:00Z",
    "cancelled": false
   },
   {
@@ -89,7 +79,7 @@
    "city": "New York-LGA",
    "gate": "5",
    "sched": "2026-12-18T23:07:00Z",
-   "est": "2026-12-18T23:07:00Z",
+   "est": "2026-12-18T23:02:00Z",
    "cancelled": false
   },
   {
@@ -99,7 +89,7 @@
    "city": "New York-LGA",
    "gate": "23",
    "sched": "2026-12-18T23:28:00Z",
-   "est": "2026-12-18T23:34:00Z",
+   "est": "2026-12-18T23:30:00Z",
    "cancelled": false
   },
   {
@@ -109,7 +99,7 @@
    "city": "Orlando",
    "gate": "16",
    "sched": "2026-12-18T23:30:00Z",
-   "est": "2026-12-18T23:58:00Z",
+   "est": "2026-12-18T23:57:00Z",
    "cancelled": false
   },
   {
@@ -167,7 +157,7 @@
    "code": "WN",
    "flight": "WN 830",
    "city": "Chicago-Midway",
-   "gate": "16",
+   "gate": "15",
    "sched": "2026-12-19T00:25:00Z",
    "est": "2026-12-19T00:26:00Z",
    "cancelled": false
@@ -317,7 +307,7 @@
    "code": "B6",
    "flight": "B6 1901",
    "city": "New York-JFK",
-   "gate": "7",
+   "gate": "11",
    "sched": "2026-12-19T11:00:00Z",
    "est": "2026-12-19T11:00:00Z",
    "cancelled": false
@@ -331,29 +321,29 @@
    "sched": "2026-12-19T11:01:00Z",
    "est": "2026-12-19T11:01:00Z",
    "cancelled": false
-  }
- ],
- "arr": [
+  },
   {
    "type": "passenger",
    "code": "WN",
-   "flight": "WN 298",
-   "city": "Baltimore",
-   "gate": "15",
-   "sched": "2026-12-18T19:50:00Z",
-   "est": "2026-12-18T21:06:00Z",
+   "flight": "WN 839",
+   "city": "Orlando",
+   "gate": "16",
+   "sched": "2026-12-19T11:10:00Z",
+   "est": "2026-12-19T11:10:00Z",
    "cancelled": false
   },
   {
    "type": "passenger",
-   "code": "UA",
-   "flight": "UA 3811",
-   "city": "Chicago-O'Hare",
-   "gate": "",
-   "sched": "2026-12-18T20:00:00Z",
-   "est": "2026-12-18T21:09:00Z",
+   "code": "DL",
+   "flight": "DL 2664",
+   "city": "Atlanta",
+   "gate": "22",
+   "sched": "2026-12-19T11:15:00Z",
+   "est": "2026-12-19T11:15:00Z",
    "cancelled": false
-  },
+  }
+ ],
+ "arr": [
   {
    "type": "passenger",
    "code": "UA",
@@ -391,7 +381,7 @@
    "city": "New York-LGA",
    "gate": "23",
    "sched": "2026-12-18T22:30:00Z",
-   "est": "2026-12-18T23:06:00Z",
+   "est": "2026-12-18T23:05:00Z",
    "cancelled": false
   },
   {
@@ -421,7 +411,7 @@
    "city": "Denver",
    "gate": "16",
    "sched": "2026-12-18T22:45:00Z",
-   "est": "2026-12-18T23:18:00Z",
+   "est": "2026-12-18T23:17:00Z",
    "cancelled": false
   },
   {
@@ -461,7 +451,7 @@
    "city": "Philadelphia",
    "gate": "5",
    "sched": "2026-12-18T23:17:00Z",
-   "est": "2026-12-18T23:14:00Z",
+   "est": "2026-12-18T23:13:00Z",
    "cancelled": false
   },
   {
@@ -479,7 +469,7 @@
    "code": "WN",
    "flight": "WN 830",
    "city": "Baltimore",
-   "gate": "16",
+   "gate": "15",
    "sched": "2026-12-18T23:50:00Z",
    "est": "2026-12-18T23:50:00Z",
    "cancelled": false
@@ -501,7 +491,7 @@
    "city": "Detroit",
    "gate": "25",
    "sched": "2026-12-19T00:00:00Z",
-   "est": "2026-12-19T00:33:00Z",
+   "est": "2026-12-19T00:34:00Z",
    "cancelled": false
   },
   {
@@ -531,7 +521,7 @@
    "city": "DC-Reagan",
    "gate": "6",
    "sched": "2026-12-19T00:28:00Z",
-   "est": "2026-12-19T00:30:00Z",
+   "est": "2026-12-19T00:33:00Z",
    "cancelled": false
   },
   {
@@ -561,7 +551,7 @@
    "city": "Fort Lauderdale",
    "gate": "11",
    "sched": "2026-12-19T01:43:00Z",
-   "est": "2026-12-19T01:37:00Z",
+   "est": "2026-12-19T01:40:00Z",
    "cancelled": false
   },
   {
@@ -571,7 +561,7 @@
    "city": "Chicago-Midway",
    "gate": "21",
    "sched": "2026-12-19T02:35:00Z",
-   "est": "2026-12-19T02:53:00Z",
+   "est": "2026-12-19T02:43:00Z",
    "cancelled": false
   },
   {
@@ -601,7 +591,7 @@
    "city": "Las Vegas",
    "gate": "18",
    "sched": "2026-12-19T03:00:00Z",
-   "est": "2026-12-19T03:06:00Z",
+   "est": "2026-12-19T03:05:00Z",
    "cancelled": false
   },
   {
@@ -689,7 +679,7 @@
    "code": "B6",
    "flight": "B6 1602",
    "city": "New York-JFK",
-   "gate": "7",
+   "gate": "8",
    "sched": "2026-12-19T04:47:00Z",
    "est": "2026-12-19T04:47:00Z",
    "cancelled": false
@@ -935,8 +925,8 @@
  "weather": {
   "temp": 34,
   "desc": "Cloudy",
-  "at": "2026-12-18T22:40:00Z",
-  "wind": "W 18 mph",
-  "feels": 23
+  "at": "2026-12-18T22:50:00Z",
+  "wind": "W 14 mph",
+  "feels": 24
  }
 }
