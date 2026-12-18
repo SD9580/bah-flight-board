@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T09:27:32Z",
+ "updated": "2026-12-18T09:41:03Z",
  "source": "buffaloairport.com",
  "dep": [
   {
@@ -580,6 +580,16 @@
    "gate": "16",
    "sched": "2026-12-18T21:10:00Z",
    "est": "2026-12-18T21:10:00Z",
+   "cancelled": false
+  },
+  {
+   "type": "passenger",
+   "code": "WN",
+   "flight": "WN 1973",
+   "city": "Nashville",
+   "gate": "18",
+   "sched": "2026-12-18T21:30:00Z",
+   "est": "2026-12-18T21:30:00Z",
    "cancelled": false
   }
  ],
@@ -1162,8 +1172,6 @@
  "weather": {
   "temp": 36,
   "desc": "Cloudy",
-  "at": "2026-12-18T08:35:00Z",
-  "wind": "S 10 mph",
-  "feels": 28
+  "at": "2026-12-18T09:15:00Z"
  }
 }
