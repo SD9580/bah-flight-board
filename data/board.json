@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T13:41:16Z",
+ "updated": "2026-12-18T13:54:34Z",
  "source": "buffaloairport.com",
  "dep": [
   {
@@ -369,7 +369,7 @@
    "city": "Las Vegas",
    "gate": "18",
    "sched": "2026-12-18T19:30:00Z",
-   "est": "2026-12-18T19:42:00Z",
+   "est": "2026-12-18T19:36:00Z",
    "cancelled": false
   },
   {
@@ -439,7 +439,7 @@
    "city": "Dallas",
    "gate": "16",
    "sched": "2026-12-18T21:10:00Z",
-   "est": "2026-12-18T21:27:00Z",
+   "est": "2026-12-18T21:26:00Z",
    "cancelled": false
   },
   {
@@ -467,7 +467,7 @@
    "code": "UA",
    "flight": "UA 3773",
    "city": "DC-Dulles",
-   "gate": "14",
+   "gate": "",
    "sched": "2026-12-18T22:15:00Z",
    "est": "2026-12-18T22:15:00Z",
    "cancelled": false
@@ -691,7 +691,7 @@
    "city": "Detroit",
    "gate": "25",
    "sched": "2026-12-18T13:34:00Z",
-   "est": "2026-12-18T13:36:00Z",
+   "est": "2026-12-18T13:40:00Z",
    "cancelled": false
   },
   {
@@ -731,7 +731,7 @@
    "city": "DC-Dulles",
    "gate": "12",
    "sched": "2026-12-18T14:45:00Z",
-   "est": "2026-12-18T14:45:00Z",
+   "est": "2026-12-18T15:00:00Z",
    "cancelled": false
   },
   {
@@ -741,7 +741,7 @@
    "city": "Chicago-O'Hare",
    "gate": "14",
    "sched": "2026-12-18T14:47:00Z",
-   "est": "2026-12-18T14:34:00Z",
+   "est": "2026-12-18T14:45:00Z",
    "cancelled": false
   },
   {
@@ -751,7 +751,7 @@
    "city": "New York-JFK",
    "gate": "7",
    "sched": "2026-12-18T14:59:00Z",
-   "est": "2026-12-18T14:53:00Z",
+   "est": "2026-12-18T14:51:00Z",
    "cancelled": false
   },
   {
@@ -761,7 +761,7 @@
    "city": "Chicago-Midway",
    "gate": "18",
    "sched": "2026-12-18T15:05:00Z",
-   "est": "2026-12-18T14:54:00Z",
+   "est": "2026-12-18T14:58:00Z",
    "cancelled": false
   },
   {
@@ -791,7 +791,7 @@
    "city": "Charlotte",
    "gate": "5",
    "sched": "2026-12-18T15:40:00Z",
-   "est": "2026-12-18T15:42:00Z",
+   "est": "2026-12-18T15:38:00Z",
    "cancelled": false
   },
   {
@@ -821,7 +821,7 @@
    "city": "Orlando",
    "gate": "16",
    "sched": "2026-12-18T16:00:00Z",
-   "est": "2026-12-18T16:00:00Z",
+   "est": "2026-12-18T15:51:00Z",
    "cancelled": false
   },
   {
@@ -941,7 +941,7 @@
    "city": "Nashville",
    "gate": "18",
    "sched": "2026-12-18T18:55:00Z",
-   "est": "2026-12-18T19:07:00Z",
+   "est": "2026-12-18T19:01:00Z",
    "cancelled": false
   },
   {
@@ -1021,7 +1021,7 @@
    "city": "Chicago-Midway",
    "gate": "16",
    "sched": "2026-12-18T20:35:00Z",
-   "est": "2026-12-18T20:52:00Z",
+   "est": "2026-12-18T20:51:00Z",
    "cancelled": false
   },
   {
@@ -1233,6 +1233,16 @@
    "sched": "2026-12-19T01:35:00Z",
    "est": "2026-12-19T01:35:00Z",
    "cancelled": false
+  },
+  {
+   "type": "passenger",
+   "code": "B6",
+   "flight": "B6 866",
+   "city": "Fort Lauderdale",
+   "gate": "11",
+   "sched": "2026-12-19T01:43:00Z",
+   "est": "2026-12-19T01:43:00Z",
+   "cancelled": false
   }
  ],
  "trains": [
@@ -1416,10 +1426,10 @@
   }
  ],
  "weather": {
-  "temp": 35,
+  "temp": 34,
   "desc": "Light Rain and Light Snow",
-  "at": "2026-12-18T13:01:00Z",
-  "wind": "W 9 mph",
-  "feels": 28
+  "at": "2026-12-18T13:35:00Z",
+  "wind": "W 10 mph",
+  "feels": 26
  }
 }
