@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T18:48:30Z",
+ "updated": "2026-12-18T19:01:45Z",
  "source": "buffaloairport.com",
  "dep": [
   {
@@ -129,7 +129,7 @@
    "city": "Las Vegas",
    "gate": "18",
    "sched": "2026-12-18T19:30:00Z",
-   "est": "2026-12-18T19:45:00Z",
+   "est": "2026-12-18T19:43:00Z",
    "cancelled": false
   },
   {
@@ -436,26 +436,6 @@
   },
   {
    "type": "passenger",
-   "code": "WN",
-   "flight": "WN 3656",
-   "city": "Fort Myers",
-   "gate": "16",
-   "sched": "2026-12-18T16:55:00Z",
-   "est": "2026-12-18T16:49:00Z",
-   "cancelled": false
-  },
-  {
-   "type": "passenger",
-   "code": "AA",
-   "flight": "AA 4079",
-   "city": "Boston",
-   "gate": "5",
-   "sched": "2026-12-18T17:00:00Z",
-   "est": "2026-12-18T16:45:00Z",
-   "cancelled": false
-  },
-  {
-   "type": "passenger",
    "code": "UA",
    "flight": "UA 6047",
    "city": "Chicago-O'Hare",
@@ -491,7 +471,7 @@
    "city": "Nashville",
    "gate": "18",
    "sched": "2026-12-18T18:55:00Z",
-   "est": "2026-12-18T19:10:00Z",
+   "est": "2026-12-18T19:08:00Z",
    "cancelled": false
   },
   {
@@ -521,7 +501,7 @@
    "city": "New York-JFK",
    "gate": "23",
    "sched": "2026-12-18T19:37:00Z",
-   "est": "2026-12-18T20:37:00Z",
+   "est": "2026-12-18T20:30:00Z",
    "cancelled": false
   },
   {
@@ -561,7 +541,7 @@
    "city": "Philadelphia",
    "gate": "4",
    "sched": "2026-12-18T20:11:00Z",
-   "est": "2026-12-18T19:57:00Z",
+   "est": "2026-12-18T19:44:00Z",
    "cancelled": false
   },
   {
@@ -591,7 +571,7 @@
    "city": "Newark",
    "gate": "12",
    "sched": "2026-12-18T21:04:00Z",
-   "est": "2026-12-18T21:04:00Z",
+   "est": "2026-12-18T21:14:00Z",
    "cancelled": false
   },
   {
@@ -621,7 +601,7 @@
    "city": "New York-LGA",
    "gate": "23",
    "sched": "2026-12-18T22:30:00Z",
-   "est": "2026-12-18T22:22:00Z",
+   "est": "2026-12-18T23:04:00Z",
    "cancelled": false
   },
   {
@@ -661,7 +641,7 @@
    "city": "Atlanta",
    "gate": "3",
    "sched": "2026-12-18T22:48:00Z",
-   "est": "2026-12-18T22:48:00Z",
+   "est": "2026-12-18T22:29:00Z",
    "cancelled": false
   },
   {
@@ -801,7 +781,7 @@
    "city": "Chicago-Midway",
    "gate": "",
    "sched": "2026-12-19T02:35:00Z",
-   "est": "2026-12-19T02:35:00Z",
+   "est": "2026-12-19T02:37:00Z",
    "cancelled": false
   },
   {
@@ -811,7 +791,7 @@
    "city": "San Juan",
    "gate": "7",
    "sched": "2026-12-19T02:47:00Z",
-   "est": "2026-12-19T02:47:00Z",
+   "est": "2026-12-19T02:53:00Z",
    "cancelled": false
   },
   {
@@ -1001,11 +981,11 @@
    "name": "Maple Leaf",
    "to": "Toronto",
    "sched": "2026-12-18T20:19:00Z",
-   "late": 23,
+   "late": 22,
    "live": true,
    "state": "enroute",
-   "arr": "2026-12-18T20:40:00Z",
-   "miles": 121.6
+   "arr": "2026-12-18T20:39:00Z",
+   "miles": 102.9
   },
   {
    "no": "281",
@@ -1016,7 +996,7 @@
    "live": true,
    "state": "enroute",
    "arr": "2026-12-18T23:34:00Z",
-   "miles": 241.9
+   "miles": 234.5
   },
   {
    "no": "283",
@@ -1027,7 +1007,7 @@
    "live": true,
    "state": "enroute",
    "arr": "2026-12-19T02:21:00Z",
-   "miles": 283.1
+   "miles": 278.0
   },
   {
    "no": "49",
@@ -1167,8 +1147,8 @@
  "weather": {
   "temp": 37,
   "desc": "Cloudy",
-  "at": "2026-12-18T18:20:00Z",
-  "wind": "W 14 mph",
-  "feels": 29
+  "at": "2026-12-18T18:40:00Z",
+  "wind": "W 9 mph",
+  "feels": 31
  }
 }
