@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T06:07:09Z",
+ "updated": "2026-12-18T06:20:30Z",
  "source": "buffaloairport.com",
  "dep": [
   {
@@ -496,26 +496,6 @@
   },
   {
    "type": "passenger",
-   "code": "AA",
-   "flight": "AA 2429",
-   "city": "Charlotte",
-   "gate": "5",
-   "sched": "2026-12-18T04:06:00Z",
-   "est": "2026-12-18T04:10:00Z",
-   "cancelled": false
-  },
-  {
-   "type": "passenger",
-   "code": "UA",
-   "flight": "UA 4186",
-   "city": "Newark",
-   "gate": "14",
-   "sched": "2026-12-18T04:09:00Z",
-   "est": "2026-12-18T03:40:00Z",
-   "cancelled": false
-  },
-  {
-   "type": "passenger",
    "code": "WN",
    "flight": "WN 4611",
    "city": "Orlando",
@@ -911,7 +891,7 @@
    "live": true,
    "state": "enroute",
    "arr": "2026-12-18T13:53:00Z",
-   "miles": 351.9
+   "miles": 338.2
   },
   {
    "no": "64",
@@ -1046,9 +1026,9 @@
  ],
  "weather": {
   "temp": 34,
-  "desc": "Partly Cloudy",
-  "at": "2026-12-18T05:30:00Z",
-  "wind": "S 8 mph",
-  "feels": 27
+  "desc": "Mostly Cloudy",
+  "at": "2026-12-18T06:00:00Z",
+  "wind": "S 11 mph",
+  "feels": 25
  }
 }
