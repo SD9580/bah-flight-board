@@ -1,17 +1,7 @@
 {
- "updated": "2026-12-18T12:34:49Z",
+ "updated": "2026-12-18T12:48:06Z",
  "source": "buffaloairport.com",
  "dep": [
-  {
-   "type": "passenger",
-   "code": "WN",
-   "flight": "WN 839",
-   "city": "Orlando",
-   "gate": "19",
-   "sched": "2026-12-18T10:35:00Z",
-   "est": "2026-12-18T10:27:00Z",
-   "cancelled": false
-  },
   {
    "type": "passenger",
    "code": "DL",
@@ -459,7 +449,7 @@
    "city": "Orlando",
    "gate": "8",
    "sched": "2026-12-18T18:55:00Z",
-   "est": "2026-12-18T18:55:00Z",
+   "est": "2026-12-18T19:05:00Z",
    "cancelled": false
   },
   {
@@ -691,6 +681,26 @@
    "sched": "2026-12-19T00:25:00Z",
    "est": "2026-12-19T00:25:00Z",
    "cancelled": false
+  },
+  {
+   "type": "passenger",
+   "code": "DL",
+   "flight": "DL 4120",
+   "city": "Detroit",
+   "gate": "",
+   "sched": "2026-12-19T00:40:00Z",
+   "est": "2026-12-19T00:40:00Z",
+   "cancelled": false
+  },
+  {
+   "type": "passenger",
+   "code": "AA",
+   "flight": "AA 799",
+   "city": "Charlotte",
+   "gate": "5",
+   "sched": "2026-12-19T00:47:00Z",
+   "est": "2026-12-19T00:47:00Z",
+   "cancelled": false
   }
  ],
  "arr": [
@@ -731,7 +741,7 @@
    "city": "Detroit",
    "gate": "25",
    "sched": "2026-12-18T13:34:00Z",
-   "est": "2026-12-18T13:18:00Z",
+   "est": "2026-12-18T13:33:00Z",
    "cancelled": false
   },
   {
@@ -761,7 +771,7 @@
    "city": "New York-LGA",
    "gate": "23",
    "sched": "2026-12-18T14:19:00Z",
-   "est": "2026-12-18T14:01:00Z",
+   "est": "2026-12-18T14:05:00Z",
    "cancelled": false
   },
   {
@@ -791,7 +801,7 @@
    "city": "New York-JFK",
    "gate": "7",
    "sched": "2026-12-18T14:59:00Z",
-   "est": "2026-12-18T14:51:00Z",
+   "est": "2026-12-18T15:02:00Z",
    "cancelled": false
   },
   {
@@ -811,7 +821,7 @@
    "city": "Fort Lauderdale",
    "gate": "8",
    "sched": "2026-12-18T15:09:00Z",
-   "est": "2026-12-18T14:56:00Z",
+   "est": "2026-12-18T15:01:00Z",
    "cancelled": false
   },
   {
@@ -821,7 +831,7 @@
    "city": "Chicago-O'Hare",
    "gate": "6",
    "sched": "2026-12-18T15:17:00Z",
-   "est": "2026-12-18T15:05:00Z",
+   "est": "2026-12-18T15:03:00Z",
    "cancelled": false
   },
   {
@@ -831,7 +841,7 @@
    "city": "Charlotte",
    "gate": "5",
    "sched": "2026-12-18T15:40:00Z",
-   "est": "2026-12-18T15:40:00Z",
+   "est": "2026-12-18T15:42:00Z",
    "cancelled": false
   },
   {
@@ -911,7 +921,7 @@
    "city": "Baltimore",
    "gate": "18",
    "sched": "2026-12-18T16:40:00Z",
-   "est": "2026-12-18T16:40:00Z",
+   "est": "2026-12-18T16:33:00Z",
    "cancelled": false
   },
   {
