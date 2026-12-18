@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T05:00:35Z",
+ "updated": "2026-12-18T05:14:09Z",
  "source": "buffaloairport.com",
  "dep": [
   {
@@ -411,6 +411,36 @@
    "sched": "2026-12-18T16:56:00Z",
    "est": "2026-12-18T16:56:00Z",
    "cancelled": false
+  },
+  {
+   "type": "passenger",
+   "code": "DL",
+   "flight": "DL 5695",
+   "city": "Detroit",
+   "gate": "",
+   "sched": "2026-12-18T17:05:00Z",
+   "est": "2026-12-18T17:05:00Z",
+   "cancelled": false
+  },
+  {
+   "type": "passenger",
+   "code": "B6",
+   "flight": "B6 2901",
+   "city": "New York-JFK",
+   "gate": "7",
+   "sched": "2026-12-18T17:05:00Z",
+   "est": "2026-12-18T17:05:00Z",
+   "cancelled": false
+  },
+  {
+   "type": "passenger",
+   "code": "DL",
+   "flight": "DL 1384",
+   "city": "Atlanta",
+   "gate": "25",
+   "sched": "2026-12-18T17:11:00Z",
+   "est": "2026-12-18T17:11:00Z",
+   "cancelled": false
   }
  ],
  "arr": [
@@ -422,26 +452,6 @@
    "gate": "12",
    "sched": "2026-12-18T01:47:00Z",
    "est": "2026-12-18T03:54:00Z",
-   "cancelled": false
-  },
-  {
-   "type": "passenger",
-   "code": "AA",
-   "flight": "AA 4743",
-   "city": "Boston",
-   "gate": "1",
-   "sched": "2026-12-18T02:58:00Z",
-   "est": "2026-12-18T03:08:00Z",
-   "cancelled": false
-  },
-  {
-   "type": "passenger",
-   "code": "AA",
-   "flight": "AA 4772",
-   "city": "New York-LGA",
-   "gate": "2",
-   "sched": "2026-12-18T03:07:00Z",
-   "est": "2026-12-18T03:03:00Z",
    "cancelled": false
   },
   {
@@ -501,7 +511,7 @@
    "city": "Orlando",
    "gate": "16",
    "sched": "2026-12-18T04:25:00Z",
-   "est": "2026-12-18T05:10:00Z",
+   "est": "2026-12-18T05:07:00Z",
    "cancelled": false
   },
   {
@@ -531,7 +541,7 @@
    "city": "Baltimore",
    "gate": "15",
    "sched": "2026-12-18T04:50:00Z",
-   "est": "2026-12-18T05:03:00Z",
+   "est": "2026-12-18T05:02:00Z",
    "cancelled": false
   },
   {
@@ -551,7 +561,7 @@
    "city": "Orlando",
    "gate": "9",
    "sched": "2026-12-18T04:56:00Z",
-   "est": "2026-12-18T05:00:00Z",
+   "est": "2026-12-18T05:02:00Z",
    "cancelled": false
   },
   {
@@ -571,7 +581,7 @@
    "city": "Atlanta",
    "gate": "22",
    "sched": "2026-12-18T05:04:00Z",
-   "est": "2026-12-18T04:58:00Z",
+   "est": "2026-12-18T04:59:00Z",
    "cancelled": false
   },
   {
@@ -1010,7 +1020,7 @@
  "weather": {
   "temp": 34,
   "desc": "Mostly Cloudy",
-  "at": "2026-12-18T04:30:00Z",
+  "at": "2026-12-18T04:55:00Z",
   "wind": "S 8 mph",
   "feels": 27
  }
