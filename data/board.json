@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T08:20:59Z",
+ "updated": "2026-12-18T08:34:16Z",
  "source": "buffaloairport.com",
  "dep": [
   {
@@ -541,6 +541,26 @@
    "sched": "2026-12-18T20:17:00Z",
    "est": "2026-12-18T20:17:00Z",
    "cancelled": false
+  },
+  {
+   "type": "passenger",
+   "code": "WN",
+   "flight": "WN 298",
+   "city": "Chicago-Midway",
+   "gate": "18",
+   "sched": "2026-12-18T20:25:00Z",
+   "est": "2026-12-18T20:35:00Z",
+   "cancelled": false
+  },
+  {
+   "type": "passenger",
+   "code": "AA",
+   "flight": "AA 3962",
+   "city": "Charlotte",
+   "gate": "5",
+   "sched": "2026-12-18T20:27:00Z",
+   "est": "2026-12-18T20:27:00Z",
+   "cancelled": false
   }
  ],
  "arr": [
@@ -556,22 +576,12 @@
   },
   {
    "type": "passenger",
-   "code": "AA",
-   "flight": "AA 3765",
-   "city": "Miami",
-   "gate": "4",
-   "sched": "2026-12-18T04:49:00Z",
-   "est": "2026-12-18T06:32:00Z",
-   "cancelled": false
-  },
-  {
-   "type": "passenger",
    "code": "B6",
    "flight": "B6 492",
    "city": "Los Angeles",
    "gate": "8",
    "sched": "2026-12-18T12:25:00Z",
-   "est": "2026-12-18T12:48:00Z",
+   "est": "2026-12-18T13:05:00Z",
    "cancelled": false
   },
   {
@@ -932,7 +942,8 @@
    "to": "New York",
    "sched": "2026-12-18T09:45:00Z",
    "late": 0,
-   "live": false
+   "live": true,
+   "state": "enroute"
   },
   {
    "no": "284",
