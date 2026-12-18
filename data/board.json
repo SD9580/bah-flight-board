@@ -1,27 +1,7 @@
 {
- "updated": "2026-12-18T23:29:49Z",
+ "updated": "2026-12-18T23:43:08Z",
  "source": "buffaloairport.com",
  "dep": [
-  {
-   "type": "passenger",
-   "code": "WN",
-   "flight": "WN 298",
-   "city": "Chicago-Midway",
-   "gate": "15",
-   "sched": "2026-12-18T20:25:00Z",
-   "est": "2026-12-18T21:36:00Z",
-   "cancelled": false
-  },
-  {
-   "type": "passenger",
-   "code": "WN",
-   "flight": "WN 1973",
-   "city": "Nashville",
-   "gate": "18",
-   "sched": "2026-12-18T21:30:00Z",
-   "est": "2026-12-18T21:29:00Z",
-   "cancelled": false
-  },
   {
    "type": "passenger",
    "code": "UA",
@@ -119,7 +99,7 @@
    "city": "Atlanta",
    "gate": "25",
    "sched": "2026-12-18T23:41:00Z",
-   "est": "2026-12-18T23:41:00Z",
+   "est": "2026-12-18T23:31:00Z",
    "cancelled": false
   },
   {
@@ -139,7 +119,7 @@
    "city": "Chicago-O'Hare",
    "gate": "6",
    "sched": "2026-12-19T00:01:00Z",
-   "est": "2026-12-19T00:01:00Z",
+   "est": "2026-12-18T23:46:00Z",
    "cancelled": false
   },
   {
@@ -149,7 +129,7 @@
    "city": "Chicago-Midway",
    "gate": "15",
    "sched": "2026-12-19T00:25:00Z",
-   "est": "2026-12-19T00:26:00Z",
+   "est": "2026-12-19T00:27:00Z",
    "cancelled": false
   },
   {
@@ -159,7 +139,7 @@
    "city": "Detroit",
    "gate": "25",
    "sched": "2026-12-19T00:40:00Z",
-   "est": "2026-12-19T01:03:00Z",
+   "est": "2026-12-19T02:31:00Z",
    "cancelled": false
   },
   {
@@ -341,6 +321,16 @@
    "sched": "2026-12-19T11:25:00Z",
    "est": "2026-12-19T11:25:00Z",
    "cancelled": false
+  },
+  {
+   "type": "passenger",
+   "code": "UA",
+   "flight": "UA 1246",
+   "city": "Chicago-O'Hare",
+   "gate": "",
+   "sched": "2026-12-19T11:30:00Z",
+   "est": "2026-12-19T11:30:00Z",
+   "cancelled": false
   }
  ],
  "arr": [
@@ -451,7 +441,7 @@
    "city": "Charlotte",
    "gate": "5",
    "sched": "2026-12-18T23:50:00Z",
-   "est": "2026-12-18T23:48:00Z",
+   "est": "2026-12-18T23:50:00Z",
    "cancelled": false
   },
   {
@@ -461,7 +451,7 @@
    "city": "Baltimore",
    "gate": "15",
    "sched": "2026-12-18T23:50:00Z",
-   "est": "2026-12-18T23:50:00Z",
+   "est": "2026-12-18T23:52:00Z",
    "cancelled": false
   },
   {
@@ -481,7 +471,7 @@
    "city": "Detroit",
    "gate": "25",
    "sched": "2026-12-19T00:00:00Z",
-   "est": "2026-12-19T00:34:00Z",
+   "est": "2026-12-19T02:01:00Z",
    "cancelled": false
   },
   {
@@ -621,7 +611,7 @@
    "city": "Dallas/Ft Worth",
    "gate": "6",
    "sched": "2026-12-19T03:48:00Z",
-   "est": "2026-12-19T03:48:00Z",
+   "est": "2026-12-19T03:47:00Z",
    "cancelled": false
   },
   {
