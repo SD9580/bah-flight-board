@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T09:41:03Z",
+ "updated": "2026-12-18T09:54:40Z",
  "source": "buffaloairport.com",
  "dep": [
   {
@@ -591,6 +591,16 @@
    "sched": "2026-12-18T21:30:00Z",
    "est": "2026-12-18T21:30:00Z",
    "cancelled": false
+  },
+  {
+   "type": "passenger",
+   "code": "UA",
+   "flight": "UA 4418",
+   "city": "Newark",
+   "gate": "",
+   "sched": "2026-12-18T21:47:00Z",
+   "est": "2026-12-18T21:47:00Z",
+   "cancelled": false
   }
  ],
  "arr": [
@@ -983,6 +993,16 @@
    "sched": "2026-12-18T21:04:00Z",
    "est": "2026-12-18T21:04:00Z",
    "cancelled": false
+  },
+  {
+   "type": "passenger",
+   "code": "UA",
+   "flight": "UA 5693",
+   "city": "Chicago-O'Hare",
+   "gate": "",
+   "sched": "2026-12-18T21:52:00Z",
+   "est": "2026-12-18T21:52:00Z",
+   "cancelled": false
   }
  ],
  "trains": [
@@ -1015,7 +1035,7 @@
    "live": true,
    "state": "enroute",
    "arr": "2026-12-18T13:53:00Z",
-   "miles": 208.7
+   "miles": 203.9
   },
   {
    "no": "64",
