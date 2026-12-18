@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T06:20:30Z",
+ "updated": "2026-12-18T06:33:59Z",
  "source": "buffaloairport.com",
  "dep": [
   {
@@ -521,7 +521,7 @@
    "city": "Miami",
    "gate": "4",
    "sched": "2026-12-18T04:49:00Z",
-   "est": "2026-12-18T06:19:00Z",
+   "est": "2026-12-18T06:28:00Z",
    "cancelled": false
   },
   {
@@ -863,6 +863,16 @@
    "sched": "2026-12-18T18:04:00Z",
    "est": "2026-12-18T18:04:00Z",
    "cancelled": false
+  },
+  {
+   "type": "passenger",
+   "code": "DL",
+   "flight": "DL 5820",
+   "city": "New York-LGA",
+   "gate": "23",
+   "sched": "2026-12-18T18:29:00Z",
+   "est": "2026-12-18T18:24:00Z",
+   "cancelled": false
   }
  ],
  "trains": [
@@ -891,7 +901,7 @@
    "live": true,
    "state": "enroute",
    "arr": "2026-12-18T13:53:00Z",
-   "miles": 338.2
+   "miles": 333.3
   },
   {
    "no": "64",
