@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T10:48:15Z",
+ "updated": "2026-12-18T11:01:36Z",
  "source": "buffaloairport.com",
  "dep": [
   {
@@ -59,7 +59,7 @@
    "city": "New York-LGA",
    "gate": "20",
    "sched": "2026-12-18T11:00:00Z",
-   "est": "2026-12-18T11:00:00Z",
+   "est": "2026-12-18T10:48:00Z",
    "cancelled": false
   },
   {
@@ -69,7 +69,7 @@
    "city": "Orlando",
    "gate": "9",
    "sched": "2026-12-18T11:00:00Z",
-   "est": "2026-12-18T11:00:00Z",
+   "est": "2026-12-18T10:48:00Z",
    "cancelled": false
   },
   {
@@ -79,7 +79,7 @@
    "city": "New York-JFK",
    "gate": "8",
    "sched": "2026-12-18T11:00:00Z",
-   "est": "2026-12-18T11:00:00Z",
+   "est": "2026-12-18T10:52:00Z",
    "cancelled": false
   },
   {
@@ -89,7 +89,7 @@
    "city": "Charlotte",
    "gate": "5",
    "sched": "2026-12-18T11:01:00Z",
-   "est": "2026-12-18T11:01:00Z",
+   "est": "2026-12-18T10:51:00Z",
    "cancelled": false
   },
   {
@@ -671,7 +671,7 @@
    "city": "Detroit",
    "gate": "25",
    "sched": "2026-12-18T13:34:00Z",
-   "est": "2026-12-18T13:34:00Z",
+   "est": "2026-12-18T13:01:00Z",
    "cancelled": false
   },
   {
@@ -681,7 +681,7 @@
    "city": "Tampa",
    "gate": "16",
    "sched": "2026-12-18T13:40:00Z",
-   "est": "2026-12-18T13:29:00Z",
+   "est": "2026-12-18T13:19:00Z",
    "cancelled": false
   },
   {
@@ -691,7 +691,7 @@
    "city": "Tampa",
    "gate": "3",
    "sched": "2026-12-18T13:52:00Z",
-   "est": "2026-12-18T13:35:00Z",
+   "est": "2026-12-18T13:28:00Z",
    "cancelled": false
   },
   {
@@ -1093,6 +1093,16 @@
    "sched": "2026-12-18T22:48:00Z",
    "est": "2026-12-18T22:48:00Z",
    "cancelled": false
+  },
+  {
+   "type": "passenger",
+   "code": "WN",
+   "flight": "WN 854",
+   "city": "Phoenix",
+   "gate": "18",
+   "sched": "2026-12-18T23:00:00Z",
+   "est": "2026-12-18T23:30:00Z",
+   "cancelled": false
   }
  ],
  "trains": [
@@ -1115,7 +1125,7 @@
    "live": true,
    "state": "enroute",
    "arr": "2026-12-18T13:53:00Z",
-   "miles": 180.1
+   "miles": 173.7
   },
   {
    "no": "64",
@@ -1277,10 +1287,10 @@
   }
  ],
  "weather": {
-  "temp": 36,
-  "desc": "Light Snow",
-  "at": "2026-12-18T10:00:00Z",
-  "wind": "S 14 mph",
-  "feels": 27
+  "temp": 34,
+  "desc": "Light Snow and Fog/Mist",
+  "at": "2026-12-18T10:40:00Z",
+  "wind": "SW 9 mph",
+  "feels": 26
  }
 }
