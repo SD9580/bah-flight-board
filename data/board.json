@@ -1,17 +1,7 @@
 {
- "updated": "2026-12-18T18:35:12Z",
+ "updated": "2026-12-18T18:48:30Z",
  "source": "buffaloairport.com",
  "dep": [
-  {
-   "type": "passenger",
-   "code": "AA",
-   "flight": "AA 5868",
-   "city": "Philadelphia",
-   "gate": "4",
-   "sched": "2026-12-18T16:24:00Z",
-   "est": "2026-12-18T16:39:00Z",
-   "cancelled": false
-  },
   {
    "type": "passenger",
    "code": "DL",
@@ -20,16 +10,6 @@
    "gate": "25",
    "sched": "2026-12-18T16:24:00Z",
    "est": "2026-12-18T18:26:00Z",
-   "cancelled": false
-  },
-  {
-   "type": "passenger",
-   "code": "WN",
-   "flight": "WN 1323",
-   "city": "Baltimore",
-   "gate": "16",
-   "sched": "2026-12-18T16:35:00Z",
-   "est": "2026-12-18T16:39:00Z",
    "cancelled": false
   },
   {
@@ -119,7 +99,7 @@
    "city": "Chicago-O'Hare",
    "gate": "12",
    "sched": "2026-12-18T18:38:00Z",
-   "est": "2026-12-18T18:38:00Z",
+   "est": "2026-12-18T18:41:00Z",
    "cancelled": false
   },
   {
@@ -169,7 +149,7 @@
    "city": "Baltimore",
    "gate": "16",
    "sched": "2026-12-18T20:05:00Z",
-   "est": "2026-12-18T20:16:00Z",
+   "est": "2026-12-18T20:17:00Z",
    "cancelled": false
   },
   {
@@ -189,7 +169,7 @@
    "city": "Chicago-Midway",
    "gate": "18",
    "sched": "2026-12-18T20:25:00Z",
-   "est": "2026-12-18T20:55:00Z",
+   "est": "2026-12-18T21:57:00Z",
    "cancelled": false
   },
   {
@@ -219,7 +199,7 @@
    "city": "Dallas",
    "gate": "16",
    "sched": "2026-12-18T21:10:00Z",
-   "est": "2026-12-18T21:12:00Z",
+   "est": "2026-12-18T21:13:00Z",
    "cancelled": false
   },
   {
@@ -446,16 +426,6 @@
   },
   {
    "type": "passenger",
-   "code": "WN",
-   "flight": "WN 1374",
-   "city": "Baltimore",
-   "gate": "18",
-   "sched": "2026-12-18T16:40:00Z",
-   "est": "2026-12-18T16:34:00Z",
-   "cancelled": false
-  },
-  {
-   "type": "passenger",
    "code": "AA",
    "flight": "AA 3987",
    "city": "DC-Reagan",
@@ -541,7 +511,7 @@
    "city": "Dallas",
    "gate": "16",
    "sched": "2026-12-18T19:25:00Z",
-   "est": "2026-12-18T19:36:00Z",
+   "est": "2026-12-18T19:37:00Z",
    "cancelled": false
   },
   {
@@ -561,7 +531,7 @@
    "city": "Baltimore",
    "gate": "18",
    "sched": "2026-12-18T19:50:00Z",
-   "est": "2026-12-18T20:20:00Z",
+   "est": "2026-12-18T21:22:00Z",
    "cancelled": false
   },
   {
@@ -591,7 +561,7 @@
    "city": "Philadelphia",
    "gate": "4",
    "sched": "2026-12-18T20:11:00Z",
-   "est": "2026-12-18T19:58:00Z",
+   "est": "2026-12-18T19:57:00Z",
    "cancelled": false
   },
   {
@@ -601,7 +571,7 @@
    "city": "Chicago-Midway",
    "gate": "16",
    "sched": "2026-12-18T20:35:00Z",
-   "est": "2026-12-18T20:37:00Z",
+   "est": "2026-12-18T20:38:00Z",
    "cancelled": false
   },
   {
@@ -611,7 +581,7 @@
    "city": "Tampa",
    "gate": "18",
    "sched": "2026-12-18T20:55:00Z",
-   "est": "2026-12-18T20:46:00Z",
+   "est": "2026-12-18T20:45:00Z",
    "cancelled": false
   },
   {
@@ -631,7 +601,7 @@
    "city": "Chicago-O'Hare",
    "gate": "",
    "sched": "2026-12-18T21:52:00Z",
-   "est": "2026-12-18T21:52:00Z",
+   "est": "2026-12-18T21:48:00Z",
    "cancelled": false
   },
   {
@@ -641,7 +611,7 @@
    "city": "Orlando",
    "gate": "15",
    "sched": "2026-12-18T21:55:00Z",
-   "est": "2026-12-18T21:50:00Z",
+   "est": "2026-12-18T21:49:00Z",
    "cancelled": false
   },
   {
@@ -861,7 +831,7 @@
    "city": "Las Vegas",
    "gate": "",
    "sched": "2026-12-19T03:00:00Z",
-   "est": "2026-12-19T03:00:00Z",
+   "est": "2026-12-19T02:58:00Z",
    "cancelled": false
   },
   {
@@ -1031,11 +1001,11 @@
    "name": "Maple Leaf",
    "to": "Toronto",
    "sched": "2026-12-18T20:19:00Z",
-   "late": 16,
+   "late": 23,
    "live": true,
    "state": "enroute",
-   "arr": "2026-12-18T20:33:00Z",
-   "miles": 129.8
+   "arr": "2026-12-18T20:40:00Z",
+   "miles": 121.6
   },
   {
    "no": "281",
@@ -1046,7 +1016,7 @@
    "live": true,
    "state": "enroute",
    "arr": "2026-12-18T23:34:00Z",
-   "miles": 252.0
+   "miles": 241.9
   },
   {
    "no": "283",
@@ -1057,7 +1027,7 @@
    "live": true,
    "state": "enroute",
    "arr": "2026-12-19T02:21:00Z",
-   "miles": 284.5
+   "miles": 283.1
   },
   {
    "no": "49",
@@ -1197,8 +1167,8 @@
  "weather": {
   "temp": 37,
   "desc": "Cloudy",
-  "at": "2026-12-18T18:10:00Z",
-  "wind": "W 11 mph",
-  "feels": 30
+  "at": "2026-12-18T18:20:00Z",
+  "wind": "W 14 mph",
+  "feels": 29
  }
 }
