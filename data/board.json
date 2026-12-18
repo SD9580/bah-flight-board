@@ -1,17 +1,7 @@
 {
- "updated": "2026-12-18T01:27:04Z",
+ "updated": "2026-12-18T01:40:23Z",
  "source": "buffaloairport.com",
  "dep": [
-  {
-   "type": "passenger",
-   "code": "AA",
-   "flight": "AA 4496",
-   "city": "New York-LGA",
-   "gate": "5",
-   "sched": "2026-12-17T23:07:00Z",
-   "est": "2026-12-17T23:38:00Z",
-   "cancelled": false
-  },
   {
    "type": "passenger",
    "code": "F9",
@@ -99,7 +89,7 @@
    "city": "Charlotte",
    "gate": "6",
    "sched": "2026-12-18T00:47:00Z",
-   "est": "2026-12-18T01:34:00Z",
+   "est": "2026-12-18T01:28:00Z",
    "cancelled": false
   },
   {
@@ -129,7 +119,7 @@
    "city": "New York-JFK",
    "gate": "8",
    "sched": "2026-12-18T01:00:00Z",
-   "est": "2026-12-18T02:26:00Z",
+   "est": "2026-12-18T02:46:00Z",
    "cancelled": false
   },
   {
@@ -149,7 +139,7 @@
    "city": "DC-Reagan",
    "gate": "4",
    "sched": "2026-12-18T01:09:00Z",
-   "est": "2026-12-18T01:38:00Z",
+   "est": "2026-12-18T01:33:00Z",
    "cancelled": false
   },
   {
@@ -371,19 +361,19 @@
    "sched": "2026-12-18T13:15:00Z",
    "est": "2026-12-18T13:15:00Z",
    "cancelled": false
+  },
+  {
+   "type": "passenger",
+   "code": "WN",
+   "flight": "WN 1316",
+   "city": "Denver",
+   "gate": "18",
+   "sched": "2026-12-18T13:35:00Z",
+   "est": "2026-12-18T13:35:00Z",
+   "cancelled": false
   }
  ],
  "arr": [
-  {
-   "type": "passenger",
-   "code": "F9",
-   "flight": "F9 1692",
-   "city": "Orlando",
-   "gate": "3",
-   "sched": "2026-12-17T22:40:00Z",
-   "est": "2026-12-17T23:28:00Z",
-   "cancelled": false
-  },
   {
    "type": "passenger",
    "code": "WN",
@@ -431,7 +421,7 @@
    "city": "New York-JFK",
    "gate": "8",
    "sched": "2026-12-17T23:58:00Z",
-   "est": "2026-12-18T02:01:00Z",
+   "est": "2026-12-18T02:06:00Z",
    "cancelled": false
   },
   {
@@ -541,7 +531,7 @@
    "city": "Chicago-Midway",
    "gate": "19",
    "sched": "2026-12-18T02:15:00Z",
-   "est": "2026-12-18T02:30:00Z",
+   "est": "2026-12-18T02:32:00Z",
    "cancelled": false
   },
   {
@@ -551,7 +541,7 @@
    "city": "Boston",
    "gate": "1",
    "sched": "2026-12-18T02:58:00Z",
-   "est": "2026-12-18T02:43:00Z",
+   "est": "2026-12-18T02:37:00Z",
    "cancelled": false
   },
   {
@@ -561,7 +551,7 @@
    "city": "New York-LGA",
    "gate": "2",
    "sched": "2026-12-18T03:07:00Z",
-   "est": "2026-12-18T02:39:00Z",
+   "est": "2026-12-18T02:36:00Z",
    "cancelled": false
   },
   {
@@ -571,7 +561,7 @@
    "city": "Denver",
    "gate": "10",
    "sched": "2026-12-18T03:45:00Z",
-   "est": "2026-12-18T04:22:00Z",
+   "est": "2026-12-18T04:35:00Z",
    "cancelled": false
   },
   {
@@ -621,7 +611,7 @@
    "city": "Orlando",
    "gate": "16",
    "sched": "2026-12-18T04:25:00Z",
-   "est": "2026-12-18T05:00:00Z",
+   "est": "2026-12-18T04:56:00Z",
    "cancelled": false
   },
   {
@@ -691,7 +681,7 @@
    "city": "Atlanta",
    "gate": "22",
    "sched": "2026-12-18T05:04:00Z",
-   "est": "2026-12-18T04:59:00Z",
+   "est": "2026-12-18T05:01:00Z",
    "cancelled": false
   },
   {
@@ -711,7 +701,7 @@
    "city": "Tampa",
    "gate": "18",
    "sched": "2026-12-18T06:05:00Z",
-   "est": "2026-12-18T06:23:00Z",
+   "est": "2026-12-18T06:05:00Z",
    "cancelled": false
   },
   {
@@ -743,6 +733,26 @@
    "sched": "2026-12-18T13:26:00Z",
    "est": "2026-12-18T13:26:00Z",
    "cancelled": false
+  },
+  {
+   "type": "passenger",
+   "code": "DL",
+   "flight": "DL 4639",
+   "city": "Detroit",
+   "gate": "25",
+   "sched": "2026-12-18T13:34:00Z",
+   "est": "2026-12-18T13:34:00Z",
+   "cancelled": false
+  },
+  {
+   "type": "passenger",
+   "code": "WN",
+   "flight": "WN 714",
+   "city": "Tampa",
+   "gate": "16",
+   "sched": "2026-12-18T13:40:00Z",
+   "est": "2026-12-18T13:40:00Z",
+   "cancelled": false
   }
  ],
  "trains": [
@@ -751,11 +761,11 @@
    "name": "Empire Service",
    "to": "Niagara Falls",
    "sched": "2026-12-18T02:21:00Z",
-   "late": 2,
+   "late": 0,
    "live": true,
    "state": "enroute",
    "arr": "2026-12-18T02:21:00Z",
-   "miles": 59.2
+   "miles": 47.3
   },
   {
    "no": "49",
@@ -766,7 +776,7 @@
    "live": true,
    "state": "enroute",
    "arr": "2026-12-18T05:29:00Z",
-   "miles": 195.5
+   "miles": 183.7
   },
   {
    "no": "280",
@@ -911,8 +921,8 @@
  ],
  "weather": {
   "temp": 34,
-  "desc": "Mostly Cloudy",
-  "at": "2026-12-18T01:00:00Z",
+  "desc": "Partly Cloudy",
+  "at": "2026-12-18T01:20:00Z",
   "wind": "S 9 mph",
   "feels": 26
  }
