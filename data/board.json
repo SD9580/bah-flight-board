@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T07:41:40Z",
+ "updated": "2026-12-19T07:54:57Z",
  "source": "buffaloairport.com",
  "dep": [
   {
@@ -289,7 +289,7 @@
    "city": "Boston",
    "gate": "8",
    "sched": "2026-12-19T15:50:00Z",
-   "est": "2026-12-19T15:50:00Z",
+   "est": "2026-12-19T16:49:00Z",
    "cancelled": false
   },
   {
@@ -451,6 +451,36 @@
    "sched": "2026-12-19T19:00:00Z",
    "est": "2026-12-19T19:00:00Z",
    "cancelled": false
+  },
+  {
+   "type": "passenger",
+   "code": "WN",
+   "flight": "WN 620",
+   "city": "Orlando",
+   "gate": "16",
+   "sched": "2026-12-19T19:45:00Z",
+   "est": "2026-12-19T19:45:00Z",
+   "cancelled": false
+  },
+  {
+   "type": "passenger",
+   "code": "UA",
+   "flight": "UA 4291",
+   "city": "DC-Dulles",
+   "gate": "",
+   "sched": "2026-12-19T19:50:00Z",
+   "est": "2026-12-19T19:50:00Z",
+   "cancelled": false
+  },
+  {
+   "type": "passenger",
+   "code": "AA",
+   "flight": "AA 4496",
+   "city": "New York-LGA",
+   "gate": "5",
+   "sched": "2026-12-19T19:54:00Z",
+   "est": "2026-12-19T19:54:00Z",
+   "cancelled": false
   }
  ],
  "arr": [
@@ -461,7 +491,7 @@
    "city": "New York-JFK",
    "gate": "8",
    "sched": "2026-12-19T04:47:00Z",
-   "est": "2026-12-19T07:43:00Z",
+   "est": "2026-12-19T07:40:00Z",
    "cancelled": false
   },
   {
@@ -531,7 +561,7 @@
    "city": "New York-JFK",
    "gate": "8",
    "sched": "2026-12-19T14:59:00Z",
-   "est": "2026-12-19T14:59:00Z",
+   "est": "2026-12-19T16:04:00Z",
    "cancelled": false
   },
   {
@@ -771,7 +801,7 @@
    "live": true,
    "state": "enroute",
    "arr": "2026-12-19T13:53:00Z",
-   "miles": 270.5
+   "miles": 262.5
   },
   {
    "no": "64",
