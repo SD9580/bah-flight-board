@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T14:08:19Z",
+ "updated": "2026-12-19T14:21:33Z",
  "source": "buffaloairport.com",
  "dep": [
   {
@@ -10,16 +10,6 @@
    "gate": "11",
    "sched": "2026-12-19T11:00:00Z",
    "est": "2026-12-19T13:53:00Z",
-   "cancelled": false
-  },
-  {
-   "type": "passenger",
-   "code": "AA",
-   "flight": "AA 2405",
-   "city": "Dallas/Ft Worth",
-   "gate": "6",
-   "sched": "2026-12-19T12:03:00Z",
-   "est": "2026-12-19T12:20:00Z",
    "cancelled": false
   },
   {
@@ -97,7 +87,7 @@
    "code": "AA",
    "flight": "AA 4969",
    "city": "Chicago-O'Hare",
-   "gate": "6",
+   "gate": "4",
    "sched": "2026-12-19T15:35:00Z",
    "est": "2026-12-19T15:49:00Z",
    "cancelled": false
@@ -119,7 +109,7 @@
    "city": "Boston",
    "gate": "8",
    "sched": "2026-12-19T15:50:00Z",
-   "est": "2026-12-19T16:21:00Z",
+   "est": "2026-12-19T16:22:00Z",
    "cancelled": false
   },
   {
@@ -531,7 +521,7 @@
    "city": "Tampa",
    "gate": "18",
    "sched": "2026-12-19T14:15:00Z",
-   "est": "2026-12-19T14:08:00Z",
+   "est": "2026-12-19T14:05:00Z",
    "cancelled": false
   },
   {
@@ -561,7 +551,7 @@
    "city": "New York-JFK",
    "gate": "8",
    "sched": "2026-12-19T14:59:00Z",
-   "est": "2026-12-19T15:36:00Z",
+   "est": "2026-12-19T15:37:00Z",
    "cancelled": false
   },
   {
@@ -569,9 +559,9 @@
    "code": "AA",
    "flight": "AA 4969",
    "city": "Chicago-O'Hare",
-   "gate": "6",
+   "gate": "4",
    "sched": "2026-12-19T15:05:00Z",
-   "est": "2026-12-19T15:29:00Z",
+   "est": "2026-12-19T15:23:00Z",
    "cancelled": false
   },
   {
@@ -611,7 +601,7 @@
    "city": "Philadelphia",
    "gate": "4",
    "sched": "2026-12-19T15:56:00Z",
-   "est": "2026-12-19T15:35:00Z",
+   "est": "2026-12-19T15:30:00Z",
    "cancelled": false
   },
   {
@@ -721,7 +711,7 @@
    "city": "Orlando",
    "gate": "8",
    "sched": "2026-12-19T18:04:00Z",
-   "est": "2026-12-19T19:15:00Z",
+   "est": "2026-12-19T19:17:00Z",
    "cancelled": false
   },
   {
@@ -1005,7 +995,7 @@
    "live": true,
    "state": "enroute",
    "arr": "2026-12-19T14:20:00Z",
-   "miles": 4.1
+   "miles": 2.0
   },
   {
    "no": "64",
@@ -1016,7 +1006,7 @@
    "live": true,
    "state": "enroute",
    "arr": "2026-12-19T17:36:00Z",
-   "miles": 63.8
+   "miles": 62.9
   },
   {
    "no": "63",
@@ -1027,7 +1017,7 @@
    "live": true,
    "state": "enroute",
    "arr": "2026-12-19T20:19:00Z",
-   "miles": 251.4
+   "miles": 251.6
   },
   {
    "no": "281",
