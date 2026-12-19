@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T21:55:33Z",
+ "updated": "2026-12-19T22:08:52Z",
  "source": "buffaloairport.com",
  "dep": [
   {
@@ -20,16 +20,6 @@
    "gate": "8",
    "sched": "2026-12-19T18:55:00Z",
    "est": "2026-12-19T20:14:00Z",
-   "cancelled": false
-  },
-  {
-   "type": "passenger",
-   "code": "WN",
-   "flight": "WN 620",
-   "city": "Orlando",
-   "gate": "16",
-   "sched": "2026-12-19T19:45:00Z",
-   "est": "2026-12-19T20:03:00Z",
    "cancelled": false
   },
   {
@@ -69,7 +59,7 @@
    "city": "Dallas",
    "gate": "18",
    "sched": "2026-12-19T21:30:00Z",
-   "est": "2026-12-19T21:52:00Z",
+   "est": "2026-12-19T22:03:00Z",
    "cancelled": false
   },
   {
@@ -79,7 +69,7 @@
    "city": "Phoenix",
    "gate": "16",
    "sched": "2026-12-19T22:00:00Z",
-   "est": "2026-12-19T22:41:00Z",
+   "est": "2026-12-19T22:43:00Z",
    "cancelled": false
   },
   {
@@ -241,6 +231,26 @@
    "sched": "2026-12-20T05:50:00Z",
    "est": "2026-12-20T05:50:00Z",
    "cancelled": false
+  },
+  {
+   "type": "passenger",
+   "code": "AA",
+   "flight": "AA 3733",
+   "city": "Miami",
+   "gate": "4",
+   "sched": "2026-12-20T10:00:00Z",
+   "est": "2026-12-20T10:00:00Z",
+   "cancelled": false
+  },
+  {
+   "type": "passenger",
+   "code": "WN",
+   "flight": "WN 852",
+   "city": "Tampa",
+   "gate": "15",
+   "sched": "2026-12-20T10:05:00Z",
+   "est": "2026-12-20T10:05:00Z",
+   "cancelled": false
   }
  ],
  "arr": [
@@ -301,7 +311,7 @@
    "city": "Detroit",
    "gate": "25",
    "sched": "2026-12-19T22:12:00Z",
-   "est": "2026-12-19T21:58:00Z",
+   "est": "2026-12-19T21:57:00Z",
    "cancelled": false
   },
   {
@@ -311,7 +321,7 @@
    "city": "New York-LGA",
    "gate": "23",
    "sched": "2026-12-19T22:19:00Z",
-   "est": "2026-12-19T21:56:00Z",
+   "est": "2026-12-19T21:59:00Z",
    "cancelled": false
   },
   {
@@ -341,7 +351,7 @@
    "city": "New York-LGA",
    "gate": "2",
    "sched": "2026-12-19T23:05:00Z",
-   "est": "2026-12-19T22:37:00Z",
+   "est": "2026-12-19T22:40:00Z",
    "cancelled": false
   },
   {
@@ -371,7 +381,7 @@
    "city": "Charlotte",
    "gate": "6",
    "sched": "2026-12-19T23:43:00Z",
-   "est": "2026-12-19T23:45:00Z",
+   "est": "2026-12-19T23:49:00Z",
    "cancelled": false
   },
   {
@@ -461,7 +471,7 @@
    "city": "Fort Lauderdale",
    "gate": "11",
    "sched": "2026-12-20T01:43:00Z",
-   "est": "2026-12-20T01:55:00Z",
+   "est": "2026-12-20T02:22:00Z",
    "cancelled": false
   },
   {
@@ -481,7 +491,7 @@
    "city": "San Juan",
    "gate": "7",
    "sched": "2026-12-20T02:47:00Z",
-   "est": "2026-12-20T05:49:00Z",
+   "est": "2026-12-20T05:29:00Z",
    "cancelled": false
   },
   {
@@ -531,7 +541,7 @@
    "city": "Dallas/Ft Worth",
    "gate": "6",
    "sched": "2026-12-20T03:47:00Z",
-   "est": "2026-12-20T03:47:00Z",
+   "est": "2026-12-20T04:15:00Z",
    "cancelled": false
   },
   {
@@ -651,7 +661,7 @@
    "city": "Las Vegas",
    "gate": "21",
    "sched": "2026-12-20T05:25:00Z",
-   "est": "2026-12-20T06:30:00Z",
+   "est": "2026-12-20T06:21:00Z",
    "cancelled": false
   },
   {
@@ -675,7 +685,7 @@
    "live": true,
    "state": "enroute",
    "arr": "2026-12-19T23:34:00Z",
-   "miles": 97.3
+   "miles": 88.9
   },
   {
    "no": "283",
@@ -686,7 +696,7 @@
    "live": true,
    "state": "enroute",
    "arr": "2026-12-20T02:21:00Z",
-   "miles": 228.1
+   "miles": 221.4
   },
   {
    "no": "49",
@@ -697,7 +707,7 @@
    "live": true,
    "state": "enroute",
    "arr": "2026-12-20T05:29:00Z",
-   "miles": 282.4
+   "miles": 275.5
   },
   {
    "no": "280",
