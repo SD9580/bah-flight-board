@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T04:48:56Z",
+ "updated": "2026-12-19T05:02:14Z",
  "source": "buffaloairport.com",
  "dep": [
   {
@@ -356,26 +356,6 @@
   },
   {
    "type": "passenger",
-   "code": "B6",
-   "flight": "B6 634",
-   "city": "San Juan",
-   "gate": "7",
-   "sched": "2026-12-19T02:47:00Z",
-   "est": "2026-12-19T03:00:00Z",
-   "cancelled": false
-  },
-  {
-   "type": "passenger",
-   "code": "AA",
-   "flight": "AA 4743",
-   "city": "Boston",
-   "gate": "3",
-   "sched": "2026-12-19T02:58:00Z",
-   "est": "2026-12-19T02:49:00Z",
-   "cancelled": false
-  },
-  {
-   "type": "passenger",
    "code": "WN",
    "flight": "WN 4469",
    "city": "Las Vegas",
@@ -491,7 +471,7 @@
    "city": "Baltimore",
    "gate": "15",
    "sched": "2026-12-19T04:50:00Z",
-   "est": "2026-12-19T04:56:00Z",
+   "est": "2026-12-19T04:58:00Z",
    "cancelled": false
   },
   {
@@ -511,7 +491,7 @@
    "city": "Orlando",
    "gate": "9",
    "sched": "2026-12-19T04:56:00Z",
-   "est": "2026-12-19T04:44:00Z",
+   "est": "2026-12-19T04:46:00Z",
    "cancelled": false
   },
   {
@@ -521,7 +501,7 @@
    "city": "Detroit",
    "gate": "23",
    "sched": "2026-12-19T05:01:00Z",
-   "est": "2026-12-19T04:49:00Z",
+   "est": "2026-12-19T04:52:00Z",
    "cancelled": false
   },
   {
@@ -541,7 +521,7 @@
    "city": "New York-JFK",
    "gate": "25",
    "sched": "2026-12-19T05:15:00Z",
-   "est": "2026-12-19T04:58:00Z",
+   "est": "2026-12-19T04:56:00Z",
    "cancelled": false
   },
   {
@@ -702,6 +682,26 @@
    "gate": "4",
    "sched": "2026-12-19T16:42:00Z",
    "est": "2026-12-19T16:42:00Z",
+   "cancelled": false
+  },
+  {
+   "type": "passenger",
+   "code": "AA",
+   "flight": "AA 4367",
+   "city": "Boston",
+   "gate": "6",
+   "sched": "2026-12-19T16:53:00Z",
+   "est": "2026-12-19T16:53:00Z",
+   "cancelled": false
+  },
+  {
+   "type": "passenger",
+   "code": "WN",
+   "flight": "WN 1928",
+   "city": "Baltimore",
+   "gate": "16",
+   "sched": "2026-12-19T16:55:00Z",
+   "est": "2026-12-19T16:55:00Z",
    "cancelled": false
   }
  ],
@@ -868,10 +868,10 @@
   }
  ],
  "weather": {
-  "temp": 30,
-  "desc": "Partly Cloudy",
-  "at": "2026-12-19T03:54:00Z",
-  "wind": "W 10 mph",
-  "feels": 21
+  "temp": 28,
+  "desc": "Mostly Clear",
+  "at": "2026-12-19T04:45:00Z",
+  "wind": "W 8 mph",
+  "feels": 20
  }
 }
