@@ -1,17 +1,7 @@
 {
- "updated": "2026-12-19T17:55:13Z",
+ "updated": "2026-12-19T18:08:30Z",
  "source": "buffaloairport.com",
  "dep": [
-  {
-   "type": "passenger",
-   "code": "AA",
-   "flight": "AA 4969",
-   "city": "Chicago-O'Hare",
-   "gate": "6",
-   "sched": "2026-12-19T15:35:00Z",
-   "est": "2026-12-19T16:02:00Z",
-   "cancelled": false
-  },
   {
    "type": "passenger",
    "code": "UA",
@@ -20,16 +10,6 @@
    "gate": "12",
    "sched": "2026-12-19T15:42:00Z",
    "est": "2026-12-19T17:17:00Z",
-   "cancelled": false
-  },
-  {
-   "type": "passenger",
-   "code": "B6",
-   "flight": "B6 716",
-   "city": "Boston",
-   "gate": "8",
-   "sched": "2026-12-19T15:50:00Z",
-   "est": "2026-12-19T16:03:00Z",
    "cancelled": false
   },
   {
@@ -109,7 +89,7 @@
    "city": "DC-Reagan",
    "gate": "4",
    "sched": "2026-12-19T17:19:00Z",
-   "est": "2026-12-19T17:51:00Z",
+   "est": "2026-12-19T17:59:00Z",
    "cancelled": false
   },
   {
@@ -217,7 +197,7 @@
    "code": "AA",
    "flight": "AA 4496",
    "city": "New York-LGA",
-   "gate": "5",
+   "gate": "6",
    "sched": "2026-12-19T19:54:00Z",
    "est": "2026-12-19T19:54:00Z",
    "cancelled": false
@@ -269,7 +249,7 @@
    "city": "Phoenix",
    "gate": "16",
    "sched": "2026-12-19T22:00:00Z",
-   "est": "2026-12-19T22:23:00Z",
+   "est": "2026-12-19T22:24:00Z",
    "cancelled": false
   },
   {
@@ -446,16 +426,6 @@
   },
   {
    "type": "passenger",
-   "code": "AA",
-   "flight": "AA 5868",
-   "city": "Philadelphia",
-   "gate": "4",
-   "sched": "2026-12-19T15:56:00Z",
-   "est": "2026-12-19T15:29:00Z",
-   "cancelled": false
-  },
-  {
-   "type": "passenger",
    "code": "DL",
    "flight": "DL 1384",
    "city": "Atlanta",
@@ -511,7 +481,7 @@
    "city": "Boston",
    "gate": "5",
    "sched": "2026-12-19T16:53:00Z",
-   "est": "2026-12-19T17:59:00Z",
+   "est": "2026-12-19T17:57:00Z",
    "cancelled": false
   },
   {
@@ -551,7 +521,7 @@
    "city": "Chicago-O'Hare",
    "gate": "12",
    "sched": "2026-12-19T18:03:00Z",
-   "est": "2026-12-19T18:00:00Z",
+   "est": "2026-12-19T17:58:00Z",
    "cancelled": false
   },
   {
@@ -579,9 +549,9 @@
    "code": "AA",
    "flight": "AA 4496",
    "city": "New York-LGA",
-   "gate": "5",
+   "gate": "6",
    "sched": "2026-12-19T18:51:00Z",
-   "est": "2026-12-19T18:26:00Z",
+   "est": "2026-12-19T18:21:00Z",
    "cancelled": false
   },
   {
@@ -611,7 +581,7 @@
    "city": "New York-JFK",
    "gate": "23",
    "sched": "2026-12-19T19:18:00Z",
-   "est": "2026-12-19T18:56:00Z",
+   "est": "2026-12-19T18:55:00Z",
    "cancelled": false
   },
   {
@@ -651,7 +621,7 @@
    "city": "Orlando",
    "gate": "16",
    "sched": "2026-12-19T21:20:00Z",
-   "est": "2026-12-19T21:43:00Z",
+   "est": "2026-12-19T21:44:00Z",
    "cancelled": false
   },
   {
@@ -671,7 +641,7 @@
    "city": "Fort Lauderdale",
    "gate": "15",
    "sched": "2026-12-19T22:05:00Z",
-   "est": "2026-12-19T22:01:00Z",
+   "est": "2026-12-19T21:58:00Z",
    "cancelled": false
   },
   {
@@ -701,7 +671,7 @@
    "city": "Sarasota",
    "gate": "18",
    "sched": "2026-12-19T22:30:00Z",
-   "est": "2026-12-19T22:30:00Z",
+   "est": "2026-12-19T22:26:00Z",
    "cancelled": false
   },
   {
@@ -1021,7 +991,7 @@
    "city": "Las Vegas",
    "gate": "",
    "sched": "2026-12-20T05:25:00Z",
-   "est": "2026-12-20T05:49:00Z",
+   "est": "2026-12-20T05:44:00Z",
    "cancelled": false
   },
   {
@@ -1037,16 +1007,6 @@
  ],
  "trains": [
   {
-   "no": "64",
-   "name": "Maple Leaf",
-   "to": "New York",
-   "sched": "2026-12-19T17:40:00Z",
-   "late": 6,
-   "live": true,
-   "state": "departed",
-   "arr": "2026-12-19T17:41:00Z"
-  },
-  {
    "no": "63",
    "name": "Maple Leaf",
    "to": "Toronto",
@@ -1055,7 +1015,7 @@
    "live": true,
    "state": "enroute",
    "arr": "2026-12-19T20:33:00Z",
-   "miles": 163.5
+   "miles": 148.7
   },
   {
    "no": "281",
@@ -1066,7 +1026,7 @@
    "live": true,
    "state": "enroute",
    "arr": "2026-12-19T23:34:00Z",
-   "miles": 253.8
+   "miles": 253.4
   },
   {
    "no": "283",
@@ -1214,10 +1174,10 @@
   }
  ],
  "weather": {
-  "temp": 30,
-  "desc": "Cloudy",
-  "at": "2026-12-19T16:55:00Z",
+  "temp": 31,
+  "desc": "Light Snow",
+  "at": "2026-12-19T17:41:00Z",
   "wind": "W 5 mph",
-  "feels": 25
+  "feels": 26
  }
 }
