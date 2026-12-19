@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T04:09:02Z",
+ "updated": "2026-12-19T04:22:21Z",
  "source": "buffaloairport.com",
  "dep": [
   {
@@ -441,7 +441,7 @@
    "city": "Chicago-O'Hare",
    "gate": "2",
    "sched": "2026-12-19T04:42:00Z",
-   "est": "2026-12-19T04:22:00Z",
+   "est": "2026-12-19T04:19:00Z",
    "cancelled": false
   },
   {
@@ -461,7 +461,7 @@
    "city": "Miami",
    "gate": "4",
    "sched": "2026-12-19T04:49:00Z",
-   "est": "2026-12-19T06:29:00Z",
+   "est": "2026-12-19T06:54:00Z",
    "cancelled": false
   },
   {
@@ -633,6 +633,26 @@
    "sched": "2026-12-19T15:56:00Z",
    "est": "2026-12-19T15:56:00Z",
    "cancelled": false
+  },
+  {
+   "type": "passenger",
+   "code": "DL",
+   "flight": "DL 1384",
+   "city": "Atlanta",
+   "gate": "25",
+   "sched": "2026-12-19T16:10:00Z",
+   "est": "2026-12-19T15:58:00Z",
+   "cancelled": false
+  },
+  {
+   "type": "passenger",
+   "code": "B6",
+   "flight": "B6 715",
+   "city": "Boston",
+   "gate": "7",
+   "sched": "2026-12-19T16:15:00Z",
+   "est": "2026-12-19T16:15:00Z",
+   "cancelled": false
   }
  ],
  "trains": [
@@ -644,8 +664,8 @@
    "late": 0,
    "live": true,
    "state": "enroute",
-   "arr": "2026-12-19T05:32:00Z",
-   "miles": 83.5
+   "arr": "2026-12-19T05:29:00Z",
+   "miles": 70.2
   },
   {
    "no": "280",
@@ -672,7 +692,7 @@
    "live": true,
    "state": "enroute",
    "arr": "2026-12-19T13:53:00Z",
-   "miles": 454.5
+   "miles": 443.0
   },
   {
    "no": "64",
@@ -800,7 +820,7 @@
  "weather": {
   "temp": 30,
   "desc": "Partly Cloudy",
-  "at": "2026-12-19T03:45:00Z",
+  "at": "2026-12-19T03:54:00Z",
   "wind": "W 10 mph",
   "feels": 21
  }
