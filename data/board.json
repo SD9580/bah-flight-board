@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T02:36:04Z",
+ "updated": "2026-12-19T02:49:25Z",
  "source": "buffaloairport.com",
  "dep": [
   {
@@ -10,16 +10,6 @@
    "gate": "25",
    "sched": "2026-12-19T00:40:00Z",
    "est": "2026-12-19T03:07:00Z",
-   "cancelled": false
-  },
-  {
-   "type": "passenger",
-   "code": "AA",
-   "flight": "AA 799",
-   "city": "Charlotte",
-   "gate": "5",
-   "sched": "2026-12-19T00:47:00Z",
-   "est": "2026-12-19T00:38:00Z",
    "cancelled": false
   },
   {
@@ -97,7 +87,7 @@
    "code": "UA",
    "flight": "UA 4171",
    "city": "Newark",
-   "gate": "",
+   "gate": "14",
    "sched": "2026-12-19T10:30:00Z",
    "est": "2026-12-19T10:30:00Z",
    "cancelled": false
@@ -197,7 +187,7 @@
    "code": "UA",
    "flight": "UA 1246",
    "city": "Chicago-O'Hare",
-   "gate": "",
+   "gate": "12",
    "sched": "2026-12-19T11:30:00Z",
    "est": "2026-12-19T11:30:00Z",
    "cancelled": false
@@ -287,7 +277,7 @@
    "code": "UA",
    "flight": "UA 1727",
    "city": "Denver",
-   "gate": "",
+   "gate": "10",
    "sched": "2026-12-19T13:15:00Z",
    "est": "2026-12-19T13:15:00Z",
    "cancelled": false
@@ -321,7 +311,7 @@
    "city": "Detroit",
    "gate": "25",
    "sched": "2026-12-19T00:00:00Z",
-   "est": "2026-12-19T02:43:00Z",
+   "est": "2026-12-19T02:40:00Z",
    "cancelled": false
   },
   {
@@ -391,7 +381,7 @@
    "city": "Boston",
    "gate": "3",
    "sched": "2026-12-19T02:58:00Z",
-   "est": "2026-12-19T02:46:00Z",
+   "est": "2026-12-19T02:47:00Z",
    "cancelled": false
   },
   {
@@ -411,7 +401,7 @@
    "city": "New York-LGA",
    "gate": "1",
    "sched": "2026-12-19T03:07:00Z",
-   "est": "2026-12-19T02:50:00Z",
+   "est": "2026-12-19T02:49:00Z",
    "cancelled": false
   },
   {
@@ -441,7 +431,7 @@
    "city": "Dallas/Ft Worth",
    "gate": "6",
    "sched": "2026-12-19T03:48:00Z",
-   "est": "2026-12-19T03:54:00Z",
+   "est": "2026-12-19T03:51:00Z",
    "cancelled": false
   },
   {
@@ -451,7 +441,7 @@
    "city": "Charlotte",
    "gate": "5",
    "sched": "2026-12-19T04:06:00Z",
-   "est": "2026-12-19T04:29:00Z",
+   "est": "2026-12-19T04:41:00Z",
    "cancelled": false
   },
   {
@@ -471,7 +461,7 @@
    "city": "New York-LGA",
    "gate": "20",
    "sched": "2026-12-19T04:17:00Z",
-   "est": "2026-12-19T03:52:00Z",
+   "est": "2026-12-19T03:46:00Z",
    "cancelled": false
   },
   {
@@ -481,7 +471,7 @@
    "city": "Chicago-O'Hare",
    "gate": "2",
    "sched": "2026-12-19T04:42:00Z",
-   "est": "2026-12-19T04:15:00Z",
+   "est": "2026-12-19T04:13:00Z",
    "cancelled": false
   },
   {
@@ -501,7 +491,7 @@
    "city": "Miami",
    "gate": "4",
    "sched": "2026-12-19T04:49:00Z",
-   "est": "2026-12-19T05:38:00Z",
+   "est": "2026-12-19T06:17:00Z",
    "cancelled": false
   },
   {
@@ -511,7 +501,7 @@
    "city": "Baltimore",
    "gate": "15",
    "sched": "2026-12-19T04:50:00Z",
-   "est": "2026-12-19T04:46:00Z",
+   "est": "2026-12-19T04:48:00Z",
    "cancelled": false
   },
   {
@@ -521,7 +511,7 @@
    "city": "Orlando",
    "gate": "19",
    "sched": "2026-12-19T04:55:00Z",
-   "est": "2026-12-19T04:42:00Z",
+   "est": "2026-12-19T04:46:00Z",
    "cancelled": false
   },
   {
@@ -531,7 +521,7 @@
    "city": "Orlando",
    "gate": "9",
    "sched": "2026-12-19T04:56:00Z",
-   "est": "2026-12-19T04:45:00Z",
+   "est": "2026-12-19T04:39:00Z",
    "cancelled": false
   },
   {
@@ -593,6 +583,26 @@
    "sched": "2026-12-19T14:15:00Z",
    "est": "2026-12-19T14:15:00Z",
    "cancelled": false
+  },
+  {
+   "type": "passenger",
+   "code": "UA",
+   "flight": "UA 4322",
+   "city": "DC-Dulles",
+   "gate": "",
+   "sched": "2026-12-19T14:45:00Z",
+   "est": "2026-12-19T14:45:00Z",
+   "cancelled": false
+  },
+  {
+   "type": "passenger",
+   "code": "UA",
+   "flight": "UA 4633",
+   "city": "Chicago-O'Hare",
+   "gate": "",
+   "sched": "2026-12-19T14:47:00Z",
+   "est": "2026-12-19T14:47:00Z",
+   "cancelled": false
   }
  ],
  "trains": [
@@ -601,9 +611,9 @@
    "name": "Empire Service",
    "to": "Niagara Falls",
    "sched": "2026-12-19T02:21:00Z",
-   "late": 20,
+   "late": 24,
    "live": true,
-   "state": "station",
+   "state": "departed",
    "arr": "2026-12-19T02:38:00Z"
   },
   {
