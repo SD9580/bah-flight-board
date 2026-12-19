@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T21:28:58Z",
+ "updated": "2026-12-19T21:42:18Z",
  "source": "buffaloairport.com",
  "dep": [
   {
@@ -20,16 +20,6 @@
    "gate": "8",
    "sched": "2026-12-19T18:55:00Z",
    "est": "2026-12-19T20:14:00Z",
-   "cancelled": false
-  },
-  {
-   "type": "passenger",
-   "code": "WN",
-   "flight": "WN 786",
-   "city": "Las Vegas",
-   "gate": "18",
-   "sched": "2026-12-19T19:00:00Z",
-   "est": "2026-12-19T19:35:00Z",
    "cancelled": false
   },
   {
@@ -249,7 +239,7 @@
    "city": "Chicago-O'Hare",
    "gate": "4",
    "sched": "2026-12-20T01:26:00Z",
-   "est": "2026-12-20T01:26:00Z",
+   "est": "2026-12-20T01:51:00Z",
    "cancelled": false
   },
   {
@@ -381,7 +371,7 @@
    "city": "New York-LGA",
    "gate": "2",
    "sched": "2026-12-19T23:05:00Z",
-   "est": "2026-12-19T22:34:00Z",
+   "est": "2026-12-19T22:28:00Z",
    "cancelled": false
   },
   {
@@ -471,7 +461,7 @@
    "city": "Chicago-O'Hare",
    "gate": "4",
    "sched": "2026-12-20T00:56:00Z",
-   "est": "2026-12-20T01:15:00Z",
+   "est": "2026-12-20T01:25:00Z",
    "cancelled": false
   },
   {
@@ -501,7 +491,7 @@
    "city": "Fort Lauderdale",
    "gate": "11",
    "sched": "2026-12-20T01:43:00Z",
-   "est": "2026-12-20T02:00:00Z",
+   "est": "2026-12-20T01:55:00Z",
    "cancelled": false
   },
   {
@@ -521,7 +511,7 @@
    "city": "San Juan",
    "gate": "7",
    "sched": "2026-12-20T02:47:00Z",
-   "est": "2026-12-20T05:53:00Z",
+   "est": "2026-12-20T05:49:00Z",
    "cancelled": false
   },
   {
@@ -681,7 +671,7 @@
    "city": "Baltimore",
    "gate": "15",
    "sched": "2026-12-20T05:15:00Z",
-   "est": "2026-12-20T05:16:00Z",
+   "est": "2026-12-20T05:21:00Z",
    "cancelled": false
   },
   {
@@ -691,7 +681,7 @@
    "city": "Las Vegas",
    "gate": "21",
    "sched": "2026-12-20T05:25:00Z",
-   "est": "2026-12-20T06:11:00Z",
+   "est": "2026-12-20T06:30:00Z",
    "cancelled": false
   },
   {
@@ -715,7 +705,7 @@
    "live": true,
    "state": "enroute",
    "arr": "2026-12-19T23:34:00Z",
-   "miles": 111.3
+   "miles": 102.8
   },
   {
    "no": "283",
@@ -726,7 +716,7 @@
    "live": true,
    "state": "enroute",
    "arr": "2026-12-20T02:21:00Z",
-   "miles": 246.9
+   "miles": 239.1
   },
   {
    "no": "49",
@@ -737,7 +727,7 @@
    "live": true,
    "state": "enroute",
    "arr": "2026-12-20T05:29:00Z",
-   "miles": 285.4
+   "miles": 284.0
   },
   {
    "no": "280",
@@ -875,8 +865,8 @@
  "weather": {
   "temp": 30,
   "desc": "Cloudy",
-  "at": "2026-12-19T21:00:00Z",
-  "wind": "W 3 mph",
-  "feels": 27
+  "at": "2026-12-19T21:20:00Z",
+  "wind": "SW 5 mph",
+  "feels": 25
  }
 }
