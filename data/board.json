@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T10:34:57Z",
+ "updated": "2026-12-19T10:48:15Z",
  "source": "buffaloairport.com",
  "dep": [
   {
@@ -39,7 +39,7 @@
    "city": "Baltimore",
    "gate": "21",
    "sched": "2026-12-19T10:45:00Z",
-   "est": "2026-12-19T10:45:00Z",
+   "est": "2026-12-19T10:38:00Z",
    "cancelled": false
   },
   {
@@ -267,7 +267,7 @@
    "code": "AA",
    "flight": "AA 4969",
    "city": "Chicago-O'Hare",
-   "gate": "6",
+   "gate": "4",
    "sched": "2026-12-19T15:35:00Z",
    "est": "2026-12-19T15:35:00Z",
    "cancelled": false
@@ -387,7 +387,7 @@
    "code": "AA",
    "flight": "AA 4367",
    "city": "Boston",
-   "gate": "6",
+   "gate": "5",
    "sched": "2026-12-19T17:23:00Z",
    "est": "2026-12-19T17:23:00Z",
    "cancelled": false
@@ -531,6 +531,26 @@
    "sched": "2026-12-19T22:00:00Z",
    "est": "2026-12-19T22:00:00Z",
    "cancelled": false
+  },
+  {
+   "type": "passenger",
+   "code": "UA",
+   "flight": "UA 4683",
+   "city": "Chicago-O'Hare",
+   "gate": "12",
+   "sched": "2026-12-19T22:35:00Z",
+   "est": "2026-12-19T22:35:00Z",
+   "cancelled": false
+  },
+  {
+   "type": "passenger",
+   "code": "WN",
+   "flight": "WN 3052",
+   "city": "Baltimore",
+   "gate": "15",
+   "sched": "2026-12-19T22:40:00Z",
+   "est": "2026-12-19T22:40:00Z",
+   "cancelled": false
   }
  ],
  "arr": [
@@ -599,7 +619,7 @@
    "code": "AA",
    "flight": "AA 4969",
    "city": "Chicago-O'Hare",
-   "gate": "6",
+   "gate": "4",
    "sched": "2026-12-19T15:05:00Z",
    "est": "2026-12-19T15:05:00Z",
    "cancelled": false
@@ -699,7 +719,7 @@
    "code": "AA",
    "flight": "AA 4367",
    "city": "Boston",
-   "gate": "6",
+   "gate": "5",
    "sched": "2026-12-19T16:53:00Z",
    "est": "2026-12-19T16:53:00Z",
    "cancelled": false
@@ -915,7 +935,7 @@
    "live": true,
    "state": "enroute",
    "arr": "2026-12-19T13:53:00Z",
-   "miles": 190.0
+   "miles": 181.5
   },
   {
    "no": "64",
