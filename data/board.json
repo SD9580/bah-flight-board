@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T14:48:17Z",
+ "updated": "2026-12-19T15:01:56Z",
  "source": "buffaloairport.com",
  "dep": [
   {
@@ -10,16 +10,6 @@
    "gate": "11",
    "sched": "2026-12-19T11:00:00Z",
    "est": "2026-12-19T13:53:00Z",
-   "cancelled": false
-  },
-  {
-   "type": "passenger",
-   "code": "WN",
-   "flight": "WN 1626",
-   "city": "Chicago-Midway",
-   "gate": "18",
-   "sched": "2026-12-19T13:00:00Z",
-   "est": "2026-12-19T12:55:00Z",
    "cancelled": false
   },
   {
@@ -59,7 +49,7 @@
    "city": "Fort Lauderdale",
    "gate": "18",
    "sched": "2026-12-19T14:55:00Z",
-   "est": "2026-12-19T14:55:00Z",
+   "est": "2026-12-19T14:53:00Z",
    "cancelled": false
   },
   {
@@ -77,7 +67,7 @@
    "code": "AA",
    "flight": "AA 4969",
    "city": "Chicago-O'Hare",
-   "gate": "4",
+   "gate": "6",
    "sched": "2026-12-19T15:35:00Z",
    "est": "2026-12-19T16:02:00Z",
    "cancelled": false
@@ -89,7 +79,7 @@
    "city": "Chicago-O'Hare",
    "gate": "14",
    "sched": "2026-12-19T15:42:00Z",
-   "est": "2026-12-19T16:57:00Z",
+   "est": "2026-12-19T17:04:00Z",
    "cancelled": false
   },
   {
@@ -259,7 +249,7 @@
    "city": "Las Vegas",
    "gate": "18",
    "sched": "2026-12-19T19:00:00Z",
-   "est": "2026-12-19T19:10:00Z",
+   "est": "2026-12-19T19:04:00Z",
    "cancelled": false
   },
   {
@@ -319,7 +309,7 @@
    "city": "Sarasota",
    "gate": "16",
    "sched": "2026-12-19T21:00:00Z",
-   "est": "2026-12-19T22:25:00Z",
+   "est": "2026-12-19T21:06:00Z",
    "cancelled": false
   },
   {
@@ -507,16 +497,6 @@
   {
    "type": "passenger",
    "code": "WN",
-   "flight": "WN 4749",
-   "city": "Baltimore",
-   "gate": "16",
-   "sched": "2026-12-19T12:55:00Z",
-   "est": "2026-12-19T12:48:00Z",
-   "cancelled": false
-  },
-  {
-   "type": "passenger",
-   "code": "WN",
    "flight": "WN 714",
    "city": "Tampa",
    "gate": "18",
@@ -531,7 +511,7 @@
    "city": "DC-Dulles",
    "gate": "12",
    "sched": "2026-12-19T14:45:00Z",
-   "est": "2026-12-19T14:47:00Z",
+   "est": "2026-12-19T14:45:00Z",
    "cancelled": false
   },
   {
@@ -559,9 +539,9 @@
    "code": "AA",
    "flight": "AA 4969",
    "city": "Chicago-O'Hare",
-   "gate": "4",
+   "gate": "6",
    "sched": "2026-12-19T15:05:00Z",
-   "est": "2026-12-19T15:32:00Z",
+   "est": "2026-12-19T15:31:00Z",
    "cancelled": false
   },
   {
@@ -601,7 +581,7 @@
    "city": "Philadelphia",
    "gate": "4",
    "sched": "2026-12-19T15:56:00Z",
-   "est": "2026-12-19T15:35:00Z",
+   "est": "2026-12-19T15:33:00Z",
    "cancelled": false
   },
   {
@@ -621,7 +601,7 @@
    "city": "Boston",
    "gate": "7",
    "sched": "2026-12-19T16:15:00Z",
-   "est": "2026-12-19T16:08:00Z",
+   "est": "2026-12-19T15:59:00Z",
    "cancelled": false
   },
   {
@@ -641,7 +621,7 @@
    "city": "New York-LGA",
    "gate": "23",
    "sched": "2026-12-19T16:33:00Z",
-   "est": "2026-12-19T16:10:00Z",
+   "est": "2026-12-19T16:11:00Z",
    "cancelled": false
   },
   {
@@ -721,7 +701,7 @@
    "city": "Dallas",
    "gate": "18",
    "sched": "2026-12-19T18:20:00Z",
-   "est": "2026-12-19T18:30:00Z",
+   "est": "2026-12-19T18:24:00Z",
    "cancelled": false
   },
   {
@@ -781,7 +761,7 @@
    "city": "Chicago-Midway",
    "gate": "16",
    "sched": "2026-12-19T20:20:00Z",
-   "est": "2026-12-19T21:45:00Z",
+   "est": "2026-12-19T20:26:00Z",
    "cancelled": false
   },
   {
@@ -1007,16 +987,6 @@
  ],
  "trains": [
   {
-   "no": "48",
-   "name": "Lake Shore Limited",
-   "to": "New York",
-   "sched": "2026-12-19T14:05:00Z",
-   "late": 35,
-   "live": true,
-   "state": "departed",
-   "arr": "2026-12-19T14:21:00Z"
-  },
-  {
    "no": "64",
    "name": "Maple Leaf",
    "to": "New York",
@@ -1025,7 +995,7 @@
    "live": true,
    "state": "enroute",
    "arr": "2026-12-19T17:36:00Z",
-   "miles": 52.3
+   "miles": 42.7
   },
   {
    "no": "63",
@@ -1036,7 +1006,7 @@
    "live": true,
    "state": "enroute",
    "arr": "2026-12-19T20:19:00Z",
-   "miles": 253.4
+   "miles": 253.5
   },
   {
    "no": "281",
@@ -1188,8 +1158,8 @@
  "weather": {
   "temp": 28,
   "desc": "Cloudy",
-  "at": "2026-12-19T14:20:00Z",
-  "wind": "NW 5 mph",
-  "feels": 23
+  "at": "2026-12-19T14:40:00Z",
+  "wind": "W 6 mph",
+  "feels": 22
  }
 }
