@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T10:48:15Z",
+ "updated": "2026-12-19T11:01:36Z",
  "source": "buffaloairport.com",
  "dep": [
   {
@@ -49,7 +49,7 @@
    "city": "Detroit",
    "gate": "23",
    "sched": "2026-12-19T11:00:00Z",
-   "est": "2026-12-19T11:00:00Z",
+   "est": "2026-12-19T10:56:00Z",
    "cancelled": false
   },
   {
@@ -59,7 +59,7 @@
    "city": "New York-LGA",
    "gate": "20",
    "sched": "2026-12-19T11:00:00Z",
-   "est": "2026-12-19T11:00:00Z",
+   "est": "2026-12-19T10:57:00Z",
    "cancelled": false
   },
   {
@@ -69,7 +69,7 @@
    "city": "Orlando",
    "gate": "9",
    "sched": "2026-12-19T11:00:00Z",
-   "est": "2026-12-19T11:00:00Z",
+   "est": "2026-12-19T10:55:00Z",
    "cancelled": false
   },
   {
@@ -89,7 +89,7 @@
    "city": "Charlotte",
    "gate": "5",
    "sched": "2026-12-19T11:01:00Z",
-   "est": "2026-12-19T11:01:00Z",
+   "est": "2026-12-19T10:50:00Z",
    "cancelled": false
   },
   {
@@ -439,7 +439,7 @@
    "city": "Orlando",
    "gate": "8",
    "sched": "2026-12-19T18:55:00Z",
-   "est": "2026-12-19T18:55:00Z",
+   "est": "2026-12-19T19:27:00Z",
    "cancelled": false
   },
   {
@@ -550,6 +550,26 @@
    "gate": "15",
    "sched": "2026-12-19T22:40:00Z",
    "est": "2026-12-19T22:40:00Z",
+   "cancelled": false
+  },
+  {
+   "type": "passenger",
+   "code": "DL",
+   "flight": "DL 4642",
+   "city": "Detroit",
+   "gate": "25",
+   "sched": "2026-12-19T22:52:00Z",
+   "est": "2026-12-19T22:52:00Z",
+   "cancelled": false
+  },
+  {
+   "type": "passenger",
+   "code": "DL",
+   "flight": "DL 5113",
+   "city": "New York-LGA",
+   "gate": "23",
+   "sched": "2026-12-19T22:59:00Z",
+   "est": "2026-12-19T22:59:00Z",
    "cancelled": false
   }
  ],
@@ -771,7 +791,7 @@
    "city": "Orlando",
    "gate": "8",
    "sched": "2026-12-19T18:04:00Z",
-   "est": "2026-12-19T18:04:00Z",
+   "est": "2026-12-19T18:42:00Z",
    "cancelled": false
   },
   {
@@ -913,6 +933,16 @@
    "sched": "2026-12-19T22:30:00Z",
    "est": "2026-12-19T22:35:00Z",
    "cancelled": false
+  },
+  {
+   "type": "passenger",
+   "code": "DL",
+   "flight": "DL 2050",
+   "city": "Atlanta",
+   "gate": "25",
+   "sched": "2026-12-19T22:54:00Z",
+   "est": "2026-12-19T22:43:00Z",
+   "cancelled": false
   }
  ],
  "trains": [
@@ -931,10 +961,10 @@
    "name": "Lake Shore Limited",
    "to": "New York",
    "sched": "2026-12-19T14:05:00Z",
-   "late": 0,
+   "late": 3,
    "live": true,
    "state": "enroute",
-   "arr": "2026-12-19T13:53:00Z",
+   "arr": "2026-12-19T13:58:00Z",
    "miles": 181.5
   },
   {
