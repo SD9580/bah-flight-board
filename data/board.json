@@ -1,17 +1,7 @@
 {
- "updated": "2026-12-19T05:02:14Z",
+ "updated": "2026-12-19T05:15:33Z",
  "source": "buffaloairport.com",
  "dep": [
-  {
-   "type": "passenger",
-   "code": "DL",
-   "flight": "DL 4120",
-   "city": "Detroit",
-   "gate": "25",
-   "sched": "2026-12-19T00:40:00Z",
-   "est": "2026-12-19T03:08:00Z",
-   "cancelled": false
-  },
   {
    "type": "passenger",
    "code": "AA",
@@ -341,19 +331,39 @@
    "sched": "2026-12-19T16:25:00Z",
    "est": "2026-12-19T16:25:00Z",
    "cancelled": false
+  },
+  {
+   "type": "passenger",
+   "code": "B6",
+   "flight": "B6 2901",
+   "city": "New York-JFK",
+   "gate": "7",
+   "sched": "2026-12-19T17:05:00Z",
+   "est": "2026-12-19T17:05:00Z",
+   "cancelled": false
+  },
+  {
+   "type": "passenger",
+   "code": "DL",
+   "flight": "DL 4636",
+   "city": "Detroit",
+   "gate": "23",
+   "sched": "2026-12-19T17:07:00Z",
+   "est": "2026-12-19T17:07:00Z",
+   "cancelled": false
+  },
+  {
+   "type": "passenger",
+   "code": "DL",
+   "flight": "DL 5694",
+   "city": "New York-LGA",
+   "gate": "",
+   "sched": "2026-12-19T17:15:00Z",
+   "est": "2026-12-19T17:15:00Z",
+   "cancelled": false
   }
  ],
  "arr": [
-  {
-   "type": "passenger",
-   "code": "WN",
-   "flight": "WN 4340",
-   "city": "Chicago-Midway",
-   "gate": "21",
-   "sched": "2026-12-19T02:35:00Z",
-   "est": "2026-12-19T03:06:00Z",
-   "cancelled": false
-  },
   {
    "type": "passenger",
    "code": "WN",
@@ -362,16 +372,6 @@
    "gate": "18",
    "sched": "2026-12-19T03:00:00Z",
    "est": "2026-12-19T03:17:00Z",
-   "cancelled": false
-  },
-  {
-   "type": "passenger",
-   "code": "AA",
-   "flight": "AA 4772",
-   "city": "New York-LGA",
-   "gate": "1",
-   "sched": "2026-12-19T03:07:00Z",
-   "est": "2026-12-19T02:48:00Z",
    "cancelled": false
   },
   {
@@ -511,7 +511,7 @@
    "city": "Atlanta",
    "gate": "22",
    "sched": "2026-12-19T05:04:00Z",
-   "est": "2026-12-19T05:03:00Z",
+   "est": "2026-12-19T05:18:00Z",
    "cancelled": false
   },
   {
@@ -521,7 +521,7 @@
    "city": "New York-JFK",
    "gate": "25",
    "sched": "2026-12-19T05:15:00Z",
-   "est": "2026-12-19T04:56:00Z",
+   "est": "2026-12-19T05:00:00Z",
    "cancelled": false
   },
   {
@@ -703,6 +703,16 @@
    "sched": "2026-12-19T16:55:00Z",
    "est": "2026-12-19T16:55:00Z",
    "cancelled": false
+  },
+  {
+   "type": "passenger",
+   "code": "WN",
+   "flight": "WN 2170",
+   "city": "Nashville",
+   "gate": "18",
+   "sched": "2026-12-19T17:10:00Z",
+   "est": "2026-12-19T17:10:00Z",
+   "cancelled": false
   }
  ],
  "trains": [
@@ -869,9 +879,9 @@
  ],
  "weather": {
   "temp": 28,
-  "desc": "Mostly Clear",
-  "at": "2026-12-19T04:45:00Z",
-  "wind": "W 8 mph",
-  "feels": 20
+  "desc": "Clear",
+  "at": "2026-12-19T04:55:00Z",
+  "wind": "W 10 mph",
+  "feels": 19
  }
 }
