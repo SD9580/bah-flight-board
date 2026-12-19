@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T08:48:04Z",
+ "updated": "2026-12-19T09:01:20Z",
  "source": "buffaloairport.com",
  "dep": [
   {
@@ -501,6 +501,16 @@
    "sched": "2026-12-19T20:30:00Z",
    "est": "2026-12-19T20:30:00Z",
    "cancelled": false
+  },
+  {
+   "type": "passenger",
+   "code": "WN",
+   "flight": "WN 615",
+   "city": "Sarasota",
+   "gate": "16",
+   "sched": "2026-12-19T21:00:00Z",
+   "est": "2026-12-19T21:00:00Z",
+   "cancelled": false
   }
  ],
  "arr": [
@@ -516,22 +526,12 @@
   },
   {
    "type": "passenger",
-   "code": "AA",
-   "flight": "AA 3765",
-   "city": "Miami",
-   "gate": "4",
-   "sched": "2026-12-19T04:49:00Z",
-   "est": "2026-12-19T06:52:00Z",
-   "cancelled": false
-  },
-  {
-   "type": "passenger",
    "code": "B6",
    "flight": "B6 492",
    "city": "Los Angeles",
    "gate": "7",
    "sched": "2026-12-19T12:25:00Z",
-   "est": "2026-12-19T13:22:00Z",
+   "est": "2026-12-19T13:25:00Z",
    "cancelled": false
   },
   {
@@ -813,6 +813,16 @@
    "sched": "2026-12-19T20:20:00Z",
    "est": "2026-12-19T20:20:00Z",
    "cancelled": false
+  },
+  {
+   "type": "passenger",
+   "code": "WN",
+   "flight": "WN 2971",
+   "city": "Phoenix",
+   "gate": "18",
+   "sched": "2026-12-19T20:50:00Z",
+   "est": "2026-12-19T20:50:00Z",
+   "cancelled": false
   }
  ],
  "trains": [
@@ -821,9 +831,11 @@
    "name": "Empire Service",
    "to": "New York",
    "sched": "2026-12-19T09:45:00Z",
-   "late": 0,
+   "late": 2,
    "live": true,
-   "state": "enroute"
+   "state": "enroute",
+   "arr": "2026-12-19T09:45:00Z",
+   "miles": 20.6
   },
   {
    "no": "284",
@@ -842,7 +854,7 @@
    "live": true,
    "state": "enroute",
    "arr": "2026-12-19T13:53:00Z",
-   "miles": 260.5
+   "miles": 249.9
   },
   {
    "no": "64",
@@ -978,8 +990,8 @@
  "weather": {
   "temp": 27,
   "desc": "Mostly Clear",
-  "at": "2026-12-19T08:10:00Z",
-  "wind": "W 7 mph",
-  "feels": 19
+  "at": "2026-12-19T08:35:00Z",
+  "wind": "W 9 mph",
+  "feels": 17
  }
 }
