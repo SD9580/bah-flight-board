@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T09:41:27Z",
+ "updated": "2026-12-19T09:55:01Z",
  "source": "buffaloairport.com",
  "dep": [
   {
@@ -601,7 +601,7 @@
    "city": "Fort Lauderdale",
    "gate": "7",
    "sched": "2026-12-19T15:09:00Z",
-   "est": "2026-12-19T15:09:00Z",
+   "est": "2026-12-19T15:04:00Z",
    "cancelled": false
   },
   {
@@ -833,6 +833,16 @@
    "sched": "2026-12-19T21:20:00Z",
    "est": "2026-12-19T21:20:00Z",
    "cancelled": false
+  },
+  {
+   "type": "passenger",
+   "code": "UA",
+   "flight": "UA 5380",
+   "city": "Chicago-O'Hare",
+   "gate": "12",
+   "sched": "2026-12-19T21:54:00Z",
+   "est": "2026-12-19T21:54:00Z",
+   "cancelled": false
   }
  ],
  "trains": [
@@ -841,9 +851,9 @@
    "name": "Empire Service",
    "to": "New York",
    "sched": "2026-12-19T09:45:00Z",
-   "late": 3,
+   "late": 5,
    "live": true,
-   "state": "station",
+   "state": "departed",
    "arr": "2026-12-19T09:46:00Z"
   },
   {
@@ -1028,9 +1038,9 @@
  ],
  "weather": {
   "temp": 27,
-  "desc": "Mostly Cloudy",
-  "at": "2026-12-19T09:20:00Z",
-  "wind": "W 10 mph",
+  "desc": "Mostly Clear",
+  "at": "2026-12-19T09:35:00Z",
+  "wind": "W 9 mph",
   "feels": 17
  }
 }
