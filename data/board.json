@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T07:15:08Z",
+ "updated": "2026-12-19T07:28:24Z",
  "source": "buffaloairport.com",
  "dep": [
   {
@@ -189,7 +189,7 @@
    "city": "Dallas/Ft Worth",
    "gate": "6",
    "sched": "2026-12-19T12:03:00Z",
-   "est": "2026-12-19T12:03:00Z",
+   "est": "2026-12-19T12:15:00Z",
    "cancelled": false
   },
   {
@@ -733,6 +733,16 @@
    "sched": "2026-12-19T19:15:00Z",
    "est": "2026-12-19T19:15:00Z",
    "cancelled": false
+  },
+  {
+   "type": "passenger",
+   "code": "DL",
+   "flight": "DL 5666",
+   "city": "New York-JFK",
+   "gate": "",
+   "sched": "2026-12-19T19:18:00Z",
+   "est": "2026-12-19T19:16:00Z",
+   "cancelled": false
   }
  ],
  "trains": [
@@ -761,7 +771,7 @@
    "live": true,
    "state": "enroute",
    "arr": "2026-12-19T13:53:00Z",
-   "miles": 285.9
+   "miles": 272.2
   },
   {
    "no": "64",
@@ -896,9 +906,9 @@
  ],
  "weather": {
   "temp": 28,
-  "desc": "Clear",
-  "at": "2026-12-19T05:55:00Z",
-  "wind": "W 9 mph",
-  "feels": 20
+  "desc": "Mostly Clear",
+  "at": "2026-12-19T06:54:00Z",
+  "wind": "W 13 mph",
+  "feels": 17
  }
 }
