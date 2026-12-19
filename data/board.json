@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T10:08:23Z",
+ "updated": "2026-12-19T10:21:40Z",
  "source": "buffaloairport.com",
  "dep": [
   {
@@ -631,7 +631,7 @@
    "city": "Orlando",
    "gate": "16",
    "sched": "2026-12-19T15:45:00Z",
-   "est": "2026-12-19T15:45:00Z",
+   "est": "2026-12-19T15:31:00Z",
    "cancelled": false
   },
   {
@@ -863,6 +863,26 @@
    "sched": "2026-12-19T22:05:00Z",
    "est": "2026-12-19T22:05:00Z",
    "cancelled": false
+  },
+  {
+   "type": "passenger",
+   "code": "DL",
+   "flight": "DL 4642",
+   "city": "Detroit",
+   "gate": "25",
+   "sched": "2026-12-19T22:12:00Z",
+   "est": "2026-12-19T22:12:00Z",
+   "cancelled": false
+  },
+  {
+   "type": "passenger",
+   "code": "DL",
+   "flight": "DL 5113",
+   "city": "New York-LGA",
+   "gate": "23",
+   "sched": "2026-12-19T22:19:00Z",
+   "est": "2026-12-19T22:19:00Z",
+   "cancelled": false
   }
  ],
  "trains": [
@@ -885,7 +905,7 @@
    "live": true,
    "state": "enroute",
    "arr": "2026-12-19T13:53:00Z",
-   "miles": 207.6
+   "miles": 201.1
   },
   {
    "no": "64",
@@ -1048,9 +1068,9 @@
  ],
  "weather": {
   "temp": 27,
-  "desc": "Clear",
-  "at": "2026-12-19T09:45:00Z",
-  "wind": "W 8 mph",
-  "feels": 18
+  "desc": "Partly Cloudy",
+  "at": "2026-12-19T10:00:00Z",
+  "wind": "W 9 mph",
+  "feels": 17
  }
 }
