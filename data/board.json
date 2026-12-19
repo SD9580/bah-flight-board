@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T09:55:01Z",
+ "updated": "2026-12-19T10:08:23Z",
  "source": "buffaloairport.com",
  "dep": [
   {
@@ -9,7 +9,7 @@
    "city": "Miami",
    "gate": "4",
    "sched": "2026-12-19T10:00:00Z",
-   "est": "2026-12-19T10:00:00Z",
+   "est": "2026-12-19T09:58:00Z",
    "cancelled": false
   },
   {
@@ -521,6 +521,16 @@
    "sched": "2026-12-19T21:30:00Z",
    "est": "2026-12-19T21:30:00Z",
    "cancelled": false
+  },
+  {
+   "type": "passenger",
+   "code": "WN",
+   "flight": "WN 606",
+   "city": "Phoenix",
+   "gate": "16",
+   "sched": "2026-12-19T22:00:00Z",
+   "est": "2026-12-19T22:00:00Z",
+   "cancelled": false
   }
  ],
  "arr": [
@@ -843,19 +853,19 @@
    "sched": "2026-12-19T21:54:00Z",
    "est": "2026-12-19T21:54:00Z",
    "cancelled": false
+  },
+  {
+   "type": "passenger",
+   "code": "WN",
+   "flight": "WN 3052",
+   "city": "Fort Lauderdale",
+   "gate": "15",
+   "sched": "2026-12-19T22:05:00Z",
+   "est": "2026-12-19T22:05:00Z",
+   "cancelled": false
   }
  ],
  "trains": [
-  {
-   "no": "280",
-   "name": "Empire Service",
-   "to": "New York",
-   "sched": "2026-12-19T09:45:00Z",
-   "late": 5,
-   "live": true,
-   "state": "departed",
-   "arr": "2026-12-19T09:46:00Z"
-  },
   {
    "no": "284",
    "name": "Empire Service",
@@ -875,7 +885,7 @@
    "live": true,
    "state": "enroute",
    "arr": "2026-12-19T13:53:00Z",
-   "miles": 215.6
+   "miles": 207.6
   },
   {
    "no": "64",
@@ -1038,9 +1048,9 @@
  ],
  "weather": {
   "temp": 27,
-  "desc": "Mostly Clear",
-  "at": "2026-12-19T09:35:00Z",
-  "wind": "W 9 mph",
-  "feels": 17
+  "desc": "Clear",
+  "at": "2026-12-19T09:45:00Z",
+  "wind": "W 8 mph",
+  "feels": 18
  }
 }
