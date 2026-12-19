@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T05:42:06Z",
+ "updated": "2026-12-19T05:55:22Z",
  "source": "buffaloairport.com",
  "dep": [
   {
@@ -401,29 +401,19 @@
    "sched": "2026-12-19T17:35:00Z",
    "est": "2026-12-19T17:35:00Z",
    "cancelled": false
+  },
+  {
+   "type": "passenger",
+   "code": "WN",
+   "flight": "WN 3094",
+   "city": "Tampa",
+   "gate": "18",
+   "sched": "2026-12-19T17:50:00Z",
+   "est": "2026-12-19T17:50:00Z",
+   "cancelled": false
   }
  ],
  "arr": [
-  {
-   "type": "passenger",
-   "code": "UA",
-   "flight": "UA 310",
-   "city": "Denver",
-   "gate": "10",
-   "sched": "2026-12-19T03:45:00Z",
-   "est": "2026-12-19T03:48:00Z",
-   "cancelled": false
-  },
-  {
-   "type": "passenger",
-   "code": "AA",
-   "flight": "AA 2401",
-   "city": "Dallas/Ft Worth",
-   "gate": "6",
-   "sched": "2026-12-19T03:48:00Z",
-   "est": "2026-12-19T03:49:00Z",
-   "cancelled": false
-  },
   {
    "type": "passenger",
    "code": "AA",
@@ -741,9 +731,9 @@
    "name": "Lake Shore Limited",
    "to": "Chicago",
    "sched": "2026-12-19T05:39:00Z",
-   "late": 0,
+   "late": 11,
    "live": true,
-   "state": "station",
+   "state": "departed",
    "arr": "2026-12-19T05:31:00Z"
   },
   {
@@ -771,7 +761,7 @@
    "live": true,
    "state": "enroute",
    "arr": "2026-12-19T13:53:00Z",
-   "miles": 371.4
+   "miles": 366.5
   },
   {
    "no": "64",
