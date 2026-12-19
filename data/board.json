@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T15:01:56Z",
+ "updated": "2026-12-19T15:15:20Z",
  "source": "buffaloairport.com",
  "dep": [
   {
@@ -10,16 +10,6 @@
    "gate": "11",
    "sched": "2026-12-19T11:00:00Z",
    "est": "2026-12-19T13:53:00Z",
-   "cancelled": false
-  },
-  {
-   "type": "passenger",
-   "code": "UA",
-   "flight": "UA 1727",
-   "city": "Denver",
-   "gate": "10",
-   "sched": "2026-12-19T13:15:00Z",
-   "est": "2026-12-19T13:14:00Z",
    "cancelled": false
   },
   {
@@ -319,7 +309,7 @@
    "city": "Dallas",
    "gate": "18",
    "sched": "2026-12-19T21:30:00Z",
-   "est": "2026-12-19T21:36:00Z",
+   "est": "2026-12-19T21:33:00Z",
    "cancelled": false
   },
   {
@@ -541,7 +531,7 @@
    "city": "Chicago-O'Hare",
    "gate": "6",
    "sched": "2026-12-19T15:05:00Z",
-   "est": "2026-12-19T15:31:00Z",
+   "est": "2026-12-19T15:32:00Z",
    "cancelled": false
   },
   {
@@ -571,7 +561,7 @@
    "city": "Orlando",
    "gate": "16",
    "sched": "2026-12-19T15:45:00Z",
-   "est": "2026-12-19T15:30:00Z",
+   "est": "2026-12-19T15:33:00Z",
    "cancelled": false
   },
   {
@@ -581,7 +571,7 @@
    "city": "Philadelphia",
    "gate": "4",
    "sched": "2026-12-19T15:56:00Z",
-   "est": "2026-12-19T15:33:00Z",
+   "est": "2026-12-19T15:32:00Z",
    "cancelled": false
   },
   {
@@ -611,7 +601,7 @@
    "city": "Detroit",
    "gate": "22",
    "sched": "2026-12-19T16:27:00Z",
-   "est": "2026-12-19T16:09:00Z",
+   "est": "2026-12-19T16:13:00Z",
    "cancelled": false
   },
   {
@@ -621,7 +611,7 @@
    "city": "New York-LGA",
    "gate": "23",
    "sched": "2026-12-19T16:33:00Z",
-   "est": "2026-12-19T16:11:00Z",
+   "est": "2026-12-19T16:04:00Z",
    "cancelled": false
   },
   {
@@ -671,7 +661,7 @@
    "city": "Fort Myers",
    "gate": "16",
    "sched": "2026-12-19T18:00:00Z",
-   "est": "2026-12-19T17:47:00Z",
+   "est": "2026-12-19T17:41:00Z",
    "cancelled": false
   },
   {
@@ -771,7 +761,7 @@
    "city": "Phoenix",
    "gate": "18",
    "sched": "2026-12-19T20:50:00Z",
-   "est": "2026-12-19T20:56:00Z",
+   "est": "2026-12-19T20:53:00Z",
    "cancelled": false
   },
   {
@@ -983,6 +973,16 @@
    "sched": "2026-12-20T02:47:00Z",
    "est": "2026-12-20T02:47:00Z",
    "cancelled": false
+  },
+  {
+   "type": "passenger",
+   "code": "AA",
+   "flight": "AA 4743",
+   "city": "Boston",
+   "gate": "3",
+   "sched": "2026-12-20T03:13:00Z",
+   "est": "2026-12-20T03:13:00Z",
+   "cancelled": false
   }
  ],
  "trains": [
@@ -995,7 +995,7 @@
    "live": true,
    "state": "enroute",
    "arr": "2026-12-19T17:36:00Z",
-   "miles": 42.7
+   "miles": 31.0
   },
   {
    "no": "63",
