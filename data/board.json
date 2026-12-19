@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T09:14:42Z",
+ "updated": "2026-12-19T09:28:11Z",
  "source": "buffaloairport.com",
  "dep": [
   {
@@ -541,7 +541,7 @@
    "city": "Baltimore",
    "gate": "16",
    "sched": "2026-12-19T12:55:00Z",
-   "est": "2026-12-19T12:55:00Z",
+   "est": "2026-12-19T12:41:00Z",
    "cancelled": false
   },
   {
@@ -823,6 +823,16 @@
    "sched": "2026-12-19T20:50:00Z",
    "est": "2026-12-19T20:50:00Z",
    "cancelled": false
+  },
+  {
+   "type": "passenger",
+   "code": "WN",
+   "flight": "WN 606",
+   "city": "Orlando",
+   "gate": "16",
+   "sched": "2026-12-19T21:20:00Z",
+   "est": "2026-12-19T21:20:00Z",
+   "cancelled": false
   }
  ],
  "trains": [
@@ -1011,8 +1021,8 @@
  ],
  "weather": {
   "temp": 27,
-  "desc": "Mostly Clear",
-  "at": "2026-12-19T08:35:00Z",
+  "desc": "Cloudy",
+  "at": "2026-12-19T09:10:00Z",
   "wind": "W 9 mph",
   "feels": 17
  }
