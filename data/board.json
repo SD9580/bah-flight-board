@@ -1,17 +1,7 @@
 {
- "updated": "2026-12-19T19:28:55Z",
+ "updated": "2026-12-19T19:42:12Z",
  "source": "buffaloairport.com",
  "dep": [
-  {
-   "type": "passenger",
-   "code": "AA",
-   "flight": "AA 9954",
-   "city": "Toronto",
-   "gate": "",
-   "sched": "2026-12-19T15:00:00Z",
-   "est": "2026-12-19T17:42:00Z",
-   "cancelled": false
-  },
   {
    "type": "passenger",
    "code": "AA",
@@ -30,16 +20,6 @@
    "gate": "5",
    "sched": "2026-12-19T17:23:00Z",
    "est": "2026-12-19T20:30:00Z",
-   "cancelled": false
-  },
-  {
-   "type": "passenger",
-   "code": "WN",
-   "flight": "WN 1323",
-   "city": "Baltimore",
-   "gate": "16",
-   "sched": "2026-12-19T17:35:00Z",
-   "est": "2026-12-19T17:37:00Z",
    "cancelled": false
   },
   {
@@ -89,7 +69,7 @@
    "city": "Las Vegas",
    "gate": "18",
    "sched": "2026-12-19T19:00:00Z",
-   "est": "2026-12-19T19:26:00Z",
+   "est": "2026-12-19T19:35:00Z",
    "cancelled": false
   },
   {
@@ -149,7 +129,7 @@
    "city": "Sarasota",
    "gate": "16",
    "sched": "2026-12-19T21:00:00Z",
-   "est": "2026-12-19T21:10:00Z",
+   "est": "2026-12-19T21:13:00Z",
    "cancelled": false
   },
   {
@@ -169,7 +149,7 @@
    "city": "Phoenix",
    "gate": "16",
    "sched": "2026-12-19T22:00:00Z",
-   "est": "2026-12-19T22:42:00Z",
+   "est": "2026-12-19T22:36:00Z",
    "cancelled": false
   },
   {
@@ -189,7 +169,7 @@
    "city": "Baltimore",
    "gate": "15",
    "sched": "2026-12-19T22:40:00Z",
-   "est": "2026-12-19T22:54:00Z",
+   "est": "2026-12-19T22:59:00Z",
    "cancelled": false
   },
   {
@@ -431,7 +411,7 @@
    "city": "Baltimore",
    "gate": "18",
    "sched": "2026-12-19T19:55:00Z",
-   "est": "2026-12-19T19:49:00Z",
+   "est": "2026-12-19T19:52:00Z",
    "cancelled": false
   },
   {
@@ -441,7 +421,7 @@
    "city": "Chicago-Midway",
    "gate": "16",
    "sched": "2026-12-19T20:20:00Z",
-   "est": "2026-12-19T20:30:00Z",
+   "est": "2026-12-19T20:33:00Z",
    "cancelled": false
   },
   {
@@ -461,7 +441,7 @@
    "city": "Orlando",
    "gate": "16",
    "sched": "2026-12-19T21:20:00Z",
-   "est": "2026-12-19T22:02:00Z",
+   "est": "2026-12-19T21:56:00Z",
    "cancelled": false
   },
   {
@@ -481,7 +461,7 @@
    "city": "Fort Lauderdale",
    "gate": "15",
    "sched": "2026-12-19T22:05:00Z",
-   "est": "2026-12-19T22:19:00Z",
+   "est": "2026-12-19T22:24:00Z",
    "cancelled": false
   },
   {
@@ -501,7 +481,7 @@
    "city": "New York-LGA",
    "gate": "23",
    "sched": "2026-12-19T22:19:00Z",
-   "est": "2026-12-19T22:19:00Z",
+   "est": "2026-12-19T22:00:00Z",
    "cancelled": false
   },
   {
@@ -661,7 +641,7 @@
    "city": "San Juan",
    "gate": "7",
    "sched": "2026-12-20T02:47:00Z",
-   "est": "2026-12-20T05:29:00Z",
+   "est": "2026-12-20T05:31:00Z",
    "cancelled": false
   },
   {
@@ -741,7 +721,7 @@
    "city": "Tampa",
    "gate": "",
    "sched": "2026-12-20T04:20:00Z",
-   "est": "2026-12-20T04:33:00Z",
+   "est": "2026-12-20T04:46:00Z",
    "cancelled": false
   },
   {
@@ -821,7 +801,7 @@
    "city": "Baltimore",
    "gate": "",
    "sched": "2026-12-20T05:15:00Z",
-   "est": "2026-12-20T05:17:00Z",
+   "est": "2026-12-20T05:21:00Z",
    "cancelled": false
   },
   {
@@ -851,11 +831,11 @@
    "name": "Maple Leaf",
    "to": "Toronto",
    "sched": "2026-12-19T20:19:00Z",
-   "late": 30,
+   "late": 31,
    "live": true,
    "state": "enroute",
-   "arr": "2026-12-19T20:47:00Z",
-   "miles": 85.4
+   "arr": "2026-12-19T20:48:00Z",
+   "miles": 73.8
   },
   {
    "no": "281",
@@ -866,7 +846,7 @@
    "live": true,
    "state": "enroute",
    "arr": "2026-12-19T23:34:00Z",
-   "miles": 204.8
+   "miles": 195.1
   },
   {
    "no": "283",
@@ -877,7 +857,7 @@
    "live": true,
    "state": "enroute",
    "arr": "2026-12-20T02:21:00Z",
-   "miles": 266.6
+   "miles": 260.8
   },
   {
    "no": "49",
