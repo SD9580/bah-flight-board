@@ -1031,11 +1031,11 @@
    "name": "Lake Shore Limited",
    "to": "New York",
    "sched": "2026-12-19T14:05:00Z",
-   "late": 19,
+   "late": 22,
    "live": true,
    "state": "enroute",
-   "arr": "2026-12-19T14:14:00Z",
-   "miles": 38.9
+   "arr": "2026-12-19T14:17:00Z",
+   "miles": 32.0
   },
   {
    "no": "64",
@@ -1046,7 +1046,7 @@
    "live": true,
    "state": "enroute",
    "arr": "2026-12-19T17:36:00Z",
-   "miles": 62.8
+   "miles": 62.2
   },
   {
    "no": "63",
@@ -1057,7 +1057,7 @@
    "live": true,
    "state": "enroute",
    "arr": "2026-12-19T20:19:00Z",
-   "miles": 261.1
+   "miles": 260.9
   },
   {
    "no": "281",
