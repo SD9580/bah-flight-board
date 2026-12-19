@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T15:15:20Z",
+ "updated": "2026-12-19T15:28:35Z",
  "source": "buffaloairport.com",
  "dep": [
   {
@@ -49,7 +49,7 @@
    "city": "DC-Dulles",
    "gate": "12",
    "sched": "2026-12-19T15:20:00Z",
-   "est": "2026-12-19T15:20:00Z",
+   "est": "2026-12-19T15:15:00Z",
    "cancelled": false
   },
   {
@@ -67,7 +67,7 @@
    "code": "UA",
    "flight": "UA 5223",
    "city": "Chicago-O'Hare",
-   "gate": "14",
+   "gate": "12",
    "sched": "2026-12-19T15:42:00Z",
    "est": "2026-12-19T17:04:00Z",
    "cancelled": false
@@ -89,7 +89,7 @@
    "city": "Fort Lauderdale",
    "gate": "7",
    "sched": "2026-12-19T16:00:00Z",
-   "est": "2026-12-19T16:01:00Z",
+   "est": "2026-12-19T16:05:00Z",
    "cancelled": false
   },
   {
@@ -476,16 +476,6 @@
  "arr": [
   {
    "type": "passenger",
-   "code": "B6",
-   "flight": "B6 492",
-   "city": "Los Angeles",
-   "gate": "7",
-   "sched": "2026-12-19T12:25:00Z",
-   "est": "2026-12-19T13:20:00Z",
-   "cancelled": false
-  },
-  {
-   "type": "passenger",
    "code": "WN",
    "flight": "WN 714",
    "city": "Tampa",
@@ -509,7 +499,7 @@
    "code": "UA",
    "flight": "UA 4633",
    "city": "Chicago-O'Hare",
-   "gate": "14",
+   "gate": "12",
    "sched": "2026-12-19T14:47:00Z",
    "est": "2026-12-19T16:42:00Z",
    "cancelled": false
@@ -541,7 +531,7 @@
    "city": "Fort Lauderdale",
    "gate": "7",
    "sched": "2026-12-19T15:09:00Z",
-   "est": "2026-12-19T15:11:00Z",
+   "est": "2026-12-19T15:15:00Z",
    "cancelled": false
   },
   {
@@ -571,7 +561,7 @@
    "city": "Philadelphia",
    "gate": "4",
    "sched": "2026-12-19T15:56:00Z",
-   "est": "2026-12-19T15:32:00Z",
+   "est": "2026-12-19T15:34:00Z",
    "cancelled": false
   },
   {
@@ -611,7 +601,7 @@
    "city": "New York-LGA",
    "gate": "23",
    "sched": "2026-12-19T16:33:00Z",
-   "est": "2026-12-19T16:04:00Z",
+   "est": "2026-12-19T16:11:00Z",
    "cancelled": false
   },
   {
@@ -631,7 +621,7 @@
    "city": "Boston",
    "gate": "5",
    "sched": "2026-12-19T16:53:00Z",
-   "est": "2026-12-19T16:29:00Z",
+   "est": "2026-12-19T16:57:00Z",
    "cancelled": false
   },
   {
@@ -661,7 +651,7 @@
    "city": "Fort Myers",
    "gate": "16",
    "sched": "2026-12-19T18:00:00Z",
-   "est": "2026-12-19T17:41:00Z",
+   "est": "2026-12-19T17:40:00Z",
    "cancelled": false
   },
   {
@@ -681,7 +671,7 @@
    "city": "Orlando",
    "gate": "8",
    "sched": "2026-12-19T18:04:00Z",
-   "est": "2026-12-19T19:19:00Z",
+   "est": "2026-12-19T19:17:00Z",
    "cancelled": false
   },
   {
@@ -983,6 +973,16 @@
    "sched": "2026-12-20T03:13:00Z",
    "est": "2026-12-20T03:13:00Z",
    "cancelled": false
+  },
+  {
+   "type": "passenger",
+   "code": "UA",
+   "flight": "UA 3773",
+   "city": "DC-Dulles",
+   "gate": "",
+   "sched": "2026-12-20T03:20:00Z",
+   "est": "2026-12-20T03:20:00Z",
+   "cancelled": false
   }
  ],
  "trains": [
@@ -995,7 +995,7 @@
    "live": true,
    "state": "enroute",
    "arr": "2026-12-19T17:36:00Z",
-   "miles": 31.0
+   "miles": 26.1
   },
   {
    "no": "63",
@@ -1006,7 +1006,7 @@
    "live": true,
    "state": "enroute",
    "arr": "2026-12-19T20:19:00Z",
-   "miles": 253.5
+   "miles": 251.9
   },
   {
    "no": "281",
@@ -1016,7 +1016,8 @@
    "late": 2,
    "live": true,
    "state": "enroute",
-   "arr": "2026-12-19T23:34:00Z"
+   "arr": "2026-12-19T23:34:00Z",
+   "miles": 285.1
   },
   {
    "no": "283",
