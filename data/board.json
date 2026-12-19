@@ -1,7 +1,17 @@
 {
- "updated": "2026-12-19T18:48:35Z",
+ "updated": "2026-12-19T19:01:58Z",
  "source": "buffaloairport.com",
  "dep": [
+  {
+   "type": "passenger",
+   "code": "AA",
+   "flight": "AA 9954",
+   "city": "Toronto",
+   "gate": "",
+   "sched": "2026-12-19T15:00:00Z",
+   "est": "2026-12-19T17:42:00Z",
+   "cancelled": false
+  },
   {
    "type": "passenger",
    "code": "UA",
@@ -109,7 +119,7 @@
    "city": "Nashville",
    "gate": "16",
    "sched": "2026-12-19T18:40:00Z",
-   "est": "2026-12-19T18:46:00Z",
+   "est": "2026-12-19T18:47:00Z",
    "cancelled": false
   },
   {
@@ -139,7 +149,7 @@
    "city": "Orlando",
    "gate": "16",
    "sched": "2026-12-19T19:45:00Z",
-   "est": "2026-12-19T19:46:00Z",
+   "est": "2026-12-19T19:47:00Z",
    "cancelled": false
   },
   {
@@ -397,16 +407,6 @@
   {
    "type": "passenger",
    "code": "WN",
-   "flight": "WN 1928",
-   "city": "Baltimore",
-   "gate": "16",
-   "sched": "2026-12-19T16:55:00Z",
-   "est": "2026-12-19T16:36:00Z",
-   "cancelled": false
-  },
-  {
-   "type": "passenger",
-   "code": "WN",
    "flight": "WN 2170",
    "city": "Nashville",
    "gate": "18",
@@ -471,7 +471,7 @@
    "city": "Tampa",
    "gate": "16",
    "sched": "2026-12-19T19:05:00Z",
-   "est": "2026-12-19T19:06:00Z",
+   "est": "2026-12-19T19:07:00Z",
    "cancelled": false
   },
   {
@@ -721,7 +721,7 @@
    "city": "Chicago-Midway",
    "gate": "",
    "sched": "2026-12-20T02:45:00Z",
-   "est": "2026-12-20T02:54:00Z",
+   "est": "2026-12-20T02:50:00Z",
    "cancelled": false
   },
   {
@@ -731,7 +731,7 @@
    "city": "San Juan",
    "gate": "7",
    "sched": "2026-12-20T02:47:00Z",
-   "est": "2026-12-20T02:54:00Z",
+   "est": "2026-12-20T05:29:00Z",
    "cancelled": false
   },
   {
@@ -921,11 +921,11 @@
    "name": "Maple Leaf",
    "to": "Toronto",
    "sched": "2026-12-19T20:19:00Z",
-   "late": 17,
+   "late": 20,
    "live": true,
    "state": "enroute",
-   "arr": "2026-12-19T20:34:00Z",
-   "miles": 115.4
+   "arr": "2026-12-19T20:37:00Z",
+   "miles": 102.0
   },
   {
    "no": "281",
@@ -936,7 +936,7 @@
    "live": true,
    "state": "enroute",
    "arr": "2026-12-19T23:34:00Z",
-   "miles": 235.9
+   "miles": 227.7
   },
   {
    "no": "283",
@@ -947,7 +947,7 @@
    "live": true,
    "state": "enroute",
    "arr": "2026-12-20T02:21:00Z",
-   "miles": 282.9
+   "miles": 279.3
   },
   {
    "no": "49",
