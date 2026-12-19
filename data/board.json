@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T18:21:49Z",
+ "updated": "2026-12-19T18:35:04Z",
  "source": "buffaloairport.com",
  "dep": [
   {
@@ -10,46 +10,6 @@
    "gate": "12",
    "sched": "2026-12-19T15:42:00Z",
    "est": "2026-12-19T17:17:00Z",
-   "cancelled": false
-  },
-  {
-   "type": "passenger",
-   "code": "B6",
-   "flight": "B6 2085",
-   "city": "Fort Lauderdale",
-   "gate": "7",
-   "sched": "2026-12-19T16:00:00Z",
-   "est": "2026-12-19T16:31:00Z",
-   "cancelled": false
-  },
-  {
-   "type": "passenger",
-   "code": "AA",
-   "flight": "AA 5868",
-   "city": "Philadelphia",
-   "gate": "4",
-   "sched": "2026-12-19T16:24:00Z",
-   "est": "2026-12-19T16:15:00Z",
-   "cancelled": false
-  },
-  {
-   "type": "passenger",
-   "code": "AA",
-   "flight": "AA 1203",
-   "city": "Charlotte",
-   "gate": "5",
-   "sched": "2026-12-19T16:25:00Z",
-   "est": "2026-12-19T16:35:00Z",
-   "cancelled": false
-  },
-  {
-   "type": "passenger",
-   "code": "WN",
-   "flight": "WN 1331",
-   "city": "Fort Myers",
-   "gate": "16",
-   "sched": "2026-12-19T16:25:00Z",
-   "est": "2026-12-19T16:31:00Z",
    "cancelled": false
   },
   {
@@ -129,7 +89,7 @@
    "city": "Tampa",
    "gate": "18",
    "sched": "2026-12-19T17:50:00Z",
-   "est": "2026-12-19T18:20:00Z",
+   "est": "2026-12-19T18:27:00Z",
    "cancelled": false
   },
   {
@@ -139,7 +99,7 @@
    "city": "Chicago-O'Hare",
    "gate": "12",
    "sched": "2026-12-19T18:38:00Z",
-   "est": "2026-12-19T18:38:00Z",
+   "est": "2026-12-19T18:27:00Z",
    "cancelled": false
   },
   {
@@ -169,7 +129,7 @@
    "city": "Las Vegas",
    "gate": "18",
    "sched": "2026-12-19T19:00:00Z",
-   "est": "2026-12-19T19:11:00Z",
+   "est": "2026-12-19T19:10:00Z",
    "cancelled": false
   },
   {
@@ -426,26 +386,6 @@
   },
   {
    "type": "passenger",
-   "code": "DL",
-   "flight": "DL 4636",
-   "city": "Detroit",
-   "gate": "25",
-   "sched": "2026-12-19T16:27:00Z",
-   "est": "2026-12-19T16:31:00Z",
-   "cancelled": false
-  },
-  {
-   "type": "passenger",
-   "code": "DL",
-   "flight": "DL 5694",
-   "city": "New York-LGA",
-   "gate": "23",
-   "sched": "2026-12-19T16:33:00Z",
-   "est": "2026-12-19T16:07:00Z",
-   "cancelled": false
-  },
-  {
-   "type": "passenger",
    "code": "AA",
    "flight": "AA 5661",
    "city": "DC-Reagan",
@@ -521,7 +461,7 @@
    "city": "Dallas",
    "gate": "18",
    "sched": "2026-12-19T18:20:00Z",
-   "est": "2026-12-19T18:31:00Z",
+   "est": "2026-12-19T18:30:00Z",
    "cancelled": false
   },
   {
@@ -551,7 +491,7 @@
    "city": "DC-Dulles",
    "gate": "12",
    "sched": "2026-12-19T19:15:00Z",
-   "est": "2026-12-19T19:21:00Z",
+   "est": "2026-12-19T19:13:00Z",
    "cancelled": false
   },
   {
@@ -991,11 +931,11 @@
    "name": "Maple Leaf",
    "to": "Toronto",
    "sched": "2026-12-19T20:19:00Z",
-   "late": 19,
+   "late": 16,
    "live": true,
    "state": "enroute",
-   "arr": "2026-12-19T20:36:00Z",
-   "miles": 135.9
+   "arr": "2026-12-19T20:33:00Z",
+   "miles": 129.8
   },
   {
    "no": "281",
@@ -1006,7 +946,7 @@
    "live": true,
    "state": "enroute",
    "arr": "2026-12-19T23:34:00Z",
-   "miles": 253.5
+   "miles": 242.5
   },
   {
    "no": "283",
@@ -1016,7 +956,8 @@
    "late": 2,
    "live": true,
    "state": "enroute",
-   "arr": "2026-12-20T02:21:00Z"
+   "arr": "2026-12-20T02:21:00Z",
+   "miles": 284.6
   },
   {
    "no": "49",
@@ -1154,10 +1095,10 @@
   }
  ],
  "weather": {
-  "temp": 31,
-  "desc": "Light Snow",
-  "at": "2026-12-19T17:41:00Z",
+  "temp": 30,
+  "desc": "Mostly Cloudy",
+  "at": "2026-12-19T18:10:00Z",
   "wind": "W 5 mph",
-  "feels": 26
+  "feels": 25
  }
 }
