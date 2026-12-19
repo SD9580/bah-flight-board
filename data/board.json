@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T11:01:36Z",
+ "updated": "2026-12-19T11:15:05Z",
  "source": "buffaloairport.com",
  "dep": [
   {
@@ -99,7 +99,7 @@
    "city": "Orlando",
    "gate": "16",
    "sched": "2026-12-19T11:10:00Z",
-   "est": "2026-12-19T11:10:00Z",
+   "est": "2026-12-19T11:07:00Z",
    "cancelled": false
   },
   {
@@ -109,7 +109,7 @@
    "city": "Atlanta",
    "gate": "22",
    "sched": "2026-12-19T11:15:00Z",
-   "est": "2026-12-19T11:15:00Z",
+   "est": "2026-12-19T11:12:00Z",
    "cancelled": false
   },
   {
@@ -571,6 +571,16 @@
    "sched": "2026-12-19T22:59:00Z",
    "est": "2026-12-19T22:59:00Z",
    "cancelled": false
+  },
+  {
+   "type": "passenger",
+   "code": "WN",
+   "flight": "WN 2657",
+   "city": "Orlando",
+   "gate": "18",
+   "sched": "2026-12-19T23:10:00Z",
+   "est": "2026-12-19T23:10:00Z",
+   "cancelled": false
   }
  ],
  "arr": [
@@ -943,6 +953,26 @@
    "sched": "2026-12-19T22:54:00Z",
    "est": "2026-12-19T22:43:00Z",
    "cancelled": false
+  },
+  {
+   "type": "passenger",
+   "code": "AA",
+   "flight": "AA 4474",
+   "city": "New York-LGA",
+   "gate": "2",
+   "sched": "2026-12-19T23:05:00Z",
+   "est": "2026-12-19T23:05:00Z",
+   "cancelled": false
+  },
+  {
+   "type": "passenger",
+   "code": "WN",
+   "flight": "WN 1568",
+   "city": "Denver",
+   "gate": "15",
+   "sched": "2026-12-19T23:10:00Z",
+   "est": "2026-12-19T23:10:00Z",
+   "cancelled": false
   }
  ],
  "trains": [
@@ -961,11 +991,11 @@
    "name": "Lake Shore Limited",
    "to": "New York",
    "sched": "2026-12-19T14:05:00Z",
-   "late": 3,
+   "late": 9,
    "live": true,
    "state": "enroute",
-   "arr": "2026-12-19T13:58:00Z",
-   "miles": 181.5
+   "arr": "2026-12-19T14:04:00Z",
+   "miles": 180.1
   },
   {
    "no": "64",
