@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T07:54:57Z",
+ "updated": "2026-12-19T08:08:16Z",
  "source": "buffaloairport.com",
  "dep": [
   {
@@ -773,6 +773,16 @@
    "sched": "2026-12-19T19:18:00Z",
    "est": "2026-12-19T19:16:00Z",
    "cancelled": false
+  },
+  {
+   "type": "passenger",
+   "code": "WN",
+   "flight": "WN 449",
+   "city": "Baltimore",
+   "gate": "18",
+   "sched": "2026-12-19T19:55:00Z",
+   "est": "2026-12-19T19:55:00Z",
+   "cancelled": false
   }
  ],
  "trains": [
@@ -801,7 +811,7 @@
    "live": true,
    "state": "enroute",
    "arr": "2026-12-19T13:53:00Z",
-   "miles": 262.5
+   "miles": 261.3
   },
   {
    "no": "64",
