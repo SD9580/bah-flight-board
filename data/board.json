@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T01:56:12Z",
+ "updated": "2026-12-19T02:09:27Z",
  "source": "buffaloairport.com",
  "dep": [
   {
@@ -10,16 +10,6 @@
    "gate": "18",
    "sched": "2026-12-18T23:40:00Z",
    "est": "2026-12-19T00:27:00Z",
-   "cancelled": false
-  },
-  {
-   "type": "passenger",
-   "code": "AA",
-   "flight": "AA 2905",
-   "city": "Chicago-O'Hare",
-   "gate": "6",
-   "sched": "2026-12-19T00:01:00Z",
-   "est": "2026-12-18T23:46:00Z",
    "cancelled": false
   },
   {
@@ -39,7 +29,7 @@
    "city": "Detroit",
    "gate": "25",
    "sched": "2026-12-19T00:40:00Z",
-   "est": "2026-12-19T02:31:00Z",
+   "est": "2026-12-19T03:07:00Z",
    "cancelled": false
   },
   {
@@ -331,29 +321,19 @@
    "sched": "2026-12-19T13:35:00Z",
    "est": "2026-12-19T13:35:00Z",
    "cancelled": false
-  }
- ],
- "arr": [
-  {
-   "type": "passenger",
-   "code": "AA",
-   "flight": "AA 799",
-   "city": "Charlotte",
-   "gate": "5",
-   "sched": "2026-12-18T23:50:00Z",
-   "est": "2026-12-18T23:57:00Z",
-   "cancelled": false
   },
   {
    "type": "passenger",
    "code": "B6",
-   "flight": "B6 1202",
-   "city": "New York-JFK",
+   "flight": "B6 216",
+   "city": "Boston",
    "gate": "7",
-   "sched": "2026-12-18T23:58:00Z",
-   "est": "2026-12-18T23:58:00Z",
+   "sched": "2026-12-19T14:00:00Z",
+   "est": "2026-12-19T14:00:00Z",
    "cancelled": false
-  },
+  }
+ ],
+ "arr": [
   {
    "type": "passenger",
    "code": "DL",
@@ -361,17 +341,7 @@
    "city": "Detroit",
    "gate": "25",
    "sched": "2026-12-19T00:00:00Z",
-   "est": "2026-12-19T01:52:00Z",
-   "cancelled": false
-  },
-  {
-   "type": "passenger",
-   "code": "UA",
-   "flight": "UA 4823",
-   "city": "DC-Dulles",
-   "gate": "12",
-   "sched": "2026-12-19T00:05:00Z",
-   "est": "2026-12-18T23:42:00Z",
+   "est": "2026-12-19T02:43:00Z",
    "cancelled": false
   },
   {
@@ -431,7 +401,7 @@
    "city": "Chicago-Midway",
    "gate": "21",
    "sched": "2026-12-19T02:35:00Z",
-   "est": "2026-12-19T03:01:00Z",
+   "est": "2026-12-19T03:05:00Z",
    "cancelled": false
   },
   {
@@ -451,7 +421,7 @@
    "city": "Boston",
    "gate": "3",
    "sched": "2026-12-19T02:58:00Z",
-   "est": "2026-12-19T02:42:00Z",
+   "est": "2026-12-19T02:52:00Z",
    "cancelled": false
   },
   {
@@ -471,7 +441,7 @@
    "city": "New York-LGA",
    "gate": "1",
    "sched": "2026-12-19T03:07:00Z",
-   "est": "2026-12-19T02:39:00Z",
+   "est": "2026-12-19T02:49:00Z",
    "cancelled": false
   },
   {
@@ -571,7 +541,7 @@
    "city": "Baltimore",
    "gate": "15",
    "sched": "2026-12-19T04:50:00Z",
-   "est": "2026-12-19T04:38:00Z",
+   "est": "2026-12-19T04:45:00Z",
    "cancelled": false
   },
   {
@@ -651,11 +621,11 @@
    "name": "Empire Service",
    "to": "Niagara Falls",
    "sched": "2026-12-19T02:21:00Z",
-   "late": 17,
+   "late": 20,
    "live": true,
    "state": "enroute",
-   "arr": "2026-12-19T02:38:00Z",
-   "miles": 34.1
+   "arr": "2026-12-19T02:41:00Z",
+   "miles": 32.4
   },
   {
    "no": "49",
@@ -666,7 +636,7 @@
    "live": true,
    "state": "enroute",
    "arr": "2026-12-19T05:29:00Z",
-   "miles": 164.6
+   "miles": 161.3
   },
   {
    "no": "280",
