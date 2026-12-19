@@ -801,11 +801,11 @@
    "name": "Maple Leaf",
    "to": "Toronto",
    "sched": "2026-12-19T20:19:00Z",
-   "late": 35,
+   "late": 30,
    "live": true,
    "state": "enroute",
-   "arr": "2026-12-19T20:54:00Z",
-   "miles": 23.9
+   "arr": "2026-12-19T20:49:00Z",
+   "miles": 20.0
   },
   {
    "no": "281",
@@ -816,7 +816,7 @@
    "live": true,
    "state": "enroute",
    "arr": "2026-12-19T23:34:00Z",
-   "miles": 155.6
+   "miles": 153.3
   },
   {
    "no": "283",
@@ -827,7 +827,7 @@
    "live": true,
    "state": "enroute",
    "arr": "2026-12-20T02:21:00Z",
-   "miles": 253.0
+   "miles": 254.4
   },
   {
    "no": "49",
