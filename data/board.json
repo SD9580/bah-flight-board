@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T23:41:58Z",
+ "updated": "2026-12-19T23:55:16Z",
  "source": "buffaloairport.com",
  "dep": [
   {
@@ -9,7 +9,7 @@
    "city": "Boston",
    "gate": "2",
    "sched": "2026-12-19T17:23:00Z",
-   "est": "2026-12-19T23:40:00Z",
+   "est": "2026-12-19T23:48:00Z",
    "cancelled": false
   },
   {
@@ -139,7 +139,7 @@
    "city": "Chicago-Midway",
    "gate": "18",
    "sched": "2026-12-20T00:35:00Z",
-   "est": "2026-12-20T00:42:00Z",
+   "est": "2026-12-20T00:43:00Z",
    "cancelled": false
   },
   {
@@ -356,16 +356,6 @@
   },
   {
    "type": "passenger",
-   "code": "UA",
-   "flight": "UA 5380",
-   "city": "Chicago-O'Hare",
-   "gate": "12",
-   "sched": "2026-12-19T21:54:00Z",
-   "est": "2026-12-19T21:23:00Z",
-   "cancelled": false
-  },
-  {
-   "type": "passenger",
    "code": "WN",
    "flight": "WN 3052",
    "city": "Fort Lauderdale",
@@ -441,7 +431,7 @@
    "city": "Philadelphia",
    "gate": "4",
    "sched": "2026-12-19T23:17:00Z",
-   "est": "2026-12-19T23:51:00Z",
+   "est": "2026-12-19T23:46:00Z",
    "cancelled": false
   },
   {
@@ -451,7 +441,7 @@
    "city": "Charlotte",
    "gate": "6",
    "sched": "2026-12-19T23:43:00Z",
-   "est": "2026-12-19T23:48:00Z",
+   "est": "2026-12-19T23:50:00Z",
    "cancelled": false
   },
   {
@@ -471,7 +461,7 @@
    "city": "New York-JFK",
    "gate": "8",
    "sched": "2026-12-19T23:58:00Z",
-   "est": "2026-12-19T23:48:00Z",
+   "est": "2026-12-19T23:47:00Z",
    "cancelled": false
   },
   {
@@ -481,7 +471,7 @@
    "city": "Baltimore",
    "gate": "18",
    "sched": "2026-12-20T00:00:00Z",
-   "est": "2026-12-20T00:07:00Z",
+   "est": "2026-12-20T00:08:00Z",
    "cancelled": false
   },
   {
@@ -511,7 +501,7 @@
    "city": "Chicago-O'Hare",
    "gate": "4",
    "sched": "2026-12-20T00:56:00Z",
-   "est": "2026-12-20T01:05:00Z",
+   "est": "2026-12-20T00:55:00Z",
    "cancelled": false
   },
   {
@@ -541,7 +531,7 @@
    "city": "Fort Lauderdale",
    "gate": "11",
    "sched": "2026-12-20T01:43:00Z",
-   "est": "2026-12-20T02:15:00Z",
+   "est": "2026-12-20T02:25:00Z",
    "cancelled": false
   },
   {
@@ -721,7 +711,7 @@
    "city": "Baltimore",
    "gate": "15",
    "sched": "2026-12-20T05:15:00Z",
-   "est": "2026-12-20T05:26:00Z",
+   "est": "2026-12-20T05:24:00Z",
    "cancelled": false
   },
   {
@@ -755,7 +745,7 @@
    "live": true,
    "state": "enroute",
    "arr": "2026-12-20T00:15:00Z",
-   "miles": 24.3
+   "miles": 20.6
   },
   {
    "no": "283",
@@ -766,7 +756,7 @@
    "live": true,
    "state": "enroute",
    "arr": "2026-12-20T02:21:00Z",
-   "miles": 134.5
+   "miles": 132.6
   },
   {
    "no": "49",
@@ -777,7 +767,7 @@
    "live": true,
    "state": "enroute",
    "arr": "2026-12-20T05:29:00Z",
-   "miles": 253.8
+   "miles": 253.5
   },
   {
    "no": "280",
