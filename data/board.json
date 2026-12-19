@@ -1,17 +1,7 @@
 {
- "updated": "2026-12-19T12:35:02Z",
+ "updated": "2026-12-19T12:48:18Z",
  "source": "buffaloairport.com",
  "dep": [
-  {
-   "type": "passenger",
-   "code": "WN",
-   "flight": "WN 1355",
-   "city": "Baltimore",
-   "gate": "21",
-   "sched": "2026-12-19T10:45:00Z",
-   "est": "2026-12-19T10:38:00Z",
-   "cancelled": false
-  },
   {
    "type": "passenger",
    "code": "DL",
@@ -489,7 +479,7 @@
    "city": "Dallas",
    "gate": "18",
    "sched": "2026-12-19T21:30:00Z",
-   "est": "2026-12-19T21:34:00Z",
+   "est": "2026-12-19T21:35:00Z",
    "cancelled": false
   },
   {
@@ -621,7 +611,7 @@
    "city": "Baltimore",
    "gate": "16",
    "sched": "2026-12-19T12:55:00Z",
-   "est": "2026-12-19T12:49:00Z",
+   "est": "2026-12-19T12:47:00Z",
    "cancelled": false
   },
   {
@@ -661,7 +651,7 @@
    "city": "New York-JFK",
    "gate": "8",
    "sched": "2026-12-19T14:59:00Z",
-   "est": "2026-12-19T16:04:00Z",
+   "est": "2026-12-19T15:51:00Z",
    "cancelled": false
   },
   {
@@ -671,7 +661,7 @@
    "city": "Chicago-O'Hare",
    "gate": "4",
    "sched": "2026-12-19T15:05:00Z",
-   "est": "2026-12-19T14:56:00Z",
+   "est": "2026-12-19T15:05:00Z",
    "cancelled": false
   },
   {
@@ -681,7 +671,7 @@
    "city": "Fort Lauderdale",
    "gate": "7",
    "sched": "2026-12-19T15:09:00Z",
-   "est": "2026-12-19T15:22:00Z",
+   "est": "2026-12-19T15:11:00Z",
    "cancelled": false
   },
   {
@@ -691,7 +681,7 @@
    "city": "Charlotte",
    "gate": "5",
    "sched": "2026-12-19T15:40:00Z",
-   "est": "2026-12-19T15:40:00Z",
+   "est": "2026-12-19T15:42:00Z",
    "cancelled": false
   },
   {
@@ -721,7 +711,7 @@
    "city": "Atlanta",
    "gate": "25",
    "sched": "2026-12-19T16:10:00Z",
-   "est": "2026-12-19T15:58:00Z",
+   "est": "2026-12-19T16:05:00Z",
    "cancelled": false
   },
   {
@@ -731,7 +721,7 @@
    "city": "Boston",
    "gate": "7",
    "sched": "2026-12-19T16:15:00Z",
-   "est": "2026-12-19T16:15:00Z",
+   "est": "2026-12-19T16:08:00Z",
    "cancelled": false
   },
   {
@@ -901,7 +891,7 @@
    "city": "Phoenix",
    "gate": "18",
    "sched": "2026-12-19T20:50:00Z",
-   "est": "2026-12-19T20:54:00Z",
+   "est": "2026-12-19T20:55:00Z",
    "cancelled": false
   },
   {
@@ -1075,7 +1065,7 @@
    "live": true,
    "state": "enroute",
    "arr": "2026-12-19T14:13:00Z",
-   "miles": 94.3
+   "miles": 90.7
   },
   {
    "no": "64",
@@ -1247,9 +1237,9 @@
  ],
  "weather": {
   "temp": 27,
-  "desc": "Cloudy",
-  "at": "2026-12-19T11:55:00Z",
-  "wind": "W 3 mph",
-  "feels": 23
+  "desc": "Light Snow",
+  "at": "2026-12-19T12:15:00Z",
+  "wind": "W 6 mph",
+  "feels": 20
  }
 }
