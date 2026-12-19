@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T11:15:05Z",
+ "updated": "2026-12-19T11:28:25Z",
  "source": "buffaloairport.com",
  "dep": [
   {
@@ -119,7 +119,7 @@
    "city": "Chicago-O'Hare",
    "gate": "3",
    "sched": "2026-12-19T11:25:00Z",
-   "est": "2026-12-19T11:25:00Z",
+   "est": "2026-12-19T11:19:00Z",
    "cancelled": false
   },
   {
@@ -973,6 +973,16 @@
    "sched": "2026-12-19T23:10:00Z",
    "est": "2026-12-19T23:10:00Z",
    "cancelled": false
+  },
+  {
+   "type": "passenger",
+   "code": "AA",
+   "flight": "AA 5853",
+   "city": "Philadelphia",
+   "gate": "4",
+   "sched": "2026-12-19T23:17:00Z",
+   "est": "2026-12-19T23:17:00Z",
+   "cancelled": false
   }
  ],
  "trains": [
@@ -991,11 +1001,11 @@
    "name": "Lake Shore Limited",
    "to": "New York",
    "sched": "2026-12-19T14:05:00Z",
-   "late": 9,
+   "late": 17,
    "live": true,
    "state": "enroute",
-   "arr": "2026-12-19T14:04:00Z",
-   "miles": 180.1
+   "arr": "2026-12-19T14:12:00Z",
+   "miles": 180.0
   },
   {
    "no": "64",
@@ -1158,9 +1168,9 @@
  ],
  "weather": {
   "temp": 27,
-  "desc": "Partly Cloudy",
-  "at": "2026-12-19T10:00:00Z",
-  "wind": "W 9 mph",
-  "feels": 17
+  "desc": "Light Snow",
+  "at": "2026-12-19T11:10:00Z",
+  "wind": "W 5 mph",
+  "feels": 21
  }
 }
