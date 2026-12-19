@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T20:35:37Z",
+ "updated": "2026-12-19T20:48:54Z",
  "source": "buffaloairport.com",
  "dep": [
   {
@@ -10,26 +10,6 @@
    "gate": "4",
    "sched": "2026-12-19T17:23:00Z",
    "est": "2026-12-20T00:20:00Z",
-   "cancelled": false
-  },
-  {
-   "type": "passenger",
-   "code": "UA",
-   "flight": "UA 4448",
-   "city": "Chicago-O'Hare",
-   "gate": "12",
-   "sched": "2026-12-19T18:38:00Z",
-   "est": "2026-12-19T18:27:00Z",
-   "cancelled": false
-  },
-  {
-   "type": "passenger",
-   "code": "WN",
-   "flight": "WN 2591",
-   "city": "Nashville",
-   "gate": "16",
-   "sched": "2026-12-19T18:40:00Z",
-   "est": "2026-12-19T18:47:00Z",
    "cancelled": false
   },
   {
@@ -149,7 +129,7 @@
    "city": "Baltimore",
    "gate": "15",
    "sched": "2026-12-19T22:40:00Z",
-   "est": "2026-12-19T23:08:00Z",
+   "est": "2026-12-19T23:07:00Z",
    "cancelled": false
   },
   {
@@ -159,7 +139,7 @@
    "city": "Detroit",
    "gate": "25",
    "sched": "2026-12-19T22:52:00Z",
-   "est": "2026-12-19T22:52:00Z",
+   "est": "2026-12-19T22:47:00Z",
    "cancelled": false
   },
   {
@@ -361,7 +341,7 @@
    "city": "Chicago-Midway",
    "gate": "16",
    "sched": "2026-12-19T20:20:00Z",
-   "est": "2026-12-19T20:37:00Z",
+   "est": "2026-12-19T20:34:00Z",
    "cancelled": false
   },
   {
@@ -401,7 +381,7 @@
    "city": "Fort Lauderdale",
    "gate": "15",
    "sched": "2026-12-19T22:05:00Z",
-   "est": "2026-12-19T22:33:00Z",
+   "est": "2026-12-19T22:32:00Z",
    "cancelled": false
   },
   {
@@ -431,7 +411,7 @@
    "city": "Sarasota",
    "gate": "18",
    "sched": "2026-12-19T22:30:00Z",
-   "est": "2026-12-19T22:32:00Z",
+   "est": "2026-12-19T22:34:00Z",
    "cancelled": false
   },
   {
@@ -441,7 +421,7 @@
    "city": "Atlanta",
    "gate": "25",
    "sched": "2026-12-19T22:54:00Z",
-   "est": "2026-12-19T22:45:00Z",
+   "est": "2026-12-19T22:44:00Z",
    "cancelled": false
   },
   {
@@ -461,7 +441,7 @@
    "city": "Denver",
    "gate": "15",
    "sched": "2026-12-19T23:10:00Z",
-   "est": "2026-12-19T23:03:00Z",
+   "est": "2026-12-19T23:00:00Z",
    "cancelled": false
   },
   {
@@ -481,7 +461,7 @@
    "city": "Charlotte",
    "gate": "6",
    "sched": "2026-12-19T23:43:00Z",
-   "est": "2026-12-19T23:43:00Z",
+   "est": "2026-12-19T23:45:00Z",
    "cancelled": false
   },
   {
@@ -571,7 +551,7 @@
    "city": "Fort Lauderdale",
    "gate": "11",
    "sched": "2026-12-20T01:43:00Z",
-   "est": "2026-12-20T01:46:00Z",
+   "est": "2026-12-20T02:01:00Z",
    "cancelled": false
   },
   {
@@ -671,7 +651,7 @@
    "city": "Tampa",
    "gate": "16",
    "sched": "2026-12-20T04:20:00Z",
-   "est": "2026-12-20T05:08:00Z",
+   "est": "2026-12-20T04:42:00Z",
    "cancelled": false
   },
   {
@@ -751,7 +731,7 @@
    "city": "Baltimore",
    "gate": "15",
    "sched": "2026-12-20T05:15:00Z",
-   "est": "2026-12-20T05:21:00Z",
+   "est": "2026-12-20T05:18:00Z",
    "cancelled": false
   },
   {
@@ -759,7 +739,7 @@
    "code": "WN",
    "flight": "WN 4469",
    "city": "Las Vegas",
-   "gate": "",
+   "gate": "21",
    "sched": "2026-12-20T05:25:00Z",
    "est": "2026-12-20T05:47:00Z",
    "cancelled": false
