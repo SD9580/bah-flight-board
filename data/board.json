@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T03:15:56Z",
+ "updated": "2026-12-19T03:29:11Z",
  "source": "buffaloairport.com",
  "dep": [
   {
@@ -10,26 +10,6 @@
    "gate": "25",
    "sched": "2026-12-19T00:40:00Z",
    "est": "2026-12-19T03:08:00Z",
-   "cancelled": false
-  },
-  {
-   "type": "passenger",
-   "code": "DL",
-   "flight": "DL 5250",
-   "city": "New York-JFK",
-   "gate": "23",
-   "sched": "2026-12-19T01:08:00Z",
-   "est": "2026-12-19T01:28:00Z",
-   "cancelled": false
-  },
-  {
-   "type": "passenger",
-   "code": "AA",
-   "flight": "AA 3711",
-   "city": "DC-Reagan",
-   "gate": "6",
-   "sched": "2026-12-19T01:18:00Z",
-   "est": "2026-12-19T01:29:00Z",
    "cancelled": false
   },
   {
@@ -281,6 +261,16 @@
    "sched": "2026-12-19T14:55:00Z",
    "est": "2026-12-19T14:55:00Z",
    "cancelled": false
+  },
+  {
+   "type": "passenger",
+   "code": "UA",
+   "flight": "UA 4935",
+   "city": "DC-Dulles",
+   "gate": "",
+   "sched": "2026-12-19T15:20:00Z",
+   "est": "2026-12-19T15:20:00Z",
+   "cancelled": false
   }
  ],
  "arr": [
@@ -351,7 +341,7 @@
    "city": "Las Vegas",
    "gate": "18",
    "sched": "2026-12-19T03:00:00Z",
-   "est": "2026-12-19T03:19:00Z",
+   "est": "2026-12-19T03:17:00Z",
    "cancelled": false
   },
   {
@@ -371,7 +361,7 @@
    "city": "Tampa",
    "gate": "16",
    "sched": "2026-12-19T03:35:00Z",
-   "est": "2026-12-19T03:39:00Z",
+   "est": "2026-12-19T03:42:00Z",
    "cancelled": false
   },
   {
@@ -391,7 +381,7 @@
    "city": "Dallas/Ft Worth",
    "gate": "6",
    "sched": "2026-12-19T03:48:00Z",
-   "est": "2026-12-19T03:51:00Z",
+   "est": "2026-12-19T03:50:00Z",
    "cancelled": false
   },
   {
@@ -451,7 +441,7 @@
    "city": "Miami",
    "gate": "4",
    "sched": "2026-12-19T04:49:00Z",
-   "est": "2026-12-19T06:17:00Z",
+   "est": "2026-12-19T06:29:00Z",
    "cancelled": false
   },
   {
@@ -501,7 +491,7 @@
    "city": "Atlanta",
    "gate": "22",
    "sched": "2026-12-19T05:04:00Z",
-   "est": "2026-12-19T05:07:00Z",
+   "est": "2026-12-19T05:08:00Z",
    "cancelled": false
   },
   {
@@ -511,7 +501,7 @@
    "city": "New York-JFK",
    "gate": "25",
    "sched": "2026-12-19T05:15:00Z",
-   "est": "2026-12-19T04:52:00Z",
+   "est": "2026-12-19T04:34:00Z",
    "cancelled": false
   },
   {
@@ -604,8 +594,8 @@
    "late": 0,
    "live": true,
    "state": "enroute",
-   "arr": "2026-12-19T05:29:00Z",
-   "miles": 129.8
+   "arr": "2026-12-19T05:32:00Z",
+   "miles": 125.4
   },
   {
    "no": "280",
@@ -757,10 +747,10 @@
   }
  ],
  "weather": {
-  "temp": 32,
+  "temp": 30,
   "desc": "Light Snow",
-  "at": "2026-12-19T01:54:00Z",
-  "wind": "W 13 mph",
-  "feels": 22
+  "at": "2026-12-19T03:10:00Z",
+  "wind": "W 11 mph",
+  "feels": 21
  }
 }
