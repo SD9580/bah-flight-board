@@ -1,17 +1,7 @@
 {
- "updated": "2026-12-19T12:21:47Z",
+ "updated": "2026-12-19T12:35:02Z",
  "source": "buffaloairport.com",
  "dep": [
-  {
-   "type": "passenger",
-   "code": "UA",
-   "flight": "UA 4171",
-   "city": "Newark",
-   "gate": "14",
-   "sched": "2026-12-19T10:30:00Z",
-   "est": "2026-12-19T10:31:00Z",
-   "cancelled": false
-  },
   {
    "type": "passenger",
    "code": "WN",
@@ -179,7 +169,7 @@
    "city": "New York-LGA",
    "gate": "1",
    "sched": "2026-12-19T12:31:00Z",
-   "est": "2026-12-19T12:31:00Z",
+   "est": "2026-12-19T12:27:00Z",
    "cancelled": false
   },
   {
@@ -279,7 +269,7 @@
    "city": "Fort Lauderdale",
    "gate": "7",
    "sched": "2026-12-19T16:00:00Z",
-   "est": "2026-12-19T16:00:00Z",
+   "est": "2026-12-19T16:04:00Z",
    "cancelled": false
   },
   {
@@ -499,7 +489,7 @@
    "city": "Dallas",
    "gate": "18",
    "sched": "2026-12-19T21:30:00Z",
-   "est": "2026-12-19T21:39:00Z",
+   "est": "2026-12-19T21:34:00Z",
    "cancelled": false
   },
   {
@@ -591,6 +581,26 @@
    "sched": "2026-12-19T23:59:00Z",
    "est": "2026-12-19T23:59:00Z",
    "cancelled": false
+  },
+  {
+   "type": "passenger",
+   "code": "AA",
+   "flight": "AA 799",
+   "city": "Charlotte",
+   "gate": "5",
+   "sched": "2026-12-20T00:33:00Z",
+   "est": "2026-12-20T00:33:00Z",
+   "cancelled": false
+  },
+  {
+   "type": "passenger",
+   "code": "WN",
+   "flight": "WN 725",
+   "city": "Chicago-Midway",
+   "gate": "18",
+   "sched": "2026-12-20T00:35:00Z",
+   "est": "2026-12-20T00:35:00Z",
+   "cancelled": false
   }
  ],
  "arr": [
@@ -611,7 +621,7 @@
    "city": "Baltimore",
    "gate": "16",
    "sched": "2026-12-19T12:55:00Z",
-   "est": "2026-12-19T12:50:00Z",
+   "est": "2026-12-19T12:49:00Z",
    "cancelled": false
   },
   {
@@ -671,7 +681,7 @@
    "city": "Fort Lauderdale",
    "gate": "7",
    "sched": "2026-12-19T15:09:00Z",
-   "est": "2026-12-19T15:02:00Z",
+   "est": "2026-12-19T15:22:00Z",
    "cancelled": false
   },
   {
@@ -891,7 +901,7 @@
    "city": "Phoenix",
    "gate": "18",
    "sched": "2026-12-19T20:50:00Z",
-   "est": "2026-12-19T20:59:00Z",
+   "est": "2026-12-19T20:54:00Z",
    "cancelled": false
   },
   {
