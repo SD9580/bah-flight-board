@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T10:21:40Z",
+ "updated": "2026-12-19T10:34:57Z",
  "source": "buffaloairport.com",
  "dep": [
   {
@@ -29,7 +29,7 @@
    "city": "Newark",
    "gate": "14",
    "sched": "2026-12-19T10:30:00Z",
-   "est": "2026-12-19T10:30:00Z",
+   "est": "2026-12-19T10:31:00Z",
    "cancelled": false
   },
   {
@@ -883,6 +883,16 @@
    "sched": "2026-12-19T22:19:00Z",
    "est": "2026-12-19T22:19:00Z",
    "cancelled": false
+  },
+  {
+   "type": "passenger",
+   "code": "WN",
+   "flight": "WN 281",
+   "city": "Sarasota",
+   "gate": "18",
+   "sched": "2026-12-19T22:30:00Z",
+   "est": "2026-12-19T22:35:00Z",
+   "cancelled": false
   }
  ],
  "trains": [
@@ -905,7 +915,7 @@
    "live": true,
    "state": "enroute",
    "arr": "2026-12-19T13:53:00Z",
-   "miles": 201.1
+   "miles": 190.0
   },
   {
    "no": "64",
