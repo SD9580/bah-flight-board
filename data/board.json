@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T13:41:45Z",
+ "updated": "2026-12-19T13:55:04Z",
  "source": "buffaloairport.com",
  "dep": [
   {
@@ -147,9 +147,9 @@
    "code": "AA",
    "flight": "AA 4969",
    "city": "Chicago-O'Hare",
-   "gate": "4",
+   "gate": "6",
    "sched": "2026-12-19T15:35:00Z",
-   "est": "2026-12-19T15:35:00Z",
+   "est": "2026-12-19T15:49:00Z",
    "cancelled": false
   },
   {
@@ -289,7 +289,7 @@
    "city": "Tampa",
    "gate": "18",
    "sched": "2026-12-19T17:50:00Z",
-   "est": "2026-12-19T17:54:00Z",
+   "est": "2026-12-19T17:59:00Z",
    "cancelled": false
   },
   {
@@ -581,7 +581,7 @@
    "city": "Tampa",
    "gate": "18",
    "sched": "2026-12-19T14:15:00Z",
-   "est": "2026-12-19T14:03:00Z",
+   "est": "2026-12-19T14:09:00Z",
    "cancelled": false
   },
   {
@@ -591,7 +591,7 @@
    "city": "DC-Dulles",
    "gate": "12",
    "sched": "2026-12-19T14:45:00Z",
-   "est": "2026-12-19T14:41:00Z",
+   "est": "2026-12-19T14:56:00Z",
    "cancelled": false
   },
   {
@@ -619,9 +619,9 @@
    "code": "AA",
    "flight": "AA 4969",
    "city": "Chicago-O'Hare",
-   "gate": "4",
+   "gate": "6",
    "sched": "2026-12-19T15:05:00Z",
-   "est": "2026-12-19T15:24:00Z",
+   "est": "2026-12-19T15:29:00Z",
    "cancelled": false
   },
   {
@@ -631,7 +631,7 @@
    "city": "Fort Lauderdale",
    "gate": "7",
    "sched": "2026-12-19T15:09:00Z",
-   "est": "2026-12-19T15:16:00Z",
+   "est": "2026-12-19T15:11:00Z",
    "cancelled": false
   },
   {
@@ -691,7 +691,7 @@
    "city": "Detroit",
    "gate": "22",
    "sched": "2026-12-19T16:27:00Z",
-   "est": "2026-12-19T16:27:00Z",
+   "est": "2026-12-19T16:07:00Z",
    "cancelled": false
   },
   {
@@ -741,7 +741,7 @@
    "city": "Nashville",
    "gate": "18",
    "sched": "2026-12-19T17:10:00Z",
-   "est": "2026-12-19T17:14:00Z",
+   "est": "2026-12-19T17:19:00Z",
    "cancelled": false
   },
   {
@@ -771,7 +771,7 @@
    "city": "Orlando",
    "gate": "8",
    "sched": "2026-12-19T18:04:00Z",
-   "est": "2026-12-19T19:17:00Z",
+   "est": "2026-12-19T19:15:00Z",
    "cancelled": false
   },
   {
@@ -1023,6 +1023,26 @@
    "sched": "2026-12-20T01:35:00Z",
    "est": "2026-12-20T01:35:00Z",
    "cancelled": false
+  },
+  {
+   "type": "passenger",
+   "code": "F9",
+   "flight": "F9 1692",
+   "city": "Orlando",
+   "gate": "3",
+   "sched": "2026-12-20T01:43:00Z",
+   "est": "2026-12-20T01:43:00Z",
+   "cancelled": false
+  },
+  {
+   "type": "passenger",
+   "code": "B6",
+   "flight": "B6 866",
+   "city": "Fort Lauderdale",
+   "gate": "11",
+   "sched": "2026-12-20T01:43:00Z",
+   "est": "2026-12-20T01:43:00Z",
+   "cancelled": false
   }
  ],
  "trains": [
@@ -1035,7 +1055,7 @@
    "live": true,
    "state": "enroute",
    "arr": "2026-12-19T14:17:00Z",
-   "miles": 24.3
+   "miles": 20.5
   },
   {
    "no": "64",
@@ -1057,7 +1077,7 @@
    "live": true,
    "state": "enroute",
    "arr": "2026-12-19T20:19:00Z",
-   "miles": 259.0
+   "miles": 258.3
   },
   {
    "no": "281",
