@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T05:28:51Z",
+ "updated": "2026-12-19T05:42:06Z",
  "source": "buffaloairport.com",
  "dep": [
   {
@@ -391,19 +391,19 @@
    "sched": "2026-12-19T17:23:00Z",
    "est": "2026-12-19T17:23:00Z",
    "cancelled": false
-  }
- ],
- "arr": [
+  },
   {
    "type": "passenger",
    "code": "WN",
-   "flight": "WN 4229",
-   "city": "Tampa",
+   "flight": "WN 1323",
+   "city": "Baltimore",
    "gate": "16",
-   "sched": "2026-12-19T03:35:00Z",
-   "est": "2026-12-19T03:40:00Z",
+   "sched": "2026-12-19T17:35:00Z",
+   "est": "2026-12-19T17:35:00Z",
    "cancelled": false
-  },
+  }
+ ],
+ "arr": [
   {
    "type": "passenger",
    "code": "UA",
@@ -771,7 +771,7 @@
    "live": true,
    "state": "enroute",
    "arr": "2026-12-19T13:53:00Z",
-   "miles": 378.3
+   "miles": 376.4
   },
   {
    "no": "64",
@@ -831,12 +831,6 @@
   }
  ],
  "sabres": [
-  {
-   "opp": "Canadiens",
-   "date": "2026-12-19T00:30Z",
-   "k": "2026-12-19T00:30:00Z",
-   "tv": "On Disney+, ESPN+, Hulu"
-  },
   {
    "opp": "Kings",
    "date": "2026-12-20T23:00Z",
@@ -902,6 +896,12 @@
    "date": "2027-02-04T00:00Z",
    "k": "2027-02-04T00:00:00Z",
    "tv": "On MSGSN, MSGB"
+  },
+  {
+   "opp": "Hurricanes",
+   "date": "2027-02-19T00:00Z",
+   "k": "2027-02-19T00:00:00Z",
+   "tv": "On MSGB, CARNHL"
   }
  ],
  "weather": {
