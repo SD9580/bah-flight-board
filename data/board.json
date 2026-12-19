@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T05:55:22Z",
+ "updated": "2026-12-19T06:08:38Z",
  "source": "buffaloairport.com",
  "dep": [
   {
@@ -723,19 +723,39 @@
    "sched": "2026-12-19T17:10:00Z",
    "est": "2026-12-19T17:10:00Z",
    "cancelled": false
+  },
+  {
+   "type": "passenger",
+   "code": "WN",
+   "flight": "WN 3207",
+   "city": "Fort Myers",
+   "gate": "16",
+   "sched": "2026-12-19T18:00:00Z",
+   "est": "2026-12-19T18:00:00Z",
+   "cancelled": false
+  },
+  {
+   "type": "passenger",
+   "code": "UA",
+   "flight": "UA 4542",
+   "city": "Chicago-O'Hare",
+   "gate": "",
+   "sched": "2026-12-19T18:03:00Z",
+   "est": "2026-12-19T18:03:00Z",
+   "cancelled": false
+  },
+  {
+   "type": "passenger",
+   "code": "B6",
+   "flight": "B6 1086",
+   "city": "Orlando",
+   "gate": "8",
+   "sched": "2026-12-19T18:04:00Z",
+   "est": "2026-12-19T18:04:00Z",
+   "cancelled": false
   }
  ],
  "trains": [
-  {
-   "no": "49",
-   "name": "Lake Shore Limited",
-   "to": "Chicago",
-   "sched": "2026-12-19T05:39:00Z",
-   "late": 11,
-   "live": true,
-   "state": "departed",
-   "arr": "2026-12-19T05:31:00Z"
-  },
   {
    "no": "280",
    "name": "Empire Service",
@@ -761,7 +781,7 @@
    "live": true,
    "state": "enroute",
    "arr": "2026-12-19T13:53:00Z",
-   "miles": 366.5
+   "miles": 351.0
   },
   {
    "no": "64",
@@ -897,8 +917,8 @@
  "weather": {
   "temp": 28,
   "desc": "Clear",
-  "at": "2026-12-19T05:10:00Z",
-  "wind": "W 7 mph",
-  "feels": 21
+  "at": "2026-12-19T05:50:00Z",
+  "wind": "W 10 mph",
+  "feels": 19
  }
 }
