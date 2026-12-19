@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T19:42:12Z",
+ "updated": "2026-12-19T19:55:30Z",
  "source": "buffaloairport.com",
  "dep": [
   {
@@ -19,7 +19,7 @@
    "city": "Boston",
    "gate": "5",
    "sched": "2026-12-19T17:23:00Z",
-   "est": "2026-12-19T20:30:00Z",
+   "est": "2026-12-20T00:20:00Z",
    "cancelled": false
   },
   {
@@ -79,7 +79,7 @@
    "city": "Orlando",
    "gate": "16",
    "sched": "2026-12-19T19:45:00Z",
-   "est": "2026-12-19T19:49:00Z",
+   "est": "2026-12-19T19:54:00Z",
    "cancelled": false
   },
   {
@@ -89,7 +89,7 @@
    "city": "DC-Dulles",
    "gate": "12",
    "sched": "2026-12-19T19:50:00Z",
-   "est": "2026-12-19T19:50:00Z",
+   "est": "2026-12-19T19:46:00Z",
    "cancelled": false
   },
   {
@@ -99,7 +99,7 @@
    "city": "New York-LGA",
    "gate": "6",
    "sched": "2026-12-19T19:54:00Z",
-   "est": "2026-12-19T19:54:00Z",
+   "est": "2026-12-19T19:51:00Z",
    "cancelled": false
   },
   {
@@ -149,7 +149,7 @@
    "city": "Phoenix",
    "gate": "16",
    "sched": "2026-12-19T22:00:00Z",
-   "est": "2026-12-19T22:36:00Z",
+   "est": "2026-12-19T22:37:00Z",
    "cancelled": false
   },
   {
@@ -169,7 +169,7 @@
    "city": "Baltimore",
    "gate": "15",
    "sched": "2026-12-19T22:40:00Z",
-   "est": "2026-12-19T22:59:00Z",
+   "est": "2026-12-19T23:04:00Z",
    "cancelled": false
   },
   {
@@ -411,7 +411,7 @@
    "city": "Baltimore",
    "gate": "18",
    "sched": "2026-12-19T19:55:00Z",
-   "est": "2026-12-19T19:52:00Z",
+   "est": "2026-12-19T19:49:00Z",
    "cancelled": false
   },
   {
@@ -441,7 +441,7 @@
    "city": "Orlando",
    "gate": "16",
    "sched": "2026-12-19T21:20:00Z",
-   "est": "2026-12-19T21:56:00Z",
+   "est": "2026-12-19T21:57:00Z",
    "cancelled": false
   },
   {
@@ -461,7 +461,7 @@
    "city": "Fort Lauderdale",
    "gate": "15",
    "sched": "2026-12-19T22:05:00Z",
-   "est": "2026-12-19T22:24:00Z",
+   "est": "2026-12-19T22:29:00Z",
    "cancelled": false
   },
   {
@@ -471,7 +471,7 @@
    "city": "Detroit",
    "gate": "25",
    "sched": "2026-12-19T22:12:00Z",
-   "est": "2026-12-19T22:12:00Z",
+   "est": "2026-12-19T21:57:00Z",
    "cancelled": false
   },
   {
@@ -491,7 +491,7 @@
    "city": "Sarasota",
    "gate": "18",
    "sched": "2026-12-19T22:30:00Z",
-   "est": "2026-12-19T22:27:00Z",
+   "est": "2026-12-19T22:33:00Z",
    "cancelled": false
   },
   {
@@ -546,6 +546,16 @@
   },
   {
    "type": "passenger",
+   "code": "AA",
+   "flight": "AA 9933",
+   "city": "Indianapolis",
+   "gate": "",
+   "sched": "2026-12-19T23:50:00Z",
+   "est": "2026-12-19T23:50:00Z",
+   "cancelled": false
+  },
+  {
+   "type": "passenger",
    "code": "B6",
    "flight": "B6 1202",
    "city": "New York-JFK",
@@ -591,7 +601,7 @@
    "city": "Chicago-O'Hare",
    "gate": "4",
    "sched": "2026-12-20T00:56:00Z",
-   "est": "2026-12-20T00:56:00Z",
+   "est": "2026-12-20T01:00:00Z",
    "cancelled": false
   },
   {
@@ -721,7 +731,7 @@
    "city": "Tampa",
    "gate": "",
    "sched": "2026-12-20T04:20:00Z",
-   "est": "2026-12-20T04:46:00Z",
+   "est": "2026-12-20T04:58:00Z",
    "cancelled": false
   },
   {
@@ -811,7 +821,7 @@
    "city": "Las Vegas",
    "gate": "",
    "sched": "2026-12-20T05:25:00Z",
-   "est": "2026-12-20T05:31:00Z",
+   "est": "2026-12-20T05:28:00Z",
    "cancelled": false
   },
   {
@@ -831,11 +841,11 @@
    "name": "Maple Leaf",
    "to": "Toronto",
    "sched": "2026-12-19T20:19:00Z",
-   "late": 31,
+   "late": 29,
    "live": true,
    "state": "enroute",
-   "arr": "2026-12-19T20:48:00Z",
-   "miles": 73.8
+   "arr": "2026-12-19T20:46:00Z",
+   "miles": 59.8
   },
   {
    "no": "281",
@@ -846,7 +856,7 @@
    "live": true,
    "state": "enroute",
    "arr": "2026-12-19T23:34:00Z",
-   "miles": 195.1
+   "miles": 180.0
   },
   {
    "no": "283",
@@ -857,7 +867,7 @@
    "live": true,
    "state": "enroute",
    "arr": "2026-12-20T02:21:00Z",
-   "miles": 260.8
+   "miles": 258.5
   },
   {
    "no": "49",
@@ -995,10 +1005,10 @@
   }
  ],
  "weather": {
-  "temp": 30,
-  "desc": "Mostly Cloudy",
-  "at": "2026-12-19T18:20:00Z",
-  "wind": "W 6 mph",
-  "feels": 24
+  "temp": 31,
+  "desc": "",
+  "at": "2026-12-19T19:02:00Z",
+  "wind": "W 3 mph",
+  "feels": 28
  }
 }
