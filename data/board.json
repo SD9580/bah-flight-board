@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T03:42:29Z",
+ "updated": "2026-12-19T03:55:47Z",
  "source": "buffaloairport.com",
  "dep": [
   {
@@ -291,6 +291,16 @@
    "sched": "2026-12-19T15:42:00Z",
    "est": "2026-12-19T15:42:00Z",
    "cancelled": false
+  },
+  {
+   "type": "passenger",
+   "code": "B6",
+   "flight": "B6 716",
+   "city": "Boston",
+   "gate": "8",
+   "sched": "2026-12-19T15:50:00Z",
+   "est": "2026-12-19T15:50:00Z",
+   "cancelled": false
   }
  ],
  "arr": [
@@ -302,16 +312,6 @@
    "gate": "25",
    "sched": "2026-12-19T00:00:00Z",
    "est": "2026-12-19T02:40:00Z",
-   "cancelled": false
-  },
-  {
-   "type": "passenger",
-   "code": "B6",
-   "flight": "B6 866",
-   "city": "Fort Lauderdale",
-   "gate": "11",
-   "sched": "2026-12-19T01:43:00Z",
-   "est": "2026-12-19T01:46:00Z",
    "cancelled": false
   },
   {
@@ -371,7 +371,7 @@
    "city": "Tampa",
    "gate": "16",
    "sched": "2026-12-19T03:35:00Z",
-   "est": "2026-12-19T03:42:00Z",
+   "est": "2026-12-19T03:40:00Z",
    "cancelled": false
   },
   {
@@ -391,7 +391,7 @@
    "city": "Dallas/Ft Worth",
    "gate": "6",
    "sched": "2026-12-19T03:48:00Z",
-   "est": "2026-12-19T03:50:00Z",
+   "est": "2026-12-19T03:49:00Z",
    "cancelled": false
   },
   {
@@ -421,7 +421,7 @@
    "city": "New York-LGA",
    "gate": "20",
    "sched": "2026-12-19T04:17:00Z",
-   "est": "2026-12-19T03:48:00Z",
+   "est": "2026-12-19T03:49:00Z",
    "cancelled": false
   },
   {
@@ -431,7 +431,7 @@
    "city": "Chicago-O'Hare",
    "gate": "2",
    "sched": "2026-12-19T04:42:00Z",
-   "est": "2026-12-19T04:21:00Z",
+   "est": "2026-12-19T04:22:00Z",
    "cancelled": false
   },
   {
@@ -461,7 +461,7 @@
    "city": "Baltimore",
    "gate": "15",
    "sched": "2026-12-19T04:50:00Z",
-   "est": "2026-12-19T04:48:00Z",
+   "est": "2026-12-19T04:52:00Z",
    "cancelled": false
   },
   {
@@ -491,7 +491,7 @@
    "city": "Detroit",
    "gate": "23",
    "sched": "2026-12-19T05:01:00Z",
-   "est": "2026-12-19T04:46:00Z",
+   "est": "2026-12-19T04:47:00Z",
    "cancelled": false
   },
   {
@@ -511,7 +511,7 @@
    "city": "New York-JFK",
    "gate": "25",
    "sched": "2026-12-19T05:15:00Z",
-   "est": "2026-12-19T04:34:00Z",
+   "est": "2026-12-19T04:55:00Z",
    "cancelled": false
   },
   {
@@ -603,6 +603,16 @@
    "sched": "2026-12-19T15:40:00Z",
    "est": "2026-12-19T15:40:00Z",
    "cancelled": false
+  },
+  {
+   "type": "passenger",
+   "code": "WN",
+   "flight": "WN 1481",
+   "city": "Orlando",
+   "gate": "16",
+   "sched": "2026-12-19T15:45:00Z",
+   "est": "2026-12-19T15:45:00Z",
+   "cancelled": false
   }
  ],
  "trains": [
@@ -615,7 +625,7 @@
    "live": true,
    "state": "enroute",
    "arr": "2026-12-19T05:32:00Z",
-   "miles": 110.2
+   "miles": 95.1
   },
   {
    "no": "280",
@@ -642,7 +652,7 @@
    "live": true,
    "state": "enroute",
    "arr": "2026-12-19T13:53:00Z",
-   "miles": 460.2
+   "miles": 460.0
   },
   {
    "no": "64",
