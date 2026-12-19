@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T08:34:49Z",
+ "updated": "2026-12-19T08:48:04Z",
  "source": "buffaloairport.com",
  "dep": [
   {
@@ -822,7 +822,8 @@
    "to": "New York",
    "sched": "2026-12-19T09:45:00Z",
    "late": 0,
-   "live": false
+   "live": true,
+   "state": "enroute"
   },
   {
    "no": "284",
@@ -841,7 +842,7 @@
    "live": true,
    "state": "enroute",
    "arr": "2026-12-19T13:53:00Z",
-   "miles": 261.3
+   "miles": 260.5
   },
   {
    "no": "64",
