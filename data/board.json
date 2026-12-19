@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T06:35:10Z",
+ "updated": "2026-12-19T06:48:29Z",
  "source": "buffaloairport.com",
  "dep": [
   {
@@ -411,29 +411,29 @@
    "sched": "2026-12-19T17:50:00Z",
    "est": "2026-12-19T17:50:00Z",
    "cancelled": false
+  },
+  {
+   "type": "passenger",
+   "code": "UA",
+   "flight": "UA 4448",
+   "city": "Chicago-O'Hare",
+   "gate": "",
+   "sched": "2026-12-19T18:38:00Z",
+   "est": "2026-12-19T18:38:00Z",
+   "cancelled": false
+  },
+  {
+   "type": "passenger",
+   "code": "WN",
+   "flight": "WN 2591",
+   "city": "Nashville",
+   "gate": "16",
+   "sched": "2026-12-19T18:40:00Z",
+   "est": "2026-12-19T18:40:00Z",
+   "cancelled": false
   }
  ],
  "arr": [
-  {
-   "type": "passenger",
-   "code": "AA",
-   "flight": "AA 2429",
-   "city": "Charlotte",
-   "gate": "5",
-   "sched": "2026-12-19T04:06:00Z",
-   "est": "2026-12-19T04:48:00Z",
-   "cancelled": false
-  },
-  {
-   "type": "passenger",
-   "code": "AA",
-   "flight": "AA 4408",
-   "city": "Chicago-O'Hare",
-   "gate": "2",
-   "sched": "2026-12-19T04:42:00Z",
-   "est": "2026-12-19T04:25:00Z",
-   "cancelled": false
-  },
   {
    "type": "passenger",
    "code": "B6",
@@ -441,7 +441,7 @@
    "city": "New York-JFK",
    "gate": "8",
    "sched": "2026-12-19T04:47:00Z",
-   "est": "2026-12-19T07:49:00Z",
+   "est": "2026-12-19T07:43:00Z",
    "cancelled": false
   },
   {
@@ -771,7 +771,7 @@
    "live": true,
    "state": "enroute",
    "arr": "2026-12-19T13:53:00Z",
-   "miles": 331.6
+   "miles": 314.1
   },
   {
    "no": "64",
