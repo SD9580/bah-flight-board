@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T23:56:29Z",
+ "updated": "2026-12-19T00:09:45Z",
  "source": "buffaloairport.com",
  "dep": [
   {
@@ -69,7 +69,7 @@
    "city": "Orlando",
    "gate": "16",
    "sched": "2026-12-18T23:30:00Z",
-   "est": "2026-12-18T23:58:00Z",
+   "est": "2026-12-18T23:56:00Z",
    "cancelled": false
   },
   {
@@ -79,7 +79,7 @@
    "city": "Atlanta",
    "gate": "3",
    "sched": "2026-12-18T23:33:00Z",
-   "est": "2026-12-18T23:53:00Z",
+   "est": "2026-12-18T23:40:00Z",
    "cancelled": false
   },
   {
@@ -189,7 +189,7 @@
    "city": "New York-JFK",
    "gate": "23",
    "sched": "2026-12-19T01:08:00Z",
-   "est": "2026-12-19T01:24:00Z",
+   "est": "2026-12-19T01:30:00Z",
    "cancelled": false
   },
   {
@@ -331,6 +331,66 @@
    "sched": "2026-12-19T11:30:00Z",
    "est": "2026-12-19T11:30:00Z",
    "cancelled": false
+  },
+  {
+   "type": "passenger",
+   "code": "AA",
+   "flight": "AA 4788",
+   "city": "Boston",
+   "gate": "2",
+   "sched": "2026-12-19T12:00:00Z",
+   "est": "2026-12-19T12:00:00Z",
+   "cancelled": false
+  },
+  {
+   "type": "passenger",
+   "code": "DL",
+   "flight": "DL 5284",
+   "city": "New York-JFK",
+   "gate": "25",
+   "sched": "2026-12-19T12:00:00Z",
+   "est": "2026-12-19T12:00:00Z",
+   "cancelled": false
+  },
+  {
+   "type": "passenger",
+   "code": "B6",
+   "flight": "B6 635",
+   "city": "San Juan",
+   "gate": "7",
+   "sched": "2026-12-19T12:00:00Z",
+   "est": "2026-12-19T12:00:00Z",
+   "cancelled": false
+  },
+  {
+   "type": "passenger",
+   "code": "B6",
+   "flight": "B6 865",
+   "city": "Fort Lauderdale",
+   "gate": "8",
+   "sched": "2026-12-19T12:00:00Z",
+   "est": "2026-12-19T12:00:00Z",
+   "cancelled": false
+  },
+  {
+   "type": "passenger",
+   "code": "WN",
+   "flight": "WN 852",
+   "city": "Tampa",
+   "gate": "19",
+   "sched": "2026-12-19T12:00:00Z",
+   "est": "2026-12-19T12:00:00Z",
+   "cancelled": false
+  },
+  {
+   "type": "passenger",
+   "code": "AA",
+   "flight": "AA 2405",
+   "city": "Dallas/Ft Worth",
+   "gate": "6",
+   "sched": "2026-12-19T12:03:00Z",
+   "est": "2026-12-19T12:03:00Z",
+   "cancelled": false
   }
  ],
  "arr": [
@@ -431,7 +491,7 @@
    "city": "Charlotte",
    "gate": "5",
    "sched": "2026-12-18T23:50:00Z",
-   "est": "2026-12-18T23:50:00Z",
+   "est": "2026-12-18T23:57:00Z",
    "cancelled": false
   },
   {
@@ -491,7 +551,7 @@
    "city": "DC-Reagan",
    "gate": "6",
    "sched": "2026-12-19T00:28:00Z",
-   "est": "2026-12-19T00:58:00Z",
+   "est": "2026-12-19T00:52:00Z",
    "cancelled": false
   },
   {
@@ -501,7 +561,7 @@
    "city": "New York-JFK",
    "gate": "23",
    "sched": "2026-12-19T00:28:00Z",
-   "est": "2026-12-19T00:54:00Z",
+   "est": "2026-12-19T01:00:00Z",
    "cancelled": false
   },
   {
@@ -511,7 +571,7 @@
    "city": "Chicago-O'Hare",
    "gate": "12",
    "sched": "2026-12-19T01:35:00Z",
-   "est": "2026-12-19T01:34:00Z",
+   "est": "2026-12-19T01:35:00Z",
    "cancelled": false
   },
   {
@@ -551,7 +611,7 @@
    "city": "Boston",
    "gate": "3",
    "sched": "2026-12-19T02:58:00Z",
-   "est": "2026-12-19T02:58:00Z",
+   "est": "2026-12-19T02:42:00Z",
    "cancelled": false
   },
   {
@@ -601,7 +661,7 @@
    "city": "Dallas/Ft Worth",
    "gate": "6",
    "sched": "2026-12-19T03:48:00Z",
-   "est": "2026-12-19T03:47:00Z",
+   "est": "2026-12-19T03:53:00Z",
    "cancelled": false
   },
   {
@@ -661,7 +721,7 @@
    "city": "Miami",
    "gate": "4",
    "sched": "2026-12-19T04:49:00Z",
-   "est": "2026-12-19T04:54:00Z",
+   "est": "2026-12-19T04:28:00Z",
    "cancelled": false
   },
   {
@@ -671,7 +731,7 @@
    "city": "Baltimore",
    "gate": "16",
    "sched": "2026-12-19T04:50:00Z",
-   "est": "2026-12-19T04:58:00Z",
+   "est": "2026-12-19T04:50:00Z",
    "cancelled": false
   },
   {
@@ -731,9 +791,9 @@
    "name": "Empire Service",
    "to": "Niagara Falls",
    "sched": "2026-12-18T23:34:00Z",
-   "late": 26,
+   "late": 32,
    "live": true,
-   "state": "station",
+   "state": "departed",
    "arr": "2026-12-18T23:58:00Z"
   },
   {
@@ -745,7 +805,7 @@
    "live": true,
    "state": "enroute",
    "arr": "2026-12-19T02:21:00Z",
-   "miles": 126.4
+   "miles": 122.9
   },
   {
    "no": "49",
