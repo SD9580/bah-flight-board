@@ -651,11 +651,11 @@
    "name": "Empire Service",
    "to": "Niagara Falls",
    "sched": "2026-12-19T02:21:00Z",
-   "late": 14,
+   "late": 17,
    "live": true,
    "state": "enroute",
-   "arr": "2026-12-19T02:35:00Z",
-   "miles": 45.2
+   "arr": "2026-12-19T02:38:00Z",
+   "miles": 37.7
   },
   {
    "no": "49",
@@ -666,7 +666,7 @@
    "live": true,
    "state": "enroute",
    "arr": "2026-12-19T05:29:00Z",
-   "miles": 176.5
+   "miles": 168.3
   },
   {
    "no": "280",
