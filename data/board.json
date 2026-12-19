@@ -1,17 +1,7 @@
 {
- "updated": "2026-12-19T12:08:29Z",
+ "updated": "2026-12-19T12:21:47Z",
  "source": "buffaloairport.com",
  "dep": [
-  {
-   "type": "passenger",
-   "code": "WN",
-   "flight": "WN 1316",
-   "city": "Denver",
-   "gate": "15",
-   "sched": "2026-12-19T10:10:00Z",
-   "est": "2026-12-19T10:10:00Z",
-   "cancelled": false
-  },
   {
    "type": "passenger",
    "code": "UA",
@@ -179,7 +169,7 @@
    "city": "Dallas/Ft Worth",
    "gate": "6",
    "sched": "2026-12-19T12:03:00Z",
-   "est": "2026-12-19T12:15:00Z",
+   "est": "2026-12-19T12:20:00Z",
    "cancelled": false
   },
   {
@@ -509,7 +499,7 @@
    "city": "Dallas",
    "gate": "18",
    "sched": "2026-12-19T21:30:00Z",
-   "est": "2026-12-19T21:31:00Z",
+   "est": "2026-12-19T21:39:00Z",
    "cancelled": false
   },
   {
@@ -631,7 +621,7 @@
    "city": "Tampa",
    "gate": "18",
    "sched": "2026-12-19T14:15:00Z",
-   "est": "2026-12-19T14:01:00Z",
+   "est": "2026-12-19T14:04:00Z",
    "cancelled": false
   },
   {
@@ -651,7 +641,7 @@
    "city": "Chicago-O'Hare",
    "gate": "14",
    "sched": "2026-12-19T14:47:00Z",
-   "est": "2026-12-19T14:47:00Z",
+   "est": "2026-12-19T15:03:00Z",
    "cancelled": false
   },
   {
@@ -901,7 +891,7 @@
    "city": "Phoenix",
    "gate": "18",
    "sched": "2026-12-19T20:50:00Z",
-   "est": "2026-12-19T20:51:00Z",
+   "est": "2026-12-19T20:59:00Z",
    "cancelled": false
   },
   {
@@ -1042,6 +1032,16 @@
    "gate": "",
    "sched": "2026-12-20T00:05:00Z",
    "est": "2026-12-20T00:05:00Z",
+   "cancelled": false
+  },
+  {
+   "type": "passenger",
+   "code": "B6",
+   "flight": "B6 415",
+   "city": "Boston",
+   "gate": "7",
+   "sched": "2026-12-20T00:12:00Z",
+   "est": "2026-12-20T00:12:00Z",
    "cancelled": false
   }
  ],
@@ -1229,9 +1229,9 @@
  ],
  "weather": {
   "temp": 27,
-  "desc": "Mostly Cloudy",
-  "at": "2026-12-19T11:50:00Z",
-  "wind": "W 6 mph",
-  "feels": 20
+  "desc": "Cloudy",
+  "at": "2026-12-19T11:55:00Z",
+  "wind": "W 3 mph",
+  "feels": 23
  }
 }
