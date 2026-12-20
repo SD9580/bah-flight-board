@@ -1,17 +1,7 @@
 {
- "updated": "2026-12-20T04:35:30Z",
+ "updated": "2026-12-20T04:48:49Z",
  "source": "buffaloairport.com",
  "dep": [
-  {
-   "type": "passenger",
-   "code": "F9",
-   "flight": "F9 1351",
-   "city": "Orlando",
-   "gate": "3",
-   "sched": "2026-12-20T02:38:00Z",
-   "est": "2026-12-20T02:31:00Z",
-   "cancelled": false
-  },
   {
    "type": "passenger",
    "code": "UA",
@@ -19,7 +9,7 @@
    "city": "Chicago-O'Hare",
    "gate": "",
    "sched": "2026-12-20T05:50:00Z",
-   "est": "2026-12-20T05:50:00Z",
+   "est": "2026-12-20T06:20:00Z",
    "cancelled": false
   },
   {
@@ -227,7 +217,7 @@
    "code": "UA",
    "flight": "UA 1727",
    "city": "Denver",
-   "gate": "10",
+   "gate": "12",
    "sched": "2026-12-20T13:15:00Z",
    "est": "2026-12-20T13:15:00Z",
    "cancelled": false
@@ -431,7 +421,7 @@
    "city": "Dallas/Ft Worth",
    "gate": "6",
    "sched": "2026-12-20T03:47:00Z",
-   "est": "2026-12-20T05:01:00Z",
+   "est": "2026-12-20T04:52:00Z",
    "cancelled": false
   },
   {
@@ -451,7 +441,7 @@
    "city": "New York-JFK",
    "gate": "25",
    "sched": "2026-12-20T04:10:00Z",
-   "est": "2026-12-20T05:17:00Z",
+   "est": "2026-12-20T05:37:00Z",
    "cancelled": false
   },
   {
@@ -461,7 +451,7 @@
    "city": "Tampa",
    "gate": "16",
    "sched": "2026-12-20T04:20:00Z",
-   "est": "2026-12-20T04:35:00Z",
+   "est": "2026-12-20T04:33:00Z",
    "cancelled": false
   },
   {
@@ -471,7 +461,7 @@
    "city": "New York-JFK",
    "gate": "9",
    "sched": "2026-12-20T04:47:00Z",
-   "est": "2026-12-20T04:40:00Z",
+   "est": "2026-12-20T04:43:00Z",
    "cancelled": false
   },
   {
@@ -511,7 +501,7 @@
    "city": "Orlando",
    "gate": "8",
    "sched": "2026-12-20T04:56:00Z",
-   "est": "2026-12-20T04:35:00Z",
+   "est": "2026-12-20T04:38:00Z",
    "cancelled": false
   },
   {
@@ -521,7 +511,7 @@
    "city": "Columbus",
    "gate": "",
    "sched": "2026-12-20T04:58:00Z",
-   "est": "2026-12-20T05:19:00Z",
+   "est": "2026-12-20T05:15:00Z",
    "cancelled": false
   },
   {
@@ -551,7 +541,7 @@
    "city": "Baltimore",
    "gate": "15",
    "sched": "2026-12-20T05:15:00Z",
-   "est": "2026-12-20T05:35:00Z",
+   "est": "2026-12-20T05:36:00Z",
    "cancelled": false
   },
   {
@@ -743,6 +733,26 @@
    "sched": "2026-12-20T16:33:00Z",
    "est": "2026-12-20T16:25:00Z",
    "cancelled": false
+  },
+  {
+   "type": "passenger",
+   "code": "WN",
+   "flight": "WN 1374",
+   "city": "Baltimore",
+   "gate": "16",
+   "sched": "2026-12-20T16:40:00Z",
+   "est": "2026-12-20T16:40:00Z",
+   "cancelled": false
+  },
+  {
+   "type": "passenger",
+   "code": "AA",
+   "flight": "AA 3987",
+   "city": "DC-Reagan",
+   "gate": "6",
+   "sched": "2026-12-20T16:41:00Z",
+   "est": "2026-12-20T16:41:00Z",
+   "cancelled": false
   }
  ],
  "trains": [
@@ -751,11 +761,11 @@
    "name": "Lake Shore Limited",
    "to": "Chicago",
    "sched": "2026-12-20T05:39:00Z",
-   "late": 2,
+   "late": 0,
    "live": true,
    "state": "enroute",
-   "arr": "2026-12-20T05:37:00Z",
-   "miles": 63.0
+   "arr": "2026-12-20T05:29:00Z",
+   "miles": 57.4
   },
   {
    "no": "280",
@@ -782,7 +792,7 @@
    "live": true,
    "state": "enroute",
    "arr": "2026-12-20T13:53:00Z",
-   "miles": 431.4
+   "miles": 414.2
   },
   {
    "no": "64",
