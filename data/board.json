@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20T08:48:45Z",
+ "updated": "2026-12-20T09:02:14Z",
  "source": "buffaloairport.com",
  "dep": [
   {
@@ -526,16 +526,6 @@
  "arr": [
   {
    "type": "passenger",
-   "code": "WN",
-   "flight": "WN 4611",
-   "city": "Orlando",
-   "gate": "18",
-   "sched": "2026-12-20T05:55:00Z",
-   "est": "2026-12-20T06:52:00Z",
-   "cancelled": false
-  },
-  {
-   "type": "passenger",
    "code": "B6",
    "flight": "B6 492",
    "city": "Los Angeles",
@@ -843,6 +833,16 @@
    "sched": "2026-12-20T20:35:00Z",
    "est": "2026-12-20T20:35:00Z",
    "cancelled": false
+  },
+  {
+   "type": "passenger",
+   "code": "WN",
+   "flight": "WN 1158",
+   "city": "Tampa",
+   "gate": "16",
+   "sched": "2026-12-20T20:55:00Z",
+   "est": "2026-12-20T20:55:00Z",
+   "cancelled": false
   }
  ],
  "trains": [
@@ -871,7 +871,7 @@
    "live": true,
    "state": "enroute",
    "arr": "2026-12-20T13:53:00Z",
-   "miles": 254.9
+   "miles": 242.2
   },
   {
    "no": "64",
@@ -1001,8 +1001,6 @@
  "weather": {
   "temp": 34,
   "desc": "Light Snow",
-  "at": "2026-12-20T08:30:00Z",
-  "wind": "S 15 mph",
-  "feels": 24
+  "at": "2026-12-20T08:45:00Z"
  }
 }
