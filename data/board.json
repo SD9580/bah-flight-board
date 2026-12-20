@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20T01:28:40Z",
+ "updated": "2026-12-20T01:41:59Z",
  "source": "buffaloairport.com",
  "dep": [
   {
@@ -341,19 +341,19 @@
    "sched": "2026-12-20T13:15:00Z",
    "est": "2026-12-20T13:15:00Z",
    "cancelled": false
-  }
- ],
- "arr": [
+  },
   {
    "type": "passenger",
    "code": "WN",
-   "flight": "WN 1568",
+   "flight": "WN 1316",
    "city": "Denver",
-   "gate": "15",
-   "sched": "2026-12-19T23:10:00Z",
-   "est": "2026-12-19T23:32:00Z",
+   "gate": "16",
+   "sched": "2026-12-20T13:35:00Z",
+   "est": "2026-12-20T13:35:00Z",
    "cancelled": false
-  },
+  }
+ ],
+ "arr": [
   {
    "type": "passenger",
    "code": "AA",
@@ -441,7 +441,7 @@
    "city": "Chicago-O'Hare",
    "gate": "14",
    "sched": "2026-12-20T01:35:00Z",
-   "est": "2026-12-20T01:36:00Z",
+   "est": "2026-12-20T01:38:00Z",
    "cancelled": false
   },
   {
@@ -451,7 +451,7 @@
    "city": "Orlando",
    "gate": "3",
    "sched": "2026-12-20T01:43:00Z",
-   "est": "2026-12-20T01:31:00Z",
+   "est": "2026-12-20T01:35:00Z",
    "cancelled": false
   },
   {
@@ -481,7 +481,7 @@
    "city": "San Juan",
    "gate": "7",
    "sched": "2026-12-20T02:47:00Z",
-   "est": "2026-12-20T05:51:00Z",
+   "est": "2026-12-20T05:45:00Z",
    "cancelled": false
   },
   {
@@ -491,7 +491,7 @@
    "city": "Boston",
    "gate": "3",
    "sched": "2026-12-20T03:13:00Z",
-   "est": "2026-12-20T02:41:00Z",
+   "est": "2026-12-20T02:32:00Z",
    "cancelled": false
   },
   {
@@ -501,7 +501,7 @@
    "city": "DC-Dulles",
    "gate": "",
    "sched": "2026-12-20T03:20:00Z",
-   "est": "2026-12-20T03:14:00Z",
+   "est": "2026-12-20T02:49:00Z",
    "cancelled": false
   },
   {
@@ -561,7 +561,7 @@
    "city": "Tampa",
    "gate": "16",
    "sched": "2026-12-20T04:20:00Z",
-   "est": "2026-12-20T04:40:00Z",
+   "est": "2026-12-20T04:41:00Z",
    "cancelled": false
   },
   {
@@ -661,7 +661,7 @@
    "city": "Orlando",
    "gate": "18",
    "sched": "2026-12-20T05:55:00Z",
-   "est": "2026-12-20T06:22:00Z",
+   "est": "2026-12-20T06:14:00Z",
    "cancelled": false
   },
   {
@@ -683,6 +683,16 @@
    "sched": "2026-12-20T12:55:00Z",
    "est": "2026-12-20T12:55:00Z",
    "cancelled": false
+  },
+  {
+   "type": "passenger",
+   "code": "WN",
+   "flight": "WN 714",
+   "city": "Tampa",
+   "gate": "18",
+   "sched": "2026-12-20T13:40:00Z",
+   "est": "2026-12-20T13:40:00Z",
+   "cancelled": false
   }
  ],
  "trains": [
@@ -691,11 +701,11 @@
    "name": "Empire Service",
    "to": "Niagara Falls",
    "sched": "2026-12-20T02:21:00Z",
-   "late": 0,
+   "late": 7,
    "live": true,
    "state": "enroute",
-   "arr": "2026-12-20T02:21:00Z",
-   "miles": 57.8
+   "arr": "2026-12-20T02:28:00Z",
+   "miles": 48.3
   },
   {
    "no": "49",
@@ -706,7 +716,7 @@
    "live": true,
    "state": "enroute",
    "arr": "2026-12-20T05:29:00Z",
-   "miles": 218.0
+   "miles": 206.2
   },
   {
    "no": "280",
