@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20T05:55:57Z",
+ "updated": "2026-12-20T06:09:15Z",
  "source": "buffaloairport.com",
  "dep": [
   {
@@ -591,7 +591,7 @@
    "city": "Las Vegas",
    "gate": "21",
    "sched": "2026-12-20T05:25:00Z",
-   "est": "2026-12-20T06:26:00Z",
+   "est": "2026-12-20T06:28:00Z",
    "cancelled": false
   },
   {
@@ -813,6 +813,26 @@
    "sched": "2026-12-20T17:00:00Z",
    "est": "2026-12-20T17:00:00Z",
    "cancelled": false
+  },
+  {
+   "type": "passenger",
+   "code": "UA",
+   "flight": "UA 6047",
+   "city": "Chicago-O'Hare",
+   "gate": "",
+   "sched": "2026-12-20T18:03:00Z",
+   "est": "2026-12-20T18:03:00Z",
+   "cancelled": false
+  },
+  {
+   "type": "passenger",
+   "code": "B6",
+   "flight": "B6 1086",
+   "city": "Orlando",
+   "gate": "8",
+   "sched": "2026-12-20T18:04:00Z",
+   "est": "2026-12-20T18:04:00Z",
+   "cancelled": false
   }
  ],
  "trains": [
@@ -821,9 +841,9 @@
    "name": "Lake Shore Limited",
    "to": "Chicago",
    "sched": "2026-12-20T05:39:00Z",
-   "late": 4,
+   "late": 20,
    "live": true,
-   "state": "station",
+   "state": "departed",
    "arr": "2026-12-20T05:39:00Z"
   },
   {
@@ -851,7 +871,7 @@
    "live": true,
    "state": "enroute",
    "arr": "2026-12-20T13:53:00Z",
-   "miles": 364.5
+   "miles": 347.5
   },
   {
    "no": "64",
@@ -987,8 +1007,8 @@
  "weather": {
   "temp": 32,
   "desc": "Cloudy",
-  "at": "2026-12-20T05:00:00Z",
-  "wind": "S 15 mph",
-  "feels": 22
+  "at": "2026-12-20T05:45:00Z",
+  "wind": "S 16 mph",
+  "feels": 21
  }
 }
