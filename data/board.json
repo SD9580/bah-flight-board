@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20T21:56:38Z",
+ "updated": "2026-12-20T22:09:56Z",
  "source": "buffaloairport.com",
  "dep": [
   {
@@ -251,29 +251,29 @@
    "sched": "2026-12-21T01:18:00Z",
    "est": "2026-12-21T01:18:00Z",
    "cancelled": false
-  }
- ],
- "arr": [
+  },
   {
    "type": "passenger",
    "code": "AA",
-   "flight": "AA 3962",
-   "city": "Charlotte",
-   "gate": "5",
-   "sched": "2026-12-20T19:57:00Z",
-   "est": "2026-12-20T19:51:00Z",
+   "flight": "AA 3733",
+   "city": "Miami",
+   "gate": "3",
+   "sched": "2026-12-21T10:00:00Z",
+   "est": "2026-12-21T10:00:00Z",
    "cancelled": false
   },
   {
    "type": "passenger",
    "code": "WN",
-   "flight": "WN 298",
-   "city": "Baltimore",
-   "gate": "16",
-   "sched": "2026-12-20T20:00:00Z",
-   "est": "2026-12-20T19:59:00Z",
+   "flight": "WN 852",
+   "city": "Tampa",
+   "gate": "15",
+   "sched": "2026-12-21T10:05:00Z",
+   "est": "2026-12-21T10:05:00Z",
    "cancelled": false
-  },
+  }
+ ],
+ "arr": [
   {
    "type": "passenger",
    "code": "AA",
@@ -331,7 +331,7 @@
    "city": "Orlando",
    "gate": "15",
    "sched": "2026-12-20T21:55:00Z",
-   "est": "2026-12-20T22:01:00Z",
+   "est": "2026-12-20T21:59:00Z",
    "cancelled": false
   },
   {
@@ -371,7 +371,7 @@
    "city": "New York-LGA",
    "gate": "6",
    "sched": "2026-12-20T22:37:00Z",
-   "est": "2026-12-20T22:26:00Z",
+   "est": "2026-12-20T22:31:00Z",
    "cancelled": false
   },
   {
@@ -391,7 +391,7 @@
    "city": "Atlanta",
    "gate": "22",
    "sched": "2026-12-20T22:54:00Z",
-   "est": "2026-12-20T22:43:00Z",
+   "est": "2026-12-20T22:40:00Z",
    "cancelled": false
   },
   {
@@ -411,7 +411,7 @@
    "city": "Chicago-O'Hare",
    "gate": "5",
    "sched": "2026-12-20T23:11:00Z",
-   "est": "2026-12-20T22:52:00Z",
+   "est": "2026-12-20T22:48:00Z",
    "cancelled": false
   },
   {
@@ -421,7 +421,7 @@
    "city": "Philadelphia",
    "gate": "4",
    "sched": "2026-12-20T23:17:00Z",
-   "est": "2026-12-20T23:02:00Z",
+   "est": "2026-12-20T23:06:00Z",
    "cancelled": false
   },
   {
@@ -491,7 +491,7 @@
    "city": "DC-Reagan",
    "gate": "6",
    "sched": "2026-12-21T00:48:00Z",
-   "est": "2026-12-21T00:48:00Z",
+   "est": "2026-12-21T00:53:00Z",
    "cancelled": false
   },
   {
@@ -725,7 +725,7 @@
    "live": true,
    "state": "enroute",
    "arr": "2026-12-20T23:34:00Z",
-   "miles": 89.7
+   "miles": 75.8
   },
   {
    "no": "283",
@@ -736,7 +736,7 @@
    "live": true,
    "state": "enroute",
    "arr": "2026-12-21T02:21:00Z",
-   "miles": 230.7
+   "miles": 221.4
   },
   {
    "no": "49",
@@ -747,7 +747,7 @@
    "live": true,
    "state": "enroute",
    "arr": "2026-12-21T05:29:00Z",
-   "miles": 260.9
+   "miles": 258.3
   },
   {
    "no": "280",
