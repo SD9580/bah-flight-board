@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20T07:02:23Z",
+ "updated": "2026-12-20T07:15:42Z",
  "source": "buffaloairport.com",
  "dep": [
   {
@@ -239,7 +239,7 @@
    "city": "Denver",
    "gate": "16",
    "sched": "2026-12-20T13:35:00Z",
-   "est": "2026-12-20T13:35:00Z",
+   "est": "2026-12-20T13:39:00Z",
    "cancelled": false
   },
   {
@@ -507,16 +507,6 @@
   {
    "type": "passenger",
    "code": "DL",
-   "flight": "DL 2334",
-   "city": "Atlanta",
-   "gate": "22",
-   "sched": "2026-12-20T04:55:00Z",
-   "est": "2026-12-20T05:06:00Z",
-   "cancelled": false
-  },
-  {
-   "type": "passenger",
-   "code": "DL",
    "flight": "DL 8948",
    "city": "Columbus",
    "gate": "",
@@ -571,7 +561,7 @@
    "city": "Los Angeles",
    "gate": "7",
    "sched": "2026-12-20T12:25:00Z",
-   "est": "2026-12-20T12:31:00Z",
+   "est": "2026-12-20T12:41:00Z",
    "cancelled": false
   },
   {
@@ -581,7 +571,7 @@
    "city": "Baltimore",
    "gate": "16",
    "sched": "2026-12-20T12:55:00Z",
-   "est": "2026-12-20T12:55:00Z",
+   "est": "2026-12-20T12:59:00Z",
    "cancelled": false
   },
   {
@@ -793,6 +783,26 @@
    "sched": "2026-12-20T18:04:00Z",
    "est": "2026-12-20T18:04:00Z",
    "cancelled": false
+  },
+  {
+   "type": "passenger",
+   "code": "WN",
+   "flight": "WN 125",
+   "city": "Nashville",
+   "gate": "16",
+   "sched": "2026-12-20T19:05:00Z",
+   "est": "2026-12-20T19:05:00Z",
+   "cancelled": false
+  },
+  {
+   "type": "passenger",
+   "code": "UA",
+   "flight": "UA 4335",
+   "city": "DC-Dulles",
+   "gate": "",
+   "sched": "2026-12-20T19:15:00Z",
+   "est": "2026-12-20T19:15:00Z",
+   "cancelled": false
   }
  ],
  "trains": [
@@ -821,7 +831,7 @@
    "live": true,
    "state": "enroute",
    "arr": "2026-12-20T13:53:00Z",
-   "miles": 303.7
+   "miles": 284.2
   },
   {
    "no": "64",
