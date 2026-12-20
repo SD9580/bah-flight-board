@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20T07:15:42Z",
+ "updated": "2026-12-20T07:29:02Z",
  "source": "buffaloairport.com",
  "dep": [
   {
@@ -506,16 +506,6 @@
   },
   {
    "type": "passenger",
-   "code": "DL",
-   "flight": "DL 8948",
-   "city": "Columbus",
-   "gate": "",
-   "sched": "2026-12-20T04:58:00Z",
-   "est": "2026-12-20T05:16:00Z",
-   "cancelled": false
-  },
-  {
-   "type": "passenger",
    "code": "AA",
    "flight": "AA 2429",
    "city": "Charlotte",
@@ -561,7 +551,7 @@
    "city": "Los Angeles",
    "gate": "7",
    "sched": "2026-12-20T12:25:00Z",
-   "est": "2026-12-20T12:41:00Z",
+   "est": "2026-12-20T13:00:00Z",
    "cancelled": false
   },
   {
@@ -803,6 +793,26 @@
    "sched": "2026-12-20T19:15:00Z",
    "est": "2026-12-20T19:15:00Z",
    "cancelled": false
+  },
+  {
+   "type": "passenger",
+   "code": "DL",
+   "flight": "DL 5666",
+   "city": "New York-JFK",
+   "gate": "23",
+   "sched": "2026-12-20T19:18:00Z",
+   "est": "2026-12-20T19:16:00Z",
+   "cancelled": false
+  },
+  {
+   "type": "passenger",
+   "code": "WN",
+   "flight": "WN 2381",
+   "city": "Dallas",
+   "gate": "18",
+   "sched": "2026-12-20T19:25:00Z",
+   "est": "2026-12-20T19:25:00Z",
+   "cancelled": false
   }
  ],
  "trains": [
@@ -831,7 +841,7 @@
    "live": true,
    "state": "enroute",
    "arr": "2026-12-20T13:53:00Z",
-   "miles": 284.2
+   "miles": 268.7
   },
   {
    "no": "64",
