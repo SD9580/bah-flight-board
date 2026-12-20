@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20T02:21:52Z",
+ "updated": "2026-12-20T02:35:09Z",
  "source": "buffaloairport.com",
  "dep": [
   {
@@ -79,7 +79,7 @@
    "city": "Orlando",
    "gate": "3",
    "sched": "2026-12-20T02:38:00Z",
-   "est": "2026-12-20T02:38:00Z",
+   "est": "2026-12-20T02:31:00Z",
    "cancelled": false
   },
   {
@@ -337,16 +337,6 @@
   {
    "type": "passenger",
    "code": "AA",
-   "flight": "AA 9933",
-   "city": "Indianapolis",
-   "gate": "2",
-   "sched": "2026-12-19T23:50:00Z",
-   "est": "2026-12-20T00:30:00Z",
-   "cancelled": false
-  },
-  {
-   "type": "passenger",
-   "code": "AA",
    "flight": "AA 6308",
    "city": "Chicago-O'Hare",
    "gate": "4",
@@ -411,7 +401,7 @@
    "city": "Boston",
    "gate": "3",
    "sched": "2026-12-20T03:13:00Z",
-   "est": "2026-12-20T02:42:00Z",
+   "est": "2026-12-20T02:43:00Z",
    "cancelled": false
   },
   {
@@ -441,7 +431,7 @@
    "city": "Denver",
    "gate": "12",
    "sched": "2026-12-20T03:45:00Z",
-   "est": "2026-12-20T03:28:00Z",
+   "est": "2026-12-20T03:32:00Z",
    "cancelled": false
   },
   {
@@ -451,7 +441,7 @@
    "city": "Dallas/Ft Worth",
    "gate": "6",
    "sched": "2026-12-20T03:47:00Z",
-   "est": "2026-12-20T04:38:00Z",
+   "est": "2026-12-20T04:53:00Z",
    "cancelled": false
   },
   {
@@ -471,7 +461,7 @@
    "city": "New York-JFK",
    "gate": "25",
    "sched": "2026-12-20T04:10:00Z",
-   "est": "2026-12-20T04:48:00Z",
+   "est": "2026-12-20T04:52:00Z",
    "cancelled": false
   },
   {
@@ -501,7 +491,7 @@
    "city": "Miami",
    "gate": "4",
    "sched": "2026-12-20T04:49:00Z",
-   "est": "2026-12-20T05:27:00Z",
+   "est": "2026-12-20T05:42:00Z",
    "cancelled": false
   },
   {
@@ -541,7 +531,7 @@
    "city": "Detroit",
    "gate": "23",
    "sched": "2026-12-20T05:01:00Z",
-   "est": "2026-12-20T04:58:00Z",
+   "est": "2026-12-20T04:56:00Z",
    "cancelled": false
   },
   {
@@ -561,7 +551,7 @@
    "city": "Baltimore",
    "gate": "15",
    "sched": "2026-12-20T05:15:00Z",
-   "est": "2026-12-20T05:43:00Z",
+   "est": "2026-12-20T05:32:00Z",
    "cancelled": false
   },
   {
@@ -571,7 +561,7 @@
    "city": "Las Vegas",
    "gate": "21",
    "sched": "2026-12-20T05:25:00Z",
-   "est": "2026-12-20T06:15:00Z",
+   "est": "2026-12-20T06:27:00Z",
    "cancelled": false
   },
   {
@@ -581,7 +571,7 @@
    "city": "Orlando",
    "gate": "18",
    "sched": "2026-12-20T05:55:00Z",
-   "est": "2026-12-20T06:36:00Z",
+   "est": "2026-12-20T06:39:00Z",
    "cancelled": false
   },
   {
@@ -789,7 +779,9 @@
  ],
  "weather": {
   "temp": 32,
-  "desc": "Light Snow",
-  "at": "2026-12-20T01:45:00Z"
+  "desc": "Cloudy",
+  "at": "2026-12-20T01:54:00Z",
+  "wind": "S 9 mph",
+  "feels": 24
  }
 }
