@@ -1,27 +1,7 @@
 {
- "updated": "2026-12-20T19:56:03Z",
+ "updated": "2026-12-20T20:09:30Z",
  "source": "buffaloairport.com",
  "dep": [
-  {
-   "type": "passenger",
-   "code": "DL",
-   "flight": "DL 5694",
-   "city": "New York-LGA",
-   "gate": "23",
-   "sched": "2026-12-20T17:15:00Z",
-   "est": "2026-12-20T18:02:00Z",
-   "cancelled": false
-  },
-  {
-   "type": "passenger",
-   "code": "AA",
-   "flight": "AA 4026",
-   "city": "Boston",
-   "gate": "5",
-   "sched": "2026-12-20T17:30:00Z",
-   "est": "2026-12-20T17:57:00Z",
-   "cancelled": false
-  },
   {
    "type": "passenger",
    "code": "B6",
@@ -109,7 +89,7 @@
    "city": "Chicago-Midway",
    "gate": "16",
    "sched": "2026-12-20T20:35:00Z",
-   "est": "2026-12-20T20:39:00Z",
+   "est": "2026-12-20T20:36:00Z",
    "cancelled": false
   },
   {
@@ -127,9 +107,9 @@
    "code": "WN",
    "flight": "WN 1472",
    "city": "Dallas",
-   "gate": "18",
+   "gate": "16",
    "sched": "2026-12-20T21:10:00Z",
-   "est": "2026-12-20T21:29:00Z",
+   "est": "2026-12-20T21:28:00Z",
    "cancelled": false
   },
   {
@@ -137,7 +117,7 @@
    "code": "WN",
    "flight": "WN 1973",
    "city": "Nashville",
-   "gate": "16",
+   "gate": "18",
    "sched": "2026-12-20T21:30:00Z",
    "est": "2026-12-20T21:30:00Z",
    "cancelled": false
@@ -326,26 +306,6 @@
  "arr": [
   {
    "type": "passenger",
-   "code": "UA",
-   "flight": "UA 6047",
-   "city": "Chicago-O'Hare",
-   "gate": "14",
-   "sched": "2026-12-20T18:03:00Z",
-   "est": "2026-12-20T18:09:00Z",
-   "cancelled": false
-  },
-  {
-   "type": "passenger",
-   "code": "B6",
-   "flight": "B6 1086",
-   "city": "Orlando",
-   "gate": "8",
-   "sched": "2026-12-20T18:04:00Z",
-   "est": "2026-12-20T17:57:00Z",
-   "cancelled": false
-  },
-  {
-   "type": "passenger",
    "code": "WN",
    "flight": "WN 125",
    "city": "Nashville",
@@ -401,7 +361,7 @@
    "city": "Baltimore",
    "gate": "16",
    "sched": "2026-12-20T20:00:00Z",
-   "est": "2026-12-20T20:04:00Z",
+   "est": "2026-12-20T19:59:00Z",
    "cancelled": false
   },
   {
@@ -411,7 +371,7 @@
    "city": "Philadelphia",
    "gate": "4",
    "sched": "2026-12-20T20:11:00Z",
-   "est": "2026-12-20T20:02:00Z",
+   "est": "2026-12-20T20:00:00Z",
    "cancelled": false
   },
   {
@@ -419,9 +379,9 @@
    "code": "WN",
    "flight": "WN 4517",
    "city": "Chicago-Midway",
-   "gate": "18",
+   "gate": "16",
    "sched": "2026-12-20T20:35:00Z",
-   "est": "2026-12-20T20:54:00Z",
+   "est": "2026-12-20T20:53:00Z",
    "cancelled": false
   },
   {
@@ -429,7 +389,7 @@
    "code": "WN",
    "flight": "WN 1158",
    "city": "Tampa",
-   "gate": "16",
+   "gate": "18",
    "sched": "2026-12-20T20:55:00Z",
    "est": "2026-12-20T20:37:00Z",
    "cancelled": false
@@ -451,7 +411,7 @@
    "city": "Chicago-O'Hare",
    "gate": "12",
    "sched": "2026-12-20T21:54:00Z",
-   "est": "2026-12-20T21:44:00Z",
+   "est": "2026-12-20T21:41:00Z",
    "cancelled": false
   },
   {
@@ -481,7 +441,7 @@
    "city": "New York-LGA",
    "gate": "23",
    "sched": "2026-12-20T22:19:00Z",
-   "est": "2026-12-20T22:09:00Z",
+   "est": "2026-12-20T22:08:00Z",
    "cancelled": false
   },
   {
@@ -601,7 +561,7 @@
    "city": "Boston",
    "gate": "7",
    "sched": "2026-12-21T00:12:00Z",
-   "est": "2026-12-21T00:12:00Z",
+   "est": "2026-12-21T00:10:00Z",
    "cancelled": false
   },
   {
@@ -1001,6 +961,6 @@
  "weather": {
   "temp": 43,
   "desc": "Mostly Cloudy",
-  "at": "2026-12-20T19:30:00Z"
+  "at": "2026-12-20T19:45:00Z"
  }
 }
