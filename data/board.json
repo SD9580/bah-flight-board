@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20T05:15:46Z",
+ "updated": "2026-12-20T05:29:03Z",
  "source": "buffaloairport.com",
  "dep": [
   {
@@ -391,6 +391,36 @@
    "sched": "2026-12-20T17:15:00Z",
    "est": "2026-12-20T17:15:00Z",
    "cancelled": false
+  },
+  {
+   "type": "passenger",
+   "code": "AA",
+   "flight": "AA 3987",
+   "city": "DC-Reagan",
+   "gate": "6",
+   "sched": "2026-12-20T17:18:00Z",
+   "est": "2026-12-20T17:18:00Z",
+   "cancelled": false
+  },
+  {
+   "type": "passenger",
+   "code": "DL",
+   "flight": "DL 1384",
+   "city": "Atlanta",
+   "gate": "22",
+   "sched": "2026-12-20T17:20:00Z",
+   "est": "2026-12-20T17:20:00Z",
+   "cancelled": false
+  },
+  {
+   "type": "passenger",
+   "code": "WN",
+   "flight": "WN 1374",
+   "city": "Orlando",
+   "gate": "16",
+   "sched": "2026-12-20T17:20:00Z",
+   "est": "2026-12-20T17:20:00Z",
+   "cancelled": false
   }
  ],
  "arr": [
@@ -402,16 +432,6 @@
    "gate": "7",
    "sched": "2026-12-20T02:47:00Z",
    "est": "2026-12-20T05:45:00Z",
-   "cancelled": false
-  },
-  {
-   "type": "passenger",
-   "code": "UA",
-   "flight": "UA 3773",
-   "city": "DC-Dulles",
-   "gate": "",
-   "sched": "2026-12-20T03:20:00Z",
-   "est": "2026-12-20T02:46:00Z",
    "cancelled": false
   },
   {
@@ -491,7 +511,7 @@
    "city": "Miami",
    "gate": "4",
    "sched": "2026-12-20T04:49:00Z",
-   "est": "2026-12-20T05:27:00Z",
+   "est": "2026-12-20T05:29:00Z",
    "cancelled": false
   },
   {
@@ -561,7 +581,7 @@
    "city": "Baltimore",
    "gate": "15",
    "sched": "2026-12-20T05:15:00Z",
-   "est": "2026-12-20T05:40:00Z",
+   "est": "2026-12-20T05:39:00Z",
    "cancelled": false
   },
   {
@@ -591,7 +611,7 @@
    "city": "Los Angeles",
    "gate": "7",
    "sched": "2026-12-20T12:25:00Z",
-   "est": "2026-12-20T12:25:00Z",
+   "est": "2026-12-20T12:17:00Z",
    "cancelled": false
   },
   {
@@ -960,6 +980,8 @@
  "weather": {
   "temp": 32,
   "desc": "Cloudy",
-  "at": "2026-12-20T04:00:00Z"
+  "at": "2026-12-20T05:00:00Z",
+  "wind": "S 15 mph",
+  "feels": 22
  }
 }
