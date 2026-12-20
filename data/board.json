@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20T06:22:31Z",
+ "updated": "2026-12-20T06:35:47Z",
  "source": "buffaloairport.com",
  "dep": [
   {
@@ -9,7 +9,7 @@
    "city": "Philadelphia",
    "gate": "",
    "sched": "2026-12-20T05:45:00Z",
-   "est": "2026-12-20T05:45:00Z",
+   "est": "2026-12-20T06:28:00Z",
    "cancelled": false
   },
   {
@@ -19,7 +19,7 @@
    "city": "Chicago-O'Hare",
    "gate": "",
    "sched": "2026-12-20T05:50:00Z",
-   "est": "2026-12-20T06:20:00Z",
+   "est": "2026-12-20T06:33:00Z",
    "cancelled": false
   },
   {
@@ -441,6 +441,16 @@
    "sched": "2026-12-20T17:40:00Z",
    "est": "2026-12-20T17:40:00Z",
    "cancelled": false
+  },
+  {
+   "type": "passenger",
+   "code": "B6",
+   "flight": "B6 2049",
+   "city": "Fort Myers",
+   "gate": "7",
+   "sched": "2026-12-20T18:30:00Z",
+   "est": "2026-12-20T18:30:00Z",
+   "cancelled": false
   }
  ],
  "arr": [
@@ -482,16 +492,6 @@
    "gate": "25",
    "sched": "2026-12-20T04:10:00Z",
    "est": "2026-12-20T05:37:00Z",
-   "cancelled": false
-  },
-  {
-   "type": "passenger",
-   "code": "WN",
-   "flight": "WN 4148",
-   "city": "Tampa",
-   "gate": "16",
-   "sched": "2026-12-20T04:20:00Z",
-   "est": "2026-12-20T04:33:00Z",
    "cancelled": false
   },
   {
@@ -591,7 +591,7 @@
    "city": "Las Vegas",
    "gate": "21",
    "sched": "2026-12-20T05:25:00Z",
-   "est": "2026-12-20T06:28:00Z",
+   "est": "2026-12-20T06:25:00Z",
    "cancelled": false
   },
   {
@@ -861,7 +861,7 @@
    "live": true,
    "state": "enroute",
    "arr": "2026-12-20T13:53:00Z",
-   "miles": 338.2
+   "miles": 332.7
   },
   {
    "no": "64",
@@ -990,9 +990,9 @@
  ],
  "weather": {
   "temp": 32,
-  "desc": "Cloudy",
-  "at": "2026-12-20T05:45:00Z",
-  "wind": "S 16 mph",
-  "feels": 21
+  "desc": "",
+  "at": "2026-12-20T05:54:00Z",
+  "wind": "S 14 mph",
+  "feels": 22
  }
 }
