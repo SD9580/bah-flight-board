@@ -1,27 +1,7 @@
 {
- "updated": "2026-12-20T08:22:10Z",
+ "updated": "2026-12-20T08:35:28Z",
  "source": "buffaloairport.com",
  "dep": [
-  {
-   "type": "passenger",
-   "code": "DL",
-   "flight": "DL 8838",
-   "city": "Philadelphia",
-   "gate": "",
-   "sched": "2026-12-20T05:45:00Z",
-   "est": "2026-12-20T06:28:00Z",
-   "cancelled": false
-  },
-  {
-   "type": "passenger",
-   "code": "UA",
-   "flight": "UA 3811",
-   "city": "Chicago-O'Hare",
-   "gate": "",
-   "sched": "2026-12-20T05:50:00Z",
-   "est": "2026-12-20T06:33:00Z",
-   "cancelled": false
-  },
   {
    "type": "passenger",
    "code": "AA",
@@ -511,19 +491,29 @@
    "sched": "2026-12-20T20:20:00Z",
    "est": "2026-12-20T20:20:00Z",
    "cancelled": false
-  }
- ],
- "arr": [
+  },
+  {
+   "type": "passenger",
+   "code": "AA",
+   "flight": "AA 3962",
+   "city": "Charlotte",
+   "gate": "5",
+   "sched": "2026-12-20T20:27:00Z",
+   "est": "2026-12-20T20:27:00Z",
+   "cancelled": false
+  },
   {
    "type": "passenger",
    "code": "WN",
-   "flight": "WN 4469",
-   "city": "Las Vegas",
-   "gate": "21",
-   "sched": "2026-12-20T05:25:00Z",
-   "est": "2026-12-20T06:25:00Z",
+   "flight": "WN 298",
+   "city": "Chicago-Midway",
+   "gate": "16",
+   "sched": "2026-12-20T20:35:00Z",
+   "est": "2026-12-20T20:35:00Z",
    "cancelled": false
-  },
+  }
+ ],
+ "arr": [
   {
    "type": "passenger",
    "code": "WN",
@@ -832,6 +822,16 @@
    "gate": "4",
    "sched": "2026-12-20T20:11:00Z",
    "est": "2026-12-20T20:11:00Z",
+   "cancelled": false
+  },
+  {
+   "type": "passenger",
+   "code": "WN",
+   "flight": "WN 4517",
+   "city": "Chicago-Midway",
+   "gate": "18",
+   "sched": "2026-12-20T20:35:00Z",
+   "est": "2026-12-20T20:35:00Z",
    "cancelled": false
   }
  ],
