@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20T07:29:02Z",
+ "updated": "2026-12-20T07:42:18Z",
  "source": "buffaloairport.com",
  "dep": [
   {
@@ -471,6 +471,16 @@
    "sched": "2026-12-20T18:55:00Z",
    "est": "2026-12-20T18:55:00Z",
    "cancelled": false
+  },
+  {
+   "type": "passenger",
+   "code": "WN",
+   "flight": "WN 125",
+   "city": "Las Vegas",
+   "gate": "16",
+   "sched": "2026-12-20T19:40:00Z",
+   "est": "2026-12-20T19:40:00Z",
+   "cancelled": false
   }
  ],
  "arr": [
@@ -486,42 +496,12 @@
   },
   {
    "type": "passenger",
-   "code": "DL",
-   "flight": "DL 5264",
-   "city": "New York-JFK",
-   "gate": "25",
-   "sched": "2026-12-20T04:10:00Z",
-   "est": "2026-12-20T05:37:00Z",
-   "cancelled": false
-  },
-  {
-   "type": "passenger",
-   "code": "AA",
-   "flight": "AA 3765",
-   "city": "Miami",
-   "gate": "4",
-   "sched": "2026-12-20T04:49:00Z",
-   "est": "2026-12-20T05:31:00Z",
-   "cancelled": false
-  },
-  {
-   "type": "passenger",
    "code": "AA",
    "flight": "AA 2429",
    "city": "Charlotte",
    "gate": "5",
    "sched": "2026-12-20T05:14:00Z",
    "est": "2026-12-20T05:45:00Z",
-   "cancelled": false
-  },
-  {
-   "type": "passenger",
-   "code": "WN",
-   "flight": "WN 4310",
-   "city": "Baltimore",
-   "gate": "15",
-   "sched": "2026-12-20T05:15:00Z",
-   "est": "2026-12-20T05:37:00Z",
    "cancelled": false
   },
   {
@@ -551,7 +531,7 @@
    "city": "Los Angeles",
    "gate": "7",
    "sched": "2026-12-20T12:25:00Z",
-   "est": "2026-12-20T13:00:00Z",
+   "est": "2026-12-20T13:01:00Z",
    "cancelled": false
   },
   {
@@ -841,7 +821,7 @@
    "live": true,
    "state": "enroute",
    "arr": "2026-12-20T13:53:00Z",
-   "miles": 268.7
+   "miles": 261.3
   },
   {
    "no": "64",
@@ -971,8 +951,8 @@
  "weather": {
   "temp": 34,
   "desc": "Cloudy",
-  "at": "2026-12-20T06:35:00Z",
-  "wind": "S 11 mph",
+  "at": "2026-12-20T07:30:00Z",
+  "wind": "S 13 mph",
   "feels": 25
  }
 }
