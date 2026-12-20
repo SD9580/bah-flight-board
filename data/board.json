@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20T17:42:34Z",
+ "updated": "2026-12-20T17:55:53Z",
  "source": "buffaloairport.com",
  "dep": [
   {
@@ -10,26 +10,6 @@
    "gate": "12",
    "sched": "2026-12-20T15:20:00Z",
    "est": "2026-12-20T16:36:00Z",
-   "cancelled": false
-  },
-  {
-   "type": "passenger",
-   "code": "WN",
-   "flight": "WN 1051",
-   "city": "Phoenix",
-   "gate": "18",
-   "sched": "2026-12-20T15:45:00Z",
-   "est": "2026-12-20T15:48:00Z",
-   "cancelled": false
-  },
-  {
-   "type": "passenger",
-   "code": "B6",
-   "flight": "B6 716",
-   "city": "Boston",
-   "gate": "9",
-   "sched": "2026-12-20T15:50:00Z",
-   "est": "2026-12-20T15:51:00Z",
    "cancelled": false
   },
   {
@@ -89,7 +69,7 @@
    "city": "New York-LGA",
    "gate": "4",
    "sched": "2026-12-20T16:56:00Z",
-   "est": "2026-12-20T17:40:00Z",
+   "est": "2026-12-20T17:41:00Z",
    "cancelled": false
   },
   {
@@ -159,7 +139,7 @@
    "city": "Boston",
    "gate": "5",
    "sched": "2026-12-20T17:30:00Z",
-   "est": "2026-12-20T17:40:00Z",
+   "est": "2026-12-20T18:00:00Z",
    "cancelled": false
   },
   {
@@ -279,7 +259,7 @@
    "city": "Dallas",
    "gate": "18",
    "sched": "2026-12-20T21:10:00Z",
-   "est": "2026-12-20T21:16:00Z",
+   "est": "2026-12-20T21:13:00Z",
    "cancelled": false
   },
   {
@@ -369,7 +349,7 @@
    "city": "Orlando",
    "gate": "18",
    "sched": "2026-12-20T23:30:00Z",
-   "est": "2026-12-20T23:51:00Z",
+   "est": "2026-12-21T00:05:00Z",
    "cancelled": false
   },
   {
@@ -651,7 +631,7 @@
    "city": "DC-Dulles",
    "gate": "12",
    "sched": "2026-12-20T19:15:00Z",
-   "est": "2026-12-20T19:15:00Z",
+   "est": "2026-12-20T19:24:00Z",
    "cancelled": false
   },
   {
@@ -661,7 +641,7 @@
    "city": "New York-JFK",
    "gate": "23",
    "sched": "2026-12-20T19:18:00Z",
-   "est": "2026-12-20T19:09:00Z",
+   "est": "2026-12-20T18:54:00Z",
    "cancelled": false
   },
   {
@@ -711,7 +691,7 @@
    "city": "Chicago-Midway",
    "gate": "18",
    "sched": "2026-12-20T20:35:00Z",
-   "est": "2026-12-20T20:41:00Z",
+   "est": "2026-12-20T20:38:00Z",
    "cancelled": false
   },
   {
@@ -801,7 +781,7 @@
    "city": "Denver",
    "gate": "18",
    "sched": "2026-12-20T22:45:00Z",
-   "est": "2026-12-20T23:11:00Z",
+   "est": "2026-12-20T23:25:00Z",
    "cancelled": false
   },
   {
@@ -981,7 +961,7 @@
    "city": "Tampa",
    "gate": "19",
    "sched": "2026-12-21T03:35:00Z",
-   "est": "2026-12-21T03:51:00Z",
+   "est": "2026-12-21T03:50:00Z",
    "cancelled": false
   },
   {
@@ -1145,7 +1125,7 @@
    "live": true,
    "state": "enroute",
    "arr": "2026-12-20T20:19:00Z",
-   "miles": 132.5
+   "miles": 130.4
   },
   {
    "no": "281",
