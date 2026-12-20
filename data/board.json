@@ -1,37 +1,7 @@
 {
- "updated": "2026-12-20T02:48:26Z",
+ "updated": "2026-12-20T03:01:48Z",
  "source": "buffaloairport.com",
  "dep": [
-  {
-   "type": "passenger",
-   "code": "AA",
-   "flight": "AA 9947",
-   "city": "Indianapolis",
-   "gate": "5",
-   "sched": "2026-12-20T00:30:00Z",
-   "est": "2026-12-20T00:57:00Z",
-   "cancelled": false
-  },
-  {
-   "type": "passenger",
-   "code": "UA",
-   "flight": "UA 4270",
-   "city": "DC-Dulles",
-   "gate": "12",
-   "sched": "2026-12-20T00:52:00Z",
-   "est": "2026-12-20T00:42:00Z",
-   "cancelled": false
-  },
-  {
-   "type": "passenger",
-   "code": "B6",
-   "flight": "B6 501",
-   "city": "New York-JFK",
-   "gate": "8",
-   "sched": "2026-12-20T01:00:00Z",
-   "est": "2026-12-20T00:50:00Z",
-   "cancelled": false
-  },
   {
    "type": "passenger",
    "code": "B6",
@@ -316,16 +286,6 @@
  "arr": [
   {
    "type": "passenger",
-   "code": "AA",
-   "flight": "AA 6308",
-   "city": "Chicago-O'Hare",
-   "gate": "4",
-   "sched": "2026-12-20T00:56:00Z",
-   "est": "2026-12-20T00:51:00Z",
-   "cancelled": false
-  },
-  {
-   "type": "passenger",
    "code": "UA",
    "flight": "UA 354",
    "city": "Chicago-O'Hare",
@@ -481,7 +441,7 @@
    "city": "Chicago-O'Hare",
    "gate": "1",
    "sched": "2026-12-20T04:53:00Z",
-   "est": "2026-12-20T04:41:00Z",
+   "est": "2026-12-20T04:49:00Z",
    "cancelled": false
   },
   {
@@ -491,7 +451,7 @@
    "city": "Atlanta",
    "gate": "22",
    "sched": "2026-12-20T04:55:00Z",
-   "est": "2026-12-20T04:49:00Z",
+   "est": "2026-12-20T05:00:00Z",
    "cancelled": false
   },
   {
@@ -521,7 +481,7 @@
    "city": "Charlotte",
    "gate": "5",
    "sched": "2026-12-20T05:14:00Z",
-   "est": "2026-12-20T06:00:00Z",
+   "est": "2026-12-20T05:55:00Z",
    "cancelled": false
   },
   {
@@ -603,19 +563,19 @@
    "sched": "2026-12-20T14:48:00Z",
    "est": "2026-12-20T14:48:00Z",
    "cancelled": false
+  },
+  {
+   "type": "passenger",
+   "code": "B6",
+   "flight": "B6 2902",
+   "city": "New York-JFK",
+   "gate": "8",
+   "sched": "2026-12-20T14:59:00Z",
+   "est": "2026-12-20T14:59:00Z",
+   "cancelled": false
   }
  ],
  "trains": [
-  {
-   "no": "283",
-   "name": "Empire Service",
-   "to": "Niagara Falls",
-   "sched": "2026-12-20T02:21:00Z",
-   "late": 18,
-   "live": true,
-   "state": "departed",
-   "arr": "2026-12-20T02:36:00Z"
-  },
   {
    "no": "49",
    "name": "Lake Shore Limited",
@@ -624,8 +584,8 @@
    "late": 0,
    "live": true,
    "state": "enroute",
-   "arr": "2026-12-20T05:29:00Z",
-   "miles": 143.7
+   "arr": "2026-12-20T05:31:00Z",
+   "miles": 137.2
   },
   {
    "no": "280",
@@ -779,8 +739,6 @@
  "weather": {
   "temp": 32,
   "desc": "Cloudy",
-  "at": "2026-12-20T01:54:00Z",
-  "wind": "S 9 mph",
-  "feels": 24
+  "at": "2026-12-20T02:40:00Z"
  }
 }
