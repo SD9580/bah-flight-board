@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20T07:42:18Z",
+ "updated": "2026-12-20T07:55:35Z",
  "source": "buffaloairport.com",
  "dep": [
   {
@@ -481,29 +481,19 @@
    "sched": "2026-12-20T19:40:00Z",
    "est": "2026-12-20T19:40:00Z",
    "cancelled": false
+  },
+  {
+   "type": "passenger",
+   "code": "UA",
+   "flight": "UA 4291",
+   "city": "DC-Dulles",
+   "gate": "",
+   "sched": "2026-12-20T19:50:00Z",
+   "est": "2026-12-20T19:50:00Z",
+   "cancelled": false
   }
  ],
  "arr": [
-  {
-   "type": "passenger",
-   "code": "B6",
-   "flight": "B6 634",
-   "city": "San Juan",
-   "gate": "7",
-   "sched": "2026-12-20T02:47:00Z",
-   "est": "2026-12-20T05:47:00Z",
-   "cancelled": false
-  },
-  {
-   "type": "passenger",
-   "code": "AA",
-   "flight": "AA 2429",
-   "city": "Charlotte",
-   "gate": "5",
-   "sched": "2026-12-20T05:14:00Z",
-   "est": "2026-12-20T05:45:00Z",
-   "cancelled": false
-  },
   {
    "type": "passenger",
    "code": "WN",
@@ -951,8 +941,8 @@
  "weather": {
   "temp": 34,
   "desc": "Cloudy",
-  "at": "2026-12-20T07:30:00Z",
-  "wind": "S 13 mph",
-  "feels": 25
+  "at": "2026-12-20T07:40:00Z",
+  "wind": "S 10 mph",
+  "feels": 26
  }
 }
