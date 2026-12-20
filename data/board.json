@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20T21:03:04Z",
+ "updated": "2026-12-20T21:16:37Z",
  "source": "buffaloairport.com",
  "dep": [
   {
@@ -69,7 +69,7 @@
    "city": "Philadelphia",
    "gate": "4",
    "sched": "2026-12-20T20:41:00Z",
-   "est": "2026-12-20T20:42:00Z",
+   "est": "2026-12-20T20:41:00Z",
    "cancelled": false
   },
   {
@@ -169,7 +169,7 @@
    "city": "Orlando",
    "gate": "18",
    "sched": "2026-12-20T23:30:00Z",
-   "est": "2026-12-21T00:17:00Z",
+   "est": "2026-12-21T00:11:00Z",
    "cancelled": false
   },
   {
@@ -227,7 +227,7 @@
    "code": "AA",
    "flight": "AA 799",
    "city": "Charlotte",
-   "gate": "6",
+   "gate": "5",
    "sched": "2026-12-21T00:47:00Z",
    "est": "2026-12-21T00:59:00Z",
    "cancelled": false
@@ -267,33 +267,13 @@
    "code": "AA",
    "flight": "AA 3711",
    "city": "DC-Reagan",
-   "gate": "5",
+   "gate": "6",
    "sched": "2026-12-21T01:18:00Z",
    "est": "2026-12-21T01:18:00Z",
    "cancelled": false
   }
  ],
  "arr": [
-  {
-   "type": "passenger",
-   "code": "WN",
-   "flight": "WN 125",
-   "city": "Nashville",
-   "gate": "16",
-   "sched": "2026-12-20T19:05:00Z",
-   "est": "2026-12-20T18:54:00Z",
-   "cancelled": false
-  },
-  {
-   "type": "passenger",
-   "code": "UA",
-   "flight": "UA 4335",
-   "city": "DC-Dulles",
-   "gate": "12",
-   "sched": "2026-12-20T19:15:00Z",
-   "est": "2026-12-20T19:15:00Z",
-   "cancelled": false
-  },
   {
    "type": "passenger",
    "code": "DL",
@@ -391,7 +371,7 @@
    "city": "Orlando",
    "gate": "15",
    "sched": "2026-12-20T21:55:00Z",
-   "est": "2026-12-20T21:52:00Z",
+   "est": "2026-12-20T22:00:00Z",
    "cancelled": false
   },
   {
@@ -401,7 +381,7 @@
    "city": "Detroit",
    "gate": "25",
    "sched": "2026-12-20T22:12:00Z",
-   "est": "2026-12-20T21:44:00Z",
+   "est": "2026-12-20T21:47:00Z",
    "cancelled": false
   },
   {
@@ -441,7 +421,7 @@
    "city": "Denver",
    "gate": "18",
    "sched": "2026-12-20T22:45:00Z",
-   "est": "2026-12-20T23:37:00Z",
+   "est": "2026-12-20T23:31:00Z",
    "cancelled": false
   },
   {
@@ -451,7 +431,7 @@
    "city": "Atlanta",
    "gate": "22",
    "sched": "2026-12-20T22:54:00Z",
-   "est": "2026-12-20T22:40:00Z",
+   "est": "2026-12-20T22:43:00Z",
    "cancelled": false
   },
   {
@@ -489,7 +469,7 @@
    "code": "AA",
    "flight": "AA 799",
    "city": "Charlotte",
-   "gate": "6",
+   "gate": "5",
    "sched": "2026-12-20T23:50:00Z",
    "est": "2026-12-21T00:29:00Z",
    "cancelled": false
@@ -531,7 +511,7 @@
    "city": "Boston",
    "gate": "7",
    "sched": "2026-12-21T00:12:00Z",
-   "est": "2026-12-21T00:16:00Z",
+   "est": "2026-12-21T00:10:00Z",
    "cancelled": false
   },
   {
@@ -539,7 +519,7 @@
    "code": "AA",
    "flight": "AA 3956",
    "city": "DC-Reagan",
-   "gate": "5",
+   "gate": "6",
    "sched": "2026-12-21T00:48:00Z",
    "est": "2026-12-21T00:48:00Z",
    "cancelled": false
@@ -731,7 +711,7 @@
    "city": "Orlando",
    "gate": "21",
    "sched": "2026-12-21T04:55:00Z",
-   "est": "2026-12-21T04:56:00Z",
+   "est": "2026-12-21T05:10:00Z",
    "cancelled": false
   },
   {
@@ -775,7 +755,7 @@
    "live": true,
    "state": "enroute",
    "arr": "2026-12-20T23:34:00Z",
-   "miles": 133.2
+   "miles": 129.8
   },
   {
    "no": "283",
@@ -786,7 +766,7 @@
    "live": true,
    "state": "enroute",
    "arr": "2026-12-21T02:21:00Z",
-   "miles": 253.4
+   "miles": 253.5
   },
   {
    "no": "49",
@@ -797,7 +777,7 @@
    "live": true,
    "state": "enroute",
    "arr": "2026-12-21T05:29:00Z",
-   "miles": 284.0
+   "miles": 279.9
   },
   {
    "no": "280",
