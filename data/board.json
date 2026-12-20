@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20T07:55:35Z",
+ "updated": "2026-12-20T08:08:53Z",
  "source": "buffaloairport.com",
  "dep": [
   {
@@ -491,6 +491,16 @@
    "sched": "2026-12-20T19:50:00Z",
    "est": "2026-12-20T19:50:00Z",
    "cancelled": false
+  },
+  {
+   "type": "passenger",
+   "code": "WN",
+   "flight": "WN 2381",
+   "city": "Baltimore",
+   "gate": "18",
+   "sched": "2026-12-20T20:05:00Z",
+   "est": "2026-12-20T20:05:00Z",
+   "cancelled": false
   }
  ],
  "arr": [
@@ -783,6 +793,26 @@
    "sched": "2026-12-20T19:25:00Z",
    "est": "2026-12-20T19:25:00Z",
    "cancelled": false
+  },
+  {
+   "type": "passenger",
+   "code": "AA",
+   "flight": "AA 3962",
+   "city": "Charlotte",
+   "gate": "5",
+   "sched": "2026-12-20T19:57:00Z",
+   "est": "2026-12-20T19:57:00Z",
+   "cancelled": false
+  },
+  {
+   "type": "passenger",
+   "code": "WN",
+   "flight": "WN 298",
+   "city": "Baltimore",
+   "gate": "16",
+   "sched": "2026-12-20T20:00:00Z",
+   "est": "2026-12-20T20:00:00Z",
+   "cancelled": false
   }
  ],
  "trains": [
@@ -941,8 +971,8 @@
  "weather": {
   "temp": 34,
   "desc": "Cloudy",
-  "at": "2026-12-20T07:40:00Z",
-  "wind": "S 10 mph",
-  "feels": 26
+  "at": "2026-12-20T07:45:00Z",
+  "wind": "S 11 mph",
+  "feels": 25
  }
 }
