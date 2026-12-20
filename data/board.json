@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20T06:09:15Z",
+ "updated": "2026-12-20T06:22:31Z",
  "source": "buffaloairport.com",
  "dep": [
   {
@@ -837,16 +837,6 @@
  ],
  "trains": [
   {
-   "no": "49",
-   "name": "Lake Shore Limited",
-   "to": "Chicago",
-   "sched": "2026-12-20T05:39:00Z",
-   "late": 20,
-   "live": true,
-   "state": "departed",
-   "arr": "2026-12-20T05:39:00Z"
-  },
-  {
    "no": "280",
    "name": "Empire Service",
    "to": "New York",
@@ -871,7 +861,7 @@
    "live": true,
    "state": "enroute",
    "arr": "2026-12-20T13:53:00Z",
-   "miles": 347.5
+   "miles": 338.2
   },
   {
    "no": "64",
@@ -916,12 +906,6 @@
  ],
  "trainSource": "Intercity Rail Map",
  "games": [
-  {
-   "opp": "Bears",
-   "date": "2026-12-20T01:20Z",
-   "k": "2026-12-20T01:20:00Z",
-   "tv": "On CBS"
-  },
   {
    "opp": "Jets",
    "date": "2027-01-10T05:00Z",
