@@ -1,17 +1,7 @@
 {
- "updated": "2026-12-20T20:36:21Z",
+ "updated": "2026-12-20T20:49:44Z",
  "source": "buffaloairport.com",
  "dep": [
-  {
-   "type": "passenger",
-   "code": "UA",
-   "flight": "UA 4735",
-   "city": "Chicago-O'Hare",
-   "gate": "14",
-   "sched": "2026-12-20T18:38:00Z",
-   "est": "2026-12-20T18:42:00Z",
-   "cancelled": false
-  },
   {
    "type": "passenger",
    "code": "B6",
@@ -69,7 +59,7 @@
    "city": "Charlotte",
    "gate": "5",
    "sched": "2026-12-20T20:27:00Z",
-   "est": "2026-12-20T20:27:00Z",
+   "est": "2026-12-20T20:38:00Z",
    "cancelled": false
   },
   {
@@ -79,7 +69,7 @@
    "city": "Chicago-Midway",
    "gate": "16",
    "sched": "2026-12-20T20:35:00Z",
-   "est": "2026-12-20T20:36:00Z",
+   "est": "2026-12-20T20:39:00Z",
    "cancelled": false
   },
   {
@@ -89,7 +79,7 @@
    "city": "Philadelphia",
    "gate": "4",
    "sched": "2026-12-20T20:41:00Z",
-   "est": "2026-12-20T20:41:00Z",
+   "est": "2026-12-20T20:42:00Z",
    "cancelled": false
   },
   {
@@ -99,7 +89,7 @@
    "city": "Dallas",
    "gate": "16",
    "sched": "2026-12-20T21:10:00Z",
-   "est": "2026-12-20T21:28:00Z",
+   "est": "2026-12-20T21:31:00Z",
    "cancelled": false
   },
   {
@@ -149,7 +139,7 @@
    "city": "Detroit",
    "gate": "25",
    "sched": "2026-12-20T22:52:00Z",
-   "est": "2026-12-20T22:52:00Z",
+   "est": "2026-12-20T22:48:00Z",
    "cancelled": false
   },
   {
@@ -189,7 +179,7 @@
    "city": "Orlando",
    "gate": "18",
    "sched": "2026-12-20T23:30:00Z",
-   "est": "2026-12-20T23:59:00Z",
+   "est": "2026-12-21T00:11:00Z",
    "cancelled": false
   },
   {
@@ -371,7 +361,7 @@
    "city": "Chicago-Midway",
    "gate": "16",
    "sched": "2026-12-20T20:35:00Z",
-   "est": "2026-12-20T20:53:00Z",
+   "est": "2026-12-20T20:56:00Z",
    "cancelled": false
   },
   {
@@ -391,7 +381,7 @@
    "city": "Newark",
    "gate": "12",
    "sched": "2026-12-20T21:04:00Z",
-   "est": "2026-12-20T20:38:00Z",
+   "est": "2026-12-20T20:40:00Z",
    "cancelled": false
   },
   {
@@ -401,7 +391,7 @@
    "city": "Chicago-O'Hare",
    "gate": "12",
    "sched": "2026-12-20T21:54:00Z",
-   "est": "2026-12-20T22:11:00Z",
+   "est": "2026-12-20T21:43:00Z",
    "cancelled": false
   },
   {
@@ -421,7 +411,7 @@
    "city": "Detroit",
    "gate": "25",
    "sched": "2026-12-20T22:12:00Z",
-   "est": "2026-12-20T21:49:00Z",
+   "est": "2026-12-20T21:44:00Z",
    "cancelled": false
   },
   {
@@ -461,7 +451,7 @@
    "city": "Denver",
    "gate": "18",
    "sched": "2026-12-20T22:45:00Z",
-   "est": "2026-12-20T23:19:00Z",
+   "est": "2026-12-20T23:31:00Z",
    "cancelled": false
   },
   {
@@ -471,7 +461,7 @@
    "city": "Atlanta",
    "gate": "22",
    "sched": "2026-12-20T22:54:00Z",
-   "est": "2026-12-20T22:41:00Z",
+   "est": "2026-12-20T22:42:00Z",
    "cancelled": false
   },
   {
@@ -511,7 +501,7 @@
    "city": "Charlotte",
    "gate": "6",
    "sched": "2026-12-20T23:50:00Z",
-   "est": "2026-12-21T00:18:00Z",
+   "est": "2026-12-21T00:29:00Z",
    "cancelled": false
   },
   {
@@ -795,7 +785,7 @@
    "live": true,
    "state": "enroute",
    "arr": "2026-12-20T23:34:00Z",
-   "miles": 157.7
+   "miles": 143.1
   },
   {
    "no": "283",
@@ -806,7 +796,7 @@
    "live": true,
    "state": "enroute",
    "arr": "2026-12-21T02:21:00Z",
-   "miles": 255.1
+   "miles": 253.8
   },
   {
    "no": "49",
@@ -816,7 +806,8 @@
    "late": 0,
    "live": true,
    "state": "enroute",
-   "arr": "2026-12-21T05:29:00Z"
+   "arr": "2026-12-21T05:29:00Z",
+   "miles": 285.0
   },
   {
    "no": "280",
@@ -947,7 +938,7 @@
  ],
  "weather": {
   "temp": 43,
-  "desc": "Mostly Cloudy",
-  "at": "2026-12-20T19:45:00Z"
+  "desc": "Cloudy",
+  "at": "2026-12-20T20:20:00Z"
  }
 }
