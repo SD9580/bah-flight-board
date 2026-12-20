@@ -1,27 +1,7 @@
 {
- "updated": "2026-12-20T23:29:41Z",
+ "updated": "2026-12-20T23:42:59Z",
  "source": "buffaloairport.com",
  "dep": [
-  {
-   "type": "passenger",
-   "code": "WN",
-   "flight": "WN 1472",
-   "city": "Dallas",
-   "gate": "16",
-   "sched": "2026-12-20T21:10:00Z",
-   "est": "2026-12-20T21:40:00Z",
-   "cancelled": false
-  },
-  {
-   "type": "passenger",
-   "code": "WN",
-   "flight": "WN 1973",
-   "city": "Nashville",
-   "gate": "18",
-   "sched": "2026-12-20T21:30:00Z",
-   "est": "2026-12-20T21:28:00Z",
-   "cancelled": false
-  },
   {
    "type": "passenger",
    "code": "UA",
@@ -99,7 +79,7 @@
    "city": "Orlando",
    "gate": "18",
    "sched": "2026-12-20T23:30:00Z",
-   "est": "2026-12-21T00:16:00Z",
+   "est": "2026-12-21T00:19:00Z",
    "cancelled": false
   },
   {
@@ -327,9 +307,19 @@
    "code": "AA",
    "flight": "AA 4447",
    "city": "Chicago-O'Hare",
-   "gate": "",
+   "gate": "2",
    "sched": "2026-12-21T11:25:00Z",
    "est": "2026-12-21T11:25:00Z",
+   "cancelled": false
+  },
+  {
+   "type": "passenger",
+   "code": "UA",
+   "flight": "UA 4681",
+   "city": "Chicago-O'Hare",
+   "gate": "10",
+   "sched": "2026-12-21T11:30:00Z",
+   "est": "2026-12-21T11:30:00Z",
    "cancelled": false
   }
  ],
@@ -451,7 +441,7 @@
    "city": "Newark",
    "gate": "",
    "sched": "2026-12-20T23:43:00Z",
-   "est": "2026-12-20T23:38:00Z",
+   "est": "2026-12-20T23:41:00Z",
    "cancelled": false
   },
   {
@@ -471,7 +461,7 @@
    "city": "Baltimore",
    "gate": "15",
    "sched": "2026-12-20T23:50:00Z",
-   "est": "2026-12-20T23:45:00Z",
+   "est": "2026-12-20T23:43:00Z",
    "cancelled": false
   },
   {
@@ -559,7 +549,7 @@
    "code": "AA",
    "flight": "AA 4743",
    "city": "Boston",
-   "gate": "1",
+   "gate": "2",
    "sched": "2026-12-21T02:58:00Z",
    "est": "2026-12-21T02:58:00Z",
    "cancelled": false
@@ -571,7 +561,7 @@
    "city": "Las Vegas",
    "gate": "18",
    "sched": "2026-12-21T03:00:00Z",
-   "est": "2026-12-21T03:27:00Z",
+   "est": "2026-12-21T03:42:00Z",
    "cancelled": false
   },
   {
