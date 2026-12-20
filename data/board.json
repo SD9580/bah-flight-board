@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20T03:28:29Z",
+ "updated": "2026-12-20T03:41:47Z",
  "source": "buffaloairport.com",
  "dep": [
   {
@@ -276,16 +276,6 @@
  "arr": [
   {
    "type": "passenger",
-   "code": "UA",
-   "flight": "UA 354",
-   "city": "Chicago-O'Hare",
-   "gate": "14",
-   "sched": "2026-12-20T01:35:00Z",
-   "est": "2026-12-20T01:39:00Z",
-   "cancelled": false
-  },
-  {
-   "type": "passenger",
    "code": "F9",
    "flight": "F9 1692",
    "city": "Orlando",
@@ -351,7 +341,7 @@
    "city": "New York-LGA",
    "gate": "23",
    "sched": "2026-12-20T03:36:00Z",
-   "est": "2026-12-20T03:34:00Z",
+   "est": "2026-12-20T03:37:00Z",
    "cancelled": false
   },
   {
@@ -361,7 +351,7 @@
    "city": "Denver",
    "gate": "12",
    "sched": "2026-12-20T03:45:00Z",
-   "est": "2026-12-20T03:35:00Z",
+   "est": "2026-12-20T03:37:00Z",
    "cancelled": false
   },
   {
@@ -401,7 +391,7 @@
    "city": "Tampa",
    "gate": "16",
    "sched": "2026-12-20T04:20:00Z",
-   "est": "2026-12-20T04:30:00Z",
+   "est": "2026-12-20T04:29:00Z",
    "cancelled": false
   },
   {
@@ -411,7 +401,7 @@
    "city": "New York-JFK",
    "gate": "9",
    "sched": "2026-12-20T04:47:00Z",
-   "est": "2026-12-20T04:37:00Z",
+   "est": "2026-12-20T04:40:00Z",
    "cancelled": false
   },
   {
@@ -431,7 +421,7 @@
    "city": "Chicago-O'Hare",
    "gate": "1",
    "sched": "2026-12-20T04:53:00Z",
-   "est": "2026-12-20T04:21:00Z",
+   "est": "2026-12-20T04:20:00Z",
    "cancelled": false
   },
   {
@@ -491,7 +481,7 @@
    "city": "Baltimore",
    "gate": "15",
    "sched": "2026-12-20T05:15:00Z",
-   "est": "2026-12-20T05:32:00Z",
+   "est": "2026-12-20T05:34:00Z",
    "cancelled": false
   },
   {
@@ -501,7 +491,7 @@
    "city": "Las Vegas",
    "gate": "21",
    "sched": "2026-12-20T05:25:00Z",
-   "est": "2026-12-20T06:35:00Z",
+   "est": "2026-12-20T06:21:00Z",
    "cancelled": false
   },
   {
@@ -511,7 +501,7 @@
    "city": "Orlando",
    "gate": "18",
    "sched": "2026-12-20T05:55:00Z",
-   "est": "2026-12-20T06:39:00Z",
+   "est": "2026-12-20T06:43:00Z",
    "cancelled": false
   },
   {
@@ -603,6 +593,16 @@
    "sched": "2026-12-20T15:24:00Z",
    "est": "2026-12-20T15:24:00Z",
    "cancelled": false
+  },
+  {
+   "type": "passenger",
+   "code": "AA",
+   "flight": "AA 1203",
+   "city": "Charlotte",
+   "gate": "5",
+   "sched": "2026-12-20T15:40:00Z",
+   "est": "2026-12-20T15:40:00Z",
+   "cancelled": false
   }
  ],
  "trains": [
@@ -615,7 +615,7 @@
    "live": true,
    "state": "enroute",
    "arr": "2026-12-20T05:29:00Z",
-   "miles": 129.7
+   "miles": 118.8
   },
   {
    "no": "280",
@@ -641,7 +641,8 @@
    "late": 0,
    "live": true,
    "state": "enroute",
-   "arr": "2026-12-20T13:53:00Z"
+   "arr": "2026-12-20T13:53:00Z",
+   "miles": 460.2
   },
   {
    "no": "64",
@@ -769,6 +770,6 @@
  "weather": {
   "temp": 32,
   "desc": "Cloudy",
-  "at": "2026-12-20T02:40:00Z"
+  "at": "2026-12-20T03:10:00Z"
  }
 }
