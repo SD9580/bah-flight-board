@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20T05:42:22Z",
+ "updated": "2026-12-20T05:55:57Z",
  "source": "buffaloairport.com",
  "dep": [
   {
@@ -451,17 +451,7 @@
    "city": "San Juan",
    "gate": "7",
    "sched": "2026-12-20T02:47:00Z",
-   "est": "2026-12-20T05:45:00Z",
-   "cancelled": false
-  },
-  {
-   "type": "passenger",
-   "code": "UA",
-   "flight": "UA 310",
-   "city": "Denver",
-   "gate": "12",
-   "sched": "2026-12-20T03:45:00Z",
-   "est": "2026-12-20T03:37:00Z",
+   "est": "2026-12-20T05:47:00Z",
    "cancelled": false
   },
   {
@@ -611,7 +601,7 @@
    "city": "Orlando",
    "gate": "18",
    "sched": "2026-12-20T05:55:00Z",
-   "est": "2026-12-20T06:38:00Z",
+   "est": "2026-12-20T06:35:00Z",
    "cancelled": false
   },
   {
@@ -861,7 +851,7 @@
    "live": true,
    "state": "enroute",
    "arr": "2026-12-20T13:53:00Z",
-   "miles": 366.8
+   "miles": 364.5
   },
   {
    "no": "64",
