@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20T01:01:49Z",
+ "updated": "2026-12-20T01:15:06Z",
  "source": "buffaloairport.com",
  "dep": [
   {
@@ -10,16 +10,6 @@
    "gate": "2",
    "sched": "2026-12-19T17:23:00Z",
    "est": "2026-12-19T23:48:00Z",
-   "cancelled": false
-  },
-  {
-   "type": "passenger",
-   "code": "WN",
-   "flight": "WN 3052",
-   "city": "Baltimore",
-   "gate": "15",
-   "sched": "2026-12-19T22:40:00Z",
-   "est": "2026-12-19T23:12:00Z",
    "cancelled": false
   },
   {
@@ -119,7 +109,7 @@
    "city": "Los Angeles",
    "gate": "7",
    "sched": "2026-12-20T01:05:00Z",
-   "est": "2026-12-20T01:05:00Z",
+   "est": "2026-12-20T00:55:00Z",
    "cancelled": false
   },
   {
@@ -341,29 +331,29 @@
    "sched": "2026-12-20T12:20:00Z",
    "est": "2026-12-20T12:20:00Z",
    "cancelled": false
+  },
+  {
+   "type": "passenger",
+   "code": "WN",
+   "flight": "WN 827",
+   "city": "Baltimore",
+   "gate": "18",
+   "sched": "2026-12-20T13:10:00Z",
+   "est": "2026-12-20T13:10:00Z",
+   "cancelled": false
+  },
+  {
+   "type": "passenger",
+   "code": "UA",
+   "flight": "UA 1727",
+   "city": "Denver",
+   "gate": "",
+   "sched": "2026-12-20T13:15:00Z",
+   "est": "2026-12-20T13:15:00Z",
+   "cancelled": false
   }
  ],
  "arr": [
-  {
-   "type": "passenger",
-   "code": "DL",
-   "flight": "DL 2050",
-   "city": "Atlanta",
-   "gate": "22",
-   "sched": "2026-12-19T22:54:00Z",
-   "est": "2026-12-19T23:02:00Z",
-   "cancelled": false
-  },
-  {
-   "type": "passenger",
-   "code": "AA",
-   "flight": "AA 4474",
-   "city": "New York-LGA",
-   "gate": "2",
-   "sched": "2026-12-19T23:05:00Z",
-   "est": "2026-12-19T22:40:00Z",
-   "cancelled": false
-  },
   {
    "type": "passenger",
    "code": "WN",
@@ -459,7 +449,7 @@
    "code": "UA",
    "flight": "UA 354",
    "city": "Chicago-O'Hare",
-   "gate": "",
+   "gate": "14",
    "sched": "2026-12-20T01:35:00Z",
    "est": "2026-12-20T01:36:00Z",
    "cancelled": false
@@ -501,7 +491,7 @@
    "city": "San Juan",
    "gate": "7",
    "sched": "2026-12-20T02:47:00Z",
-   "est": "2026-12-20T05:47:00Z",
+   "est": "2026-12-20T05:53:00Z",
    "cancelled": false
   },
   {
@@ -531,7 +521,7 @@
    "city": "New York-LGA",
    "gate": "23",
    "sched": "2026-12-20T03:36:00Z",
-   "est": "2026-12-20T03:19:00Z",
+   "est": "2026-12-20T03:23:00Z",
    "cancelled": false
   },
   {
@@ -539,7 +529,7 @@
    "code": "UA",
    "flight": "UA 310",
    "city": "Denver",
-   "gate": "",
+   "gate": "12",
    "sched": "2026-12-20T03:45:00Z",
    "est": "2026-12-20T03:28:00Z",
    "cancelled": false
@@ -551,7 +541,7 @@
    "city": "Dallas/Ft Worth",
    "gate": "6",
    "sched": "2026-12-20T03:47:00Z",
-   "est": "2026-12-20T04:19:00Z",
+   "est": "2026-12-20T04:38:00Z",
    "cancelled": false
   },
   {
@@ -559,7 +549,7 @@
    "code": "UA",
    "flight": "UA 4186",
    "city": "Newark",
-   "gate": "",
+   "gate": "26",
    "sched": "2026-12-20T04:09:00Z",
    "est": "2026-12-20T04:34:00Z",
    "cancelled": false
@@ -571,7 +561,7 @@
    "city": "New York-JFK",
    "gate": "25",
    "sched": "2026-12-20T04:10:00Z",
-   "est": "2026-12-20T04:32:00Z",
+   "est": "2026-12-20T04:37:00Z",
    "cancelled": false
   },
   {
@@ -581,7 +571,7 @@
    "city": "Tampa",
    "gate": "16",
    "sched": "2026-12-20T04:20:00Z",
-   "est": "2026-12-20T04:41:00Z",
+   "est": "2026-12-20T04:43:00Z",
    "cancelled": false
   },
   {
@@ -661,7 +651,7 @@
    "city": "Baltimore",
    "gate": "15",
    "sched": "2026-12-20T05:15:00Z",
-   "est": "2026-12-20T05:31:00Z",
+   "est": "2026-12-20T05:41:00Z",
    "cancelled": false
   },
   {
@@ -715,7 +705,7 @@
    "live": true,
    "state": "enroute",
    "arr": "2026-12-20T02:21:00Z",
-   "miles": 74.4
+   "miles": 61.9
   },
   {
    "no": "49",
@@ -726,7 +716,7 @@
    "live": true,
    "state": "enroute",
    "arr": "2026-12-20T05:29:00Z",
-   "miles": 242.4
+   "miles": 232.4
   },
   {
    "no": "280",
