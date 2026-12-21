@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21T18:37:54Z",
+ "updated": "2026-12-21T18:51:22Z",
  "source": "buffaloairport.com",
  "dep": [
   {
@@ -109,7 +109,7 @@
    "city": "Orlando",
    "gate": "7",
    "sched": "2026-12-21T18:55:00Z",
-   "est": "2026-12-21T18:55:00Z",
+   "est": "2026-12-21T18:47:00Z",
    "cancelled": false
   },
   {
@@ -199,7 +199,7 @@
    "city": "Nashville",
    "gate": "18",
    "sched": "2026-12-21T21:30:00Z",
-   "est": "2026-12-21T21:30:00Z",
+   "est": "2026-12-21T21:35:00Z",
    "cancelled": false
   },
   {
@@ -386,26 +386,6 @@
  "arr": [
   {
    "type": "passenger",
-   "code": "WN",
-   "flight": "WN 1374",
-   "city": "Baltimore",
-   "gate": "18",
-   "sched": "2026-12-21T16:40:00Z",
-   "est": "2026-12-21T16:30:00Z",
-   "cancelled": false
-  },
-  {
-   "type": "passenger",
-   "code": "AA",
-   "flight": "AA 3987",
-   "city": "DC-Reagan",
-   "gate": "4",
-   "sched": "2026-12-21T16:48:00Z",
-   "est": "2026-12-21T16:46:00Z",
-   "cancelled": false
-  },
-  {
-   "type": "passenger",
    "code": "AA",
    "flight": "AA 4079",
    "city": "Boston",
@@ -531,7 +511,7 @@
    "city": "Tampa",
    "gate": "18",
    "sched": "2026-12-21T20:55:00Z",
-   "est": "2026-12-21T20:55:00Z",
+   "est": "2026-12-21T21:00:00Z",
    "cancelled": false
   },
   {
@@ -581,7 +561,7 @@
    "city": "Atlanta",
    "gate": "3",
    "sched": "2026-12-21T22:17:00Z",
-   "est": "2026-12-21T22:17:00Z",
+   "est": "2026-12-21T22:15:00Z",
    "cancelled": false
   },
   {
@@ -739,7 +719,7 @@
    "code": "WN",
    "flight": "WN 4340",
    "city": "Chicago-Midway",
-   "gate": "",
+   "gate": "19",
    "sched": "2026-12-22T02:35:00Z",
    "est": "2026-12-22T02:35:00Z",
    "cancelled": false
@@ -769,7 +749,7 @@
    "code": "WN",
    "flight": "WN 4469",
    "city": "Las Vegas",
-   "gate": "",
+   "gate": "18",
    "sched": "2026-12-22T03:00:00Z",
    "est": "2026-12-22T03:25:00Z",
    "cancelled": false
@@ -789,7 +769,7 @@
    "code": "WN",
    "flight": "WN 4229",
    "city": "Tampa",
-   "gate": "",
+   "gate": "15",
    "sched": "2026-12-22T03:35:00Z",
    "est": "2026-12-22T03:35:00Z",
    "cancelled": false
@@ -889,7 +869,7 @@
    "code": "WN",
    "flight": "WN 4310",
    "city": "Baltimore",
-   "gate": "",
+   "gate": "21",
    "sched": "2026-12-22T04:50:00Z",
    "est": "2026-12-22T04:50:00Z",
    "cancelled": false
@@ -909,7 +889,7 @@
    "code": "WN",
    "flight": "WN 4611",
    "city": "Orlando",
-   "gate": "",
+   "gate": "16",
    "sched": "2026-12-22T04:55:00Z",
    "est": "2026-12-22T04:55:00Z",
    "cancelled": false
@@ -941,11 +921,11 @@
    "name": "Maple Leaf",
    "to": "Toronto",
    "sched": "2026-12-21T20:19:00Z",
-   "late": 8,
+   "late": 10,
    "live": true,
    "state": "enroute",
-   "arr": "2026-12-21T20:25:00Z",
-   "miles": 116.5
+   "arr": "2026-12-21T20:27:00Z",
+   "miles": 100.0
   },
   {
    "no": "281",
@@ -956,7 +936,7 @@
    "live": true,
    "state": "enroute",
    "arr": "2026-12-21T23:34:00Z",
-   "miles": 243.5
+   "miles": 234.8
   },
   {
    "no": "283",
@@ -967,7 +947,7 @@
    "live": true,
    "state": "enroute",
    "arr": "2026-12-22T02:21:00Z",
-   "miles": 284.0
+   "miles": 281.9
   },
   {
    "no": "49",
