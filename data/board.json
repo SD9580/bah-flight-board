@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21T14:10:46Z",
+ "updated": "2026-12-21T14:24:03Z",
  "source": "buffaloairport.com",
  "dep": [
   {
@@ -20,16 +20,6 @@
    "gate": "1",
    "sched": "2026-12-21T11:12:00Z",
    "est": "2026-12-21T12:50:00Z",
-   "cancelled": false
-  },
-  {
-   "type": "passenger",
-   "code": "WN",
-   "flight": "WN 845",
-   "city": "Chicago-Midway",
-   "gate": "16",
-   "sched": "2026-12-21T12:20:00Z",
-   "est": "2026-12-21T12:19:00Z",
    "cancelled": false
   },
   {
@@ -147,7 +137,7 @@
    "code": "AA",
    "flight": "AA 4969",
    "city": "Chicago-O'Hare",
-   "gate": "5",
+   "gate": "6",
    "sched": "2026-12-21T16:10:00Z",
    "est": "2026-12-21T16:10:00Z",
    "cancelled": false
@@ -187,7 +177,7 @@
    "code": "AA",
    "flight": "AA 4404",
    "city": "New York-LGA",
-   "gate": "5",
+   "gate": "6",
    "sched": "2026-12-21T16:56:00Z",
    "est": "2026-12-21T16:56:00Z",
    "cancelled": false
@@ -469,7 +459,7 @@
    "city": "Tampa",
    "gate": "15",
    "sched": "2026-12-21T23:40:00Z",
-   "est": "2026-12-21T23:42:00Z",
+   "est": "2026-12-21T23:40:00Z",
    "cancelled": false
   },
   {
@@ -659,7 +649,7 @@
    "code": "AA",
    "flight": "AA 4969",
    "city": "Chicago-O'Hare",
-   "gate": "5",
+   "gate": "6",
    "sched": "2026-12-21T15:17:00Z",
    "est": "2026-12-21T15:06:00Z",
    "cancelled": false
@@ -671,7 +661,7 @@
    "city": "Charlotte",
    "gate": "5",
    "sched": "2026-12-21T15:40:00Z",
-   "est": "2026-12-21T15:39:00Z",
+   "est": "2026-12-21T15:30:00Z",
    "cancelled": false
   },
   {
@@ -681,7 +671,7 @@
    "city": "Philadelphia",
    "gate": "4",
    "sched": "2026-12-21T15:56:00Z",
-   "est": "2026-12-21T15:39:00Z",
+   "est": "2026-12-21T15:29:00Z",
    "cancelled": false
   },
   {
@@ -719,7 +709,7 @@
    "code": "AA",
    "flight": "AA 4395",
    "city": "New York-LGA",
-   "gate": "5",
+   "gate": "6",
    "sched": "2026-12-21T16:26:00Z",
    "est": "2026-12-21T16:00:00Z",
    "cancelled": false
@@ -741,7 +731,7 @@
    "city": "New York-LGA",
    "gate": "23",
    "sched": "2026-12-21T16:33:00Z",
-   "est": "2026-12-21T16:25:00Z",
+   "est": "2026-12-21T16:19:00Z",
    "cancelled": false
   },
   {
@@ -781,7 +771,7 @@
    "city": "Fort Myers",
    "gate": "16",
    "sched": "2026-12-21T17:00:00Z",
-   "est": "2026-12-21T16:34:00Z",
+   "est": "2026-12-21T16:38:00Z",
    "cancelled": false
   },
   {
@@ -991,7 +981,7 @@
    "city": "Phoenix",
    "gate": "15",
    "sched": "2026-12-21T23:00:00Z",
-   "est": "2026-12-21T23:02:00Z",
+   "est": "2026-12-21T23:00:00Z",
    "cancelled": false
   },
   {
@@ -1097,16 +1087,6 @@
  ],
  "trains": [
   {
-   "no": "48",
-   "name": "Lake Shore Limited",
-   "to": "New York",
-   "sched": "2026-12-21T14:05:00Z",
-   "late": 0,
-   "live": true,
-   "state": "departed",
-   "arr": "2026-12-21T13:48:00Z"
-  },
-  {
    "no": "64",
    "name": "Maple Leaf",
    "to": "New York",
@@ -1115,7 +1095,7 @@
    "live": true,
    "state": "enroute",
    "arr": "2026-12-21T17:36:00Z",
-   "miles": 63.8
+   "miles": 62.3
   },
   {
    "no": "63",
@@ -1126,7 +1106,7 @@
    "live": true,
    "state": "enroute",
    "arr": "2026-12-21T20:19:00Z",
-   "miles": 252.9
+   "miles": 251.7
   },
   {
    "no": "281",
