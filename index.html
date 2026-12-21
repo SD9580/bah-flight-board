@@ -230,7 +230,7 @@ function status(f, dir, now){
   if (f.cancelled) return ['bad', 'Cancelled', 'cx'];
   if (f.status) return [f.statusClass || 'ok', f.status, ''];
   if (mins <= 0) return ['done', dir === 'dep' ? 'Departed' : 'Landed', 'gone'];
-  if (dir === 'dep' && mins <= 35) return late ? ['go late', '<b>Boarding</b><span>Now departs ' + hm(f.est) + '</span>', ''] : ['go', 'Boarding', ''];   // delayed: boarding now, with the new departure time underneath
+  if (dir === 'dep' && mins <= 35) return late ? ['go late', '<b>Boarding</b><span>Departs ' + hm(f.est) + '</span>', ''] : ['go', 'Boarding', ''];   // delayed: boarding now, with the new departure time underneath
   if (late) return ['warn', 'Now ' + hm(f.est), ''];
   return ['ok', 'On time', ''];
 }
