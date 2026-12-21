@@ -1,37 +1,7 @@
 {
- "updated": "2026-12-21T00:49:25Z",
+ "updated": "2026-12-21T01:03:03Z",
  "source": "buffaloairport.com",
  "dep": [
-  {
-   "type": "passenger",
-   "code": "WN",
-   "flight": "WN 1481",
-   "city": "Baltimore",
-   "gate": "15",
-   "sched": "2026-12-20T22:40:00Z",
-   "est": "2026-12-20T22:50:00Z",
-   "cancelled": false
-  },
-  {
-   "type": "passenger",
-   "code": "DL",
-   "flight": "DL 4642",
-   "city": "Detroit",
-   "gate": "25",
-   "sched": "2026-12-20T22:52:00Z",
-   "est": "2026-12-20T22:39:00Z",
-   "cancelled": false
-  },
-  {
-   "type": "passenger",
-   "code": "DL",
-   "flight": "DL 5113",
-   "city": "New York-LGA",
-   "gate": "23",
-   "sched": "2026-12-20T22:59:00Z",
-   "est": "2026-12-20T22:52:00Z",
-   "cancelled": false
-  },
   {
    "type": "passenger",
    "code": "AA",
@@ -119,7 +89,7 @@
    "city": "Charlotte",
    "gate": "5",
    "sched": "2026-12-21T00:47:00Z",
-   "est": "2026-12-21T01:13:00Z",
+   "est": "2026-12-21T01:27:00Z",
    "cancelled": false
   },
   {
@@ -376,16 +346,6 @@
   },
   {
    "type": "passenger",
-   "code": "DL",
-   "flight": "DL 2050",
-   "city": "Atlanta",
-   "gate": "22",
-   "sched": "2026-12-20T22:54:00Z",
-   "est": "2026-12-20T22:50:00Z",
-   "cancelled": false
-  },
-  {
-   "type": "passenger",
    "code": "WN",
    "flight": "WN 854",
    "city": "Phoenix",
@@ -541,7 +501,7 @@
    "city": "Las Vegas",
    "gate": "18",
    "sched": "2026-12-21T03:00:00Z",
-   "est": "2026-12-21T03:46:00Z",
+   "est": "2026-12-21T03:47:00Z",
    "cancelled": false
   },
   {
@@ -561,7 +521,7 @@
    "city": "Tampa",
    "gate": "19",
    "sched": "2026-12-21T03:35:00Z",
-   "est": "2026-12-21T03:10:00Z",
+   "est": "2026-12-21T03:06:00Z",
    "cancelled": false
   },
   {
@@ -591,7 +551,7 @@
    "city": "Dallas/Ft Worth",
    "gate": "6",
    "sched": "2026-12-21T03:47:00Z",
-   "est": "2026-12-21T05:05:00Z",
+   "est": "2026-12-21T05:10:00Z",
    "cancelled": false
   },
   {
@@ -651,7 +611,7 @@
    "city": "Baltimore",
    "gate": "15",
    "sched": "2026-12-21T04:50:00Z",
-   "est": "2026-12-21T04:58:00Z",
+   "est": "2026-12-21T04:48:00Z",
    "cancelled": false
   },
   {
@@ -671,7 +631,7 @@
    "city": "Orlando",
    "gate": "21",
    "sched": "2026-12-21T04:55:00Z",
-   "est": "2026-12-21T05:15:00Z",
+   "est": "2026-12-21T05:05:00Z",
    "cancelled": false
   },
   {
@@ -712,6 +672,16 @@
    "gate": "7",
    "sched": "2026-12-21T12:25:00Z",
    "est": "2026-12-21T12:25:00Z",
+   "cancelled": false
+  },
+  {
+   "type": "passenger",
+   "code": "WN",
+   "flight": "WN 1316",
+   "city": "Baltimore",
+   "gate": "16",
+   "sched": "2026-12-21T12:55:00Z",
+   "est": "2026-12-21T12:55:00Z",
    "cancelled": false
   }
  ],
