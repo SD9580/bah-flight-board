@@ -1,27 +1,7 @@
 {
- "updated": "2026-12-21T17:44:19Z",
+ "updated": "2026-12-21T17:57:38Z",
  "source": "buffaloairport.com",
  "dep": [
-  {
-   "type": "passenger",
-   "code": "WN",
-   "flight": "WN 1051",
-   "city": "Phoenix",
-   "gate": "18",
-   "sched": "2026-12-21T15:45:00Z",
-   "est": "2026-12-21T15:50:00Z",
-   "cancelled": false
-  },
-  {
-   "type": "passenger",
-   "code": "B6",
-   "flight": "B6 716",
-   "city": "Boston",
-   "gate": "8",
-   "sched": "2026-12-21T15:50:00Z",
-   "est": "2026-12-21T15:48:00Z",
-   "cancelled": false
-  },
   {
    "type": "passenger",
    "code": "B6",
@@ -189,7 +169,7 @@
    "city": "Las Vegas",
    "gate": "18",
    "sched": "2026-12-21T19:40:00Z",
-   "est": "2026-12-21T19:43:00Z",
+   "est": "2026-12-21T19:46:00Z",
    "cancelled": false
   },
   {
@@ -456,16 +436,6 @@
  "arr": [
   {
    "type": "passenger",
-   "code": "AA",
-   "flight": "AA 5868",
-   "city": "Philadelphia",
-   "gate": "4",
-   "sched": "2026-12-21T15:56:00Z",
-   "est": "2026-12-21T15:24:00Z",
-   "cancelled": false
-  },
-  {
-   "type": "passenger",
    "code": "WN",
    "flight": "WN 1323",
    "city": "Orlando",
@@ -591,7 +561,7 @@
    "city": "Nashville",
    "gate": "18",
    "sched": "2026-12-21T19:05:00Z",
-   "est": "2026-12-21T19:08:00Z",
+   "est": "2026-12-21T19:11:00Z",
    "cancelled": false
   },
   {
@@ -601,7 +571,7 @@
    "city": "DC-Dulles",
    "gate": "12",
    "sched": "2026-12-21T19:15:00Z",
-   "est": "2026-12-21T19:15:00Z",
+   "est": "2026-12-21T19:02:00Z",
    "cancelled": false
   },
   {
@@ -611,7 +581,7 @@
    "city": "New York-JFK",
    "gate": "23",
    "sched": "2026-12-21T19:18:00Z",
-   "est": "2026-12-21T19:02:00Z",
+   "est": "2026-12-21T18:56:00Z",
    "cancelled": false
   },
   {
