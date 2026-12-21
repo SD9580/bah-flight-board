@@ -79,8 +79,10 @@ small{font-size:.5em;font-weight:600;margin-left:.18em;letter-spacing:.02em}
 .time{font-size:42px;font-weight:700;white-space:nowrap}
 .st{font-size:32px;font-weight:700;white-space:nowrap;overflow:hidden;line-height:44px}
 .st.ok{color:var(--ok)} .st.warn{color:var(--warn)} .st.bad{color:var(--bad)} .st.done{color:var(--muted);font-weight:600}
-.st.go.late{font-size:25px;letter-spacing:-.01em}
-.st.go.late i{font-size:.62em}
+.st.go.late{background:none;animation:none;line-height:1;display:flex;flex-direction:column;gap:3px}
+.st.go.late b{display:block;font-size:25px;line-height:28px;color:#06140c;background:var(--ok);border-radius:4px;animation:pulse 1.6s infinite}
+.st.go.late span{display:block;font-family:var(--body);font-size:18px;font-weight:600;line-height:18px;color:var(--warn);letter-spacing:.01em}
+.st.go.late span small{font-size:.8em;margin-left:1px}
 .st.go{color:#06140c;background:var(--ok);border-radius:4px;text-align:center;animation:pulse 1.6s infinite}
 .st.last{color:#1a1200;background:var(--warn);border-radius:4px;text-align:center;animation:pulse 1s infinite}
 @keyframes pulse{50%{opacity:.55}}
@@ -228,7 +230,7 @@ function status(f, dir, now){
   if (f.cancelled) return ['bad', 'Cancelled', 'cx'];
   if (f.status) return [f.statusClass || 'ok', f.status, ''];
   if (mins <= 0) return ['done', dir === 'dep' ? 'Departed' : 'Landed', 'gone'];
-  if (dir === 'dep' && mins <= 35) return late ? ['go late', 'Boarding ' + hm(f.est), ''] : ['go', 'Boarding', ''];   // a delayed flight keeps its new time beside Boarding
+  if (dir === 'dep' && mins <= 35) return late ? ['go late', '<b>Boarding</b><span>Now departs ' + hm(f.est) + '</span>', ''] : ['go', 'Boarding', ''];   // delayed: boarding now, with the new departure time underneath
   if (late) return ['warn', 'Now ' + hm(f.est), ''];
   return ['ok', 'On time', ''];
 }
