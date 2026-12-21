@@ -1,17 +1,7 @@
 {
- "updated": "2026-12-21T15:30:44Z",
+ "updated": "2026-12-21T15:44:15Z",
  "source": "buffaloairport.com",
  "dep": [
-  {
-   "type": "passenger",
-   "code": "WN",
-   "flight": "WN 1316",
-   "city": "Denver",
-   "gate": "16",
-   "sched": "2026-12-21T13:35:00Z",
-   "est": "2026-12-21T13:35:00Z",
-   "cancelled": false
-  },
   {
    "type": "passenger",
    "code": "B6",
@@ -59,7 +49,7 @@
    "city": "Chicago-O'Hare",
    "gate": "14",
    "sched": "2026-12-21T15:42:00Z",
-   "est": "2026-12-21T15:42:00Z",
+   "est": "2026-12-21T15:32:00Z",
    "cancelled": false
   },
   {
@@ -516,16 +506,6 @@
  "arr": [
   {
    "type": "passenger",
-   "code": "WN",
-   "flight": "WN 714",
-   "city": "Tampa",
-   "gate": "18",
-   "sched": "2026-12-21T13:40:00Z",
-   "est": "2026-12-21T13:17:00Z",
-   "cancelled": false
-  },
-  {
-   "type": "passenger",
    "code": "F9",
    "flight": "F9 1244",
    "city": "Tampa",
@@ -621,7 +601,7 @@
    "city": "Orlando",
    "gate": "16",
    "sched": "2026-12-21T16:00:00Z",
-   "est": "2026-12-21T15:43:00Z",
+   "est": "2026-12-21T15:39:00Z",
    "cancelled": false
   },
   {
@@ -651,7 +631,7 @@
    "city": "New York-LGA",
    "gate": "6",
    "sched": "2026-12-21T16:26:00Z",
-   "est": "2026-12-21T15:56:00Z",
+   "est": "2026-12-21T15:59:00Z",
    "cancelled": false
   },
   {
@@ -681,7 +661,7 @@
    "city": "Baltimore",
    "gate": "18",
    "sched": "2026-12-21T16:40:00Z",
-   "est": "2026-12-21T16:33:00Z",
+   "est": "2026-12-21T16:25:00Z",
    "cancelled": false
   },
   {
@@ -701,7 +681,7 @@
    "city": "Boston",
    "gate": "6",
    "sched": "2026-12-21T17:00:00Z",
-   "est": "2026-12-21T16:58:00Z",
+   "est": "2026-12-21T16:48:00Z",
    "cancelled": false
   },
   {
@@ -731,7 +711,7 @@
    "city": "Orlando",
    "gate": "7",
    "sched": "2026-12-21T18:04:00Z",
-   "est": "2026-12-21T18:02:00Z",
+   "est": "2026-12-21T17:58:00Z",
    "cancelled": false
   },
   {
@@ -1061,7 +1041,7 @@
    "city": "Las Vegas",
    "gate": "",
    "sched": "2026-12-22T03:00:00Z",
-   "est": "2026-12-22T03:07:00Z",
+   "est": "2026-12-22T03:06:00Z",
    "cancelled": false
   },
   {
@@ -1072,6 +1052,26 @@
    "gate": "1",
    "sched": "2026-12-22T03:07:00Z",
    "est": "2026-12-22T03:07:00Z",
+   "cancelled": false
+  },
+  {
+   "type": "passenger",
+   "code": "WN",
+   "flight": "WN 4229",
+   "city": "Tampa",
+   "gate": "",
+   "sched": "2026-12-22T03:35:00Z",
+   "est": "2026-12-22T03:35:00Z",
+   "cancelled": false
+  },
+  {
+   "type": "passenger",
+   "code": "DL",
+   "flight": "DL 5397",
+   "city": "New York-LGA",
+   "gate": "20",
+   "sched": "2026-12-22T03:36:00Z",
+   "est": "2026-12-22T03:36:00Z",
    "cancelled": false
   }
  ],
@@ -1085,7 +1085,7 @@
    "live": true,
    "state": "enroute",
    "arr": "2026-12-21T17:36:00Z",
-   "miles": 31.5
+   "miles": 24.9
   },
   {
    "no": "63",
@@ -1096,7 +1096,7 @@
    "live": true,
    "state": "enroute",
    "arr": "2026-12-21T20:19:00Z",
-   "miles": 253.1
+   "miles": 242.3
   },
   {
    "no": "281",
@@ -1107,7 +1107,7 @@
    "live": true,
    "state": "enroute",
    "arr": "2026-12-21T23:34:00Z",
-   "miles": 285.0
+   "miles": 283.2
   },
   {
    "no": "283",
@@ -1243,8 +1243,8 @@
  "weather": {
   "temp": 39,
   "desc": "Clear",
-  "at": "2026-12-21T15:10:00Z",
-  "wind": "W 17 mph",
-  "feels": 30
+  "at": "2026-12-21T15:20:00Z",
+  "wind": "SW 14 mph",
+  "feels": 31
  }
 }
