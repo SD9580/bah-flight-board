@@ -1,27 +1,7 @@
 {
- "updated": "2026-12-21T18:24:33Z",
+ "updated": "2026-12-21T18:37:54Z",
  "source": "buffaloairport.com",
  "dep": [
-  {
-   "type": "passenger",
-   "code": "AA",
-   "flight": "AA 1203",
-   "city": "Charlotte",
-   "gate": "5",
-   "sched": "2026-12-21T16:25:00Z",
-   "est": "2026-12-21T16:35:00Z",
-   "cancelled": false
-  },
-  {
-   "type": "passenger",
-   "code": "WN",
-   "flight": "WN 1323",
-   "city": "Baltimore",
-   "gate": "16",
-   "sched": "2026-12-21T16:35:00Z",
-   "est": "2026-12-21T16:37:00Z",
-   "cancelled": false
-  },
   {
    "type": "passenger",
    "code": "AA",
@@ -119,7 +99,7 @@
    "city": "Chicago-O'Hare",
    "gate": "10",
    "sched": "2026-12-21T18:38:00Z",
-   "est": "2026-12-21T18:38:00Z",
+   "est": "2026-12-21T18:32:00Z",
    "cancelled": false
   },
   {
@@ -406,46 +386,6 @@
  "arr": [
   {
    "type": "passenger",
-   "code": "DL",
-   "flight": "DL 1384",
-   "city": "Atlanta",
-   "gate": "22",
-   "sched": "2026-12-21T16:10:00Z",
-   "est": "2026-12-21T16:33:00Z",
-   "cancelled": false
-  },
-  {
-   "type": "passenger",
-   "code": "AA",
-   "flight": "AA 4395",
-   "city": "New York-LGA",
-   "gate": "6",
-   "sched": "2026-12-21T16:26:00Z",
-   "est": "2026-12-21T16:16:00Z",
-   "cancelled": false
-  },
-  {
-   "type": "passenger",
-   "code": "DL",
-   "flight": "DL 4636",
-   "city": "Detroit",
-   "gate": "25",
-   "sched": "2026-12-21T16:27:00Z",
-   "est": "2026-12-21T16:30:00Z",
-   "cancelled": false
-  },
-  {
-   "type": "passenger",
-   "code": "DL",
-   "flight": "DL 5694",
-   "city": "New York-LGA",
-   "gate": "23",
-   "sched": "2026-12-21T16:33:00Z",
-   "est": "2026-12-21T16:09:00Z",
-   "cancelled": false
-  },
-  {
-   "type": "passenger",
    "code": "WN",
    "flight": "WN 1374",
    "city": "Baltimore",
@@ -551,7 +491,7 @@
    "city": "Charlotte",
    "gate": "5",
    "sched": "2026-12-21T19:57:00Z",
-   "est": "2026-12-21T19:51:00Z",
+   "est": "2026-12-21T19:52:00Z",
    "cancelled": false
   },
   {
@@ -571,7 +511,7 @@
    "city": "Philadelphia",
    "gate": "4",
    "sched": "2026-12-21T20:11:00Z",
-   "est": "2026-12-21T20:01:00Z",
+   "est": "2026-12-21T19:56:00Z",
    "cancelled": false
   },
   {
@@ -671,7 +611,7 @@
    "city": "Denver",
    "gate": "16",
    "sched": "2026-12-21T22:45:00Z",
-   "est": "2026-12-21T22:45:00Z",
+   "est": "2026-12-21T22:34:00Z",
    "cancelled": false
   },
   {
@@ -1001,11 +941,11 @@
    "name": "Maple Leaf",
    "to": "Toronto",
    "sched": "2026-12-21T20:19:00Z",
-   "late": 10,
+   "late": 8,
    "live": true,
    "state": "enroute",
-   "arr": "2026-12-21T20:27:00Z",
-   "miles": 129.8
+   "arr": "2026-12-21T20:25:00Z",
+   "miles": 116.5
   },
   {
    "no": "281",
@@ -1016,7 +956,7 @@
    "live": true,
    "state": "enroute",
    "arr": "2026-12-21T23:34:00Z",
-   "miles": 253.0
+   "miles": 243.5
   },
   {
    "no": "283",
@@ -1027,7 +967,7 @@
    "live": true,
    "state": "enroute",
    "arr": "2026-12-22T02:21:00Z",
-   "miles": 287.9
+   "miles": 284.0
   },
   {
    "no": "49",
@@ -1160,7 +1100,7 @@
  ],
  "weather": {
   "temp": 39,
-  "desc": "Partly Cloudy",
-  "at": "2026-12-21T17:10:00Z"
+  "desc": "Mostly Clear",
+  "at": "2026-12-21T18:15:00Z"
  }
 }
