@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21T05:42:49Z",
+ "updated": "2026-12-21T05:56:09Z",
  "source": "buffaloairport.com",
  "dep": [
   {
@@ -446,16 +446,6 @@
  "arr": [
   {
    "type": "passenger",
-   "code": "WN",
-   "flight": "WN 4469",
-   "city": "Las Vegas",
-   "gate": "18",
-   "sched": "2026-12-21T03:00:00Z",
-   "est": "2026-12-21T03:50:00Z",
-   "cancelled": false
-  },
-  {
-   "type": "passenger",
    "code": "UA",
    "flight": "UA 310",
    "city": "Denver",
@@ -591,7 +581,7 @@
    "city": "Los Angeles",
    "gate": "7",
    "sched": "2026-12-21T12:25:00Z",
-   "est": "2026-12-21T12:48:00Z",
+   "est": "2026-12-21T12:30:00Z",
    "cancelled": false
   },
   {
@@ -841,7 +831,7 @@
    "live": true,
    "state": "enroute",
    "arr": "2026-12-21T13:53:00Z",
-   "miles": 377.5
+   "miles": 372.5
   },
   {
    "no": "64",
