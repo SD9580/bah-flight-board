@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21T12:10:49Z",
+ "updated": "2026-12-21T12:24:05Z",
  "source": "buffaloairport.com",
  "dep": [
   {
@@ -89,7 +89,7 @@
    "city": "New York-LGA",
    "gate": "1",
    "sched": "2026-12-21T11:12:00Z",
-   "est": "2026-12-21T12:00:00Z",
+   "est": "2026-12-21T13:00:00Z",
    "cancelled": false
   },
   {
@@ -149,7 +149,7 @@
    "city": "San Juan",
    "gate": "9",
    "sched": "2026-12-21T12:00:00Z",
-   "est": "2026-12-21T12:00:00Z",
+   "est": "2026-12-21T12:09:00Z",
    "cancelled": false
   },
   {
@@ -179,7 +179,7 @@
    "city": "Chicago-Midway",
    "gate": "16",
    "sched": "2026-12-21T12:20:00Z",
-   "est": "2026-12-21T12:20:00Z",
+   "est": "2026-12-21T12:19:00Z",
    "cancelled": false
   },
   {
@@ -289,7 +289,7 @@
    "city": "Fort Lauderdale",
    "gate": "7",
    "sched": "2026-12-21T16:00:00Z",
-   "est": "2026-12-21T16:00:00Z",
+   "est": "2026-12-21T16:01:00Z",
    "cancelled": false
   },
   {
@@ -297,7 +297,7 @@
    "code": "AA",
    "flight": "AA 4969",
    "city": "Chicago-O'Hare",
-   "gate": "4",
+   "gate": "5",
    "sched": "2026-12-21T16:10:00Z",
    "est": "2026-12-21T16:10:00Z",
    "cancelled": false
@@ -307,7 +307,7 @@
    "code": "AA",
    "flight": "AA 5868",
    "city": "Philadelphia",
-   "gate": "5",
+   "gate": "4",
    "sched": "2026-12-21T16:24:00Z",
    "est": "2026-12-21T16:24:00Z",
    "cancelled": false
@@ -337,7 +337,7 @@
    "code": "AA",
    "flight": "AA 4404",
    "city": "New York-LGA",
-   "gate": "4",
+   "gate": "5",
    "sched": "2026-12-21T16:56:00Z",
    "est": "2026-12-21T16:56:00Z",
    "cancelled": false
@@ -377,7 +377,7 @@
    "code": "AA",
    "flight": "AA 3987",
    "city": "DC-Reagan",
-   "gate": "5",
+   "gate": "4",
    "sched": "2026-12-21T17:18:00Z",
    "est": "2026-12-21T17:18:00Z",
    "cancelled": false
@@ -469,7 +469,7 @@
    "city": "Baltimore",
    "gate": "16",
    "sched": "2026-12-21T20:05:00Z",
-   "est": "2026-12-21T20:10:00Z",
+   "est": "2026-12-21T20:05:00Z",
    "cancelled": false
   },
   {
@@ -731,7 +731,7 @@
    "city": "Fort Lauderdale",
    "gate": "7",
    "sched": "2026-12-21T15:09:00Z",
-   "est": "2026-12-21T15:09:00Z",
+   "est": "2026-12-21T15:01:00Z",
    "cancelled": false
   },
   {
@@ -739,7 +739,7 @@
    "code": "AA",
    "flight": "AA 4969",
    "city": "Chicago-O'Hare",
-   "gate": "4",
+   "gate": "5",
    "sched": "2026-12-21T15:17:00Z",
    "est": "2026-12-21T15:17:00Z",
    "cancelled": false
@@ -759,7 +759,7 @@
    "code": "AA",
    "flight": "AA 5868",
    "city": "Philadelphia",
-   "gate": "5",
+   "gate": "4",
    "sched": "2026-12-21T15:56:00Z",
    "est": "2026-12-21T15:56:00Z",
    "cancelled": false
@@ -799,7 +799,7 @@
    "code": "AA",
    "flight": "AA 4395",
    "city": "New York-LGA",
-   "gate": "4",
+   "gate": "5",
    "sched": "2026-12-21T16:26:00Z",
    "est": "2026-12-21T16:26:00Z",
    "cancelled": false
@@ -839,7 +839,7 @@
    "code": "AA",
    "flight": "AA 3987",
    "city": "DC-Reagan",
-   "gate": "5",
+   "gate": "4",
    "sched": "2026-12-21T16:48:00Z",
    "est": "2026-12-21T16:48:00Z",
    "cancelled": false
@@ -921,7 +921,7 @@
    "city": "Dallas",
    "gate": "16",
    "sched": "2026-12-21T19:25:00Z",
-   "est": "2026-12-21T19:30:00Z",
+   "est": "2026-12-21T19:25:00Z",
    "cancelled": false
   },
   {
@@ -1123,6 +1123,36 @@
    "sched": "2026-12-22T00:05:00Z",
    "est": "2026-12-22T00:05:00Z",
    "cancelled": false
+  },
+  {
+   "type": "passenger",
+   "code": "AA",
+   "flight": "AA 6308",
+   "city": "Chicago-O'Hare",
+   "gate": "4",
+   "sched": "2026-12-22T00:12:00Z",
+   "est": "2026-12-22T00:12:00Z",
+   "cancelled": false
+  },
+  {
+   "type": "passenger",
+   "code": "B6",
+   "flight": "B6 415",
+   "city": "Boston",
+   "gate": "8",
+   "sched": "2026-12-22T00:12:00Z",
+   "est": "2026-12-22T00:12:00Z",
+   "cancelled": false
+  },
+  {
+   "type": "passenger",
+   "code": "AA",
+   "flight": "AA 3956",
+   "city": "DC-Reagan",
+   "gate": "6",
+   "sched": "2026-12-22T00:22:00Z",
+   "est": "2026-12-22T00:22:00Z",
+   "cancelled": false
   }
  ],
  "trains": [
@@ -1135,7 +1165,7 @@
    "live": true,
    "state": "enroute",
    "arr": "2026-12-21T12:39:00Z",
-   "miles": 8.7
+   "miles": 7.8
   },
   {
    "no": "48",
@@ -1167,7 +1197,7 @@
    "live": true,
    "state": "enroute",
    "arr": "2026-12-21T20:19:00Z",
-   "miles": 285.5
+   "miles": 285.1
   },
   {
    "no": "281",
