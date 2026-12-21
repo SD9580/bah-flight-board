@@ -112,20 +112,16 @@ small{font-size:.5em;font-weight:600;margin-left:.18em;letter-spacing:.02em}
 .stitle .team-logo.ok{display:block}
 .stitle .rail-logo.ok{display:block}
 .stitle em{margin-left:auto;font-family:var(--body);font-style:normal;font-size:16px;font-weight:500;color:var(--muted)}
-.trow{display:grid;grid-template-columns:132px 1fr 300px 170px;column-gap:14px;align-items:center;height:55px;padding:0 18px;border-top:1px solid var(--line)}
+.trow{display:grid;grid-template-columns:126px minmax(0,1fr) 205px 108px 170px;column-gap:14px;align-items:center;height:55px;padding:0 18px;border-top:1px solid var(--line)}
 .trow:nth-child(odd){background:var(--row-alt)}
 .trow .tt{font-size:34px;font-weight:700}
-.trow .tn{font-size:32px;font-weight:600;white-space:nowrap;overflow:hidden}
+.trow .tn{font-size:28px;font-weight:600;white-space:nowrap;overflow:hidden}
 .trow .tn b{color:var(--text);font-weight:700;margin-right:10px}
 .trow .tn{color:#d9d2c6}
 .trow .to{font-size:28px;font-weight:500;color:#d9d2c6;white-space:nowrap}
 .trow .st{font-size:28px}
-.trow .st.two{line-height:1;display:flex;flex-direction:column;gap:3px;background:none;animation:none;text-align:left;font-variant-numeric:tabular-nums}
-.trow .st.two b{display:block;font-size:27px;line-height:27px;font-weight:700}
-.trow .st.two b i{font-style:normal;font-size:.62em;font-weight:600;margin-left:5px}
-.trow .st.two span{display:block;font-family:var(--body);font-size:16px;line-height:16px;font-weight:600;color:var(--muted)}
-.trow .st.go.two b{font-size:23px;line-height:26px;color:#06140c;background:var(--ok);border-radius:4px;text-align:center;animation:pulse 1.6s infinite}
-.trow .st.go.two span{color:var(--ok);text-align:center}
+.trow .td{font-size:28px;font-weight:700;color:#d9d2c6;text-align:right;white-space:nowrap;font-variant-numeric:tabular-nums}
+.trow .td i{font-style:normal;font-size:.62em;font-weight:600;color:var(--muted);margin-left:4px}
 .game{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr) minmax(0,.95fr);height:166px}
 .game>div{padding:12px 20px 0;border-left:1px solid var(--line)}
 .game>div:first-child{border-left:0}
@@ -277,7 +273,7 @@ const TRAINS = [[280,'Empire Service','New York',275],[48,'Lake Shore Limited','
   [281,'Empire Service','Niagara Falls',915],[63,'Maple Leaf','Toronto',985],[283,'Empire Service','Niagara Falls',1265],[49,'Lake Shore Limited','Chicago',1439]];
 // Train status. With position data: Arriving, Boarding (at the platform) and All aboard follow the train itself.
 // Without it (backup feed): Boarding and All aboard are worked out from the clock.
-const TRAIN_BOARDING_MIN = 10, TRAIN_ALL_ABOARD_MIN = 2, TRAIN_ARRIVING_MIN = 4, TRAIN_ARRIVING_MILES = 4;
+const TRAIN_BOARDING_MIN = 10, TRAIN_ALL_ABOARD_MIN = 2, TRAIN_ARRIVING_MIN = 7, TRAIN_ARRIVING_MILES = 7;
 const TRAIN_DISTANCE_MIN = 45;    // show miles from Depew once the train is due within this many minutes
 // Miles from Depew right now: the last reported position, moved along at the train's reported speed.
 // Position reports are a few minutes apart, so this fills the gaps; it stops guessing after 10 minutes without a new report.
@@ -295,9 +291,8 @@ function trainStatus(t, now){
   if (mins <= 0) return ['done', 'Departed'];
   if (arr !== null && arr <= 0) return mins <= TRAIN_ALL_ABOARD_MIN ? ['last', 'All aboard'] : ['go', 'Boarding'];
   if (arr !== null) {
-    const mi = trainMiles(t, now), away = mi == null ? '' : `<span>${mi.toFixed(1)} mi away</span>`;
-    if (arr <= TRAIN_ARRIVING_MIN || (mi != null && mi <= TRAIN_ARRIVING_MILES)) return away ? ['go two', '<b>Arriving</b>' + away] : ['go', 'Arriving'];
-    if (away && arr <= TRAIN_DISTANCE_MIN) return [(t.late >= 5 ? 'warn' : 'ok') + ' two', `<b>${mi.toFixed(1)}<i>mi away</i></b><span>${t.late >= 5 ? t.late + ' min late' : 'On time'}</span>`];
+    const mi = trainMiles(t, now);
+    if (arr <= TRAIN_ARRIVING_MIN || (mi != null && mi <= TRAIN_ARRIVING_MILES)) return ['go', 'Arriving'];
   } else {
     if (mins <= TRAIN_ALL_ABOARD_MIN) return ['last', 'All aboard'];
     if (mins <= TRAIN_BOARDING_MIN) return ['go', 'Boarding'];
@@ -313,6 +308,11 @@ function drawWeather(){
   document.getElementById('wxMore').textContent = [w.wind && (w.wind === 'Calm' ? 'Calm wind' : 'Wind ' + w.wind), w.feels != null && 'Feels like ' + w.feels + '\u00B0'].filter(Boolean).join('  \u00B7  ');
   box.hidden = false;
 }
+// Distance shown beside the status while an approaching train is due within TRAIN_DISTANCE_MIN.
+function trainDistance(t, now){
+  const mi = trainMiles(t, now), arr = t.arr ? (new Date(t.arr) - now) / 60e3 : null;
+  return mi != null && arr !== null && arr <= TRAIN_DISTANCE_MIN ? `${mi.toFixed(1)}<i>mi</i>` : '';
+}
 function drawTrains(now){
   let list = LIVE && LIVE.trains;
   if (!list){
@@ -321,7 +321,7 @@ function drawTrains(now){
   }
   list = list.map(t => ({...t, sched:+new Date(t.sched)})).filter(t => t.sched + (t.late||0)*60e3 > now - 5*60e3).sort((a,b) => a.sched - b.sched).slice(0,3);
   document.getElementById('trains').innerHTML = list.map(t =>
-    `<div class="trow"><div class="tt">${hm(t.sched)}</div><div class="tn fit"><b>${t.no}</b>${t.name}</div><div class="to">to ${t.to}</div>
+    `<div class="trow"><div class="tt">${hm(t.sched)}</div><div class="tn fit"><b>${t.no}</b>${t.name}</div><div class="to">to ${t.to}</div><div class="td">${trainDistance(t, now)}</div>
      <div class="st ${trainStatus(t, now)[0]}">${trainStatus(t, now)[1]}</div></div>`).join('');
   shownTrains = list;
   fit();
@@ -334,6 +334,8 @@ setInterval(() => {
     const t = shownTrains[i]; if (!t) return;
     const [cls, html] = trainStatus(t, now);
     if (el.dataset.html !== html) { el.dataset.html = html; el.className = 'st ' + cls; el.innerHTML = html; }
+    const d = el.previousElementSibling, dist = trainDistance(t, now);
+    if (d && d.dataset.html !== dist) { d.dataset.html = dist; d.innerHTML = dist; }
   });
 }, 1000);
 
