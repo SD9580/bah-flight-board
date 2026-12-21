@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21T12:37:26Z",
+ "updated": "2026-12-21T12:50:52Z",
  "source": "buffaloairport.com",
  "dep": [
   {
@@ -631,6 +631,26 @@
    "sched": "2026-12-22T00:25:00Z",
    "est": "2026-12-22T00:25:00Z",
    "cancelled": false
+  },
+  {
+   "type": "passenger",
+   "code": "AA",
+   "flight": "AA 6308",
+   "city": "Chicago-O'Hare",
+   "gate": "4",
+   "sched": "2026-12-22T00:43:00Z",
+   "est": "2026-12-22T00:43:00Z",
+   "cancelled": false
+  },
+  {
+   "type": "passenger",
+   "code": "AA",
+   "flight": "AA 799",
+   "city": "Charlotte",
+   "gate": "5",
+   "sched": "2026-12-22T00:47:00Z",
+   "est": "2026-12-22T00:47:00Z",
+   "cancelled": false
   }
  ],
  "arr": [
@@ -651,7 +671,7 @@
    "city": "Baltimore",
    "gate": "16",
    "sched": "2026-12-21T12:55:00Z",
-   "est": "2026-12-21T12:46:00Z",
+   "est": "2026-12-21T12:51:00Z",
    "cancelled": false
   },
   {
@@ -731,7 +751,7 @@
    "city": "Chicago-O'Hare",
    "gate": "5",
    "sched": "2026-12-21T15:17:00Z",
-   "est": "2026-12-21T15:17:00Z",
+   "est": "2026-12-21T15:05:00Z",
    "cancelled": false
   },
   {
@@ -741,7 +761,7 @@
    "city": "Charlotte",
    "gate": "6",
    "sched": "2026-12-21T15:40:00Z",
-   "est": "2026-12-21T15:40:00Z",
+   "est": "2026-12-21T15:47:00Z",
    "cancelled": false
   },
   {
@@ -761,7 +781,7 @@
    "city": "Orlando",
    "gate": "16",
    "sched": "2026-12-21T16:00:00Z",
-   "est": "2026-12-21T15:52:00Z",
+   "est": "2026-12-21T15:50:00Z",
    "cancelled": false
   },
   {
@@ -771,7 +791,7 @@
    "city": "Atlanta",
    "gate": "22",
    "sched": "2026-12-21T16:10:00Z",
-   "est": "2026-12-21T15:58:00Z",
+   "est": "2026-12-21T16:04:00Z",
    "cancelled": false
   },
   {
@@ -781,7 +801,7 @@
    "city": "Boston",
    "gate": "8",
    "sched": "2026-12-21T16:15:00Z",
-   "est": "2026-12-21T16:15:00Z",
+   "est": "2026-12-21T16:17:00Z",
    "cancelled": false
   },
   {
@@ -1330,10 +1350,10 @@
   }
  ],
  "weather": {
-  "temp": 36,
-  "desc": "Clear",
-  "at": "2026-12-21T10:55:00Z",
-  "wind": "W 8 mph",
+  "temp": 35,
+  "desc": "",
+  "at": "2026-12-21T11:54:00Z",
+  "wind": "SW 8 mph",
   "feels": 29
  }
 }
