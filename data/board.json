@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21T03:43:13Z",
+ "updated": "2026-12-21T03:56:31Z",
  "source": "buffaloairport.com",
  "dep": [
   {
@@ -291,19 +291,29 @@
    "sched": "2026-12-21T15:42:00Z",
    "est": "2026-12-21T15:42:00Z",
    "cancelled": false
+  },
+  {
+   "type": "passenger",
+   "code": "WN",
+   "flight": "WN 1051",
+   "city": "Phoenix",
+   "gate": "18",
+   "sched": "2026-12-21T15:45:00Z",
+   "est": "2026-12-21T15:45:00Z",
+   "cancelled": false
+  },
+  {
+   "type": "passenger",
+   "code": "B6",
+   "flight": "B6 716",
+   "city": "Boston",
+   "gate": "8",
+   "sched": "2026-12-21T15:50:00Z",
+   "est": "2026-12-21T15:50:00Z",
+   "cancelled": false
   }
  ],
  "arr": [
-  {
-   "type": "passenger",
-   "code": "UA",
-   "flight": "UA 6043",
-   "city": "Chicago-O'Hare",
-   "gate": "10",
-   "sched": "2026-12-21T01:47:00Z",
-   "est": "2026-12-21T01:33:00Z",
-   "cancelled": false
-  },
   {
    "type": "passenger",
    "code": "WN",
@@ -331,7 +341,7 @@
    "city": "Las Vegas",
    "gate": "18",
    "sched": "2026-12-21T03:00:00Z",
-   "est": "2026-12-21T03:51:00Z",
+   "est": "2026-12-21T03:50:00Z",
    "cancelled": false
   },
   {
@@ -371,7 +381,7 @@
    "city": "Denver",
    "gate": "12",
    "sched": "2026-12-21T03:45:00Z",
-   "est": "2026-12-21T04:00:00Z",
+   "est": "2026-12-21T03:58:00Z",
    "cancelled": false
   },
   {
@@ -381,7 +391,7 @@
    "city": "Dallas/Ft Worth",
    "gate": "6",
    "sched": "2026-12-21T03:47:00Z",
-   "est": "2026-12-21T05:26:00Z",
+   "est": "2026-12-21T05:22:00Z",
    "cancelled": false
   },
   {
@@ -421,7 +431,7 @@
    "city": "New York-JFK",
    "gate": "7",
    "sched": "2026-12-21T04:47:00Z",
-   "est": "2026-12-21T04:56:00Z",
+   "est": "2026-12-21T04:55:00Z",
    "cancelled": false
   },
   {
@@ -441,7 +451,7 @@
    "city": "Baltimore",
    "gate": "15",
    "sched": "2026-12-21T04:50:00Z",
-   "est": "2026-12-21T04:52:00Z",
+   "est": "2026-12-21T04:57:00Z",
    "cancelled": false
   },
   {
@@ -471,7 +481,7 @@
    "city": "Chicago-O'Hare",
    "gate": "4",
    "sched": "2026-12-21T04:56:00Z",
-   "est": "2026-12-21T04:35:00Z",
+   "est": "2026-12-21T04:33:00Z",
    "cancelled": false
   },
   {
@@ -603,6 +613,16 @@
    "sched": "2026-12-21T15:40:00Z",
    "est": "2026-12-21T15:40:00Z",
    "cancelled": false
+  },
+  {
+   "type": "passenger",
+   "code": "AA",
+   "flight": "AA 5868",
+   "city": "Philadelphia",
+   "gate": "",
+   "sched": "2026-12-21T15:56:00Z",
+   "est": "2026-12-21T15:56:00Z",
+   "cancelled": false
   }
  ],
  "trains": [
@@ -614,8 +634,8 @@
    "late": 0,
    "live": true,
    "state": "enroute",
-   "arr": "2026-12-21T05:30:00Z",
-   "miles": 108.2
+   "arr": "2026-12-21T05:29:00Z",
+   "miles": 95.0
   },
   {
    "no": "280",
@@ -642,7 +662,7 @@
    "live": true,
    "state": "enroute",
    "arr": "2026-12-21T13:53:00Z",
-   "miles": 460.3
+   "miles": 457.7
   },
   {
    "no": "64",
@@ -762,8 +782,8 @@
   }
  ],
  "weather": {
-  "temp": 38,
+  "temp": 37,
   "desc": "Light Rain",
-  "at": "2026-12-21T02:54:00Z"
+  "at": "2026-12-21T03:30:00Z"
  }
 }
