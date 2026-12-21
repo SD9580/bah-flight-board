@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21T02:49:57Z",
+ "updated": "2026-12-21T03:03:18Z",
  "source": "buffaloairport.com",
  "dep": [
   {
@@ -10,16 +10,6 @@
    "gate": "5",
    "sched": "2026-12-21T00:47:00Z",
    "est": "2026-12-21T01:34:00Z",
-   "cancelled": false
-  },
-  {
-   "type": "passenger",
-   "code": "UA",
-   "flight": "UA 4270",
-   "city": "DC-Dulles",
-   "gate": "12",
-   "sched": "2026-12-21T00:52:00Z",
-   "est": "2026-12-21T00:42:00Z",
    "cancelled": false
   },
   {
@@ -371,7 +361,7 @@
    "city": "Boston",
    "gate": "2",
    "sched": "2026-12-21T02:58:00Z",
-   "est": "2026-12-21T02:46:00Z",
+   "est": "2026-12-21T02:53:00Z",
    "cancelled": false
   },
   {
@@ -391,7 +381,7 @@
    "city": "New York-LGA",
    "gate": "1",
    "sched": "2026-12-21T03:07:00Z",
-   "est": "2026-12-21T02:51:00Z",
+   "est": "2026-12-21T02:55:00Z",
    "cancelled": false
   },
   {
@@ -451,7 +441,7 @@
    "city": "Newark",
    "gate": "14",
    "sched": "2026-12-21T04:09:00Z",
-   "est": "2026-12-21T04:15:00Z",
+   "est": "2026-12-21T03:51:00Z",
    "cancelled": false
   },
   {
@@ -461,7 +451,7 @@
    "city": "New York-JFK",
    "gate": "25",
    "sched": "2026-12-21T04:10:00Z",
-   "est": "2026-12-21T03:39:00Z",
+   "est": "2026-12-21T04:03:00Z",
    "cancelled": false
   },
   {
@@ -481,7 +471,7 @@
    "city": "Miami",
    "gate": "3",
    "sched": "2026-12-21T04:49:00Z",
-   "est": "2026-12-21T04:32:00Z",
+   "est": "2026-12-21T04:37:00Z",
    "cancelled": false
   },
   {
@@ -491,7 +481,7 @@
    "city": "Baltimore",
    "gate": "15",
    "sched": "2026-12-21T04:50:00Z",
-   "est": "2026-12-21T04:48:00Z",
+   "est": "2026-12-21T04:52:00Z",
    "cancelled": false
   },
   {
@@ -501,7 +491,7 @@
    "city": "Atlanta",
    "gate": "22",
    "sched": "2026-12-21T04:55:00Z",
-   "est": "2026-12-21T04:41:00Z",
+   "est": "2026-12-21T04:43:00Z",
    "cancelled": false
   },
   {
@@ -521,7 +511,7 @@
    "city": "Chicago-O'Hare",
    "gate": "4",
    "sched": "2026-12-21T04:56:00Z",
-   "est": "2026-12-21T04:26:00Z",
+   "est": "2026-12-21T04:21:00Z",
    "cancelled": false
   },
   {
@@ -603,6 +593,16 @@
    "sched": "2026-12-21T14:48:00Z",
    "est": "2026-12-21T14:48:00Z",
    "cancelled": false
+  },
+  {
+   "type": "passenger",
+   "code": "B6",
+   "flight": "B6 2902",
+   "city": "New York-JFK",
+   "gate": "8",
+   "sched": "2026-12-21T14:59:00Z",
+   "est": "2026-12-21T14:59:00Z",
+   "cancelled": false
   }
  ],
  "trains": [
@@ -615,7 +615,7 @@
    "live": true,
    "state": "enroute",
    "arr": "2026-12-21T05:29:00Z",
-   "miles": 147.9
+   "miles": 133.0
   },
   {
    "no": "280",
@@ -761,10 +761,10 @@
   }
  ],
  "weather": {
-  "temp": 38,
+  "temp": 37,
   "desc": "Light Rain",
-  "at": "2026-12-21T02:21:00Z",
-  "wind": "S 14 mph",
-  "feels": 30
+  "at": "2026-12-21T02:40:00Z",
+  "wind": "S 15 mph",
+  "feels": 29
  }
 }
