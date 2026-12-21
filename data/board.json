@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21T11:17:37Z",
+ "updated": "2026-12-21T11:30:56Z",
  "source": "buffaloairport.com",
  "dep": [
   {
@@ -89,7 +89,7 @@
    "city": "Charlotte",
    "gate": "5",
    "sched": "2026-12-21T11:01:00Z",
-   "est": "2026-12-21T11:11:00Z",
+   "est": "2026-12-21T11:24:00Z",
    "cancelled": false
   },
   {
@@ -139,7 +139,7 @@
    "city": "Chicago-O'Hare",
    "gate": "10",
    "sched": "2026-12-21T11:30:00Z",
-   "est": "2026-12-21T11:30:00Z",
+   "est": "2026-12-21T11:26:00Z",
    "cancelled": false
   },
   {
@@ -349,7 +349,7 @@
    "city": "Baltimore",
    "gate": "16",
    "sched": "2026-12-21T16:35:00Z",
-   "est": "2026-12-21T16:39:00Z",
+   "est": "2026-12-21T16:35:00Z",
    "cancelled": false
   },
   {
@@ -621,6 +621,16 @@
    "sched": "2026-12-21T23:07:00Z",
    "est": "2026-12-21T23:07:00Z",
    "cancelled": false
+  },
+  {
+   "type": "passenger",
+   "code": "WN",
+   "flight": "WN 988",
+   "city": "Orlando",
+   "gate": "16",
+   "sched": "2026-12-21T23:30:00Z",
+   "est": "2026-12-21T23:30:00Z",
+   "cancelled": false
   }
  ],
  "arr": [
@@ -641,7 +651,7 @@
    "city": "Baltimore",
    "gate": "16",
    "sched": "2026-12-21T12:55:00Z",
-   "est": "2026-12-21T12:42:00Z",
+   "est": "2026-12-21T12:35:00Z",
    "cancelled": false
   },
   {
@@ -751,7 +761,7 @@
    "city": "Orlando",
    "gate": "16",
    "sched": "2026-12-21T16:00:00Z",
-   "est": "2026-12-21T16:04:00Z",
+   "est": "2026-12-21T15:51:00Z",
    "cancelled": false
   },
   {
@@ -1051,7 +1061,7 @@
    "city": "Phoenix",
    "gate": "15",
    "sched": "2026-12-21T23:00:00Z",
-   "est": "2026-12-21T23:07:00Z",
+   "est": "2026-12-21T23:05:00Z",
    "cancelled": false
   },
   {
@@ -1085,7 +1095,7 @@
    "live": true,
    "state": "enroute",
    "arr": "2026-12-21T13:53:00Z",
-   "miles": 158.1
+   "miles": 139.7
   },
   {
    "no": "64",
