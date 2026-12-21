@@ -124,7 +124,7 @@ def miles_from_depew(loc):
         return None
     la1, lo1, la2, lo2 = map(math.radians, (DEPEW[0], DEPEW[1], loc["latitude"], loc["longitude"]))
     a = math.sin((la2 - la1) / 2) ** 2 + math.cos(la1) * math.cos(la2) * math.sin((lo2 - lo1) / 2) ** 2
-    return round(3958.8 * 2 * math.asin(math.sqrt(a)), 1)
+    return round(3958.8 * 2 * math.asin(math.sqrt(a)), 2)
 
 
 def trains_live(now):
@@ -154,7 +154,9 @@ def trains_live(now):
             if stop.get("sched_arrive") or arr:
                 row["arr"] = z((stop.get("sched_arrive") or stop["sched_depart"]) - (arr.get("variance") or 0))
             if state == "enroute" and miles_from_depew(tr.get("location")) is not None:
-                row["miles"] = miles_from_depew(tr.get("location"))
+                row["miles"] = miles_from_depew(tr.get("location"))      # straight-line miles at the time of the position report
+                if tr["location"].get("speed") is not None and tr.get("last_updated"):
+                    row["mph"], row["posAt"] = round(tr["location"]["speed"], 1), z(tr["last_updated"])
             rows.append(row)
     for num, t in table.items():   # trains that have not started their run yet come from the learned timetable
         hh, mm = map(int, t["time"].split(":"))
@@ -190,7 +192,7 @@ def train_near(now):
         t = lambda s: dt.datetime.fromisoformat(s.replace("Z", "+00:00"))
         dep = t(r["sched"]) + dt.timedelta(minutes=r.get("late") or 0)
         arr = t(r["arr"]) if r.get("arr") else dep
-        if arr - dt.timedelta(minutes=30) <= now <= dep + dt.timedelta(minutes=10):
+        if arr - dt.timedelta(minutes=50) <= now <= dep + dt.timedelta(minutes=10):   # covers the 45 minutes the board counts down the distance
             return True
     return False
 
