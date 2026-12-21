@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21T08:36:30Z",
+ "updated": "2026-12-21T08:50:02Z",
  "source": "buffaloairport.com",
  "dep": [
   {
@@ -521,6 +521,16 @@
    "sched": "2026-12-21T20:35:00Z",
    "est": "2026-12-21T20:35:00Z",
    "cancelled": false
+  },
+  {
+   "type": "passenger",
+   "code": "AA",
+   "flight": "AA 5866",
+   "city": "Philadelphia",
+   "gate": "4",
+   "sched": "2026-12-21T20:41:00Z",
+   "est": "2026-12-21T20:41:00Z",
+   "cancelled": false
   }
  ],
  "arr": [
@@ -531,7 +541,7 @@
    "city": "Los Angeles",
    "gate": "7",
    "sched": "2026-12-21T12:25:00Z",
-   "est": "2026-12-21T13:10:00Z",
+   "est": "2026-12-21T13:09:00Z",
    "cancelled": false
   },
   {
@@ -872,7 +882,7 @@
    "live": true,
    "state": "enroute",
    "arr": "2026-12-21T13:53:00Z",
-   "miles": 261.2
+   "miles": 255.6
   },
   {
    "no": "64",
@@ -1000,10 +1010,10 @@
   }
  ],
  "weather": {
-  "temp": 39,
-  "desc": "Mostly Cloudy",
-  "at": "2026-12-21T07:50:00Z",
-  "wind": "W 17 mph",
+  "temp": 37,
+  "desc": "Partly Cloudy",
+  "at": "2026-12-21T08:30:00Z",
+  "wind": "W 11 mph",
   "feels": 30
  }
 }
