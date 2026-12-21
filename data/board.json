@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21T09:57:04Z",
+ "updated": "2026-12-21T10:10:35Z",
  "source": "buffaloairport.com",
  "dep": [
   {
@@ -9,7 +9,7 @@
    "city": "Miami",
    "gate": "3",
    "sched": "2026-12-21T10:00:00Z",
-   "est": "2026-12-21T10:00:00Z",
+   "est": "2026-12-21T10:09:00Z",
    "cancelled": false
   },
   {
@@ -19,7 +19,7 @@
    "city": "Tampa",
    "gate": "15",
    "sched": "2026-12-21T10:05:00Z",
-   "est": "2026-12-21T10:05:00Z",
+   "est": "2026-12-21T09:58:00Z",
    "cancelled": false
   },
   {
@@ -57,7 +57,7 @@
    "code": "DL",
    "flight": "DL 4670",
    "city": "New York-LGA",
-   "gate": "26",
+   "gate": "20",
    "sched": "2026-12-21T11:00:00Z",
    "est": "2026-12-21T12:39:00Z",
    "cancelled": false
@@ -97,7 +97,7 @@
    "code": "WN",
    "flight": "WN 1355",
    "city": "Baltimore",
-   "gate": "16",
+   "gate": "19",
    "sched": "2026-12-21T11:05:00Z",
    "est": "2026-12-21T11:05:00Z",
    "cancelled": false
@@ -197,7 +197,7 @@
    "code": "WN",
    "flight": "WN 845",
    "city": "Chicago-Midway",
-   "gate": "19",
+   "gate": "16",
    "sched": "2026-12-21T12:20:00Z",
    "est": "2026-12-21T12:20:00Z",
    "cancelled": false
@@ -955,7 +955,7 @@
    "live": true,
    "state": "enroute",
    "arr": "2026-12-21T13:53:00Z",
-   "miles": 205.9
+   "miles": 202.5
   },
   {
    "no": "64",
@@ -1112,9 +1112,9 @@
  ],
  "weather": {
   "temp": 37,
-  "desc": "",
-  "at": "2026-12-21T09:27:00Z",
-  "wind": "W 9 mph",
+  "desc": "Cloudy",
+  "at": "2026-12-21T09:55:00Z",
+  "wind": "W 10 mph",
   "feels": 30
  }
 }
