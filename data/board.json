@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21T12:50:52Z",
+ "updated": "2026-12-21T13:04:13Z",
  "source": "buffaloairport.com",
  "dep": [
   {
@@ -20,26 +20,6 @@
    "gate": "20",
    "sched": "2026-12-21T11:00:00Z",
    "est": "2026-12-21T12:29:00Z",
-   "cancelled": false
-  },
-  {
-   "type": "passenger",
-   "code": "B6",
-   "flight": "B6 85",
-   "city": "Orlando",
-   "gate": "11",
-   "sched": "2026-12-21T11:00:00Z",
-   "est": "2026-12-21T10:50:00Z",
-   "cancelled": false
-  },
-  {
-   "type": "passenger",
-   "code": "B6",
-   "flight": "B6 1901",
-   "city": "New York-JFK",
-   "gate": "7",
-   "sched": "2026-12-21T11:00:00Z",
-   "est": "2026-12-21T11:03:00Z",
    "cancelled": false
   },
   {
@@ -69,7 +49,7 @@
    "city": "New York-LGA",
    "gate": "1",
    "sched": "2026-12-21T11:12:00Z",
-   "est": "2026-12-21T13:00:00Z",
+   "est": "2026-12-21T12:50:00Z",
    "cancelled": false
   },
   {
@@ -227,7 +207,7 @@
    "code": "UA",
    "flight": "UA 4935",
    "city": "DC-Dulles",
-   "gate": "14",
+   "gate": "12",
    "sched": "2026-12-21T15:20:00Z",
    "est": "2026-12-21T15:20:00Z",
    "cancelled": false
@@ -237,7 +217,7 @@
    "code": "UA",
    "flight": "UA 5223",
    "city": "Chicago-O'Hare",
-   "gate": "12",
+   "gate": "14",
    "sched": "2026-12-21T15:42:00Z",
    "est": "2026-12-21T15:42:00Z",
    "cancelled": false
@@ -407,7 +387,7 @@
    "code": "UA",
    "flight": "UA 4735",
    "city": "Chicago-O'Hare",
-   "gate": "12",
+   "gate": "14",
    "sched": "2026-12-21T18:38:00Z",
    "est": "2026-12-21T18:38:00Z",
    "cancelled": false
@@ -651,6 +631,36 @@
    "sched": "2026-12-22T00:47:00Z",
    "est": "2026-12-22T00:47:00Z",
    "cancelled": false
+  },
+  {
+   "type": "passenger",
+   "code": "AA",
+   "flight": "AA 3711",
+   "city": "DC-Reagan",
+   "gate": "6",
+   "sched": "2026-12-22T00:52:00Z",
+   "est": "2026-12-22T00:52:00Z",
+   "cancelled": false
+  },
+  {
+   "type": "passenger",
+   "code": "UA",
+   "flight": "UA 4270",
+   "city": "DC-Dulles",
+   "gate": "12",
+   "sched": "2026-12-22T00:52:00Z",
+   "est": "2026-12-22T00:52:00Z",
+   "cancelled": false
+  },
+  {
+   "type": "passenger",
+   "code": "B6",
+   "flight": "B6 501",
+   "city": "New York-JFK",
+   "gate": "7",
+   "sched": "2026-12-22T01:00:00Z",
+   "est": "2026-12-22T01:00:00Z",
+   "cancelled": false
   }
  ],
  "arr": [
@@ -671,7 +681,7 @@
    "city": "Baltimore",
    "gate": "16",
    "sched": "2026-12-21T12:55:00Z",
-   "est": "2026-12-21T12:51:00Z",
+   "est": "2026-12-21T12:50:00Z",
    "cancelled": false
   },
   {
@@ -681,7 +691,7 @@
    "city": "Tampa",
    "gate": "18",
    "sched": "2026-12-21T13:40:00Z",
-   "est": "2026-12-21T13:16:00Z",
+   "est": "2026-12-21T13:19:00Z",
    "cancelled": false
   },
   {
@@ -699,7 +709,7 @@
    "code": "UA",
    "flight": "UA 4322",
    "city": "DC-Dulles",
-   "gate": "14",
+   "gate": "12",
    "sched": "2026-12-21T14:45:00Z",
    "est": "2026-12-21T14:45:00Z",
    "cancelled": false
@@ -709,7 +719,7 @@
    "code": "UA",
    "flight": "UA 4633",
    "city": "Chicago-O'Hare",
-   "gate": "12",
+   "gate": "14",
    "sched": "2026-12-21T14:48:00Z",
    "est": "2026-12-21T14:42:00Z",
    "cancelled": false
@@ -771,7 +781,7 @@
    "city": "Philadelphia",
    "gate": "4",
    "sched": "2026-12-21T15:56:00Z",
-   "est": "2026-12-21T15:56:00Z",
+   "est": "2026-12-21T15:39:00Z",
    "cancelled": false
   },
   {
@@ -879,7 +889,7 @@
    "code": "UA",
    "flight": "UA 6047",
    "city": "Chicago-O'Hare",
-   "gate": "12",
+   "gate": "14",
    "sched": "2026-12-21T18:03:00Z",
    "est": "2026-12-21T18:03:00Z",
    "cancelled": false
@@ -1167,16 +1177,6 @@
  ],
  "trains": [
   {
-   "no": "284",
-   "name": "Empire Service",
-   "to": "New York",
-   "sched": "2026-12-21T12:39:00Z",
-   "late": 9,
-   "live": true,
-   "state": "departed",
-   "arr": "2026-12-21T12:44:00Z"
-  },
-  {
    "no": "48",
    "name": "Lake Shore Limited",
    "to": "New York",
@@ -1185,7 +1185,7 @@
    "live": true,
    "state": "enroute",
    "arr": "2026-12-21T13:43:00Z",
-   "miles": 59.3
+   "miles": 44.6
   },
   {
    "no": "64",
@@ -1206,7 +1206,7 @@
    "live": true,
    "state": "enroute",
    "arr": "2026-12-21T20:19:00Z",
-   "miles": 282.9
+   "miles": 277.7
   },
   {
    "no": "281",
@@ -1351,7 +1351,7 @@
  ],
  "weather": {
   "temp": 35,
-  "desc": "",
+  "desc": "Mostly Clear",
   "at": "2026-12-21T11:54:00Z",
   "wind": "SW 8 mph",
   "feels": 29
