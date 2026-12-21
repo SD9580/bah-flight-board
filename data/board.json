@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21T21:18:38Z",
+ "updated": "2026-12-21T21:31:59Z",
  "source": "buffaloairport.com",
  "dep": [
   {
@@ -276,16 +276,6 @@
  "arr": [
   {
    "type": "passenger",
-   "code": "WN",
-   "flight": "WN 2381",
-   "city": "Dallas",
-   "gate": "16",
-   "sched": "2026-12-21T19:25:00Z",
-   "est": "2026-12-21T19:15:00Z",
-   "cancelled": false
-  },
-  {
-   "type": "passenger",
    "code": "AA",
    "flight": "AA 3962",
    "city": "Charlotte",
@@ -401,7 +391,7 @@
    "city": "New York-LGA",
    "gate": "5",
    "sched": "2026-12-21T22:37:00Z",
-   "est": "2026-12-21T22:07:00Z",
+   "est": "2026-12-21T22:16:00Z",
    "cancelled": false
   },
   {
@@ -745,7 +735,9 @@
    "live": true,
    "state": "enroute",
    "arr": "2026-12-21T23:34:00Z",
-   "miles": 114.8
+   "miles": 101.72,
+   "mph": 40.7,
+   "posAt": "2026-12-21T21:28:40Z"
   },
   {
    "no": "283",
@@ -756,7 +748,9 @@
    "live": true,
    "state": "enroute",
    "arr": "2026-12-22T02:21:00Z",
-   "miles": 253.1
+   "miles": 246.19,
+   "mph": 75.9,
+   "posAt": "2026-12-21T21:28:41Z"
   },
   {
    "no": "49",
@@ -767,7 +761,9 @@
    "live": true,
    "state": "enroute",
    "arr": "2026-12-22T05:29:00Z",
-   "miles": 278.7
+   "miles": 274.99,
+   "mph": 39.9,
+   "posAt": "2026-12-21T21:28:40Z"
   },
   {
    "no": "280",
@@ -899,6 +895,8 @@
  "weather": {
   "temp": 39,
   "desc": "Partly Cloudy",
-  "at": "2026-12-21T20:45:00Z"
+  "at": "2026-12-21T21:05:00Z",
+  "wind": "W 14 mph",
+  "feels": 31
  }
 }
