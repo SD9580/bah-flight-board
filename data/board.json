@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21T15:44:15Z",
+ "updated": "2026-12-21T15:57:33Z",
  "source": "buffaloairport.com",
  "dep": [
   {
@@ -59,7 +59,7 @@
    "city": "Phoenix",
    "gate": "18",
    "sched": "2026-12-21T15:45:00Z",
-   "est": "2026-12-21T15:45:00Z",
+   "est": "2026-12-21T15:50:00Z",
    "cancelled": false
   },
   {
@@ -506,16 +506,6 @@
  "arr": [
   {
    "type": "passenger",
-   "code": "F9",
-   "flight": "F9 1244",
-   "city": "Tampa",
-   "gate": "3",
-   "sched": "2026-12-21T13:52:00Z",
-   "est": "2026-12-21T13:42:00Z",
-   "cancelled": false
-  },
-  {
-   "type": "passenger",
    "code": "UA",
    "flight": "UA 4322",
    "city": "DC-Dulles",
@@ -631,7 +621,7 @@
    "city": "New York-LGA",
    "gate": "6",
    "sched": "2026-12-21T16:26:00Z",
-   "est": "2026-12-21T15:59:00Z",
+   "est": "2026-12-21T16:00:00Z",
    "cancelled": false
   },
   {
@@ -641,7 +631,7 @@
    "city": "Detroit",
    "gate": "25",
    "sched": "2026-12-21T16:27:00Z",
-   "est": "2026-12-21T16:10:00Z",
+   "est": "2026-12-21T16:28:00Z",
    "cancelled": false
   },
   {
@@ -671,7 +661,7 @@
    "city": "DC-Reagan",
    "gate": "4",
    "sched": "2026-12-21T16:48:00Z",
-   "est": "2026-12-21T16:44:00Z",
+   "est": "2026-12-21T16:49:00Z",
    "cancelled": false
   },
   {
@@ -681,7 +671,7 @@
    "city": "Boston",
    "gate": "6",
    "sched": "2026-12-21T17:00:00Z",
-   "est": "2026-12-21T16:48:00Z",
+   "est": "2026-12-21T16:53:00Z",
    "cancelled": false
   },
   {
@@ -691,7 +681,7 @@
    "city": "Fort Myers",
    "gate": "16",
    "sched": "2026-12-21T17:00:00Z",
-   "est": "2026-12-21T16:36:00Z",
+   "est": "2026-12-21T16:35:00Z",
    "cancelled": false
   },
   {
@@ -1041,7 +1031,7 @@
    "city": "Las Vegas",
    "gate": "",
    "sched": "2026-12-22T03:00:00Z",
-   "est": "2026-12-22T03:06:00Z",
+   "est": "2026-12-22T03:01:00Z",
    "cancelled": false
   },
   {
@@ -1073,6 +1063,26 @@
    "sched": "2026-12-22T03:36:00Z",
    "est": "2026-12-22T03:36:00Z",
    "cancelled": false
+  },
+  {
+   "type": "passenger",
+   "code": "UA",
+   "flight": "UA 310",
+   "city": "Denver",
+   "gate": "12",
+   "sched": "2026-12-22T03:45:00Z",
+   "est": "2026-12-22T03:45:00Z",
+   "cancelled": false
+  },
+  {
+   "type": "passenger",
+   "code": "AA",
+   "flight": "AA 2401",
+   "city": "Dallas/Ft Worth",
+   "gate": "6",
+   "sched": "2026-12-22T03:47:00Z",
+   "est": "2026-12-22T03:47:00Z",
+   "cancelled": false
   }
  ],
  "trains": [
@@ -1085,7 +1095,7 @@
    "live": true,
    "state": "enroute",
    "arr": "2026-12-21T17:36:00Z",
-   "miles": 24.9
+   "miles": 22.1
   },
   {
    "no": "63",
@@ -1096,7 +1106,7 @@
    "live": true,
    "state": "enroute",
    "arr": "2026-12-21T20:19:00Z",
-   "miles": 242.3
+   "miles": 230.1
   },
   {
    "no": "281",
@@ -1107,7 +1117,7 @@
    "live": true,
    "state": "enroute",
    "arr": "2026-12-21T23:34:00Z",
-   "miles": 283.2
+   "miles": 277.4
   },
   {
    "no": "283",
