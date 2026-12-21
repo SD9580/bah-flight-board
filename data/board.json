@@ -1,17 +1,7 @@
 {
- "updated": "2026-12-21T15:04:06Z",
+ "updated": "2026-12-21T15:17:23Z",
  "source": "buffaloairport.com",
  "dep": [
-  {
-   "type": "passenger",
-   "code": "WN",
-   "flight": "WN 827",
-   "city": "Baltimore",
-   "gate": "18",
-   "sched": "2026-12-21T13:10:00Z",
-   "est": "2026-12-21T13:10:00Z",
-   "cancelled": false
-  },
   {
    "type": "passenger",
    "code": "UA",
@@ -536,16 +526,6 @@
  "arr": [
   {
    "type": "passenger",
-   "code": "B6",
-   "flight": "B6 492",
-   "city": "Los Angeles",
-   "gate": "7",
-   "sched": "2026-12-21T12:25:00Z",
-   "est": "2026-12-21T13:06:00Z",
-   "cancelled": false
-  },
-  {
-   "type": "passenger",
    "code": "WN",
    "flight": "WN 714",
    "city": "Tampa",
@@ -621,7 +601,7 @@
    "city": "Chicago-O'Hare",
    "gate": "6",
    "sched": "2026-12-21T15:17:00Z",
-   "est": "2026-12-21T15:04:00Z",
+   "est": "2026-12-21T15:05:00Z",
    "cancelled": false
   },
   {
@@ -631,7 +611,7 @@
    "city": "Charlotte",
    "gate": "5",
    "sched": "2026-12-21T15:40:00Z",
-   "est": "2026-12-21T15:30:00Z",
+   "est": "2026-12-21T15:32:00Z",
    "cancelled": false
   },
   {
@@ -641,7 +621,7 @@
    "city": "Philadelphia",
    "gate": "4",
    "sched": "2026-12-21T15:56:00Z",
-   "est": "2026-12-21T15:27:00Z",
+   "est": "2026-12-21T15:26:00Z",
    "cancelled": false
   },
   {
@@ -691,7 +671,7 @@
    "city": "Detroit",
    "gate": "25",
    "sched": "2026-12-21T16:27:00Z",
-   "est": "2026-12-21T16:24:00Z",
+   "est": "2026-12-21T16:10:00Z",
    "cancelled": false
   },
   {
@@ -701,7 +681,7 @@
    "city": "New York-LGA",
    "gate": "23",
    "sched": "2026-12-21T16:33:00Z",
-   "est": "2026-12-21T16:18:00Z",
+   "est": "2026-12-21T16:07:00Z",
    "cancelled": false
   },
   {
@@ -731,7 +711,7 @@
    "city": "Boston",
    "gate": "6",
    "sched": "2026-12-21T17:00:00Z",
-   "est": "2026-12-21T17:13:00Z",
+   "est": "2026-12-21T17:03:00Z",
    "cancelled": false
   },
   {
@@ -751,7 +731,7 @@
    "city": "Chicago-O'Hare",
    "gate": "10",
    "sched": "2026-12-21T18:03:00Z",
-   "est": "2026-12-21T18:03:00Z",
+   "est": "2026-12-21T17:55:00Z",
    "cancelled": false
   },
   {
@@ -801,7 +781,7 @@
    "city": "Dallas",
    "gate": "16",
    "sched": "2026-12-21T19:25:00Z",
-   "est": "2026-12-21T19:25:00Z",
+   "est": "2026-12-21T19:20:00Z",
    "cancelled": false
   },
   {
@@ -1093,6 +1073,16 @@
    "sched": "2026-12-22T03:00:00Z",
    "est": "2026-12-22T03:07:00Z",
    "cancelled": false
+  },
+  {
+   "type": "passenger",
+   "code": "AA",
+   "flight": "AA 4772",
+   "city": "New York-LGA",
+   "gate": "1",
+   "sched": "2026-12-22T03:07:00Z",
+   "est": "2026-12-22T03:07:00Z",
+   "cancelled": false
   }
  ],
  "trains": [
@@ -1105,7 +1095,7 @@
    "live": true,
    "state": "enroute",
    "arr": "2026-12-21T17:36:00Z",
-   "miles": 47.1
+   "miles": 41.2
   },
   {
    "no": "63",
