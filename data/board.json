@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21T11:30:56Z",
+ "updated": "2026-12-21T11:44:14Z",
  "source": "buffaloairport.com",
  "dep": [
   {
@@ -109,7 +109,7 @@
    "city": "New York-LGA",
    "gate": "1",
    "sched": "2026-12-21T11:12:00Z",
-   "est": "2026-12-21T11:45:00Z",
+   "est": "2026-12-21T12:00:00Z",
    "cancelled": false
   },
   {
@@ -129,7 +129,7 @@
    "city": "Chicago-O'Hare",
    "gate": "4",
    "sched": "2026-12-21T11:25:00Z",
-   "est": "2026-12-21T11:25:00Z",
+   "est": "2026-12-21T11:30:00Z",
    "cancelled": false
   },
   {
@@ -631,6 +631,26 @@
    "sched": "2026-12-21T23:30:00Z",
    "est": "2026-12-21T23:30:00Z",
    "cancelled": false
+  },
+  {
+   "type": "passenger",
+   "code": "WN",
+   "flight": "WN 854",
+   "city": "Tampa",
+   "gate": "15",
+   "sched": "2026-12-21T23:40:00Z",
+   "est": "2026-12-21T23:45:00Z",
+   "cancelled": false
+  },
+  {
+   "type": "passenger",
+   "code": "AA",
+   "flight": "AA 6058",
+   "city": "Philadelphia",
+   "gate": "4",
+   "sched": "2026-12-21T23:44:00Z",
+   "est": "2026-12-21T23:44:00Z",
+   "cancelled": false
   }
  ],
  "arr": [
@@ -1095,7 +1115,7 @@
    "live": true,
    "state": "enroute",
    "arr": "2026-12-21T13:53:00Z",
-   "miles": 139.7
+   "miles": 126.9
   },
   {
    "no": "64",
