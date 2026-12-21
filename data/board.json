@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21T05:56:09Z",
+ "updated": "2026-12-21T06:09:29Z",
  "source": "buffaloairport.com",
  "dep": [
   {
@@ -446,42 +446,12 @@
  "arr": [
   {
    "type": "passenger",
-   "code": "UA",
-   "flight": "UA 310",
-   "city": "Denver",
-   "gate": "12",
-   "sched": "2026-12-21T03:45:00Z",
-   "est": "2026-12-21T04:06:00Z",
-   "cancelled": false
-  },
-  {
-   "type": "passenger",
    "code": "AA",
    "flight": "AA 2401",
    "city": "Dallas/Ft Worth",
    "gate": "6",
    "sched": "2026-12-21T03:47:00Z",
    "est": "2026-12-21T05:17:00Z",
-   "cancelled": false
-  },
-  {
-   "type": "passenger",
-   "code": "AA",
-   "flight": "AA 2429",
-   "city": "Charlotte",
-   "gate": "5",
-   "sched": "2026-12-21T04:06:00Z",
-   "est": "2026-12-21T04:04:00Z",
-   "cancelled": false
-  },
-  {
-   "type": "passenger",
-   "code": "UA",
-   "flight": "UA 4186",
-   "city": "Newark",
-   "gate": "14",
-   "sched": "2026-12-21T04:09:00Z",
-   "est": "2026-12-21T03:56:00Z",
    "cancelled": false
   },
   {
@@ -793,6 +763,26 @@
    "sched": "2026-12-21T17:00:00Z",
    "est": "2026-12-21T17:00:00Z",
    "cancelled": false
+  },
+  {
+   "type": "passenger",
+   "code": "UA",
+   "flight": "UA 6047",
+   "city": "Chicago-O'Hare",
+   "gate": "",
+   "sched": "2026-12-21T18:03:00Z",
+   "est": "2026-12-21T18:03:00Z",
+   "cancelled": false
+  },
+  {
+   "type": "passenger",
+   "code": "B6",
+   "flight": "B6 1086",
+   "city": "Orlando",
+   "gate": "7",
+   "sched": "2026-12-21T18:04:00Z",
+   "est": "2026-12-21T18:04:00Z",
+   "cancelled": false
   }
  ],
  "trains": [
@@ -801,7 +791,7 @@
    "name": "Lake Shore Limited",
    "to": "Chicago",
    "sched": "2026-12-21T05:39:00Z",
-   "late": 5,
+   "late": 22,
    "live": true,
    "state": "departed",
    "arr": "2026-12-21T05:28:00Z"
@@ -831,7 +821,7 @@
    "live": true,
    "state": "enroute",
    "arr": "2026-12-21T13:53:00Z",
-   "miles": 372.5
+   "miles": 362.8
   },
   {
    "no": "64",
@@ -959,10 +949,10 @@
   }
  ],
  "weather": {
-  "temp": 39,
+  "temp": 43,
   "desc": "Light Rain",
-  "at": "2026-12-21T05:05:00Z",
-  "wind": "S 14 mph",
-  "feels": 31
+  "at": "2026-12-21T05:55:00Z",
+  "wind": "SW 15 mph",
+  "feels": 35
  }
 }
