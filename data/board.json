@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21T01:16:28Z",
+ "updated": "2026-12-21T01:30:03Z",
  "source": "buffaloairport.com",
  "dep": [
   {
@@ -119,7 +119,7 @@
    "city": "DC-Reagan",
    "gate": "6",
    "sched": "2026-12-21T01:18:00Z",
-   "est": "2026-12-21T01:18:00Z",
+   "est": "2026-12-21T01:17:00Z",
    "cancelled": false
   },
   {
@@ -356,16 +356,6 @@
   },
   {
    "type": "passenger",
-   "code": "AA",
-   "flight": "AA 5853",
-   "city": "Philadelphia",
-   "gate": "4",
-   "sched": "2026-12-20T23:17:00Z",
-   "est": "2026-12-20T23:18:00Z",
-   "cancelled": false
-  },
-  {
-   "type": "passenger",
    "code": "DL",
    "flight": "DL 8846",
    "city": "Newark",
@@ -441,7 +431,7 @@
    "city": "Fort Myers",
    "gate": "9",
    "sched": "2026-12-21T01:22:00Z",
-   "est": "2026-12-21T01:16:00Z",
+   "est": "2026-12-21T01:15:00Z",
    "cancelled": false
   },
   {
@@ -471,7 +461,7 @@
    "city": "Chicago-Midway",
    "gate": "16",
    "sched": "2026-12-21T02:35:00Z",
-   "est": "2026-12-21T02:29:00Z",
+   "est": "2026-12-21T02:25:00Z",
    "cancelled": false
   },
   {
@@ -481,7 +471,7 @@
    "city": "Boston",
    "gate": "2",
    "sched": "2026-12-21T02:58:00Z",
-   "est": "2026-12-21T02:40:00Z",
+   "est": "2026-12-21T02:39:00Z",
    "cancelled": false
   },
   {
@@ -501,7 +491,7 @@
    "city": "New York-LGA",
    "gate": "1",
    "sched": "2026-12-21T03:07:00Z",
-   "est": "2026-12-21T02:52:00Z",
+   "est": "2026-12-21T02:44:00Z",
    "cancelled": false
   },
   {
@@ -521,7 +511,7 @@
    "city": "New York-LGA",
    "gate": "23",
    "sched": "2026-12-21T03:36:00Z",
-   "est": "2026-12-21T03:29:00Z",
+   "est": "2026-12-21T03:09:00Z",
    "cancelled": false
   },
   {
@@ -571,7 +561,7 @@
    "city": "New York-JFK",
    "gate": "25",
    "sched": "2026-12-21T04:10:00Z",
-   "est": "2026-12-21T04:10:00Z",
+   "est": "2026-12-21T03:57:00Z",
    "cancelled": false
   },
   {
@@ -591,7 +581,7 @@
    "city": "Miami",
    "gate": "3",
    "sched": "2026-12-21T04:49:00Z",
-   "est": "2026-12-21T04:31:00Z",
+   "est": "2026-12-21T04:30:00Z",
    "cancelled": false
   },
   {
@@ -641,7 +631,7 @@
    "city": "Orlando",
    "gate": "11",
    "sched": "2026-12-21T04:56:00Z",
-   "est": "2026-12-21T04:55:00Z",
+   "est": "2026-12-21T05:01:00Z",
    "cancelled": false
   },
   {
@@ -681,11 +671,11 @@
    "name": "Empire Service",
    "to": "Niagara Falls",
    "sched": "2026-12-21T02:21:00Z",
-   "late": 2,
+   "late": 0,
    "live": true,
    "state": "enroute",
    "arr": "2026-12-21T02:21:00Z",
-   "miles": 61.5
+   "miles": 58.1
   },
   {
    "no": "49",
@@ -696,7 +686,7 @@
    "live": true,
    "state": "enroute",
    "arr": "2026-12-21T05:29:00Z",
-   "miles": 207.4
+   "miles": 195.5
   },
   {
    "no": "280",
@@ -834,10 +824,10 @@
   }
  ],
  "weather": {
-  "temp": 39,
-  "desc": "",
-  "at": "2026-12-21T00:22:00Z",
-  "wind": "SW 14 mph",
-  "feels": 31
+  "temp": 38,
+  "desc": "Light Rain",
+  "at": "2026-12-21T00:54:00Z",
+  "wind": "SW 13 mph",
+  "feels": 30
  }
 }
