@@ -1,17 +1,7 @@
 {
- "updated": "2026-12-21T01:43:24Z",
+ "updated": "2026-12-21T01:56:43Z",
  "source": "buffaloairport.com",
  "dep": [
-  {
-   "type": "passenger",
-   "code": "F9",
-   "flight": "F9 1691",
-   "city": "Orlando",
-   "gate": "3",
-   "sched": "2026-12-20T23:20:00Z",
-   "est": "2026-12-20T23:47:00Z",
-   "cancelled": false
-  },
   {
    "type": "passenger",
    "code": "WN",
@@ -109,7 +99,7 @@
    "city": "Los Angeles",
    "gate": "7",
    "sched": "2026-12-21T01:05:00Z",
-   "est": "2026-12-21T01:15:00Z",
+   "est": "2026-12-21T01:30:00Z",
    "cancelled": false
   },
   {
@@ -366,16 +356,6 @@
   },
   {
    "type": "passenger",
-   "code": "WN",
-   "flight": "WN 830",
-   "city": "Baltimore",
-   "gate": "15",
-   "sched": "2026-12-20T23:50:00Z",
-   "est": "2026-12-20T23:40:00Z",
-   "cancelled": false
-  },
-  {
-   "type": "passenger",
    "code": "B6",
    "flight": "B6 1202",
    "city": "New York-JFK",
@@ -431,7 +411,7 @@
    "city": "Fort Lauderdale",
    "gate": "8",
    "sched": "2026-12-21T01:43:00Z",
-   "est": "2026-12-21T01:36:00Z",
+   "est": "2026-12-21T01:40:00Z",
    "cancelled": false
   },
   {
@@ -501,7 +481,7 @@
    "city": "New York-LGA",
    "gate": "23",
    "sched": "2026-12-21T03:36:00Z",
-   "est": "2026-12-21T03:09:00Z",
+   "est": "2026-12-21T03:08:00Z",
    "cancelled": false
   },
   {
@@ -571,7 +551,7 @@
    "city": "Miami",
    "gate": "3",
    "sched": "2026-12-21T04:49:00Z",
-   "est": "2026-12-21T04:30:00Z",
+   "est": "2026-12-21T04:32:00Z",
    "cancelled": false
   },
   {
@@ -601,7 +581,7 @@
    "city": "Orlando",
    "gate": "21",
    "sched": "2026-12-21T04:55:00Z",
-   "est": "2026-12-21T05:06:00Z",
+   "est": "2026-12-21T05:05:00Z",
    "cancelled": false
   },
   {
@@ -611,7 +591,7 @@
    "city": "Chicago-O'Hare",
    "gate": "4",
    "sched": "2026-12-21T04:56:00Z",
-   "est": "2026-12-21T04:56:00Z",
+   "est": "2026-12-21T04:26:00Z",
    "cancelled": false
   },
   {
@@ -663,6 +643,16 @@
    "sched": "2026-12-21T13:40:00Z",
    "est": "2026-12-21T13:40:00Z",
    "cancelled": false
+  },
+  {
+   "type": "passenger",
+   "code": "F9",
+   "flight": "F9 1244",
+   "city": "Tampa",
+   "gate": "3",
+   "sched": "2026-12-21T13:52:00Z",
+   "est": "2026-12-21T13:52:00Z",
+   "cancelled": false
   }
  ],
  "trains": [
@@ -675,7 +665,7 @@
    "live": true,
    "state": "enroute",
    "arr": "2026-12-21T02:21:00Z",
-   "miles": 26.0
+   "miles": 22.2
   },
   {
    "no": "49",
@@ -824,10 +814,10 @@
   }
  ],
  "weather": {
-  "temp": 38,
-  "desc": "Light Rain",
-  "at": "2026-12-21T00:54:00Z",
-  "wind": "SW 13 mph",
-  "feels": 30
+  "temp": 37,
+  "desc": "",
+  "at": "2026-12-21T01:35:00Z",
+  "wind": "S 13 mph",
+  "feels": 29
  }
 }
