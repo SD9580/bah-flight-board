@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21T08:23:06Z",
+ "updated": "2026-12-21T08:36:30Z",
  "source": "buffaloairport.com",
  "dep": [
   {
@@ -501,6 +501,26 @@
    "sched": "2026-12-21T20:20:00Z",
    "est": "2026-12-21T20:20:00Z",
    "cancelled": false
+  },
+  {
+   "type": "passenger",
+   "code": "AA",
+   "flight": "AA 3962",
+   "city": "Charlotte",
+   "gate": "5",
+   "sched": "2026-12-21T20:27:00Z",
+   "est": "2026-12-21T20:27:00Z",
+   "cancelled": false
+  },
+  {
+   "type": "passenger",
+   "code": "WN",
+   "flight": "WN 298",
+   "city": "Chicago-Midway",
+   "gate": "18",
+   "sched": "2026-12-21T20:35:00Z",
+   "est": "2026-12-21T20:35:00Z",
+   "cancelled": false
   }
  ],
  "arr": [
@@ -511,7 +531,7 @@
    "city": "Los Angeles",
    "gate": "7",
    "sched": "2026-12-21T12:25:00Z",
-   "est": "2026-12-21T13:00:00Z",
+   "est": "2026-12-21T13:10:00Z",
    "cancelled": false
   },
   {
@@ -813,6 +833,16 @@
    "sched": "2026-12-21T20:11:00Z",
    "est": "2026-12-21T20:11:00Z",
    "cancelled": false
+  },
+  {
+   "type": "passenger",
+   "code": "WN",
+   "flight": "WN 4517",
+   "city": "Chicago-Midway",
+   "gate": "16",
+   "sched": "2026-12-21T20:35:00Z",
+   "est": "2026-12-21T20:35:00Z",
+   "cancelled": false
   }
  ],
  "trains": [
@@ -822,7 +852,8 @@
    "to": "New York",
    "sched": "2026-12-21T09:45:00Z",
    "late": 0,
-   "live": false
+   "live": true,
+   "state": "enroute"
   },
   {
    "no": "284",
