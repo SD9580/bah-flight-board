@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21T06:36:09Z",
+ "updated": "2026-12-21T06:49:29Z",
  "source": "buffaloairport.com",
  "dep": [
   {
@@ -441,6 +441,16 @@
    "sched": "2026-12-21T17:40:00Z",
    "est": "2026-12-21T17:40:00Z",
    "cancelled": false
+  },
+  {
+   "type": "passenger",
+   "code": "UA",
+   "flight": "UA 4735",
+   "city": "Chicago-O'Hare",
+   "gate": "",
+   "sched": "2026-12-21T18:38:00Z",
+   "est": "2026-12-21T18:38:00Z",
+   "cancelled": false
   }
  ],
  "arr": [
@@ -462,16 +472,6 @@
    "gate": "7",
    "sched": "2026-12-21T04:47:00Z",
    "est": "2026-12-21T04:58:00Z",
-   "cancelled": false
-  },
-  {
-   "type": "passenger",
-   "code": "AA",
-   "flight": "AA 3765",
-   "city": "Miami",
-   "gate": "3",
-   "sched": "2026-12-21T04:49:00Z",
-   "est": "2026-12-21T04:38:00Z",
    "cancelled": false
   },
   {
@@ -801,7 +801,7 @@
    "live": true,
    "state": "enroute",
    "arr": "2026-12-21T13:53:00Z",
-   "miles": 338.2
+   "miles": 327.4
   },
   {
    "no": "64",
@@ -931,8 +931,6 @@
  "weather": {
   "temp": 43,
   "desc": "Light Rain",
-  "at": "2026-12-21T05:55:00Z",
-  "wind": "SW 15 mph",
-  "feels": 35
+  "at": "2026-12-21T06:20:00Z"
  }
 }
