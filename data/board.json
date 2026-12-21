@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21T08:50:02Z",
+ "updated": "2026-12-21T09:03:37Z",
  "source": "buffaloairport.com",
  "dep": [
   {
@@ -469,7 +469,7 @@
    "city": "Las Vegas",
    "gate": "18",
    "sched": "2026-12-21T19:40:00Z",
-   "est": "2026-12-21T19:40:00Z",
+   "est": "2026-12-21T19:45:00Z",
    "cancelled": false
   },
   {
@@ -541,7 +541,7 @@
    "city": "Los Angeles",
    "gate": "7",
    "sched": "2026-12-21T12:25:00Z",
-   "est": "2026-12-21T13:09:00Z",
+   "est": "2026-12-21T13:06:00Z",
    "cancelled": false
   },
   {
@@ -781,7 +781,7 @@
    "city": "Nashville",
    "gate": "18",
    "sched": "2026-12-21T19:05:00Z",
-   "est": "2026-12-21T19:05:00Z",
+   "est": "2026-12-21T19:10:00Z",
    "cancelled": false
   },
   {
@@ -853,6 +853,16 @@
    "sched": "2026-12-21T20:35:00Z",
    "est": "2026-12-21T20:35:00Z",
    "cancelled": false
+  },
+  {
+   "type": "passenger",
+   "code": "WN",
+   "flight": "WN 1158",
+   "city": "Tampa",
+   "gate": "18",
+   "sched": "2026-12-21T20:55:00Z",
+   "est": "2026-12-21T20:55:00Z",
+   "cancelled": false
   }
  ],
  "trains": [
@@ -861,9 +871,11 @@
    "name": "Empire Service",
    "to": "New York",
    "sched": "2026-12-21T09:45:00Z",
-   "late": 0,
+   "late": 2,
    "live": true,
-   "state": "enroute"
+   "state": "enroute",
+   "arr": "2026-12-21T09:45:00Z",
+   "miles": 19.4
   },
   {
    "no": "284",
@@ -882,7 +894,7 @@
    "live": true,
    "state": "enroute",
    "arr": "2026-12-21T13:53:00Z",
-   "miles": 255.6
+   "miles": 239.5
   },
   {
    "no": "64",
