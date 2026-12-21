@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21T09:16:54Z",
+ "updated": "2026-12-21T09:30:24Z",
  "source": "buffaloairport.com",
  "dep": [
   {
@@ -267,7 +267,7 @@
    "code": "UA",
    "flight": "UA 4935",
    "city": "DC-Dulles",
-   "gate": "",
+   "gate": "14",
    "sched": "2026-12-21T15:20:00Z",
    "est": "2026-12-21T15:20:00Z",
    "cancelled": false
@@ -277,7 +277,7 @@
    "code": "UA",
    "flight": "UA 5223",
    "city": "Chicago-O'Hare",
-   "gate": "",
+   "gate": "12",
    "sched": "2026-12-21T15:42:00Z",
    "est": "2026-12-21T15:42:00Z",
    "cancelled": false
@@ -447,7 +447,7 @@
    "code": "UA",
    "flight": "UA 4735",
    "city": "Chicago-O'Hare",
-   "gate": "",
+   "gate": "12",
    "sched": "2026-12-21T18:38:00Z",
    "est": "2026-12-21T18:38:00Z",
    "cancelled": false
@@ -477,7 +477,7 @@
    "code": "UA",
    "flight": "UA 4291",
    "city": "DC-Dulles",
-   "gate": "",
+   "gate": "12",
    "sched": "2026-12-21T19:50:00Z",
    "est": "2026-12-21T19:50:00Z",
    "cancelled": false
@@ -540,6 +540,16 @@
    "gate": "16",
    "sched": "2026-12-21T21:10:00Z",
    "est": "2026-12-21T21:10:00Z",
+   "cancelled": false
+  },
+  {
+   "type": "passenger",
+   "code": "WN",
+   "flight": "WN 1973",
+   "city": "Nashville",
+   "gate": "18",
+   "sched": "2026-12-21T21:30:00Z",
+   "est": "2026-12-21T21:30:00Z",
    "cancelled": false
   }
  ],
@@ -631,7 +641,7 @@
    "city": "Fort Lauderdale",
    "gate": "7",
    "sched": "2026-12-21T15:09:00Z",
-   "est": "2026-12-21T15:09:00Z",
+   "est": "2026-12-21T15:16:00Z",
    "cancelled": false
   },
   {
@@ -769,7 +779,7 @@
    "code": "UA",
    "flight": "UA 6047",
    "city": "Chicago-O'Hare",
-   "gate": "",
+   "gate": "12",
    "sched": "2026-12-21T18:03:00Z",
    "est": "2026-12-21T18:03:00Z",
    "cancelled": false
@@ -799,7 +809,7 @@
    "code": "UA",
    "flight": "UA 4335",
    "city": "DC-Dulles",
-   "gate": "",
+   "gate": "12",
    "sched": "2026-12-21T19:15:00Z",
    "est": "2026-12-21T19:15:00Z",
    "cancelled": false
@@ -1064,9 +1074,9 @@
   }
  ],
  "weather": {
-  "temp": 37,
-  "desc": "Partly Cloudy",
-  "at": "2026-12-21T08:30:00Z",
+  "temp": 38,
+  "desc": "",
+  "at": "2026-12-21T08:54:00Z",
   "wind": "W 11 mph",
   "feels": 30
  }
