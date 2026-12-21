@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21T07:42:50Z",
+ "updated": "2026-12-21T07:56:08Z",
  "source": "buffaloairport.com",
  "dep": [
   {
@@ -471,6 +471,16 @@
    "sched": "2026-12-21T19:40:00Z",
    "est": "2026-12-21T19:40:00Z",
    "cancelled": false
+  },
+  {
+   "type": "passenger",
+   "code": "UA",
+   "flight": "UA 4291",
+   "city": "DC-Dulles",
+   "gate": "",
+   "sched": "2026-12-21T19:50:00Z",
+   "est": "2026-12-21T19:50:00Z",
+   "cancelled": false
   }
  ],
  "arr": [
@@ -751,7 +761,7 @@
    "city": "Dallas",
    "gate": "16",
    "sched": "2026-12-21T19:25:00Z",
-   "est": "2026-12-21T19:25:00Z",
+   "est": "2026-12-21T19:30:00Z",
    "cancelled": false
   }
  ],
@@ -781,7 +791,7 @@
    "live": true,
    "state": "enroute",
    "arr": "2026-12-21T13:53:00Z",
-   "miles": 267.8
+   "miles": 261.2
   },
   {
    "no": "64",
@@ -909,10 +919,10 @@
   }
  ],
  "weather": {
-  "temp": 41,
+  "temp": 39,
   "desc": "Cloudy",
-  "at": "2026-12-21T07:20:00Z",
-  "wind": "W 15 mph",
-  "feels": 33
+  "at": "2026-12-21T07:35:00Z",
+  "wind": "W 16 mph",
+  "feels": 30
  }
 }
