@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21T04:36:16Z",
+ "updated": "2026-12-21T04:49:38Z",
  "source": "buffaloairport.com",
  "dep": [
   {
@@ -481,7 +481,7 @@
    "city": "Miami",
    "gate": "3",
    "sched": "2026-12-21T04:49:00Z",
-   "est": "2026-12-21T04:37:00Z",
+   "est": "2026-12-21T04:38:00Z",
    "cancelled": false
   },
   {
@@ -491,7 +491,7 @@
    "city": "Baltimore",
    "gate": "15",
    "sched": "2026-12-21T04:50:00Z",
-   "est": "2026-12-21T05:05:00Z",
+   "est": "2026-12-21T04:56:00Z",
    "cancelled": false
   },
   {
@@ -501,7 +501,7 @@
    "city": "Atlanta",
    "gate": "22",
    "sched": "2026-12-21T04:55:00Z",
-   "est": "2026-12-21T04:43:00Z",
+   "est": "2026-12-21T04:44:00Z",
    "cancelled": false
   },
   {
@@ -511,7 +511,7 @@
    "city": "Orlando",
    "gate": "21",
    "sched": "2026-12-21T04:55:00Z",
-   "est": "2026-12-21T05:12:00Z",
+   "est": "2026-12-21T05:13:00Z",
    "cancelled": false
   },
   {
@@ -521,7 +521,7 @@
    "city": "Chicago-O'Hare",
    "gate": "4",
    "sched": "2026-12-21T04:56:00Z",
-   "est": "2026-12-21T04:31:00Z",
+   "est": "2026-12-21T04:35:00Z",
    "cancelled": false
   },
   {
@@ -723,6 +723,26 @@
    "sched": "2026-12-21T16:33:00Z",
    "est": "2026-12-21T16:25:00Z",
    "cancelled": false
+  },
+  {
+   "type": "passenger",
+   "code": "WN",
+   "flight": "WN 1374",
+   "city": "Baltimore",
+   "gate": "18",
+   "sched": "2026-12-21T16:40:00Z",
+   "est": "2026-12-21T16:40:00Z",
+   "cancelled": false
+  },
+  {
+   "type": "passenger",
+   "code": "AA",
+   "flight": "AA 3987",
+   "city": "DC-Reagan",
+   "gate": "",
+   "sched": "2026-12-21T16:48:00Z",
+   "est": "2026-12-21T16:48:00Z",
+   "cancelled": false
   }
  ],
  "trains": [
@@ -734,8 +754,8 @@
    "late": 0,
    "live": true,
    "state": "enroute",
-   "arr": "2026-12-21T05:29:00Z",
-   "miles": 59.1
+   "arr": "2026-12-21T05:23:00Z",
+   "miles": 51.4
   },
   {
    "no": "280",
@@ -762,7 +782,7 @@
    "live": true,
    "state": "enroute",
    "arr": "2026-12-21T13:53:00Z",
-   "miles": 420.1
+   "miles": 406.9
   },
   {
    "no": "64",
