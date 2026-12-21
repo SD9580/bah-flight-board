@@ -1,17 +1,7 @@
 {
- "updated": "2026-12-21T18:10:57Z",
+ "updated": "2026-12-21T18:24:33Z",
  "source": "buffaloairport.com",
  "dep": [
-  {
-   "type": "passenger",
-   "code": "AA",
-   "flight": "AA 5868",
-   "city": "Philadelphia",
-   "gate": "4",
-   "sched": "2026-12-21T16:24:00Z",
-   "est": "2026-12-21T16:10:00Z",
-   "cancelled": false
-  },
   {
    "type": "passenger",
    "code": "AA",
@@ -149,7 +139,7 @@
    "city": "Las Vegas",
    "gate": "18",
    "sched": "2026-12-21T19:40:00Z",
-   "est": "2026-12-21T19:46:00Z",
+   "est": "2026-12-21T19:47:00Z",
    "cancelled": false
   },
   {
@@ -349,7 +339,7 @@
    "city": "Chicago-Midway",
    "gate": "16",
    "sched": "2026-12-22T00:25:00Z",
-   "est": "2026-12-22T00:30:00Z",
+   "est": "2026-12-22T00:25:00Z",
    "cancelled": false
   },
   {
@@ -422,16 +412,6 @@
    "gate": "22",
    "sched": "2026-12-21T16:10:00Z",
    "est": "2026-12-21T16:33:00Z",
-   "cancelled": false
-  },
-  {
-   "type": "passenger",
-   "code": "B6",
-   "flight": "B6 715",
-   "city": "Boston",
-   "gate": "8",
-   "sched": "2026-12-21T16:15:00Z",
-   "est": "2026-12-21T16:00:00Z",
    "cancelled": false
   },
   {
@@ -531,7 +511,7 @@
    "city": "Nashville",
    "gate": "18",
    "sched": "2026-12-21T19:05:00Z",
-   "est": "2026-12-21T19:11:00Z",
+   "est": "2026-12-21T19:12:00Z",
    "cancelled": false
   },
   {
@@ -541,7 +521,7 @@
    "city": "DC-Dulles",
    "gate": "12",
    "sched": "2026-12-21T19:15:00Z",
-   "est": "2026-12-21T19:17:00Z",
+   "est": "2026-12-21T19:06:00Z",
    "cancelled": false
   },
   {
@@ -571,7 +551,7 @@
    "city": "Charlotte",
    "gate": "5",
    "sched": "2026-12-21T19:57:00Z",
-   "est": "2026-12-21T20:01:00Z",
+   "est": "2026-12-21T19:51:00Z",
    "cancelled": false
   },
   {
@@ -611,7 +591,7 @@
    "city": "Tampa",
    "gate": "18",
    "sched": "2026-12-21T20:55:00Z",
-   "est": "2026-12-21T20:50:00Z",
+   "est": "2026-12-21T20:55:00Z",
    "cancelled": false
   },
   {
@@ -741,7 +721,7 @@
    "city": "Baltimore",
    "gate": "16",
    "sched": "2026-12-21T23:50:00Z",
-   "est": "2026-12-21T23:55:00Z",
+   "est": "2026-12-21T23:50:00Z",
    "cancelled": false
   },
   {
@@ -1021,11 +1001,11 @@
    "name": "Maple Leaf",
    "to": "Toronto",
    "sched": "2026-12-21T20:19:00Z",
-   "late": 8,
+   "late": 10,
    "live": true,
    "state": "enroute",
-   "arr": "2026-12-21T20:25:00Z",
-   "miles": 133.6
+   "arr": "2026-12-21T20:27:00Z",
+   "miles": 129.8
   },
   {
    "no": "281",
@@ -1036,7 +1016,7 @@
    "live": true,
    "state": "enroute",
    "arr": "2026-12-21T23:34:00Z",
-   "miles": 253.5
+   "miles": 253.0
   },
   {
    "no": "283",
@@ -1046,7 +1026,8 @@
    "late": 2,
    "live": true,
    "state": "enroute",
-   "arr": "2026-12-22T02:21:00Z"
+   "arr": "2026-12-22T02:21:00Z",
+   "miles": 287.9
   },
   {
    "no": "49",
