@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21T07:02:49Z",
+ "updated": "2026-12-21T07:16:09Z",
  "source": "buffaloairport.com",
  "dep": [
   {
@@ -476,26 +476,6 @@
   },
   {
    "type": "passenger",
-   "code": "WN",
-   "flight": "WN 4611",
-   "city": "Orlando",
-   "gate": "21",
-   "sched": "2026-12-21T04:55:00Z",
-   "est": "2026-12-21T05:11:00Z",
-   "cancelled": false
-  },
-  {
-   "type": "passenger",
-   "code": "DL",
-   "flight": "DL 978",
-   "city": "Detroit",
-   "gate": "23",
-   "sched": "2026-12-21T05:01:00Z",
-   "est": "2026-12-21T05:06:00Z",
-   "cancelled": false
-  },
-  {
-   "type": "passenger",
    "code": "B6",
    "flight": "B6 492",
    "city": "Los Angeles",
@@ -733,6 +713,26 @@
    "sched": "2026-12-21T18:04:00Z",
    "est": "2026-12-21T18:04:00Z",
    "cancelled": false
+  },
+  {
+   "type": "passenger",
+   "code": "WN",
+   "flight": "WN 125",
+   "city": "Nashville",
+   "gate": "18",
+   "sched": "2026-12-21T19:05:00Z",
+   "est": "2026-12-21T19:05:00Z",
+   "cancelled": false
+  },
+  {
+   "type": "passenger",
+   "code": "UA",
+   "flight": "UA 4335",
+   "city": "DC-Dulles",
+   "gate": "",
+   "sched": "2026-12-21T19:15:00Z",
+   "est": "2026-12-21T19:15:00Z",
+   "cancelled": false
   }
  ],
  "trains": [
@@ -761,7 +761,7 @@
    "live": true,
    "state": "enroute",
    "arr": "2026-12-21T13:53:00Z",
-   "miles": 314.0
+   "miles": 301.8
   },
   {
    "no": "64",
