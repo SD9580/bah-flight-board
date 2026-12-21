@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21T03:03:18Z",
+ "updated": "2026-12-21T03:16:38Z",
  "source": "buffaloairport.com",
  "dep": [
   {
@@ -391,7 +391,7 @@
    "city": "Tampa",
    "gate": "19",
    "sched": "2026-12-21T03:35:00Z",
-   "est": "2026-12-21T03:14:00Z",
+   "est": "2026-12-21T03:16:00Z",
    "cancelled": false
   },
   {
@@ -401,7 +401,7 @@
    "city": "New York-LGA",
    "gate": "20",
    "sched": "2026-12-21T03:36:00Z",
-   "est": "2026-12-21T03:14:00Z",
+   "est": "2026-12-21T03:18:00Z",
    "cancelled": false
   },
   {
@@ -491,7 +491,7 @@
    "city": "Atlanta",
    "gate": "22",
    "sched": "2026-12-21T04:55:00Z",
-   "est": "2026-12-21T04:43:00Z",
+   "est": "2026-12-21T04:46:00Z",
    "cancelled": false
   },
   {
@@ -521,7 +521,7 @@
    "city": "Orlando",
    "gate": "11",
    "sched": "2026-12-21T04:56:00Z",
-   "est": "2026-12-21T05:03:00Z",
+   "est": "2026-12-21T04:57:00Z",
    "cancelled": false
   },
   {
@@ -531,7 +531,7 @@
    "city": "Detroit",
    "gate": "23",
    "sched": "2026-12-21T05:01:00Z",
-   "est": "2026-12-21T04:49:00Z",
+   "est": "2026-12-21T04:44:00Z",
    "cancelled": false
   },
   {
@@ -603,6 +603,26 @@
    "sched": "2026-12-21T14:59:00Z",
    "est": "2026-12-21T14:59:00Z",
    "cancelled": false
+  },
+  {
+   "type": "passenger",
+   "code": "WN",
+   "flight": "WN 1051",
+   "city": "Chicago-Midway",
+   "gate": "18",
+   "sched": "2026-12-21T15:05:00Z",
+   "est": "2026-12-21T15:05:00Z",
+   "cancelled": false
+  },
+  {
+   "type": "passenger",
+   "code": "B6",
+   "flight": "B6 2086",
+   "city": "Fort Lauderdale",
+   "gate": "7",
+   "sched": "2026-12-21T15:09:00Z",
+   "est": "2026-12-21T15:09:00Z",
+   "cancelled": false
   }
  ],
  "trains": [
@@ -615,7 +635,7 @@
    "live": true,
    "state": "enroute",
    "arr": "2026-12-21T05:29:00Z",
-   "miles": 133.0
+   "miles": 129.7
   },
   {
    "no": "280",
