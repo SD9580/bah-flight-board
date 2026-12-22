@@ -745,9 +745,9 @@
    "live": true,
    "state": "enroute",
    "arr": "2026-12-23T02:21:00Z",
-   "miles": 145.36,
-   "mph": 76.4,
-   "posAt": "2026-12-22T23:29:10Z"
+   "miles": 141.82,
+   "mph": 69.1,
+   "posAt": "2026-12-22T23:32:10Z"
   },
   {
    "no": "49",
@@ -758,9 +758,9 @@
    "live": true,
    "state": "enroute",
    "arr": "2026-12-23T05:29:00Z",
-   "miles": 255.63,
-   "mph": 90.5,
-   "posAt": "2026-12-22T23:25:40Z"
+   "miles": 252.88,
+   "mph": 0.1,
+   "posAt": "2026-12-22T23:32:10Z"
   },
   {
    "no": "280",
@@ -801,6 +801,14 @@
    "name": "Maple Leaf",
    "to": "Toronto",
    "sched": "2026-12-23T20:19:00Z",
+   "late": 0,
+   "live": false
+  },
+  {
+   "no": "281",
+   "name": "Empire Service",
+   "to": "Niagara Falls",
+   "sched": "2026-12-23T23:34:00Z",
    "late": 0,
    "live": false
   }
