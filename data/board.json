@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T04:12:01Z",
+ "updated": "2026-12-22T04:25:19Z",
  "source": "buffaloairport.com",
  "dep": [
   {
@@ -9,7 +9,7 @@
    "city": "Chicago-Midway",
    "gate": "16",
    "sched": "2026-12-22T00:25:00Z",
-   "est": "2026-12-22T04:10:00Z",
+   "est": "2026-12-22T04:22:00Z",
    "cancelled": false
   },
   {
@@ -311,6 +311,26 @@
    "sched": "2026-12-22T16:10:00Z",
    "est": "2026-12-22T16:10:00Z",
    "cancelled": false
+  },
+  {
+   "type": "passenger",
+   "code": "AA",
+   "flight": "AA 5868",
+   "city": "Philadelphia",
+   "gate": "6",
+   "sched": "2026-12-22T16:24:00Z",
+   "est": "2026-12-22T16:24:00Z",
+   "cancelled": false
+  },
+  {
+   "type": "passenger",
+   "code": "AA",
+   "flight": "AA 1203",
+   "city": "Charlotte",
+   "gate": "4",
+   "sched": "2026-12-22T16:25:00Z",
+   "est": "2026-12-22T16:25:00Z",
+   "cancelled": false
   }
  ],
  "arr": [
@@ -411,7 +431,7 @@
    "city": "Charlotte",
    "gate": "5",
    "sched": "2026-12-22T04:06:00Z",
-   "est": "2026-12-22T04:19:00Z",
+   "est": "2026-12-22T04:20:00Z",
    "cancelled": false
   },
   {
@@ -431,7 +451,7 @@
    "city": "New York-JFK",
    "gate": "25",
    "sched": "2026-12-22T04:10:00Z",
-   "est": "2026-12-22T05:20:00Z",
+   "est": "2026-12-22T05:26:00Z",
    "cancelled": false
   },
   {
@@ -441,7 +461,7 @@
    "city": "Chicago-O'Hare",
    "gate": "4",
    "sched": "2026-12-22T04:42:00Z",
-   "est": "2026-12-22T04:13:00Z",
+   "est": "2026-12-22T04:11:00Z",
    "cancelled": false
   },
   {
@@ -461,7 +481,7 @@
    "city": "Miami",
    "gate": "3",
    "sched": "2026-12-22T04:49:00Z",
-   "est": "2026-12-22T04:24:00Z",
+   "est": "2026-12-22T04:29:00Z",
    "cancelled": false
   },
   {
@@ -471,7 +491,7 @@
    "city": "Baltimore",
    "gate": "21",
    "sched": "2026-12-22T04:50:00Z",
-   "est": "2026-12-22T04:36:00Z",
+   "est": "2026-12-22T04:35:00Z",
    "cancelled": false
   },
   {
@@ -643,6 +663,36 @@
    "sched": "2026-12-22T16:10:00Z",
    "est": "2026-12-22T15:58:00Z",
    "cancelled": false
+  },
+  {
+   "type": "passenger",
+   "code": "AA",
+   "flight": "AA 3987",
+   "city": "DC-Reagan",
+   "gate": "5",
+   "sched": "2026-12-22T16:15:00Z",
+   "est": "2026-12-22T16:15:00Z",
+   "cancelled": false
+  },
+  {
+   "type": "passenger",
+   "code": "B6",
+   "flight": "B6 715",
+   "city": "Boston",
+   "gate": "7",
+   "sched": "2026-12-22T16:15:00Z",
+   "est": "2026-12-22T16:15:00Z",
+   "cancelled": false
+  },
+  {
+   "type": "passenger",
+   "code": "AA",
+   "flight": "AA 4395",
+   "city": "New York-LGA",
+   "gate": "6",
+   "sched": "2026-12-22T16:24:00Z",
+   "est": "2026-12-22T16:24:00Z",
+   "cancelled": false
   }
  ],
  "trains": [
@@ -651,13 +701,13 @@
    "name": "Lake Shore Limited",
    "to": "Chicago",
    "sched": "2026-12-22T05:39:00Z",
-   "late": 10,
+   "late": 6,
    "live": true,
    "state": "enroute",
-   "arr": "2026-12-22T05:45:00Z",
-   "miles": 93.76,
-   "mph": 70.3,
-   "posAt": "2026-12-22T04:07:40Z"
+   "arr": "2026-12-22T05:41:00Z",
+   "miles": 79.17,
+   "mph": 69.4,
+   "posAt": "2026-12-22T04:22:40Z"
   },
   {
    "no": "280",
@@ -684,9 +734,9 @@
    "live": true,
    "state": "enroute",
    "arr": "2026-12-22T13:53:00Z",
-   "miles": 454.52,
-   "mph": 29.2,
-   "posAt": "2026-12-22T04:07:40Z"
+   "miles": 441.1,
+   "mph": 79.0,
+   "posAt": "2026-12-22T04:22:40Z"
   },
   {
    "no": "64",
