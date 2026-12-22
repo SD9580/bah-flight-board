@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T13:45:24Z",
+ "updated": "2026-12-22T13:58:47Z",
  "source": "buffaloairport.com",
  "dep": [
   {
@@ -59,7 +59,7 @@
    "city": "Baltimore",
    "gate": "15",
    "sched": "2026-12-22T13:10:00Z",
-   "est": "2026-12-22T13:40:00Z",
+   "est": "2026-12-22T14:30:00Z",
    "cancelled": false
   },
   {
@@ -89,7 +89,7 @@
    "city": "Boston",
    "gate": "8",
    "sched": "2026-12-22T14:00:00Z",
-   "est": "2026-12-22T14:00:00Z",
+   "est": "2026-12-22T13:51:00Z",
    "cancelled": false
   },
   {
@@ -379,7 +379,7 @@
    "city": "Dallas",
    "gate": "18",
    "sched": "2026-12-22T21:10:00Z",
-   "est": "2026-12-22T21:10:00Z",
+   "est": "2026-12-22T21:15:00Z",
    "cancelled": false
   },
   {
@@ -641,7 +641,7 @@
    "city": "Chicago-Midway",
    "gate": "16",
    "sched": "2026-12-22T15:05:00Z",
-   "est": "2026-12-22T14:49:00Z",
+   "est": "2026-12-22T14:54:00Z",
    "cancelled": false
   },
   {
@@ -661,7 +661,7 @@
    "city": "Chicago-O'Hare",
    "gate": "6",
    "sched": "2026-12-22T15:17:00Z",
-   "est": "2026-12-22T15:06:00Z",
+   "est": "2026-12-22T14:54:00Z",
    "cancelled": false
   },
   {
@@ -671,7 +671,7 @@
    "city": "Charlotte",
    "gate": "5",
    "sched": "2026-12-22T15:40:00Z",
-   "est": "2026-12-22T15:41:00Z",
+   "est": "2026-12-22T15:37:00Z",
    "cancelled": false
   },
   {
@@ -741,7 +741,7 @@
    "city": "Detroit",
    "gate": "25",
    "sched": "2026-12-22T16:27:00Z",
-   "est": "2026-12-22T16:27:00Z",
+   "est": "2026-12-22T16:05:00Z",
    "cancelled": false
   },
   {
@@ -781,7 +781,7 @@
    "city": "Fort Myers",
    "gate": "18",
    "sched": "2026-12-22T17:00:00Z",
-   "est": "2026-12-22T16:48:00Z",
+   "est": "2026-12-22T16:35:00Z",
    "cancelled": false
   },
   {
@@ -871,7 +871,7 @@
    "city": "Chicago-Midway",
    "gate": "18",
    "sched": "2026-12-22T20:35:00Z",
-   "est": "2026-12-22T20:35:00Z",
+   "est": "2026-12-22T20:40:00Z",
    "cancelled": false
   },
   {
@@ -911,7 +911,7 @@
    "city": "Orlando",
    "gate": "16",
    "sched": "2026-12-22T21:55:00Z",
-   "est": "2026-12-22T21:55:00Z",
+   "est": "2026-12-22T21:59:00Z",
    "cancelled": false
   },
   {
@@ -1082,6 +1082,16 @@
    "gate": "7",
    "sched": "2026-12-23T01:43:00Z",
    "est": "2026-12-23T01:43:00Z",
+   "cancelled": false
+  },
+  {
+   "type": "passenger",
+   "code": "UA",
+   "flight": "UA 6043",
+   "city": "Chicago-O'Hare",
+   "gate": "10",
+   "sched": "2026-12-23T01:47:00Z",
+   "est": "2026-12-23T01:47:00Z",
    "cancelled": false
   }
  ],
