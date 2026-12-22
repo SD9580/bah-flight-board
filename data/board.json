@@ -1,17 +1,7 @@
 {
- "updated": "2026-12-22T01:58:33Z",
+ "updated": "2026-12-22T02:11:48Z",
  "source": "buffaloairport.com",
  "dep": [
-  {
-   "type": "passenger",
-   "code": "DL",
-   "flight": "DL 2050",
-   "city": "Atlanta",
-   "gate": "22",
-   "sched": "2026-12-21T23:59:00Z",
-   "est": "2026-12-21T23:53:00Z",
-   "cancelled": false
-  },
   {
    "type": "passenger",
    "code": "WN",
@@ -39,7 +29,7 @@
    "city": "Charlotte",
    "gate": "5",
    "sched": "2026-12-22T00:47:00Z",
-   "est": "2026-12-22T01:50:00Z",
+   "est": "2026-12-22T02:05:00Z",
    "cancelled": false
   },
   {
@@ -301,6 +291,16 @@
    "sched": "2026-12-22T13:35:00Z",
    "est": "2026-12-22T13:35:00Z",
    "cancelled": false
+  },
+  {
+   "type": "passenger",
+   "code": "B6",
+   "flight": "B6 216",
+   "city": "Boston",
+   "gate": "8",
+   "sched": "2026-12-22T14:00:00Z",
+   "est": "2026-12-22T14:00:00Z",
+   "cancelled": false
   }
  ],
  "arr": [
@@ -401,7 +401,7 @@
    "city": "Boston",
    "gate": "2",
    "sched": "2026-12-22T02:58:00Z",
-   "est": "2026-12-22T02:54:00Z",
+   "est": "2026-12-22T02:51:00Z",
    "cancelled": false
   },
   {
@@ -421,7 +421,7 @@
    "city": "New York-LGA",
    "gate": "1",
    "sched": "2026-12-22T03:07:00Z",
-   "est": "2026-12-22T02:53:00Z",
+   "est": "2026-12-22T02:52:00Z",
    "cancelled": false
   },
   {
@@ -431,7 +431,7 @@
    "city": "Tampa",
    "gate": "18",
    "sched": "2026-12-22T03:35:00Z",
-   "est": "2026-12-22T03:50:00Z",
+   "est": "2026-12-22T03:51:00Z",
    "cancelled": false
   },
   {
@@ -461,7 +461,7 @@
    "city": "Dallas/Ft Worth",
    "gate": "6",
    "sched": "2026-12-22T03:47:00Z",
-   "est": "2026-12-22T05:00:00Z",
+   "est": "2026-12-22T05:15:00Z",
    "cancelled": false
   },
   {
@@ -615,9 +615,9 @@
    "live": true,
    "state": "enroute",
    "arr": "2026-12-22T02:31:00Z",
-   "miles": 23.67,
-   "mph": 65.6,
-   "posAt": "2026-12-22T02:07:41Z"
+   "miles": 19.9,
+   "mph": 78.3,
+   "posAt": "2026-12-22T02:10:40Z"
   },
   {
    "no": "49",
@@ -628,9 +628,9 @@
    "live": true,
    "state": "enroute",
    "arr": "2026-12-22T05:29:00Z",
-   "miles": 168.58,
-   "mph": 76.7,
-   "posAt": "2026-12-22T02:07:41Z"
+   "miles": 165.01,
+   "mph": 69.7,
+   "posAt": "2026-12-22T02:10:40Z"
   },
   {
    "no": "280",
@@ -768,10 +768,10 @@
   }
  ],
  "weather": {
-  "temp": 36,
-  "desc": "Mostly Clear",
-  "at": "2026-12-22T01:20:00Z",
-  "wind": "W 9 mph",
-  "feels": 29
+  "temp": 34,
+  "desc": "",
+  "at": "2026-12-22T01:55:00Z",
+  "wind": "W 8 mph",
+  "feels": 27
  }
 }
