@@ -1,17 +1,7 @@
 {
- "updated": "2026-12-22T23:45:51Z",
+ "updated": "2026-12-22T23:59:23Z",
  "source": "buffaloairport.com",
  "dep": [
-  {
-   "type": "passenger",
-   "code": "UA",
-   "flight": "UA 4418",
-   "city": "Newark",
-   "gate": "10",
-   "sched": "2026-12-22T21:47:00Z",
-   "est": "2026-12-22T21:39:00Z",
-   "cancelled": false
-  },
   {
    "type": "passenger",
    "code": "UA",
@@ -49,7 +39,7 @@
    "city": "New York-LGA",
    "gate": "23",
    "sched": "2026-12-22T22:59:00Z",
-   "est": "2026-12-22T23:38:00Z",
+   "est": "2026-12-22T23:44:00Z",
    "cancelled": false
   },
   {
@@ -326,16 +316,6 @@
  "arr": [
   {
    "type": "passenger",
-   "code": "UA",
-   "flight": "UA 5380",
-   "city": "Chicago-O'Hare",
-   "gate": "12",
-   "sched": "2026-12-22T21:54:00Z",
-   "est": "2026-12-22T21:33:00Z",
-   "cancelled": false
-  },
-  {
-   "type": "passenger",
    "code": "WN",
    "flight": "WN 1481",
    "city": "Orlando",
@@ -431,7 +411,7 @@
    "city": "Charlotte",
    "gate": "5",
    "sched": "2026-12-22T23:47:00Z",
-   "est": "2026-12-22T23:54:00Z",
+   "est": "2026-12-22T23:53:00Z",
    "cancelled": false
   },
   {
@@ -451,7 +431,7 @@
    "city": "New York-JFK",
    "gate": "7",
    "sched": "2026-12-22T23:58:00Z",
-   "est": "2026-12-23T00:13:00Z",
+   "est": "2026-12-23T00:18:00Z",
    "cancelled": false
   },
   {
@@ -471,7 +451,7 @@
    "city": "Chicago-O'Hare",
    "gate": "4",
    "sched": "2026-12-23T00:12:00Z",
-   "est": "2026-12-22T23:56:00Z",
+   "est": "2026-12-22T23:55:00Z",
    "cancelled": false
   },
   {
@@ -717,16 +697,6 @@
  ],
  "trains": [
   {
-   "no": "281",
-   "name": "Empire Service",
-   "to": "Niagara Falls",
-   "sched": "2026-12-22T23:34:00Z",
-   "late": 0,
-   "live": true,
-   "state": "station",
-   "arr": "2026-12-22T23:22:00Z"
-  },
-  {
    "no": "283",
    "name": "Empire Service",
    "to": "Niagara Falls",
@@ -735,9 +705,9 @@
    "live": true,
    "state": "enroute",
    "arr": "2026-12-23T02:21:00Z",
-   "miles": 134.2,
-   "mph": 31.6,
-   "posAt": "2026-12-22T23:44:11Z"
+   "miles": 129.77,
+   "mph": 0.0,
+   "posAt": "2026-12-22T23:56:10Z"
   },
   {
    "no": "49",
@@ -748,9 +718,9 @@
    "live": true,
    "state": "enroute",
    "arr": "2026-12-23T05:29:00Z",
-   "miles": 252.06,
-   "mph": 80.2,
-   "posAt": "2026-12-22T23:41:10Z"
+   "miles": 254.37,
+   "mph": 43.3,
+   "posAt": "2026-12-22T23:55:10Z"
   },
   {
    "no": "280",
