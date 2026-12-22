@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T00:52:08Z",
+ "updated": "2026-12-22T01:05:28Z",
  "source": "buffaloairport.com",
  "dep": [
   {
@@ -109,7 +109,7 @@
    "city": "DC-Reagan",
    "gate": "6",
    "sched": "2026-12-22T00:52:00Z",
-   "est": "2026-12-22T00:52:00Z",
+   "est": "2026-12-22T00:51:00Z",
    "cancelled": false
   },
   {
@@ -129,7 +129,7 @@
    "city": "New York-JFK",
    "gate": "7",
    "sched": "2026-12-22T01:00:00Z",
-   "est": "2026-12-22T01:00:00Z",
+   "est": "2026-12-22T00:53:00Z",
    "cancelled": false
   },
   {
@@ -336,26 +336,6 @@
  "arr": [
   {
    "type": "passenger",
-   "code": "DL",
-   "flight": "DL 2050",
-   "city": "Atlanta",
-   "gate": "22",
-   "sched": "2026-12-21T22:54:00Z",
-   "est": "2026-12-21T22:53:00Z",
-   "cancelled": false
-  },
-  {
-   "type": "passenger",
-   "code": "WN",
-   "flight": "WN 854",
-   "city": "Phoenix",
-   "gate": "18",
-   "sched": "2026-12-21T23:00:00Z",
-   "est": "2026-12-21T23:02:00Z",
-   "cancelled": false
-  },
-  {
-   "type": "passenger",
    "code": "AA",
    "flight": "AA 5853",
    "city": "Philadelphia",
@@ -371,7 +351,7 @@
    "city": "Charlotte",
    "gate": "5",
    "sched": "2026-12-21T23:50:00Z",
-   "est": "2026-12-22T00:41:00Z",
+   "est": "2026-12-22T00:49:00Z",
    "cancelled": false
   },
   {
@@ -481,7 +461,7 @@
    "city": "Boston",
    "gate": "2",
    "sched": "2026-12-22T02:58:00Z",
-   "est": "2026-12-22T02:41:00Z",
+   "est": "2026-12-22T02:36:00Z",
    "cancelled": false
   },
   {
@@ -641,7 +621,7 @@
    "city": "Orlando",
    "gate": "11",
    "sched": "2026-12-22T04:56:00Z",
-   "est": "2026-12-22T05:10:00Z",
+   "est": "2026-12-22T05:09:00Z",
    "cancelled": false
   },
   {
@@ -663,6 +643,16 @@
    "sched": "2026-12-22T12:25:00Z",
    "est": "2026-12-22T12:25:00Z",
    "cancelled": false
+  },
+  {
+   "type": "passenger",
+   "code": "WN",
+   "flight": "WN 1316",
+   "city": "Baltimore",
+   "gate": "16",
+   "sched": "2026-12-22T12:55:00Z",
+   "est": "2026-12-22T12:55:00Z",
+   "cancelled": false
   }
  ],
  "trains": [
@@ -675,9 +665,9 @@
    "live": true,
    "state": "enroute",
    "arr": "2026-12-22T02:21:00Z",
-   "miles": 83.75,
-   "mph": 71.3,
-   "posAt": "2026-12-22T00:49:41Z"
+   "miles": 71.61,
+   "mph": 77.0,
+   "posAt": "2026-12-22T01:01:41Z"
   },
   {
    "no": "49",
@@ -688,9 +678,9 @@
    "live": true,
    "state": "enroute",
    "arr": "2026-12-22T05:29:00Z",
-   "miles": 234.69,
-   "mph": 40.1,
-   "posAt": "2026-12-22T00:50:10Z"
+   "miles": 223.3,
+   "mph": 49.6,
+   "posAt": "2026-12-22T01:02:10Z"
   },
   {
    "no": "280",
@@ -830,7 +820,7 @@
  "weather": {
   "temp": 36,
   "desc": "Mostly Clear",
-  "at": "2026-12-22T00:05:00Z",
+  "at": "2026-12-22T00:50:00Z",
   "wind": "W 10 mph",
   "feels": 28
  }
