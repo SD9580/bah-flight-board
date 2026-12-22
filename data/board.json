@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T02:38:23Z",
+ "updated": "2026-12-22T02:51:43Z",
  "source": "buffaloairport.com",
  "dep": [
   {
@@ -10,16 +10,6 @@
    "gate": "16",
    "sched": "2026-12-22T00:25:00Z",
    "est": "2026-12-22T03:56:00Z",
-   "cancelled": false
-  },
-  {
-   "type": "passenger",
-   "code": "AA",
-   "flight": "AA 6308",
-   "city": "Chicago-O'Hare",
-   "gate": "4",
-   "sched": "2026-12-22T00:43:00Z",
-   "est": "2026-12-22T00:33:00Z",
    "cancelled": false
   },
   {
@@ -316,16 +306,6 @@
  "arr": [
   {
    "type": "passenger",
-   "code": "AA",
-   "flight": "AA 799",
-   "city": "Charlotte",
-   "gate": "5",
-   "sched": "2026-12-21T23:50:00Z",
-   "est": "2026-12-22T00:49:00Z",
-   "cancelled": false
-  },
-  {
-   "type": "passenger",
    "code": "B6",
    "flight": "B6 866",
    "city": "Fort Lauderdale",
@@ -361,7 +341,7 @@
    "city": "San Juan",
    "gate": "9",
    "sched": "2026-12-22T02:47:00Z",
-   "est": "2026-12-22T02:45:00Z",
+   "est": "2026-12-22T02:50:00Z",
    "cancelled": false
   },
   {
@@ -371,7 +351,7 @@
    "city": "Boston",
    "gate": "2",
    "sched": "2026-12-22T02:58:00Z",
-   "est": "2026-12-22T02:52:00Z",
+   "est": "2026-12-22T02:53:00Z",
    "cancelled": false
   },
   {
@@ -391,7 +371,7 @@
    "city": "New York-LGA",
    "gate": "1",
    "sched": "2026-12-22T03:07:00Z",
-   "est": "2026-12-22T02:53:00Z",
+   "est": "2026-12-22T02:49:00Z",
    "cancelled": false
   },
   {
@@ -441,7 +421,7 @@
    "city": "Charlotte",
    "gate": "5",
    "sched": "2026-12-22T04:06:00Z",
-   "est": "2026-12-22T04:03:00Z",
+   "est": "2026-12-22T04:17:00Z",
    "cancelled": false
   },
   {
@@ -451,7 +431,7 @@
    "city": "Newark",
    "gate": "14",
    "sched": "2026-12-22T04:09:00Z",
-   "est": "2026-12-22T04:08:00Z",
+   "est": "2026-12-22T03:47:00Z",
    "cancelled": false
   },
   {
@@ -471,7 +451,7 @@
    "city": "Chicago-O'Hare",
    "gate": "4",
    "sched": "2026-12-22T04:42:00Z",
-   "est": "2026-12-22T04:14:00Z",
+   "est": "2026-12-22T04:09:00Z",
    "cancelled": false
   },
   {
@@ -491,7 +471,7 @@
    "city": "Miami",
    "gate": "3",
    "sched": "2026-12-22T04:49:00Z",
-   "est": "2026-12-22T04:27:00Z",
+   "est": "2026-12-22T04:24:00Z",
    "cancelled": false
   },
   {
@@ -511,7 +491,7 @@
    "city": "Atlanta",
    "gate": "22",
    "sched": "2026-12-22T04:55:00Z",
-   "est": "2026-12-22T05:27:00Z",
+   "est": "2026-12-22T05:23:00Z",
    "cancelled": false
   },
   {
@@ -531,7 +511,7 @@
    "city": "Orlando",
    "gate": "11",
    "sched": "2026-12-22T04:56:00Z",
-   "est": "2026-12-22T05:07:00Z",
+   "est": "2026-12-22T05:05:00Z",
    "cancelled": false
   },
   {
@@ -573,19 +553,29 @@
    "sched": "2026-12-22T13:40:00Z",
    "est": "2026-12-22T13:40:00Z",
    "cancelled": false
+  },
+  {
+   "type": "passenger",
+   "code": "UA",
+   "flight": "UA 4633",
+   "city": "Chicago-O'Hare",
+   "gate": "",
+   "sched": "2026-12-22T14:43:00Z",
+   "est": "2026-12-22T14:43:00Z",
+   "cancelled": false
+  },
+  {
+   "type": "passenger",
+   "code": "UA",
+   "flight": "UA 4322",
+   "city": "DC-Dulles",
+   "gate": "",
+   "sched": "2026-12-22T14:45:00Z",
+   "est": "2026-12-22T14:45:00Z",
+   "cancelled": false
   }
  ],
  "trains": [
-  {
-   "no": "283",
-   "name": "Empire Service",
-   "to": "Niagara Falls",
-   "sched": "2026-12-22T02:21:00Z",
-   "late": 8,
-   "live": true,
-   "state": "departed",
-   "arr": "2026-12-22T02:25:00Z"
-  },
   {
    "no": "49",
    "name": "Lake Shore Limited",
@@ -595,9 +585,9 @@
    "live": true,
    "state": "enroute",
    "arr": "2026-12-22T05:29:00Z",
-   "miles": 138.84,
-   "mph": 77.6,
-   "posAt": "2026-12-22T02:34:40Z"
+   "miles": 129.8,
+   "mph": 15.7,
+   "posAt": "2026-12-22T02:46:40Z"
   },
   {
    "no": "280",
