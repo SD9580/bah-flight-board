@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T00:12:06Z",
+ "updated": "2026-12-22T00:25:22Z",
  "source": "buffaloairport.com",
  "dep": [
   {
@@ -351,19 +351,19 @@
    "sched": "2026-12-22T12:03:00Z",
    "est": "2026-12-22T12:03:00Z",
    "cancelled": false
+  },
+  {
+   "type": "passenger",
+   "code": "WN",
+   "flight": "WN 845",
+   "city": "Chicago-Midway",
+   "gate": "16",
+   "sched": "2026-12-22T12:20:00Z",
+   "est": "2026-12-22T12:20:00Z",
+   "cancelled": false
   }
  ],
  "arr": [
-  {
-   "type": "passenger",
-   "code": "F9",
-   "flight": "F9 1408",
-   "city": "Atlanta",
-   "gate": "3",
-   "sched": "2026-12-21T22:17:00Z",
-   "est": "2026-12-21T22:23:00Z",
-   "cancelled": false
-  },
   {
    "type": "passenger",
    "code": "DL",
@@ -491,7 +491,7 @@
    "city": "DC-Reagan",
    "gate": "6",
    "sched": "2026-12-22T00:22:00Z",
-   "est": "2026-12-22T00:21:00Z",
+   "est": "2026-12-22T00:23:00Z",
    "cancelled": false
   },
   {
@@ -511,7 +511,7 @@
    "city": "Chicago-O'Hare",
    "gate": "10",
    "sched": "2026-12-22T01:47:00Z",
-   "est": "2026-12-22T01:42:00Z",
+   "est": "2026-12-22T01:57:00Z",
    "cancelled": false
   },
   {
@@ -561,7 +561,7 @@
    "city": "New York-LGA",
    "gate": "1",
    "sched": "2026-12-22T03:07:00Z",
-   "est": "2026-12-22T03:07:00Z",
+   "est": "2026-12-22T02:52:00Z",
    "cancelled": false
   },
   {
@@ -571,7 +571,7 @@
    "city": "Tampa",
    "gate": "15",
    "sched": "2026-12-22T03:35:00Z",
-   "est": "2026-12-22T03:53:00Z",
+   "est": "2026-12-22T04:00:00Z",
    "cancelled": false
   },
   {
@@ -591,7 +591,7 @@
    "city": "Denver",
    "gate": "12",
    "sched": "2026-12-22T03:45:00Z",
-   "est": "2026-12-22T03:20:00Z",
+   "est": "2026-12-22T03:19:00Z",
    "cancelled": false
   },
   {
@@ -713,6 +713,16 @@
    "sched": "2026-12-22T05:01:00Z",
    "est": "2026-12-22T04:59:00Z",
    "cancelled": false
+  },
+  {
+   "type": "passenger",
+   "code": "B6",
+   "flight": "B6 492",
+   "city": "Los Angeles",
+   "gate": "8",
+   "sched": "2026-12-22T12:25:00Z",
+   "est": "2026-12-22T12:25:00Z",
+   "cancelled": false
   }
  ],
  "trains": [
@@ -725,9 +735,9 @@
    "live": true,
    "state": "enroute",
    "arr": "2026-12-22T02:21:00Z",
-   "miles": 127.46,
-   "mph": 59.1,
-   "posAt": "2026-12-22T00:07:41Z"
+   "miles": 109.08,
+   "mph": 76.5,
+   "posAt": "2026-12-22T00:22:40Z"
   },
   {
    "no": "49",
@@ -738,9 +748,9 @@
    "live": true,
    "state": "enroute",
    "arr": "2026-12-22T05:29:00Z",
-   "miles": 253.49,
-   "mph": 23.1,
-   "posAt": "2026-12-22T00:07:40Z"
+   "miles": 244.86,
+   "mph": 77.3,
+   "posAt": "2026-12-22T00:23:10Z"
   },
   {
    "no": "280",
@@ -878,10 +888,10 @@
   }
  ],
  "weather": {
-  "temp": 37,
+  "temp": 36,
   "desc": "Mostly Clear",
-  "at": "2026-12-21T23:15:00Z",
-  "wind": "W 13 mph",
-  "feels": 29
+  "at": "2026-12-22T00:05:00Z",
+  "wind": "W 10 mph",
+  "feels": 28
  }
 }
