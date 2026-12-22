@@ -795,9 +795,9 @@
    "live": true,
    "state": "enroute",
    "arr": "2026-12-22T23:34:00Z",
-   "miles": 171.74,
-   "mph": 76.5,
-   "posAt": "2026-12-22T20:14:10Z"
+   "miles": 168.68,
+   "mph": 76.2,
+   "posAt": "2026-12-22T20:17:10Z"
   },
   {
    "no": "283",
@@ -808,9 +808,9 @@
    "live": true,
    "state": "enroute",
    "arr": "2026-12-23T02:21:00Z",
-   "miles": 251.67,
-   "mph": 90.0,
-   "posAt": "2026-12-22T20:14:10Z"
+   "miles": 252.95,
+   "mph": 83.2,
+   "posAt": "2026-12-22T20:17:10Z"
   },
   {
    "no": "49",
@@ -853,6 +853,14 @@
    "name": "Maple Leaf",
    "to": "New York",
    "sched": "2026-12-23T17:40:00Z",
+   "late": 0,
+   "live": false
+  },
+  {
+   "no": "63",
+   "name": "Maple Leaf",
+   "to": "Toronto",
+   "sched": "2026-12-23T20:19:00Z",
    "late": 0,
    "live": false
   }
