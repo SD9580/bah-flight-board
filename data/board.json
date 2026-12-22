@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T14:25:23Z",
+ "updated": "2026-12-22T14:38:40Z",
  "source": "buffaloairport.com",
  "dep": [
   {
@@ -9,7 +9,7 @@
    "city": "Baltimore",
    "gate": "15",
    "sched": "2026-12-22T13:10:00Z",
-   "est": "2026-12-22T14:30:00Z",
+   "est": "2026-12-22T14:36:00Z",
    "cancelled": false
   },
   {
@@ -329,7 +329,7 @@
    "city": "Dallas",
    "gate": "18",
    "sched": "2026-12-22T21:10:00Z",
-   "est": "2026-12-22T21:15:00Z",
+   "est": "2026-12-22T21:22:00Z",
    "cancelled": false
   },
   {
@@ -526,16 +526,6 @@
  "arr": [
   {
    "type": "passenger",
-   "code": "B6",
-   "flight": "B6 492",
-   "city": "Los Angeles",
-   "gate": "8",
-   "sched": "2026-12-22T12:25:00Z",
-   "est": "2026-12-22T12:32:00Z",
-   "cancelled": false
-  },
-  {
-   "type": "passenger",
    "code": "WN",
    "flight": "WN 1316",
    "city": "Baltimore",
@@ -611,7 +601,7 @@
    "city": "Chicago-O'Hare",
    "gate": "6",
    "sched": "2026-12-22T15:17:00Z",
-   "est": "2026-12-22T14:55:00Z",
+   "est": "2026-12-22T14:54:00Z",
    "cancelled": false
   },
   {
@@ -681,7 +671,7 @@
    "city": "New York-LGA",
    "gate": "4",
    "sched": "2026-12-22T16:24:00Z",
-   "est": "2026-12-22T15:45:00Z",
+   "est": "2026-12-22T15:44:00Z",
    "cancelled": false
   },
   {
@@ -691,7 +681,7 @@
    "city": "Detroit",
    "gate": "25",
    "sched": "2026-12-22T16:27:00Z",
-   "est": "2026-12-22T16:05:00Z",
+   "est": "2026-12-22T16:07:00Z",
    "cancelled": false
   },
   {
@@ -821,7 +811,7 @@
    "city": "Chicago-Midway",
    "gate": "18",
    "sched": "2026-12-22T20:35:00Z",
-   "est": "2026-12-22T20:40:00Z",
+   "est": "2026-12-22T20:47:00Z",
    "cancelled": false
   },
   {
@@ -1043,19 +1033,19 @@
    "sched": "2026-12-23T01:47:00Z",
    "est": "2026-12-23T01:47:00Z",
    "cancelled": false
+  },
+  {
+   "type": "passenger",
+   "code": "WN",
+   "flight": "WN 4340",
+   "city": "Chicago-Midway",
+   "gate": "",
+   "sched": "2026-12-23T02:35:00Z",
+   "est": "2026-12-23T02:35:00Z",
+   "cancelled": false
   }
  ],
  "trains": [
-  {
-   "no": "48",
-   "name": "Lake Shore Limited",
-   "to": "New York",
-   "sched": "2026-12-22T14:05:00Z",
-   "late": 7,
-   "live": true,
-   "state": "departed",
-   "arr": "2026-12-22T13:51:00Z"
-  },
   {
    "no": "64",
    "name": "Maple Leaf",
@@ -1065,9 +1055,9 @@
    "live": true,
    "state": "enroute",
    "arr": "2026-12-22T17:36:00Z",
-   "miles": 61.36,
-   "mph": 28.6,
-   "posAt": "2026-12-22T14:20:40Z"
+   "miles": 53.53,
+   "mph": 62.3,
+   "posAt": "2026-12-22T14:33:40Z"
   },
   {
    "no": "63",
@@ -1078,9 +1068,9 @@
    "live": true,
    "state": "enroute",
    "arr": "2026-12-22T20:19:00Z",
-   "miles": 254.73,
-   "mph": 0.0,
-   "posAt": "2026-12-22T14:22:40Z"
+   "miles": 253.47,
+   "mph": 106.0,
+   "posAt": "2026-12-22T14:35:10Z"
   },
   {
    "no": "281",
