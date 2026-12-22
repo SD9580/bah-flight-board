@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T06:51:39Z",
+ "updated": "2026-12-22T07:04:58Z",
  "source": "buffaloairport.com",
  "dep": [
   {
@@ -441,6 +441,16 @@
    "sched": "2026-12-22T18:38:00Z",
    "est": "2026-12-22T18:38:00Z",
    "cancelled": false
+  },
+  {
+   "type": "passenger",
+   "code": "B6",
+   "flight": "B6 1085",
+   "city": "Orlando",
+   "gate": "8",
+   "sched": "2026-12-22T18:55:00Z",
+   "est": "2026-12-22T18:55:00Z",
+   "cancelled": false
   }
  ],
  "arr": [
@@ -472,36 +482,6 @@
    "gate": "22",
    "sched": "2026-12-22T04:55:00Z",
    "est": "2026-12-22T05:22:00Z",
-   "cancelled": false
-  },
-  {
-   "type": "passenger",
-   "code": "WN",
-   "flight": "WN 4611",
-   "city": "Orlando",
-   "gate": "16",
-   "sched": "2026-12-22T04:55:00Z",
-   "est": "2026-12-22T04:41:00Z",
-   "cancelled": false
-  },
-  {
-   "type": "passenger",
-   "code": "B6",
-   "flight": "B6 1586",
-   "city": "Orlando",
-   "gate": "11",
-   "sched": "2026-12-22T04:56:00Z",
-   "est": "2026-12-22T05:03:00Z",
-   "cancelled": false
-  },
-  {
-   "type": "passenger",
-   "code": "DL",
-   "flight": "DL 978",
-   "city": "Detroit",
-   "gate": "23",
-   "sched": "2026-12-22T05:01:00Z",
-   "est": "2026-12-22T04:47:00Z",
    "cancelled": false
   },
   {
@@ -761,9 +741,9 @@
    "live": true,
    "state": "enroute",
    "arr": "2026-12-22T13:53:00Z",
-   "miles": 327.82,
-   "mph": 79.0,
-   "posAt": "2026-12-22T06:49:39Z"
+   "miles": 314.51,
+   "mph": 26.2,
+   "posAt": "2026-12-22T07:01:39Z"
   },
   {
    "no": "64",
