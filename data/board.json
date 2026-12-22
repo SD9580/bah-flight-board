@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T02:11:48Z",
+ "updated": "2026-12-22T02:25:05Z",
  "source": "buffaloairport.com",
  "dep": [
   {
@@ -301,6 +301,16 @@
    "sched": "2026-12-22T14:00:00Z",
    "est": "2026-12-22T14:00:00Z",
    "cancelled": false
+  },
+  {
+   "type": "passenger",
+   "code": "WN",
+   "flight": "WN 1331",
+   "city": "Fort Myers",
+   "gate": "15",
+   "sched": "2026-12-22T14:20:00Z",
+   "est": "2026-12-22T14:20:00Z",
+   "cancelled": false
   }
  ],
  "arr": [
@@ -312,46 +322,6 @@
    "gate": "5",
    "sched": "2026-12-21T23:50:00Z",
    "est": "2026-12-22T00:49:00Z",
-   "cancelled": false
-  },
-  {
-   "type": "passenger",
-   "code": "UA",
-   "flight": "UA 4823",
-   "city": "DC-Dulles",
-   "gate": "12",
-   "sched": "2026-12-22T00:05:00Z",
-   "est": "2026-12-22T00:12:00Z",
-   "cancelled": false
-  },
-  {
-   "type": "passenger",
-   "code": "AA",
-   "flight": "AA 6308",
-   "city": "Chicago-O'Hare",
-   "gate": "4",
-   "sched": "2026-12-22T00:12:00Z",
-   "est": "2026-12-21T23:44:00Z",
-   "cancelled": false
-  },
-  {
-   "type": "passenger",
-   "code": "B6",
-   "flight": "B6 415",
-   "city": "Boston",
-   "gate": "8",
-   "sched": "2026-12-22T00:12:00Z",
-   "est": "2026-12-21T23:57:00Z",
-   "cancelled": false
-  },
-  {
-   "type": "passenger",
-   "code": "AA",
-   "flight": "AA 3956",
-   "city": "DC-Reagan",
-   "gate": "6",
-   "sched": "2026-12-22T00:22:00Z",
-   "est": "2026-12-22T00:23:00Z",
    "cancelled": false
   },
   {
@@ -471,7 +441,7 @@
    "city": "Charlotte",
    "gate": "5",
    "sched": "2026-12-22T04:06:00Z",
-   "est": "2026-12-22T04:06:00Z",
+   "est": "2026-12-22T04:03:00Z",
    "cancelled": false
   },
   {
@@ -551,7 +521,7 @@
    "city": "Orlando",
    "gate": "16",
    "sched": "2026-12-22T04:55:00Z",
-   "est": "2026-12-22T04:50:00Z",
+   "est": "2026-12-22T04:46:00Z",
    "cancelled": false
   },
   {
@@ -561,7 +531,7 @@
    "city": "Orlando",
    "gate": "11",
    "sched": "2026-12-22T04:56:00Z",
-   "est": "2026-12-22T05:21:00Z",
+   "est": "2026-12-22T05:07:00Z",
    "cancelled": false
   },
   {
