@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T04:25:19Z",
+ "updated": "2026-12-22T04:38:41Z",
  "source": "buffaloairport.com",
  "dep": [
   {
@@ -9,7 +9,7 @@
    "city": "Chicago-Midway",
    "gate": "16",
    "sched": "2026-12-22T00:25:00Z",
-   "est": "2026-12-22T04:22:00Z",
+   "est": "2026-12-22T04:28:00Z",
    "cancelled": false
   },
   {
@@ -331,19 +331,19 @@
    "sched": "2026-12-22T16:25:00Z",
    "est": "2026-12-22T16:25:00Z",
    "cancelled": false
-  }
- ],
- "arr": [
+  },
   {
    "type": "passenger",
    "code": "WN",
-   "flight": "WN 4340",
-   "city": "Chicago-Midway",
-   "gate": "19",
-   "sched": "2026-12-22T02:35:00Z",
-   "est": "2026-12-22T02:36:00Z",
+   "flight": "WN 1323",
+   "city": "Baltimore",
+   "gate": "15",
+   "sched": "2026-12-22T16:35:00Z",
+   "est": "2026-12-22T16:35:00Z",
    "cancelled": false
-  },
+  }
+ ],
+ "arr": [
   {
    "type": "passenger",
    "code": "B6",
@@ -451,7 +451,7 @@
    "city": "New York-JFK",
    "gate": "25",
    "sched": "2026-12-22T04:10:00Z",
-   "est": "2026-12-22T05:26:00Z",
+   "est": "2026-12-22T05:46:00Z",
    "cancelled": false
   },
   {
@@ -481,7 +481,7 @@
    "city": "Miami",
    "gate": "3",
    "sched": "2026-12-22T04:49:00Z",
-   "est": "2026-12-22T04:29:00Z",
+   "est": "2026-12-22T04:32:00Z",
    "cancelled": false
   },
   {
@@ -491,7 +491,7 @@
    "city": "Baltimore",
    "gate": "21",
    "sched": "2026-12-22T04:50:00Z",
-   "est": "2026-12-22T04:35:00Z",
+   "est": "2026-12-22T04:34:00Z",
    "cancelled": false
   },
   {
@@ -511,7 +511,7 @@
    "city": "Orlando",
    "gate": "16",
    "sched": "2026-12-22T04:55:00Z",
-   "est": "2026-12-22T04:42:00Z",
+   "est": "2026-12-22T04:46:00Z",
    "cancelled": false
   },
   {
@@ -541,7 +541,7 @@
    "city": "Los Angeles",
    "gate": "8",
    "sched": "2026-12-22T12:25:00Z",
-   "est": "2026-12-22T12:25:00Z",
+   "est": "2026-12-22T12:12:00Z",
    "cancelled": false
   },
   {
@@ -693,6 +693,26 @@
    "sched": "2026-12-22T16:24:00Z",
    "est": "2026-12-22T16:24:00Z",
    "cancelled": false
+  },
+  {
+   "type": "passenger",
+   "code": "DL",
+   "flight": "DL 4636",
+   "city": "Detroit",
+   "gate": "25",
+   "sched": "2026-12-22T16:27:00Z",
+   "est": "2026-12-22T16:27:00Z",
+   "cancelled": false
+  },
+  {
+   "type": "passenger",
+   "code": "DL",
+   "flight": "DL 5694",
+   "city": "New York-LGA",
+   "gate": "23",
+   "sched": "2026-12-22T16:33:00Z",
+   "est": "2026-12-22T16:25:00Z",
+   "cancelled": false
   }
  ],
  "trains": [
@@ -701,13 +721,13 @@
    "name": "Lake Shore Limited",
    "to": "Chicago",
    "sched": "2026-12-22T05:39:00Z",
-   "late": 6,
+   "late": 9,
    "live": true,
    "state": "enroute",
-   "arr": "2026-12-22T05:41:00Z",
-   "miles": 79.17,
-   "mph": 69.4,
-   "posAt": "2026-12-22T04:22:40Z"
+   "arr": "2026-12-22T05:44:00Z",
+   "miles": 63.51,
+   "mph": 78.8,
+   "posAt": "2026-12-22T04:37:40Z"
   },
   {
    "no": "280",
@@ -734,9 +754,9 @@
    "live": true,
    "state": "enroute",
    "arr": "2026-12-22T13:53:00Z",
-   "miles": 441.1,
-   "mph": 79.0,
-   "posAt": "2026-12-22T04:22:40Z"
+   "miles": 433.87,
+   "mph": 0.1,
+   "posAt": "2026-12-22T04:37:40Z"
   },
   {
    "no": "64",
@@ -856,10 +876,10 @@
   }
  ],
  "weather": {
-  "temp": 34,
+  "temp": 35,
   "desc": "",
-  "at": "2026-12-22T03:40:00Z",
-  "wind": "W 10 mph",
-  "feels": 26
+  "at": "2026-12-22T03:54:00Z",
+  "wind": "W 8 mph",
+  "feels": 29
  }
 }
