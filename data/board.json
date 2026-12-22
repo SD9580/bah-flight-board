@@ -1,17 +1,7 @@
 {
- "updated": "2026-12-22T23:19:11Z",
+ "updated": "2026-12-22T23:32:30Z",
  "source": "buffaloairport.com",
  "dep": [
-  {
-   "type": "passenger",
-   "code": "WN",
-   "flight": "WN 1472",
-   "city": "Dallas",
-   "gate": "16",
-   "sched": "2026-12-22T21:10:00Z",
-   "est": "2026-12-22T21:29:00Z",
-   "cancelled": false
-  },
   {
    "type": "passenger",
    "code": "WN",
@@ -49,7 +39,7 @@
    "city": "Baltimore",
    "gate": "18",
    "sched": "2026-12-22T22:40:00Z",
-   "est": "2026-12-23T00:20:00Z",
+   "est": "2026-12-23T00:17:00Z",
    "cancelled": false
   },
   {
@@ -69,7 +59,7 @@
    "city": "New York-LGA",
    "gate": "23",
    "sched": "2026-12-22T22:59:00Z",
-   "est": "2026-12-22T23:29:00Z",
+   "est": "2026-12-22T23:38:00Z",
    "cancelled": false
   },
   {
@@ -99,7 +89,7 @@
    "city": "Orlando",
    "gate": "3",
    "sched": "2026-12-22T23:35:00Z",
-   "est": "2026-12-22T23:35:00Z",
+   "est": "2026-12-22T23:27:00Z",
    "cancelled": false
   },
   {
@@ -321,6 +311,26 @@
    "sched": "2026-12-23T11:15:00Z",
    "est": "2026-12-23T11:15:00Z",
    "cancelled": false
+  },
+  {
+   "type": "passenger",
+   "code": "AA",
+   "flight": "AA 4447",
+   "city": "Chicago-O'Hare",
+   "gate": "2",
+   "sched": "2026-12-23T11:25:00Z",
+   "est": "2026-12-23T11:25:00Z",
+   "cancelled": false
+  },
+  {
+   "type": "passenger",
+   "code": "UA",
+   "flight": "UA 4681",
+   "city": "Chicago-O'Hare",
+   "gate": "10",
+   "sched": "2026-12-23T11:30:00Z",
+   "est": "2026-12-23T11:30:00Z",
+   "cancelled": false
   }
  ],
  "arr": [
@@ -341,7 +351,7 @@
    "city": "Orlando",
    "gate": "18",
    "sched": "2026-12-22T21:55:00Z",
-   "est": "2026-12-22T23:40:00Z",
+   "est": "2026-12-22T23:37:00Z",
    "cancelled": false
   },
   {
@@ -441,7 +451,7 @@
    "city": "Baltimore",
    "gate": "16",
    "sched": "2026-12-22T23:50:00Z",
-   "est": "2026-12-22T23:36:00Z",
+   "est": "2026-12-22T23:40:00Z",
    "cancelled": false
   },
   {
@@ -461,7 +471,7 @@
    "city": "DC-Dulles",
    "gate": "12",
    "sched": "2026-12-23T00:05:00Z",
-   "est": "2026-12-23T00:09:00Z",
+   "est": "2026-12-23T00:04:00Z",
    "cancelled": false
   },
   {
@@ -471,7 +481,7 @@
    "city": "Chicago-O'Hare",
    "gate": "4",
    "sched": "2026-12-23T00:12:00Z",
-   "est": "2026-12-22T23:57:00Z",
+   "est": "2026-12-22T23:56:00Z",
    "cancelled": false
   },
   {
@@ -491,7 +501,7 @@
    "city": "DC-Reagan",
    "gate": "6",
    "sched": "2026-12-23T00:22:00Z",
-   "est": "2026-12-23T00:08:00Z",
+   "est": "2026-12-23T00:04:00Z",
    "cancelled": false
   },
   {
@@ -571,7 +581,7 @@
    "city": "Tampa",
    "gate": "21",
    "sched": "2026-12-23T03:35:00Z",
-   "est": "2026-12-23T04:18:00Z",
+   "est": "2026-12-23T04:19:00Z",
    "cancelled": false
   },
   {
@@ -691,7 +701,7 @@
    "city": "Orlando",
    "gate": "15",
    "sched": "2026-12-23T04:55:00Z",
-   "est": "2026-12-23T05:26:00Z",
+   "est": "2026-12-23T05:22:00Z",
    "cancelled": false
   },
   {
@@ -882,8 +892,8 @@
  "weather": {
   "temp": 46,
   "desc": "Clear",
-  "at": "2026-12-22T22:40:00Z",
-  "wind": "SE 11 mph",
+  "at": "2026-12-22T23:15:00Z",
+  "wind": "SE 10 mph",
   "feels": 41
  }
 }
