@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T07:44:54Z",
+ "updated": "2026-12-22T07:58:13Z",
  "source": "buffaloairport.com",
  "dep": [
   {
@@ -461,19 +461,19 @@
    "sched": "2026-12-22T19:40:00Z",
    "est": "2026-12-22T19:40:00Z",
    "cancelled": false
+  },
+  {
+   "type": "passenger",
+   "code": "UA",
+   "flight": "UA 4291",
+   "city": "DC-Dulles",
+   "gate": "",
+   "sched": "2026-12-22T19:50:00Z",
+   "est": "2026-12-22T19:50:00Z",
+   "cancelled": false
   }
  ],
  "arr": [
-  {
-   "type": "passenger",
-   "code": "DL",
-   "flight": "DL 5264",
-   "city": "New York-JFK",
-   "gate": "25",
-   "sched": "2026-12-22T04:10:00Z",
-   "est": "2026-12-22T05:58:00Z",
-   "cancelled": false
-  },
   {
    "type": "passenger",
    "code": "B6",
@@ -481,7 +481,7 @@
    "city": "Los Angeles",
    "gate": "8",
    "sched": "2026-12-22T12:25:00Z",
-   "est": "2026-12-22T12:22:00Z",
+   "est": "2026-12-22T12:31:00Z",
    "cancelled": false
   },
   {
@@ -771,9 +771,9 @@
    "live": true,
    "state": "enroute",
    "arr": "2026-12-22T13:53:00Z",
-   "miles": 285.44,
-   "mph": 78.3,
-   "posAt": "2026-12-22T07:40:39Z"
+   "miles": 266.33,
+   "mph": 68.9,
+   "posAt": "2026-12-22T07:55:39Z"
   },
   {
    "no": "64",
@@ -903,7 +903,7 @@
  "weather": {
   "temp": 30,
   "desc": "Mostly Clear",
-  "at": "2026-12-22T07:05:00Z",
+  "at": "2026-12-22T07:35:00Z",
   "wind": "W 6 mph",
   "feels": 24
  }
