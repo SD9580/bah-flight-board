@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T05:05:16Z",
+ "updated": "2026-12-22T05:18:40Z",
  "source": "buffaloairport.com",
  "dep": [
   {
@@ -371,29 +371,29 @@
    "sched": "2026-12-22T17:05:00Z",
    "est": "2026-12-22T17:05:00Z",
    "cancelled": false
+  },
+  {
+   "type": "passenger",
+   "code": "DL",
+   "flight": "DL 4636",
+   "city": "Detroit",
+   "gate": "25",
+   "sched": "2026-12-22T17:07:00Z",
+   "est": "2026-12-22T17:07:00Z",
+   "cancelled": false
+  },
+  {
+   "type": "passenger",
+   "code": "DL",
+   "flight": "DL 5694",
+   "city": "New York-LGA",
+   "gate": "23",
+   "sched": "2026-12-22T17:15:00Z",
+   "est": "2026-12-22T17:15:00Z",
+   "cancelled": false
   }
  ],
  "arr": [
-  {
-   "type": "passenger",
-   "code": "WN",
-   "flight": "WN 4469",
-   "city": "Las Vegas",
-   "gate": "16",
-   "sched": "2026-12-22T03:00:00Z",
-   "est": "2026-12-22T03:17:00Z",
-   "cancelled": false
-  },
-  {
-   "type": "passenger",
-   "code": "AA",
-   "flight": "AA 4772",
-   "city": "New York-LGA",
-   "gate": "1",
-   "sched": "2026-12-22T03:07:00Z",
-   "est": "2026-12-22T02:55:00Z",
-   "cancelled": false
-  },
   {
    "type": "passenger",
    "code": "WN",
@@ -431,7 +431,7 @@
    "city": "Dallas/Ft Worth",
    "gate": "6",
    "sched": "2026-12-22T03:47:00Z",
-   "est": "2026-12-22T05:01:00Z",
+   "est": "2026-12-22T05:06:00Z",
    "cancelled": false
   },
   {
@@ -531,7 +531,7 @@
    "city": "Orlando",
    "gate": "11",
    "sched": "2026-12-22T04:56:00Z",
-   "est": "2026-12-22T04:57:00Z",
+   "est": "2026-12-22T05:03:00Z",
    "cancelled": false
   },
   {
