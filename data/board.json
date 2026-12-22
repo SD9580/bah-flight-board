@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T05:45:10Z",
+ "updated": "2026-12-22T05:58:26Z",
  "source": "buffaloairport.com",
  "dep": [
   {
@@ -436,26 +436,6 @@
  "arr": [
   {
    "type": "passenger",
-   "code": "WN",
-   "flight": "WN 4229",
-   "city": "Tampa",
-   "gate": "18",
-   "sched": "2026-12-22T03:35:00Z",
-   "est": "2026-12-22T03:55:00Z",
-   "cancelled": false
-  },
-  {
-   "type": "passenger",
-   "code": "DL",
-   "flight": "DL 5397",
-   "city": "New York-LGA",
-   "gate": "20",
-   "sched": "2026-12-22T03:36:00Z",
-   "est": "2026-12-22T03:55:00Z",
-   "cancelled": false
-  },
-  {
-   "type": "passenger",
    "code": "AA",
    "flight": "AA 2401",
    "city": "Dallas/Ft Worth",
@@ -491,7 +471,7 @@
    "city": "New York-JFK",
    "gate": "25",
    "sched": "2026-12-22T04:10:00Z",
-   "est": "2026-12-22T05:57:00Z",
+   "est": "2026-12-22T05:58:00Z",
    "cancelled": false
   },
   {
@@ -821,9 +801,9 @@
    "live": true,
    "state": "enroute",
    "arr": "2026-12-22T13:53:00Z",
-   "miles": 379.38,
-   "mph": 29.5,
-   "posAt": "2026-12-22T05:52:39Z"
+   "miles": 378.61,
+   "mph": 50.0,
+   "posAt": "2026-12-22T05:55:39Z"
   },
   {
    "no": "64",
