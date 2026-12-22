@@ -1,17 +1,7 @@
 {
- "updated": "2026-12-22T17:19:36Z",
+ "updated": "2026-12-22T17:32:53Z",
  "source": "buffaloairport.com",
  "dep": [
-  {
-   "type": "passenger",
-   "code": "UA",
-   "flight": "UA 4935",
-   "city": "DC-Dulles",
-   "gate": "12",
-   "sched": "2026-12-22T15:20:00Z",
-   "est": "2026-12-22T15:18:00Z",
-   "cancelled": false
-  },
   {
    "type": "passenger",
    "code": "UA",
@@ -149,7 +139,7 @@
    "city": "Atlanta",
    "gate": "25",
    "sched": "2026-12-22T17:20:00Z",
-   "est": "2026-12-22T17:25:00Z",
+   "est": "2026-12-22T17:29:00Z",
    "cancelled": false
   },
   {
@@ -169,7 +159,7 @@
    "city": "Boston",
    "gate": "5",
    "sched": "2026-12-22T17:30:00Z",
-   "est": "2026-12-22T17:30:00Z",
+   "est": "2026-12-22T17:20:00Z",
    "cancelled": false
   },
   {
@@ -621,7 +611,7 @@
    "city": "Nashville",
    "gate": "18",
    "sched": "2026-12-22T19:05:00Z",
-   "est": "2026-12-22T18:52:00Z",
+   "est": "2026-12-22T18:51:00Z",
    "cancelled": false
   },
   {
@@ -981,7 +971,7 @@
    "city": "Dallas/Ft Worth",
    "gate": "6",
    "sched": "2026-12-23T03:47:00Z",
-   "est": "2026-12-23T03:47:00Z",
+   "est": "2026-12-23T04:58:00Z",
    "cancelled": false
   },
   {
@@ -1101,13 +1091,13 @@
    "name": "Maple Leaf",
    "to": "New York",
    "sched": "2026-12-22T17:40:00Z",
-   "late": 18,
+   "late": 17,
    "live": true,
    "state": "enroute",
-   "arr": "2026-12-22T17:56:00Z",
-   "miles": 10.26,
-   "mph": 39.4,
-   "posAt": "2026-12-22T17:29:10Z"
+   "arr": "2026-12-22T17:55:00Z",
+   "miles": 9.81,
+   "mph": 60.8,
+   "posAt": "2026-12-22T17:32:10Z"
   },
   {
    "no": "63",
@@ -1118,9 +1108,9 @@
    "live": true,
    "state": "enroute",
    "arr": "2026-12-22T20:19:00Z",
-   "miles": 143.68,
-   "mph": 75.4,
-   "posAt": "2026-12-22T17:29:09Z"
+   "miles": 139.91,
+   "mph": 75.8,
+   "posAt": "2026-12-22T17:32:09Z"
   },
   {
    "no": "281",
@@ -1131,9 +1121,9 @@
    "live": true,
    "state": "enroute",
    "arr": "2026-12-22T23:34:00Z",
-   "miles": 251.26,
-   "mph": 90.2,
-   "posAt": "2026-12-22T17:29:10Z"
+   "miles": 251.64,
+   "mph": 90.4,
+   "posAt": "2026-12-22T17:32:10Z"
   },
   {
    "no": "283",
