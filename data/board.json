@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T01:32:02Z",
+ "updated": "2026-12-22T01:45:18Z",
  "source": "buffaloairport.com",
  "dep": [
   {
@@ -10,16 +10,6 @@
    "gate": "18",
    "sched": "2026-12-21T23:40:00Z",
    "est": "2026-12-21T23:46:00Z",
-   "cancelled": false
-  },
-  {
-   "type": "passenger",
-   "code": "AA",
-   "flight": "AA 6058",
-   "city": "Philadelphia",
-   "gate": "4",
-   "sched": "2026-12-21T23:44:00Z",
-   "est": "2026-12-21T23:32:00Z",
    "cancelled": false
   },
   {
@@ -311,6 +301,16 @@
    "sched": "2026-12-22T13:15:00Z",
    "est": "2026-12-22T13:15:00Z",
    "cancelled": false
+  },
+  {
+   "type": "passenger",
+   "code": "WN",
+   "flight": "WN 1316",
+   "city": "Denver",
+   "gate": "16",
+   "sched": "2026-12-22T13:35:00Z",
+   "est": "2026-12-22T13:35:00Z",
+   "cancelled": false
   }
  ],
  "arr": [
@@ -411,7 +411,7 @@
    "city": "Chicago-Midway",
    "gate": "19",
    "sched": "2026-12-22T02:35:00Z",
-   "est": "2026-12-22T02:34:00Z",
+   "est": "2026-12-22T02:37:00Z",
    "cancelled": false
   },
   {
@@ -421,7 +421,7 @@
    "city": "San Juan",
    "gate": "9",
    "sched": "2026-12-22T02:47:00Z",
-   "est": "2026-12-22T02:40:00Z",
+   "est": "2026-12-22T02:45:00Z",
    "cancelled": false
   },
   {
@@ -431,7 +431,7 @@
    "city": "Boston",
    "gate": "2",
    "sched": "2026-12-22T02:58:00Z",
-   "est": "2026-12-22T02:35:00Z",
+   "est": "2026-12-22T02:51:00Z",
    "cancelled": false
   },
   {
@@ -461,7 +461,7 @@
    "city": "Tampa",
    "gate": "18",
    "sched": "2026-12-22T03:35:00Z",
-   "est": "2026-12-22T03:53:00Z",
+   "est": "2026-12-22T03:50:00Z",
    "cancelled": false
   },
   {
@@ -471,7 +471,7 @@
    "city": "New York-LGA",
    "gate": "20",
    "sched": "2026-12-22T03:36:00Z",
-   "est": "2026-12-22T03:44:00Z",
+   "est": "2026-12-22T03:56:00Z",
    "cancelled": false
   },
   {
@@ -531,7 +531,7 @@
    "city": "Chicago-O'Hare",
    "gate": "4",
    "sched": "2026-12-22T04:42:00Z",
-   "est": "2026-12-22T04:42:00Z",
+   "est": "2026-12-22T04:14:00Z",
    "cancelled": false
   },
   {
@@ -551,7 +551,7 @@
    "city": "Miami",
    "gate": "3",
    "sched": "2026-12-22T04:49:00Z",
-   "est": "2026-12-22T04:28:00Z",
+   "est": "2026-12-22T04:27:00Z",
    "cancelled": false
   },
   {
@@ -591,7 +591,7 @@
    "city": "Orlando",
    "gate": "11",
    "sched": "2026-12-22T04:56:00Z",
-   "est": "2026-12-22T05:09:00Z",
+   "est": "2026-12-22T05:21:00Z",
    "cancelled": false
   },
   {
@@ -622,6 +622,16 @@
    "gate": "16",
    "sched": "2026-12-22T12:55:00Z",
    "est": "2026-12-22T12:55:00Z",
+   "cancelled": false
+  },
+  {
+   "type": "passenger",
+   "code": "WN",
+   "flight": "WN 714",
+   "city": "Tampa",
+   "gate": "15",
+   "sched": "2026-12-22T13:40:00Z",
+   "est": "2026-12-22T13:40:00Z",
    "cancelled": false
   }
  ],
@@ -790,7 +800,7 @@
  "weather": {
   "temp": 36,
   "desc": "Mostly Clear",
-  "at": "2026-12-22T01:05:00Z",
+  "at": "2026-12-22T01:20:00Z",
   "wind": "W 9 mph",
   "feels": 29
  }
