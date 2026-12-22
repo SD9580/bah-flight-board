@@ -1,17 +1,7 @@
 {
- "updated": "2026-12-22T23:32:30Z",
+ "updated": "2026-12-22T23:45:51Z",
  "source": "buffaloairport.com",
  "dep": [
-  {
-   "type": "passenger",
-   "code": "WN",
-   "flight": "WN 1973",
-   "city": "Nashville",
-   "gate": "18",
-   "sched": "2026-12-22T21:30:00Z",
-   "est": "2026-12-22T21:41:00Z",
-   "cancelled": false
-  },
   {
    "type": "passenger",
    "code": "UA",
@@ -39,7 +29,7 @@
    "city": "Baltimore",
    "gate": "18",
    "sched": "2026-12-22T22:40:00Z",
-   "est": "2026-12-23T00:17:00Z",
+   "est": "2026-12-23T00:16:00Z",
    "cancelled": false
   },
   {
@@ -109,7 +99,7 @@
    "city": "Philadelphia",
    "gate": "4",
    "sched": "2026-12-22T23:44:00Z",
-   "est": "2026-12-22T23:44:00Z",
+   "est": "2026-12-22T23:42:00Z",
    "cancelled": false
   },
   {
@@ -351,7 +341,7 @@
    "city": "Orlando",
    "gate": "18",
    "sched": "2026-12-22T21:55:00Z",
-   "est": "2026-12-22T23:37:00Z",
+   "est": "2026-12-22T23:35:00Z",
    "cancelled": false
   },
   {
@@ -441,7 +431,7 @@
    "city": "Charlotte",
    "gate": "5",
    "sched": "2026-12-22T23:47:00Z",
-   "est": "2026-12-22T23:56:00Z",
+   "est": "2026-12-22T23:54:00Z",
    "cancelled": false
   },
   {
@@ -451,7 +441,7 @@
    "city": "Baltimore",
    "gate": "16",
    "sched": "2026-12-22T23:50:00Z",
-   "est": "2026-12-22T23:40:00Z",
+   "est": "2026-12-22T23:37:00Z",
    "cancelled": false
   },
   {
@@ -681,7 +671,7 @@
    "city": "Baltimore",
    "gate": "18",
    "sched": "2026-12-23T04:50:00Z",
-   "est": "2026-12-23T04:50:00Z",
+   "est": "2026-12-23T05:50:00Z",
    "cancelled": false
   },
   {
@@ -745,9 +735,9 @@
    "live": true,
    "state": "enroute",
    "arr": "2026-12-23T02:21:00Z",
-   "miles": 136.73,
-   "mph": 31.0,
-   "posAt": "2026-12-22T23:38:10Z"
+   "miles": 134.2,
+   "mph": 31.6,
+   "posAt": "2026-12-22T23:44:11Z"
   },
   {
    "no": "49",
@@ -758,9 +748,9 @@
    "live": true,
    "state": "enroute",
    "arr": "2026-12-23T05:29:00Z",
-   "miles": 252.9,
-   "mph": 55.9,
-   "posAt": "2026-12-22T23:35:40Z"
+   "miles": 252.06,
+   "mph": 80.2,
+   "posAt": "2026-12-22T23:41:10Z"
   },
   {
    "no": "280",
@@ -900,8 +890,8 @@
  "weather": {
   "temp": 46,
   "desc": "Clear",
-  "at": "2026-12-22T23:15:00Z",
-  "wind": "SE 10 mph",
+  "at": "2026-12-22T23:20:00Z",
+  "wind": "SE 11 mph",
   "feels": 41
  }
 }
