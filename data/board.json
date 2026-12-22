@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T08:51:41Z",
+ "updated": "2026-12-22T09:04:59Z",
  "source": "buffaloairport.com",
  "dep": [
   {
@@ -459,7 +459,7 @@
    "city": "Las Vegas",
    "gate": "18",
    "sched": "2026-12-22T19:40:00Z",
-   "est": "2026-12-22T19:40:00Z",
+   "est": "2026-12-22T19:45:00Z",
    "cancelled": false
   },
   {
@@ -751,7 +751,7 @@
    "city": "Nashville",
    "gate": "18",
    "sched": "2026-12-22T19:05:00Z",
-   "est": "2026-12-22T19:05:00Z",
+   "est": "2026-12-22T19:10:00Z",
    "cancelled": false
   },
   {
@@ -812,6 +812,26 @@
    "gate": "18",
    "sched": "2026-12-22T20:35:00Z",
    "est": "2026-12-22T20:35:00Z",
+   "cancelled": false
+  },
+  {
+   "type": "passenger",
+   "code": "WN",
+   "flight": "WN 1158",
+   "city": "Tampa",
+   "gate": "15",
+   "sched": "2026-12-22T20:55:00Z",
+   "est": "2026-12-22T20:55:00Z",
+   "cancelled": false
+  },
+  {
+   "type": "passenger",
+   "code": "UA",
+   "flight": "UA 4459",
+   "city": "Newark",
+   "gate": "",
+   "sched": "2026-12-22T21:04:00Z",
+   "est": "2026-12-22T21:04:00Z",
    "cancelled": false
   }
  ],
@@ -978,7 +998,7 @@
  "weather": {
   "temp": 30,
   "desc": "",
-  "at": "2026-12-22T08:10:00Z",
+  "at": "2026-12-22T08:40:00Z",
   "wind": "W 3 mph",
   "feels": 27
  }
