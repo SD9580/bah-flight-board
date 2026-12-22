@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T11:18:29Z",
+ "updated": "2026-12-22T11:31:49Z",
  "source": "buffaloairport.com",
  "dep": [
   {
@@ -139,7 +139,7 @@
    "city": "Chicago-O'Hare",
    "gate": "10",
    "sched": "2026-12-22T11:30:00Z",
-   "est": "2026-12-22T11:30:00Z",
+   "est": "2026-12-22T11:22:00Z",
    "cancelled": false
   },
   {
@@ -519,7 +519,7 @@
    "city": "Dallas",
    "gate": "18",
    "sched": "2026-12-22T21:10:00Z",
-   "est": "2026-12-22T21:10:00Z",
+   "est": "2026-12-22T21:22:00Z",
    "cancelled": false
   },
   {
@@ -591,6 +591,16 @@
    "sched": "2026-12-22T23:07:00Z",
    "est": "2026-12-22T23:07:00Z",
    "cancelled": false
+  },
+  {
+   "type": "passenger",
+   "code": "WN",
+   "flight": "WN 988",
+   "city": "Orlando",
+   "gate": "18",
+   "sched": "2026-12-22T23:30:00Z",
+   "est": "2026-12-22T23:30:00Z",
+   "cancelled": false
   }
  ],
  "arr": [
@@ -651,7 +661,7 @@
    "city": "New York-JFK",
    "gate": "7",
    "sched": "2026-12-22T14:59:00Z",
-   "est": "2026-12-22T14:59:00Z",
+   "est": "2026-12-22T14:50:00Z",
    "cancelled": false
   },
   {
@@ -891,7 +901,7 @@
    "city": "Chicago-Midway",
    "gate": "18",
    "sched": "2026-12-22T20:35:00Z",
-   "est": "2026-12-22T20:35:00Z",
+   "est": "2026-12-22T20:47:00Z",
    "cancelled": false
   },
   {
@@ -1001,7 +1011,7 @@
    "city": "Phoenix",
    "gate": "15",
    "sched": "2026-12-22T23:00:00Z",
-   "est": "2026-12-23T00:10:00Z",
+   "est": "2026-12-22T23:00:00Z",
    "cancelled": false
   },
   {
@@ -1035,9 +1045,9 @@
    "live": true,
    "state": "enroute",
    "arr": "2026-12-22T13:53:00Z",
-   "miles": 153.6,
-   "mph": 77.5,
-   "posAt": "2026-12-22T11:16:39Z"
+   "miles": 139.08,
+   "mph": 79.2,
+   "posAt": "2026-12-22T11:28:39Z"
   },
   {
    "no": "64",
@@ -1195,7 +1205,7 @@
  "weather": {
   "temp": 28,
   "desc": "",
-  "at": "2026-12-22T10:55:00Z",
+  "at": "2026-12-22T11:05:00Z",
   "wind": "SW 5 mph",
   "feels": 23
  }
