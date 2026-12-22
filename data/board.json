@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T15:05:40Z",
+ "updated": "2026-12-22T15:19:22Z",
  "source": "buffaloairport.com",
  "dep": [
   {
@@ -10,16 +10,6 @@
    "gate": "15",
    "sched": "2026-12-22T13:10:00Z",
    "est": "2026-12-22T14:40:00Z",
-   "cancelled": false
-  },
-  {
-   "type": "passenger",
-   "code": "UA",
-   "flight": "UA 1727",
-   "city": "Denver",
-   "gate": "12",
-   "sched": "2026-12-22T13:15:00Z",
-   "est": "2026-12-22T13:16:00Z",
    "cancelled": false
   },
   {
@@ -611,7 +601,7 @@
    "city": "Philadelphia",
    "gate": "4",
    "sched": "2026-12-22T15:56:00Z",
-   "est": "2026-12-22T15:51:00Z",
+   "est": "2026-12-22T15:45:00Z",
    "cancelled": false
   },
   {
@@ -641,7 +631,7 @@
    "city": "DC-Reagan",
    "gate": "6",
    "sched": "2026-12-22T16:15:00Z",
-   "est": "2026-12-22T16:12:00Z",
+   "est": "2026-12-22T16:08:00Z",
    "cancelled": false
   },
   {
@@ -661,7 +651,7 @@
    "city": "New York-LGA",
    "gate": "4",
    "sched": "2026-12-22T16:24:00Z",
-   "est": "2026-12-22T15:52:00Z",
+   "est": "2026-12-22T15:51:00Z",
    "cancelled": false
   },
   {
@@ -671,7 +661,7 @@
    "city": "Detroit",
    "gate": "25",
    "sched": "2026-12-22T16:27:00Z",
-   "est": "2026-12-22T16:07:00Z",
+   "est": "2026-12-22T16:11:00Z",
    "cancelled": false
   },
   {
@@ -681,7 +671,7 @@
    "city": "New York-LGA",
    "gate": "23",
    "sched": "2026-12-22T16:33:00Z",
-   "est": "2026-12-22T16:16:00Z",
+   "est": "2026-12-22T16:09:00Z",
    "cancelled": false
   },
   {
@@ -701,7 +691,7 @@
    "city": "Boston",
    "gate": "5",
    "sched": "2026-12-22T17:00:00Z",
-   "est": "2026-12-22T17:03:00Z",
+   "est": "2026-12-22T16:54:00Z",
    "cancelled": false
   },
   {
@@ -731,7 +721,7 @@
    "city": "Orlando",
    "gate": "8",
    "sched": "2026-12-22T18:04:00Z",
-   "est": "2026-12-22T17:57:00Z",
+   "est": "2026-12-22T17:54:00Z",
    "cancelled": false
   },
   {
@@ -1053,6 +1043,16 @@
    "sched": "2026-12-23T03:00:00Z",
    "est": "2026-12-23T03:00:00Z",
    "cancelled": false
+  },
+  {
+   "type": "passenger",
+   "code": "AA",
+   "flight": "AA 4772",
+   "city": "New York-LGA",
+   "gate": "1",
+   "sched": "2026-12-23T03:07:00Z",
+   "est": "2026-12-23T03:07:00Z",
+   "cancelled": false
   }
  ],
  "trains": [
@@ -1065,9 +1065,9 @@
    "live": true,
    "state": "enroute",
    "arr": "2026-12-22T17:36:00Z",
-   "miles": 32.01,
-   "mph": 50.1,
-   "posAt": "2026-12-22T15:01:10Z"
+   "miles": 27.06,
+   "mph": 64.9,
+   "posAt": "2026-12-22T15:15:41Z"
   },
   {
    "no": "63",
@@ -1078,9 +1078,9 @@
    "live": true,
    "state": "enroute",
    "arr": "2026-12-22T20:19:00Z",
-   "miles": 253.45,
-   "mph": 0.0,
-   "posAt": "2026-12-22T15:02:10Z"
+   "miles": 252.88,
+   "mph": 33.4,
+   "posAt": "2026-12-22T15:17:09Z"
   },
   {
    "no": "281",
