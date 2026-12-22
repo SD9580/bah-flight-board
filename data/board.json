@@ -1,27 +1,7 @@
 {
- "updated": "2026-12-22T01:18:44Z",
+ "updated": "2026-12-22T01:32:02Z",
  "source": "buffaloairport.com",
  "dep": [
-  {
-   "type": "passenger",
-   "code": "F9",
-   "flight": "F9 1407",
-   "city": "Atlanta",
-   "gate": "3",
-   "sched": "2026-12-21T23:02:00Z",
-   "est": "2026-12-21T23:23:00Z",
-   "cancelled": false
-  },
-  {
-   "type": "passenger",
-   "code": "WN",
-   "flight": "WN 988",
-   "city": "Orlando",
-   "gate": "16",
-   "sched": "2026-12-21T23:30:00Z",
-   "est": "2026-12-21T23:32:00Z",
-   "cancelled": false
-  },
   {
    "type": "passenger",
    "code": "WN",
@@ -59,7 +39,7 @@
    "city": "Chicago-Midway",
    "gate": "16",
    "sched": "2026-12-22T00:25:00Z",
-   "est": "2026-12-22T04:01:00Z",
+   "est": "2026-12-22T03:56:00Z",
    "cancelled": false
   },
   {
@@ -431,7 +411,7 @@
    "city": "Chicago-Midway",
    "gate": "19",
    "sched": "2026-12-22T02:35:00Z",
-   "est": "2026-12-22T02:36:00Z",
+   "est": "2026-12-22T02:34:00Z",
    "cancelled": false
   },
   {
@@ -451,7 +431,7 @@
    "city": "Boston",
    "gate": "2",
    "sched": "2026-12-22T02:58:00Z",
-   "est": "2026-12-22T02:36:00Z",
+   "est": "2026-12-22T02:35:00Z",
    "cancelled": false
   },
   {
@@ -461,7 +441,7 @@
    "city": "Las Vegas",
    "gate": "16",
    "sched": "2026-12-22T03:00:00Z",
-   "est": "2026-12-22T03:26:00Z",
+   "est": "2026-12-22T03:21:00Z",
    "cancelled": false
   },
   {
@@ -471,7 +451,7 @@
    "city": "New York-LGA",
    "gate": "1",
    "sched": "2026-12-22T03:07:00Z",
-   "est": "2026-12-22T02:56:00Z",
+   "est": "2026-12-22T02:45:00Z",
    "cancelled": false
   },
   {
@@ -481,7 +461,7 @@
    "city": "Tampa",
    "gate": "18",
    "sched": "2026-12-22T03:35:00Z",
-   "est": "2026-12-22T03:59:00Z",
+   "est": "2026-12-22T03:53:00Z",
    "cancelled": false
   },
   {
@@ -491,7 +471,7 @@
    "city": "New York-LGA",
    "gate": "20",
    "sched": "2026-12-22T03:36:00Z",
-   "est": "2026-12-22T03:40:00Z",
+   "est": "2026-12-22T03:44:00Z",
    "cancelled": false
   },
   {
@@ -511,7 +491,7 @@
    "city": "Dallas/Ft Worth",
    "gate": "6",
    "sched": "2026-12-22T03:47:00Z",
-   "est": "2026-12-22T04:51:00Z",
+   "est": "2026-12-22T05:00:00Z",
    "cancelled": false
   },
   {
@@ -591,7 +571,7 @@
    "city": "Atlanta",
    "gate": "22",
    "sched": "2026-12-22T04:55:00Z",
-   "est": "2026-12-22T04:44:00Z",
+   "est": "2026-12-22T04:56:00Z",
    "cancelled": false
   },
   {
@@ -651,13 +631,13 @@
    "name": "Empire Service",
    "to": "Niagara Falls",
    "sched": "2026-12-22T02:21:00Z",
-   "late": 2,
+   "late": 0,
    "live": true,
    "state": "enroute",
    "arr": "2026-12-22T02:21:00Z",
-   "miles": 63.32,
-   "mph": 65.8,
-   "posAt": "2026-12-22T01:14:11Z"
+   "miles": 56.76,
+   "mph": 65.5,
+   "posAt": "2026-12-22T01:28:41Z"
   },
   {
    "no": "49",
@@ -668,9 +648,9 @@
    "live": true,
    "state": "enroute",
    "arr": "2026-12-22T05:29:00Z",
-   "miles": 211.96,
-   "mph": 69.7,
-   "posAt": "2026-12-22T01:14:10Z"
+   "miles": 199.24,
+   "mph": 68.9,
+   "posAt": "2026-12-22T01:28:41Z"
   },
   {
    "no": "280",
@@ -810,8 +790,8 @@
  "weather": {
   "temp": 36,
   "desc": "Mostly Clear",
-  "at": "2026-12-22T00:50:00Z",
-  "wind": "W 10 mph",
-  "feels": 28
+  "at": "2026-12-22T01:05:00Z",
+  "wind": "W 9 mph",
+  "feels": 29
  }
 }
