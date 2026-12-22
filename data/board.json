@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T20:39:33Z",
+ "updated": "2026-12-22T20:52:48Z",
  "source": "buffaloairport.com",
  "dep": [
   {
@@ -59,7 +59,7 @@
    "city": "Chicago-Midway",
    "gate": "18",
    "sched": "2026-12-22T20:35:00Z",
-   "est": "2026-12-22T20:35:00Z",
+   "est": "2026-12-22T20:43:00Z",
    "cancelled": false
   },
   {
@@ -89,7 +89,7 @@
    "city": "Nashville",
    "gate": "18",
    "sched": "2026-12-22T21:30:00Z",
-   "est": "2026-12-22T21:30:00Z",
+   "est": "2026-12-22T21:31:00Z",
    "cancelled": false
   },
   {
@@ -117,7 +117,7 @@
    "code": "WN",
    "flight": "WN 1481",
    "city": "Baltimore",
-   "gate": "16",
+   "gate": "18",
    "sched": "2026-12-22T22:40:00Z",
    "est": "2026-12-23T00:10:00Z",
    "cancelled": false
@@ -157,7 +157,7 @@
    "code": "WN",
    "flight": "WN 988",
    "city": "Orlando",
-   "gate": "18",
+   "gate": "15",
    "sched": "2026-12-22T23:30:00Z",
    "est": "2026-12-23T00:00:00Z",
    "cancelled": false
@@ -177,9 +177,9 @@
    "code": "WN",
    "flight": "WN 854",
    "city": "Tampa",
-   "gate": "18",
+   "gate": "15",
    "sched": "2026-12-22T23:40:00Z",
-   "est": "2026-12-23T00:56:00Z",
+   "est": "2026-12-23T01:01:00Z",
    "cancelled": false
   },
   {
@@ -351,7 +351,7 @@
    "city": "Tampa",
    "gate": "18",
    "sched": "2026-12-22T20:55:00Z",
-   "est": "2026-12-22T20:53:00Z",
+   "est": "2026-12-22T20:56:00Z",
    "cancelled": false
   },
   {
@@ -379,7 +379,7 @@
    "code": "WN",
    "flight": "WN 1481",
    "city": "Orlando",
-   "gate": "16",
+   "gate": "18",
    "sched": "2026-12-22T21:55:00Z",
    "est": "2026-12-22T23:30:00Z",
    "cancelled": false
@@ -429,7 +429,7 @@
    "code": "WN",
    "flight": "WN 988",
    "city": "Denver",
-   "gate": "18",
+   "gate": "15",
    "sched": "2026-12-22T22:45:00Z",
    "est": "2026-12-22T22:42:00Z",
    "cancelled": false
@@ -441,7 +441,7 @@
    "city": "Atlanta",
    "gate": "22",
    "sched": "2026-12-22T22:54:00Z",
-   "est": "2026-12-22T22:36:00Z",
+   "est": "2026-12-22T22:37:00Z",
    "cancelled": false
   },
   {
@@ -449,9 +449,9 @@
    "code": "WN",
    "flight": "WN 854",
    "city": "Phoenix",
-   "gate": "18",
+   "gate": "15",
    "sched": "2026-12-22T23:00:00Z",
-   "est": "2026-12-23T00:16:00Z",
+   "est": "2026-12-23T00:21:00Z",
    "cancelled": false
   },
   {
@@ -511,7 +511,7 @@
    "city": "Chicago-O'Hare",
    "gate": "4",
    "sched": "2026-12-23T00:12:00Z",
-   "est": "2026-12-23T00:12:00Z",
+   "est": "2026-12-22T23:56:00Z",
    "cancelled": false
   },
   {
@@ -631,7 +631,7 @@
    "city": "Denver",
    "gate": "12",
    "sched": "2026-12-23T03:45:00Z",
-   "est": "2026-12-23T03:45:00Z",
+   "est": "2026-12-23T03:26:00Z",
    "cancelled": false
   },
   {
@@ -731,7 +731,7 @@
    "city": "Orlando",
    "gate": "15",
    "sched": "2026-12-23T04:55:00Z",
-   "est": "2026-12-23T05:30:00Z",
+   "est": "2026-12-23T05:36:00Z",
    "cancelled": false
   },
   {
@@ -765,9 +765,9 @@
    "live": true,
    "state": "enroute",
    "arr": "2026-12-22T23:34:00Z",
-   "miles": 154.91,
-   "mph": 74.6,
-   "posAt": "2026-12-22T20:35:10Z"
+   "miles": 137.47,
+   "mph": 42.6,
+   "posAt": "2026-12-22T20:50:10Z"
   },
   {
    "no": "283",
@@ -778,9 +778,9 @@
    "live": true,
    "state": "enroute",
    "arr": "2026-12-23T02:21:00Z",
-   "miles": 253.79,
-   "mph": 84.9,
-   "posAt": "2026-12-22T20:35:10Z"
+   "miles": 253.44,
+   "mph": 0.0,
+   "posAt": "2026-12-22T20:50:10Z"
   },
   {
    "no": "49",
@@ -922,7 +922,7 @@
  "weather": {
   "temp": 52,
   "desc": "Clear",
-  "at": "2026-12-22T20:05:00Z",
-  "wind": "SE 11 mph"
+  "at": "2026-12-22T20:30:00Z",
+  "wind": "SE 9 mph"
  }
 }
