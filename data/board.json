@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T02:51:43Z",
+ "updated": "2026-12-22T03:05:11Z",
  "source": "buffaloairport.com",
  "dep": [
   {
@@ -9,7 +9,7 @@
    "city": "Chicago-Midway",
    "gate": "16",
    "sched": "2026-12-22T00:25:00Z",
-   "est": "2026-12-22T03:56:00Z",
+   "est": "2026-12-22T03:55:00Z",
    "cancelled": false
   },
   {
@@ -20,46 +20,6 @@
    "gate": "5",
    "sched": "2026-12-22T00:47:00Z",
    "est": "2026-12-22T02:05:00Z",
-   "cancelled": false
-  },
-  {
-   "type": "passenger",
-   "code": "AA",
-   "flight": "AA 3711",
-   "city": "DC-Reagan",
-   "gate": "6",
-   "sched": "2026-12-22T00:52:00Z",
-   "est": "2026-12-22T00:51:00Z",
-   "cancelled": false
-  },
-  {
-   "type": "passenger",
-   "code": "UA",
-   "flight": "UA 4270",
-   "city": "DC-Dulles",
-   "gate": "12",
-   "sched": "2026-12-22T00:52:00Z",
-   "est": "2026-12-22T00:52:00Z",
-   "cancelled": false
-  },
-  {
-   "type": "passenger",
-   "code": "B6",
-   "flight": "B6 501",
-   "city": "New York-JFK",
-   "gate": "7",
-   "sched": "2026-12-22T01:00:00Z",
-   "est": "2026-12-22T00:53:00Z",
-   "cancelled": false
-  },
-  {
-   "type": "passenger",
-   "code": "B6",
-   "flight": "B6 491",
-   "city": "Los Angeles",
-   "gate": "8",
-   "sched": "2026-12-22T01:05:00Z",
-   "est": "2026-12-22T01:05:00Z",
    "cancelled": false
   },
   {
@@ -341,7 +301,7 @@
    "city": "San Juan",
    "gate": "9",
    "sched": "2026-12-22T02:47:00Z",
-   "est": "2026-12-22T02:50:00Z",
+   "est": "2026-12-22T02:51:00Z",
    "cancelled": false
   },
   {
@@ -351,7 +311,7 @@
    "city": "Boston",
    "gate": "2",
    "sched": "2026-12-22T02:58:00Z",
-   "est": "2026-12-22T02:53:00Z",
+   "est": "2026-12-22T02:51:00Z",
    "cancelled": false
   },
   {
@@ -361,7 +321,7 @@
    "city": "Las Vegas",
    "gate": "16",
    "sched": "2026-12-22T03:00:00Z",
-   "est": "2026-12-22T03:21:00Z",
+   "est": "2026-12-22T03:20:00Z",
    "cancelled": false
   },
   {
@@ -371,7 +331,7 @@
    "city": "New York-LGA",
    "gate": "1",
    "sched": "2026-12-22T03:07:00Z",
-   "est": "2026-12-22T02:49:00Z",
+   "est": "2026-12-22T02:55:00Z",
    "cancelled": false
   },
   {
@@ -391,7 +351,7 @@
    "city": "New York-LGA",
    "gate": "20",
    "sched": "2026-12-22T03:36:00Z",
-   "est": "2026-12-22T03:56:00Z",
+   "est": "2026-12-22T03:54:00Z",
    "cancelled": false
   },
   {
@@ -421,7 +381,7 @@
    "city": "Charlotte",
    "gate": "5",
    "sched": "2026-12-22T04:06:00Z",
-   "est": "2026-12-22T04:17:00Z",
+   "est": "2026-12-22T04:19:00Z",
    "cancelled": false
   },
   {
@@ -511,7 +471,7 @@
    "city": "Orlando",
    "gate": "11",
    "sched": "2026-12-22T04:56:00Z",
-   "est": "2026-12-22T05:05:00Z",
+   "est": "2026-12-22T04:57:00Z",
    "cancelled": false
   },
   {
@@ -573,6 +533,26 @@
    "sched": "2026-12-22T14:45:00Z",
    "est": "2026-12-22T14:45:00Z",
    "cancelled": false
+  },
+  {
+   "type": "passenger",
+   "code": "B6",
+   "flight": "B6 2902",
+   "city": "New York-JFK",
+   "gate": "7",
+   "sched": "2026-12-22T14:59:00Z",
+   "est": "2026-12-22T14:59:00Z",
+   "cancelled": false
+  },
+  {
+   "type": "passenger",
+   "code": "WN",
+   "flight": "WN 1051",
+   "city": "Chicago-Midway",
+   "gate": "18",
+   "sched": "2026-12-22T15:05:00Z",
+   "est": "2026-12-22T15:05:00Z",
+   "cancelled": false
   }
  ],
  "trains": [
@@ -585,9 +565,9 @@
    "live": true,
    "state": "enroute",
    "arr": "2026-12-22T05:29:00Z",
-   "miles": 129.8,
-   "mph": 15.7,
-   "posAt": "2026-12-22T02:46:40Z"
+   "miles": 129.74,
+   "mph": 0.0,
+   "posAt": "2026-12-22T03:01:40Z"
   },
   {
    "no": "280",
