@@ -1,17 +1,7 @@
 {
- "updated": "2026-12-22T18:12:51Z",
+ "updated": "2026-12-22T18:26:09Z",
  "source": "buffaloairport.com",
  "dep": [
-  {
-   "type": "passenger",
-   "code": "AA",
-   "flight": "AA 5868",
-   "city": "Philadelphia",
-   "gate": "4",
-   "sched": "2026-12-22T16:24:00Z",
-   "est": "2026-12-22T16:18:00Z",
-   "cancelled": false
-  },
   {
    "type": "passenger",
    "code": "AA",
@@ -319,7 +309,7 @@
    "city": "Tampa",
    "gate": "18",
    "sched": "2026-12-22T23:40:00Z",
-   "est": "2026-12-23T01:05:00Z",
+   "est": "2026-12-23T01:08:00Z",
    "cancelled": false
   },
   {
@@ -417,26 +407,6 @@
   {
    "type": "passenger",
    "code": "AA",
-   "flight": "AA 3987",
-   "city": "DC-Reagan",
-   "gate": "6",
-   "sched": "2026-12-22T16:15:00Z",
-   "est": "2026-12-22T16:18:00Z",
-   "cancelled": false
-  },
-  {
-   "type": "passenger",
-   "code": "B6",
-   "flight": "B6 715",
-   "city": "Boston",
-   "gate": "7",
-   "sched": "2026-12-22T16:15:00Z",
-   "est": "2026-12-22T15:58:00Z",
-   "cancelled": false
-  },
-  {
-   "type": "passenger",
-   "code": "AA",
    "flight": "AA 4395",
    "city": "New York-LGA",
    "gate": "4",
@@ -531,7 +501,7 @@
    "city": "DC-Dulles",
    "gate": "12",
    "sched": "2026-12-22T19:15:00Z",
-   "est": "2026-12-22T19:22:00Z",
+   "est": "2026-12-22T19:01:00Z",
    "cancelled": false
   },
   {
@@ -591,7 +561,7 @@
    "city": "Tampa",
    "gate": "18",
    "sched": "2026-12-22T20:55:00Z",
-   "est": "2026-12-22T20:43:00Z",
+   "est": "2026-12-22T20:48:00Z",
    "cancelled": false
   },
   {
@@ -621,7 +591,7 @@
    "city": "Orlando",
    "gate": "16",
    "sched": "2026-12-22T21:55:00Z",
-   "est": "2026-12-22T21:45:00Z",
+   "est": "2026-12-22T21:46:00Z",
    "cancelled": false
   },
   {
@@ -691,7 +661,7 @@
    "city": "Phoenix",
    "gate": "18",
    "sched": "2026-12-22T23:00:00Z",
-   "est": "2026-12-23T00:25:00Z",
+   "est": "2026-12-23T00:28:00Z",
    "cancelled": false
   },
   {
@@ -997,16 +967,6 @@
  ],
  "trains": [
   {
-   "no": "64",
-   "name": "Maple Leaf",
-   "to": "New York",
-   "sched": "2026-12-22T17:40:00Z",
-   "late": 22,
-   "live": true,
-   "state": "departed",
-   "arr": "2026-12-22T17:56:00Z"
-  },
-  {
    "no": "63",
    "name": "Maple Leaf",
    "to": "Toronto",
@@ -1015,9 +975,9 @@
    "live": true,
    "state": "enroute",
    "arr": "2026-12-22T20:19:00Z",
-   "miles": 120.43,
-   "mph": 78.0,
-   "posAt": "2026-12-22T18:08:10Z"
+   "miles": 102.74,
+   "mph": 24.3,
+   "posAt": "2026-12-22T18:23:10Z"
   },
   {
    "no": "281",
@@ -1028,9 +988,9 @@
    "live": true,
    "state": "enroute",
    "arr": "2026-12-22T23:34:00Z",
-   "miles": 253.46,
-   "mph": 0.0,
-   "posAt": "2026-12-22T18:08:10Z"
+   "miles": 253.08,
+   "mph": 13.8,
+   "posAt": "2026-12-22T18:22:40Z"
   },
   {
    "no": "283",
@@ -1040,7 +1000,10 @@
    "late": 2,
    "live": true,
    "state": "enroute",
-   "arr": "2026-12-23T02:21:00Z"
+   "arr": "2026-12-23T02:21:00Z",
+   "miles": 287.86,
+   "mph": 30.2,
+   "posAt": "2026-12-22T18:22:40Z"
   },
   {
    "no": "49",
@@ -1172,10 +1135,10 @@
   }
  ],
  "weather": {
-  "temp": 46,
+  "temp": 48,
   "desc": "Clear",
-  "at": "2026-12-22T17:35:00Z",
-  "wind": "E 11 mph",
-  "feels": 41
+  "at": "2026-12-22T18:00:00Z",
+  "wind": "SE 9 mph",
+  "feels": 44
  }
 }
