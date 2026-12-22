@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T13:32:09Z",
+ "updated": "2026-12-22T13:45:24Z",
  "source": "buffaloairport.com",
  "dep": [
   {
@@ -59,7 +59,7 @@
    "city": "Baltimore",
    "gate": "15",
    "sched": "2026-12-22T13:10:00Z",
-   "est": "2026-12-22T13:28:00Z",
+   "est": "2026-12-22T13:40:00Z",
    "cancelled": false
   },
   {
@@ -79,7 +79,7 @@
    "city": "Denver",
    "gate": "16",
    "sched": "2026-12-22T13:35:00Z",
-   "est": "2026-12-22T13:35:00Z",
+   "est": "2026-12-22T13:42:00Z",
    "cancelled": false
   },
   {
@@ -611,7 +611,7 @@
    "city": "Chicago-O'Hare",
    "gate": "10",
    "sched": "2026-12-22T14:43:00Z",
-   "est": "2026-12-22T14:59:00Z",
+   "est": "2026-12-22T14:44:00Z",
    "cancelled": false
   },
   {
@@ -621,7 +621,7 @@
    "city": "DC-Dulles",
    "gate": "12",
    "sched": "2026-12-22T14:45:00Z",
-   "est": "2026-12-22T14:42:00Z",
+   "est": "2026-12-22T14:26:00Z",
    "cancelled": false
   },
   {
@@ -631,7 +631,7 @@
    "city": "New York-JFK",
    "gate": "7",
    "sched": "2026-12-22T14:59:00Z",
-   "est": "2026-12-22T14:48:00Z",
+   "est": "2026-12-22T14:37:00Z",
    "cancelled": false
   },
   {
@@ -641,7 +641,7 @@
    "city": "Chicago-Midway",
    "gate": "16",
    "sched": "2026-12-22T15:05:00Z",
-   "est": "2026-12-22T14:54:00Z",
+   "est": "2026-12-22T14:49:00Z",
    "cancelled": false
   },
   {
@@ -711,7 +711,7 @@
    "city": "DC-Reagan",
    "gate": "6",
    "sched": "2026-12-22T16:15:00Z",
-   "est": "2026-12-22T16:15:00Z",
+   "est": "2026-12-22T16:11:00Z",
    "cancelled": false
   },
   {
@@ -761,7 +761,7 @@
    "city": "Baltimore",
    "gate": "16",
    "sched": "2026-12-22T16:40:00Z",
-   "est": "2026-12-22T16:40:00Z",
+   "est": "2026-12-22T16:33:00Z",
    "cancelled": false
   },
   {
@@ -801,7 +801,7 @@
    "city": "Orlando",
    "gate": "8",
    "sched": "2026-12-22T18:04:00Z",
-   "est": "2026-12-22T18:04:00Z",
+   "est": "2026-12-22T17:57:00Z",
    "cancelled": false
   },
   {
@@ -1073,6 +1073,16 @@
    "sched": "2026-12-23T01:22:00Z",
    "est": "2026-12-23T01:22:00Z",
    "cancelled": false
+  },
+  {
+   "type": "passenger",
+   "code": "B6",
+   "flight": "B6 866",
+   "city": "Fort Lauderdale",
+   "gate": "7",
+   "sched": "2026-12-23T01:43:00Z",
+   "est": "2026-12-23T01:43:00Z",
+   "cancelled": false
   }
  ],
  "trains": [
@@ -1085,9 +1095,9 @@
    "live": true,
    "state": "enroute",
    "arr": "2026-12-22T13:53:00Z",
-   "miles": 6.77,
-   "mph": 30.2,
-   "posAt": "2026-12-22T13:41:10Z"
+   "miles": 5.98,
+   "mph": 26.5,
+   "posAt": "2026-12-22T13:43:39Z"
   },
   {
    "no": "64",
@@ -1111,9 +1121,9 @@
    "live": true,
    "state": "enroute",
    "arr": "2026-12-22T20:19:00Z",
-   "miles": 259.1,
-   "mph": 73.1,
-   "posAt": "2026-12-22T13:41:10Z"
+   "miles": 258.66,
+   "mph": 42.4,
+   "posAt": "2026-12-22T13:43:40Z"
   },
   {
    "no": "281",
@@ -1257,10 +1267,10 @@
   }
  ],
  "weather": {
-  "temp": 30,
-  "desc": "",
-  "at": "2026-12-22T12:30:00Z",
+  "temp": 29,
+  "desc": "Mostly Cloudy",
+  "at": "2026-12-22T12:54:00Z",
   "wind": "SE 5 mph",
-  "feels": 25
+  "feels": 24
  }
 }
