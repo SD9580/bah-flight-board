@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T02:25:05Z",
+ "updated": "2026-12-22T02:38:23Z",
  "source": "buffaloairport.com",
  "dep": [
   {
@@ -351,7 +351,7 @@
    "city": "Chicago-Midway",
    "gate": "19",
    "sched": "2026-12-22T02:35:00Z",
-   "est": "2026-12-22T02:37:00Z",
+   "est": "2026-12-22T02:36:00Z",
    "cancelled": false
   },
   {
@@ -371,7 +371,7 @@
    "city": "Boston",
    "gate": "2",
    "sched": "2026-12-22T02:58:00Z",
-   "est": "2026-12-22T02:51:00Z",
+   "est": "2026-12-22T02:52:00Z",
    "cancelled": false
   },
   {
@@ -391,7 +391,7 @@
    "city": "New York-LGA",
    "gate": "1",
    "sched": "2026-12-22T03:07:00Z",
-   "est": "2026-12-22T02:52:00Z",
+   "est": "2026-12-22T02:53:00Z",
    "cancelled": false
   },
   {
@@ -431,7 +431,7 @@
    "city": "Dallas/Ft Worth",
    "gate": "6",
    "sched": "2026-12-22T03:47:00Z",
-   "est": "2026-12-22T05:15:00Z",
+   "est": "2026-12-22T05:12:00Z",
    "cancelled": false
   },
   {
@@ -451,7 +451,7 @@
    "city": "Newark",
    "gate": "14",
    "sched": "2026-12-22T04:09:00Z",
-   "est": "2026-12-22T04:09:00Z",
+   "est": "2026-12-22T04:08:00Z",
    "cancelled": false
   },
   {
@@ -511,7 +511,7 @@
    "city": "Atlanta",
    "gate": "22",
    "sched": "2026-12-22T04:55:00Z",
-   "est": "2026-12-22T04:56:00Z",
+   "est": "2026-12-22T05:27:00Z",
    "cancelled": false
   },
   {
@@ -521,7 +521,7 @@
    "city": "Orlando",
    "gate": "16",
    "sched": "2026-12-22T04:55:00Z",
-   "est": "2026-12-22T04:46:00Z",
+   "est": "2026-12-22T04:39:00Z",
    "cancelled": false
   },
   {
@@ -541,7 +541,7 @@
    "city": "Detroit",
    "gate": "23",
    "sched": "2026-12-22T05:01:00Z",
-   "est": "2026-12-22T04:59:00Z",
+   "est": "2026-12-22T04:56:00Z",
    "cancelled": false
   },
   {
@@ -595,9 +595,9 @@
    "live": true,
    "state": "enroute",
    "arr": "2026-12-22T05:29:00Z",
-   "miles": 142.63,
+   "miles": 138.84,
    "mph": 77.6,
-   "posAt": "2026-12-22T02:31:40Z"
+   "posAt": "2026-12-22T02:34:40Z"
   },
   {
    "no": "280",
@@ -745,7 +745,7 @@
  "weather": {
   "temp": 34,
   "desc": "",
-  "at": "2026-12-22T01:55:00Z",
+  "at": "2026-12-22T02:15:00Z",
   "wind": "W 8 mph",
   "feels": 27
  }
