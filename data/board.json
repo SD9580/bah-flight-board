@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T16:12:53Z",
+ "updated": "2026-12-22T16:26:14Z",
  "source": "buffaloairport.com",
  "dep": [
   {
@@ -10,16 +10,6 @@
    "gate": "15",
    "sched": "2026-12-22T13:10:00Z",
    "est": "2026-12-22T14:40:00Z",
-   "cancelled": false
-  },
-  {
-   "type": "passenger",
-   "code": "WN",
-   "flight": "WN 1331",
-   "city": "Fort Myers",
-   "gate": "18",
-   "sched": "2026-12-22T14:20:00Z",
-   "est": "2026-12-22T14:15:00Z",
    "cancelled": false
   },
   {
@@ -89,7 +79,7 @@
    "city": "Philadelphia",
    "gate": "4",
    "sched": "2026-12-22T16:24:00Z",
-   "est": "2026-12-22T16:24:00Z",
+   "est": "2026-12-22T16:18:00Z",
    "cancelled": false
   },
   {
@@ -399,7 +389,7 @@
    "city": "Tampa",
    "gate": "15",
    "sched": "2026-12-22T23:40:00Z",
-   "est": "2026-12-23T01:10:00Z",
+   "est": "2026-12-23T01:07:00Z",
    "cancelled": false
   },
   {
@@ -601,7 +591,7 @@
    "city": "DC-Reagan",
    "gate": "6",
    "sched": "2026-12-22T16:15:00Z",
-   "est": "2026-12-22T16:24:00Z",
+   "est": "2026-12-22T16:18:00Z",
    "cancelled": false
   },
   {
@@ -621,7 +611,7 @@
    "city": "New York-LGA",
    "gate": "4",
    "sched": "2026-12-22T16:24:00Z",
-   "est": "2026-12-22T15:50:00Z",
+   "est": "2026-12-22T16:25:00Z",
    "cancelled": false
   },
   {
@@ -641,7 +631,7 @@
    "city": "New York-LGA",
    "gate": "23",
    "sched": "2026-12-22T16:33:00Z",
-   "est": "2026-12-22T16:13:00Z",
+   "est": "2026-12-22T16:12:00Z",
    "cancelled": false
   },
   {
@@ -741,7 +731,7 @@
    "city": "Baltimore",
    "gate": "16",
    "sched": "2026-12-22T20:00:00Z",
-   "est": "2026-12-22T20:00:00Z",
+   "est": "2026-12-22T19:54:00Z",
    "cancelled": false
   },
   {
@@ -801,7 +791,7 @@
    "city": "Orlando",
    "gate": "16",
    "sched": "2026-12-22T21:55:00Z",
-   "est": "2026-12-22T21:55:00Z",
+   "est": "2026-12-22T21:58:00Z",
    "cancelled": false
   },
   {
@@ -871,7 +861,7 @@
    "city": "Phoenix",
    "gate": "15",
    "sched": "2026-12-22T23:00:00Z",
-   "est": "2026-12-23T00:30:00Z",
+   "est": "2026-12-23T00:27:00Z",
    "cancelled": false
   },
   {
@@ -1011,7 +1001,7 @@
    "city": "Las Vegas",
    "gate": "",
    "sched": "2026-12-23T03:00:00Z",
-   "est": "2026-12-23T03:00:00Z",
+   "est": "2026-12-23T04:10:00Z",
    "cancelled": false
   },
   {
@@ -1107,7 +1097,7 @@
    "arr": "2026-12-22T17:36:00Z",
    "miles": 21.72,
    "mph": 0.0,
-   "posAt": "2026-12-22T16:11:10Z"
+   "posAt": "2026-12-22T16:23:10Z"
   },
   {
    "no": "63",
@@ -1118,9 +1108,9 @@
    "live": true,
    "state": "enroute",
    "arr": "2026-12-22T20:19:00Z",
-   "miles": 213.07,
-   "mph": 72.2,
-   "posAt": "2026-12-22T16:11:09Z"
+   "miles": 203.55,
+   "mph": 70.5,
+   "posAt": "2026-12-22T16:23:10Z"
   },
   {
    "no": "281",
@@ -1131,9 +1121,9 @@
    "live": true,
    "state": "enroute",
    "arr": "2026-12-22T23:34:00Z",
-   "miles": 270.16,
-   "mph": 60.1,
-   "posAt": "2026-12-22T16:11:10Z"
+   "miles": 266.77,
+   "mph": 0.0,
+   "posAt": "2026-12-22T16:23:10Z"
   },
   {
    "no": "283",
