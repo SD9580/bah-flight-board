@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T05:18:40Z",
+ "updated": "2026-12-22T05:31:55Z",
  "source": "buffaloairport.com",
  "dep": [
   {
@@ -329,7 +329,7 @@
    "city": "Charlotte",
    "gate": "4",
    "sched": "2026-12-22T16:25:00Z",
-   "est": "2026-12-22T16:25:00Z",
+   "est": "2026-12-22T16:40:00Z",
    "cancelled": false
   },
   {
@@ -390,6 +390,36 @@
    "gate": "23",
    "sched": "2026-12-22T17:15:00Z",
    "est": "2026-12-22T17:15:00Z",
+   "cancelled": false
+  },
+  {
+   "type": "passenger",
+   "code": "DL",
+   "flight": "DL 1384",
+   "city": "Atlanta",
+   "gate": "22",
+   "sched": "2026-12-22T17:20:00Z",
+   "est": "2026-12-22T17:20:00Z",
+   "cancelled": false
+  },
+  {
+   "type": "passenger",
+   "code": "WN",
+   "flight": "WN 1374",
+   "city": "Orlando",
+   "gate": "18",
+   "sched": "2026-12-22T17:20:00Z",
+   "est": "2026-12-22T17:20:00Z",
+   "cancelled": false
+  },
+  {
+   "type": "passenger",
+   "code": "AA",
+   "flight": "AA 4026",
+   "city": "Boston",
+   "gate": "4",
+   "sched": "2026-12-22T17:30:00Z",
+   "est": "2026-12-22T17:30:00Z",
    "cancelled": false
   }
  ],
@@ -461,7 +491,7 @@
    "city": "New York-JFK",
    "gate": "25",
    "sched": "2026-12-22T04:10:00Z",
-   "est": "2026-12-22T06:00:00Z",
+   "est": "2026-12-22T05:57:00Z",
    "cancelled": false
   },
   {
@@ -511,7 +541,7 @@
    "city": "Atlanta",
    "gate": "22",
    "sched": "2026-12-22T04:55:00Z",
-   "est": "2026-12-22T05:21:00Z",
+   "est": "2026-12-22T05:22:00Z",
    "cancelled": false
   },
   {
@@ -765,9 +795,9 @@
    "live": true,
    "state": "enroute",
    "arr": "2026-12-22T05:40:00Z",
-   "miles": 22.45,
-   "mph": 79.2,
-   "posAt": "2026-12-22T05:25:39Z"
+   "miles": 18.49,
+   "mph": 80.0,
+   "posAt": "2026-12-22T05:28:39Z"
   },
   {
    "no": "280",
@@ -794,9 +824,9 @@
    "live": true,
    "state": "enroute",
    "arr": "2026-12-22T13:53:00Z",
-   "miles": 396.29,
-   "mph": 62.7,
-   "posAt": "2026-12-22T05:25:39Z"
+   "miles": 395.49,
+   "mph": 0.0,
+   "posAt": "2026-12-22T05:28:39Z"
   },
   {
    "no": "64",
