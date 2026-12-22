@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T04:51:57Z",
+ "updated": "2026-12-22T05:05:16Z",
  "source": "buffaloairport.com",
  "dep": [
   {
@@ -351,19 +351,29 @@
    "sched": "2026-12-22T16:45:00Z",
    "est": "2026-12-22T16:45:00Z",
    "cancelled": false
-  }
- ],
- "arr": [
+  },
   {
    "type": "passenger",
    "code": "AA",
-   "flight": "AA 4743",
-   "city": "Boston",
-   "gate": "2",
-   "sched": "2026-12-22T02:58:00Z",
-   "est": "2026-12-22T02:51:00Z",
+   "flight": "AA 4404",
+   "city": "New York-LGA",
+   "gate": "6",
+   "sched": "2026-12-22T16:54:00Z",
+   "est": "2026-12-22T16:54:00Z",
    "cancelled": false
   },
+  {
+   "type": "passenger",
+   "code": "B6",
+   "flight": "B6 2901",
+   "city": "New York-JFK",
+   "gate": "7",
+   "sched": "2026-12-22T17:05:00Z",
+   "est": "2026-12-22T17:05:00Z",
+   "cancelled": false
+  }
+ ],
+ "arr": [
   {
    "type": "passenger",
    "code": "WN",
@@ -451,7 +461,7 @@
    "city": "New York-JFK",
    "gate": "25",
    "sched": "2026-12-22T04:10:00Z",
-   "est": "2026-12-22T06:01:00Z",
+   "est": "2026-12-22T06:00:00Z",
    "cancelled": false
   },
   {
@@ -722,6 +732,26 @@
    "gate": "18",
    "sched": "2026-12-22T16:40:00Z",
    "est": "2026-12-22T16:40:00Z",
+   "cancelled": false
+  },
+  {
+   "type": "passenger",
+   "code": "AA",
+   "flight": "AA 4079",
+   "city": "Boston",
+   "gate": "4",
+   "sched": "2026-12-22T17:00:00Z",
+   "est": "2026-12-22T17:00:00Z",
+   "cancelled": false
+  },
+  {
+   "type": "passenger",
+   "code": "WN",
+   "flight": "WN 3656",
+   "city": "Fort Myers",
+   "gate": "16",
+   "sched": "2026-12-22T17:00:00Z",
+   "est": "2026-12-22T17:00:00Z",
    "cancelled": false
   }
  ],
