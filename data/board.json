@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T00:39:21Z",
+ "updated": "2026-12-23T00:52:39Z",
  "source": "buffaloairport.com",
  "dep": [
   {
@@ -10,16 +10,6 @@
    "gate": "18",
    "sched": "2026-12-22T22:40:00Z",
    "est": "2026-12-23T00:09:00Z",
-   "cancelled": false
-  },
-  {
-   "type": "passenger",
-   "code": "DL",
-   "flight": "DL 4642",
-   "city": "Detroit",
-   "gate": "25",
-   "sched": "2026-12-22T22:52:00Z",
-   "est": "2026-12-22T22:46:00Z",
    "cancelled": false
   },
   {
@@ -109,7 +99,7 @@
    "city": "Charlotte",
    "gate": "5",
    "sched": "2026-12-23T00:33:00Z",
-   "est": "2026-12-23T00:33:00Z",
+   "est": "2026-12-23T00:43:00Z",
    "cancelled": false
   },
   {
@@ -119,7 +109,7 @@
    "city": "Chicago-O'Hare",
    "gate": "4",
    "sched": "2026-12-23T00:43:00Z",
-   "est": "2026-12-23T00:43:00Z",
+   "est": "2026-12-23T00:40:00Z",
    "cancelled": false
   },
   {
@@ -129,7 +119,7 @@
    "city": "DC-Reagan",
    "gate": "6",
    "sched": "2026-12-23T00:52:00Z",
-   "est": "2026-12-23T00:52:00Z",
+   "est": "2026-12-23T00:51:00Z",
    "cancelled": false
   },
   {
@@ -139,7 +129,7 @@
    "city": "DC-Dulles",
    "gate": "12",
    "sched": "2026-12-23T00:52:00Z",
-   "est": "2026-12-23T00:52:00Z",
+   "est": "2026-12-23T00:42:00Z",
    "cancelled": false
   },
   {
@@ -149,7 +139,7 @@
    "city": "New York-JFK",
    "gate": "7",
    "sched": "2026-12-23T01:00:00Z",
-   "est": "2026-12-23T01:00:00Z",
+   "est": "2026-12-23T01:05:00Z",
    "cancelled": false
   },
   {
@@ -159,7 +149,7 @@
    "city": "Los Angeles",
    "gate": "8",
    "sched": "2026-12-23T01:05:00Z",
-   "est": "2026-12-23T01:07:00Z",
+   "est": "2026-12-23T01:06:00Z",
    "cancelled": false
   },
   {
@@ -386,26 +376,6 @@
   },
   {
    "type": "passenger",
-   "code": "F9",
-   "flight": "F9 1692",
-   "city": "Orlando",
-   "gate": "3",
-   "sched": "2026-12-22T22:40:00Z",
-   "est": "2026-12-22T22:28:00Z",
-   "cancelled": false
-  },
-  {
-   "type": "passenger",
-   "code": "WN",
-   "flight": "WN 988",
-   "city": "Denver",
-   "gate": "15",
-   "sched": "2026-12-22T22:45:00Z",
-   "est": "2026-12-22T22:52:00Z",
-   "cancelled": false
-  },
-  {
-   "type": "passenger",
    "code": "DL",
    "flight": "DL 2050",
    "city": "Atlanta",
@@ -541,7 +511,7 @@
    "city": "Chicago-Midway",
    "gate": "19",
    "sched": "2026-12-23T02:35:00Z",
-   "est": "2026-12-23T02:43:00Z",
+   "est": "2026-12-23T02:47:00Z",
    "cancelled": false
   },
   {
@@ -561,7 +531,7 @@
    "city": "Las Vegas",
    "gate": "16",
    "sched": "2026-12-23T03:00:00Z",
-   "est": "2026-12-23T04:32:00Z",
+   "est": "2026-12-23T04:38:00Z",
    "cancelled": false
   },
   {
@@ -591,7 +561,7 @@
    "city": "New York-LGA",
    "gate": "20",
    "sched": "2026-12-23T03:36:00Z",
-   "est": "2026-12-23T03:36:00Z",
+   "est": "2026-12-23T03:20:00Z",
    "cancelled": false
   },
   {
@@ -601,7 +571,7 @@
    "city": "Denver",
    "gate": "12",
    "sched": "2026-12-23T03:45:00Z",
-   "est": "2026-12-23T03:46:00Z",
+   "est": "2026-12-23T03:49:00Z",
    "cancelled": false
   },
   {
@@ -745,9 +715,9 @@
    "live": true,
    "state": "enroute",
    "arr": "2026-12-23T02:21:00Z",
-   "miles": 95.11,
-   "mph": 68.7,
-   "posAt": "2026-12-23T00:35:10Z"
+   "miles": 81.36,
+   "mph": 75.0,
+   "posAt": "2026-12-23T00:49:40Z"
   },
   {
    "no": "49",
@@ -757,10 +727,10 @@
    "late": 0,
    "live": true,
    "state": "enroute",
-   "arr": "2026-12-23T05:29:00Z",
-   "miles": 253.48,
+   "arr": "2026-12-23T05:30:00Z",
+   "miles": 253.46,
    "mph": 0.0,
-   "posAt": "2026-12-23T00:35:10Z"
+   "posAt": "2026-12-23T00:50:10Z"
   },
   {
    "no": "280",
