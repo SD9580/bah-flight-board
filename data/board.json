@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T04:39:45Z",
+ "updated": "2026-12-23T04:53:02Z",
  "source": "buffaloairport.com",
  "dep": [
   {
@@ -391,7 +391,7 @@
    "city": "Tampa",
    "gate": "21",
    "sched": "2026-12-23T03:35:00Z",
-   "est": "2026-12-23T05:05:00Z",
+   "est": "2026-12-23T05:04:00Z",
    "cancelled": false
   },
   {
@@ -481,7 +481,7 @@
    "city": "Miami",
    "gate": "3",
    "sched": "2026-12-23T04:49:00Z",
-   "est": "2026-12-23T05:01:00Z",
+   "est": "2026-12-23T05:00:00Z",
    "cancelled": false
   },
   {
@@ -491,7 +491,7 @@
    "city": "Baltimore",
    "gate": "18",
    "sched": "2026-12-23T04:50:00Z",
-   "est": "2026-12-23T05:42:00Z",
+   "est": "2026-12-23T05:54:00Z",
    "cancelled": false
   },
   {
@@ -531,7 +531,7 @@
    "city": "Detroit",
    "gate": "23",
    "sched": "2026-12-23T05:01:00Z",
-   "est": "2026-12-23T04:39:00Z",
+   "est": "2026-12-23T04:44:00Z",
    "cancelled": false
   },
   {
@@ -541,7 +541,7 @@
    "city": "Los Angeles",
    "gate": "8",
    "sched": "2026-12-23T12:25:00Z",
-   "est": "2026-12-23T12:25:00Z",
+   "est": "2026-12-23T12:30:00Z",
    "cancelled": false
   },
   {
@@ -713,6 +713,16 @@
    "sched": "2026-12-23T16:35:00Z",
    "est": "2026-12-23T16:35:00Z",
    "cancelled": false
+  },
+  {
+   "type": "passenger",
+   "code": "WN",
+   "flight": "WN 1374",
+   "city": "Baltimore",
+   "gate": "16",
+   "sched": "2026-12-23T16:40:00Z",
+   "est": "2026-12-23T16:40:00Z",
+   "cancelled": false
   }
  ],
  "trains": [
@@ -725,9 +735,9 @@
    "live": true,
    "state": "enroute",
    "arr": "2026-12-23T06:17:00Z",
-   "miles": 103.4,
-   "mph": 44.8,
-   "posAt": "2026-12-23T04:37:40Z"
+   "miles": 95.1,
+   "mph": 69.7,
+   "posAt": "2026-12-23T04:49:40Z"
   },
   {
    "no": "280",
@@ -754,9 +764,9 @@
    "live": true,
    "state": "enroute",
    "arr": "2026-12-23T13:53:00Z",
-   "miles": 434.51,
-   "mph": 69.3,
-   "posAt": "2026-12-23T04:37:40Z"
+   "miles": 424.49,
+   "mph": 14.6,
+   "posAt": "2026-12-23T04:49:40Z"
   },
   {
    "no": "64",
