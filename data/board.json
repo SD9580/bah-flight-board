@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T05:20:15Z",
+ "updated": "2026-12-23T05:33:38Z",
  "source": "buffaloairport.com",
  "dep": [
   {
@@ -411,19 +411,19 @@
    "sched": "2026-12-23T17:20:00Z",
    "est": "2026-12-23T17:20:00Z",
    "cancelled": false
+  },
+  {
+   "type": "passenger",
+   "code": "AA",
+   "flight": "AA 4026",
+   "city": "Boston",
+   "gate": "4",
+   "sched": "2026-12-23T17:30:00Z",
+   "est": "2026-12-23T17:30:00Z",
+   "cancelled": false
   }
  ],
  "arr": [
-  {
-   "type": "passenger",
-   "code": "WN",
-   "flight": "WN 4340",
-   "city": "Chicago-Midway",
-   "gate": "19",
-   "sched": "2026-12-23T02:35:00Z",
-   "est": "2026-12-23T03:22:00Z",
-   "cancelled": false
-  },
   {
    "type": "passenger",
    "code": "WN",
@@ -541,7 +541,7 @@
    "city": "Baltimore",
    "gate": "18",
    "sched": "2026-12-23T04:50:00Z",
-   "est": "2026-12-23T06:24:00Z",
+   "est": "2026-12-23T06:42:00Z",
    "cancelled": false
   },
   {
@@ -561,7 +561,7 @@
    "city": "Orlando",
    "gate": "15",
    "sched": "2026-12-23T04:55:00Z",
-   "est": "2026-12-23T05:20:00Z",
+   "est": "2026-12-23T05:19:00Z",
    "cancelled": false
   },
   {
@@ -805,9 +805,9 @@
    "live": true,
    "state": "enroute",
    "arr": "2026-12-23T06:23:00Z",
-   "miles": 76.22,
-   "mph": 17.1,
-   "posAt": "2026-12-23T05:16:39Z"
+   "miles": 76.33,
+   "mph": 14.7,
+   "posAt": "2026-12-23T05:28:39Z"
   },
   {
    "no": "280",
@@ -834,9 +834,9 @@
    "live": true,
    "state": "enroute",
    "arr": "2026-12-23T13:53:00Z",
-   "miles": 409.56,
-   "mph": 25.9,
-   "posAt": "2026-12-23T05:16:39Z"
+   "miles": 401.28,
+   "mph": 76.9,
+   "posAt": "2026-12-23T05:28:39Z"
   },
   {
    "no": "64",
@@ -956,10 +956,10 @@
   }
  ],
  "weather": {
-  "temp": 45,
+  "temp": 44,
   "desc": "Mostly Cloudy",
-  "at": "2026-12-23T04:50:00Z",
-  "wind": "SE 10 mph",
+  "at": "2026-12-23T04:54:00Z",
+  "wind": "SE 9 mph",
   "feels": 39
  }
 }
