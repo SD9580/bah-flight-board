@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T05:46:57Z",
+ "updated": "2026-12-23T06:00:14Z",
  "source": "buffaloairport.com",
  "dep": [
   {
@@ -456,16 +456,6 @@
   },
   {
    "type": "passenger",
-   "code": "UA",
-   "flight": "UA 310",
-   "city": "Denver",
-   "gate": "12",
-   "sched": "2026-12-23T03:45:00Z",
-   "est": "2026-12-23T03:54:00Z",
-   "cancelled": false
-  },
-  {
-   "type": "passenger",
    "code": "AA",
    "flight": "AA 2401",
    "city": "Dallas/Ft Worth",
@@ -541,7 +531,7 @@
    "city": "Baltimore",
    "gate": "18",
    "sched": "2026-12-23T04:50:00Z",
-   "est": "2026-12-23T06:42:00Z",
+   "est": "2026-12-23T06:46:00Z",
    "cancelled": false
   },
   {
@@ -805,9 +795,9 @@
    "live": true,
    "state": "enroute",
    "arr": "2026-12-23T06:47:00Z",
-   "miles": 59.13,
-   "mph": 0.0,
-   "posAt": "2026-12-23T05:55:39Z"
+   "miles": 59.12,
+   "mph": 2.3,
+   "posAt": "2026-12-23T05:58:39Z"
   },
   {
    "no": "280",
@@ -834,9 +824,9 @@
    "live": true,
    "state": "enroute",
    "arr": "2026-12-23T13:53:00Z",
-   "miles": 380.66,
-   "mph": 41.6,
-   "posAt": "2026-12-23T05:55:39Z"
+   "miles": 379.7,
+   "mph": 0.0,
+   "posAt": "2026-12-23T05:58:39Z"
   },
   {
    "no": "64",
