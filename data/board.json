@@ -1,17 +1,7 @@
 {
- "updated": "2026-12-23T03:06:40Z",
+ "updated": "2026-12-23T03:19:58Z",
  "source": "buffaloairport.com",
  "dep": [
-  {
-   "type": "passenger",
-   "code": "WN",
-   "flight": "WN 854",
-   "city": "Tampa",
-   "gate": "15",
-   "sched": "2026-12-22T23:40:00Z",
-   "est": "2026-12-23T01:07:00Z",
-   "cancelled": false
-  },
   {
    "type": "passenger",
    "code": "B6",
@@ -311,7 +301,7 @@
    "city": "Chicago-Midway",
    "gate": "19",
    "sched": "2026-12-23T02:35:00Z",
-   "est": "2026-12-23T03:21:00Z",
+   "est": "2026-12-23T03:23:00Z",
    "cancelled": false
   },
   {
@@ -361,7 +351,7 @@
    "city": "New York-LGA",
    "gate": "20",
    "sched": "2026-12-23T03:36:00Z",
-   "est": "2026-12-23T03:08:00Z",
+   "est": "2026-12-23T03:09:00Z",
    "cancelled": false
   },
   {
@@ -421,7 +411,7 @@
    "city": "Chicago-O'Hare",
    "gate": "4",
    "sched": "2026-12-23T04:42:00Z",
-   "est": "2026-12-23T04:04:00Z",
+   "est": "2026-12-23T04:16:00Z",
    "cancelled": false
   },
   {
@@ -461,7 +451,7 @@
    "city": "Atlanta",
    "gate": "22",
    "sched": "2026-12-23T04:55:00Z",
-   "est": "2026-12-23T04:41:00Z",
+   "est": "2026-12-23T04:56:00Z",
    "cancelled": false
   },
   {
@@ -491,7 +481,7 @@
    "city": "Detroit",
    "gate": "23",
    "sched": "2026-12-23T05:01:00Z",
-   "est": "2026-12-23T04:58:00Z",
+   "est": "2026-12-23T04:47:00Z",
    "cancelled": false
   },
   {
@@ -563,6 +553,26 @@
    "sched": "2026-12-23T15:05:00Z",
    "est": "2026-12-23T15:05:00Z",
    "cancelled": false
+  },
+  {
+   "type": "passenger",
+   "code": "B6",
+   "flight": "B6 2086",
+   "city": "Fort Lauderdale",
+   "gate": "8",
+   "sched": "2026-12-23T15:09:00Z",
+   "est": "2026-12-23T15:09:00Z",
+   "cancelled": false
+  },
+  {
+   "type": "passenger",
+   "code": "AA",
+   "flight": "AA 4969",
+   "city": "Chicago-O'Hare",
+   "gate": "4",
+   "sched": "2026-12-23T15:17:00Z",
+   "est": "2026-12-23T15:17:00Z",
+   "cancelled": false
   }
  ],
  "trains": [
@@ -575,9 +585,9 @@
    "live": true,
    "state": "enroute",
    "arr": "2026-12-23T05:59:00Z",
-   "miles": 165.21,
-   "mph": 70.9,
-   "posAt": "2026-12-23T03:01:40Z"
+   "miles": 149.87,
+   "mph": 77.6,
+   "posAt": "2026-12-23T03:16:40Z"
   },
   {
    "no": "280",
