@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T23:35:10Z",
+ "updated": "2026-12-23T23:48:28Z",
  "source": "buffaloairport.com",
  "dep": [
   {
@@ -20,26 +20,6 @@
    "gate": "E20",
    "sched": "2026-12-23T20:55:00Z",
    "est": "2026-12-23T21:57:00Z",
-   "cancelled": false
-  },
-  {
-   "type": "passenger",
-   "code": "WN",
-   "flight": "WN 1973",
-   "city": "Nashville",
-   "gate": "21",
-   "sched": "2026-12-23T21:30:00Z",
-   "est": "2026-12-23T21:36:00Z",
-   "cancelled": false
-  },
-  {
-   "type": "passenger",
-   "code": "UA",
-   "flight": "UA 4418",
-   "city": "Newark",
-   "gate": "10",
-   "sched": "2026-12-23T21:47:00Z",
-   "est": "2026-12-23T21:38:00Z",
    "cancelled": false
   },
   {
@@ -99,7 +79,7 @@
    "city": "New York-LGA",
    "gate": "5",
    "sched": "2026-12-23T23:07:00Z",
-   "est": "2026-12-23T23:32:00Z",
+   "est": "2026-12-23T23:36:00Z",
    "cancelled": false
   },
   {
@@ -139,7 +119,7 @@
    "city": "Philadelphia",
    "gate": "4",
    "sched": "2026-12-23T23:44:00Z",
-   "est": "2026-12-23T23:44:00Z",
+   "est": "2026-12-23T23:36:00Z",
    "cancelled": false
   },
   {
@@ -149,7 +129,7 @@
    "city": "Atlanta",
    "gate": "25",
    "sched": "2026-12-23T23:59:00Z",
-   "est": "2026-12-23T23:59:00Z",
+   "est": "2026-12-23T23:54:00Z",
    "cancelled": false
   },
   {
@@ -157,9 +137,9 @@
    "code": "WN",
    "flight": "WN 830",
    "city": "Chicago-Midway",
-   "gate": "18",
+   "gate": "16",
    "sched": "2026-12-24T00:25:00Z",
-   "est": "2026-12-24T00:34:00Z",
+   "est": "2026-12-24T00:36:00Z",
    "cancelled": false
   },
   {
@@ -439,9 +419,9 @@
    "code": "WN",
    "flight": "WN 830",
    "city": "Baltimore",
-   "gate": "18",
+   "gate": "16",
    "sched": "2026-12-23T23:50:00Z",
-   "est": "2026-12-23T23:59:00Z",
+   "est": "2026-12-24T00:01:00Z",
    "cancelled": false
   },
   {
@@ -471,7 +451,7 @@
    "city": "Chicago-O'Hare",
    "gate": "5",
    "sched": "2026-12-24T00:12:00Z",
-   "est": "2026-12-24T00:26:00Z",
+   "est": "2026-12-24T00:20:00Z",
    "cancelled": false
   },
   {
@@ -491,7 +471,7 @@
    "city": "DC-Reagan",
    "gate": "4",
    "sched": "2026-12-24T00:22:00Z",
-   "est": "2026-12-24T00:45:00Z",
+   "est": "2026-12-24T00:37:00Z",
    "cancelled": false
   },
   {
@@ -501,7 +481,7 @@
    "city": "Fort Lauderdale",
    "gate": "7",
    "sched": "2026-12-24T01:43:00Z",
-   "est": "2026-12-24T01:52:00Z",
+   "est": "2026-12-24T02:00:00Z",
    "cancelled": false
   },
   {
@@ -521,7 +501,7 @@
    "city": "Chicago-Midway",
    "gate": "16",
    "sched": "2026-12-24T02:35:00Z",
-   "est": "2026-12-24T03:47:00Z",
+   "est": "2026-12-24T03:59:00Z",
    "cancelled": false
   },
   {
@@ -551,7 +531,7 @@
    "city": "Las Vegas",
    "gate": "15",
    "sched": "2026-12-24T03:00:00Z",
-   "est": "2026-12-24T03:33:00Z",
+   "est": "2026-12-24T03:45:00Z",
    "cancelled": false
   },
   {
@@ -735,9 +715,9 @@
    "live": true,
    "state": "enroute",
    "arr": "2026-12-24T02:21:00Z",
-   "miles": 145.18,
-   "mph": 55.2,
-   "posAt": "2026-12-23T23:38:11Z"
+   "miles": 142.83,
+   "mph": 0.0,
+   "posAt": "2026-12-23T23:47:14Z"
   },
   {
    "no": "49",
@@ -890,6 +870,7 @@
  "weather": {
   "temp": 57,
   "desc": "Light Rain",
-  "at": "2026-12-23T23:05:00Z"
+  "at": "2026-12-23T23:30:00Z",
+  "wind": "SE 13 mph"
  }
 }
