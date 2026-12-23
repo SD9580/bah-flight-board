@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T04:13:14Z",
+ "updated": "2026-12-23T04:26:29Z",
  "source": "buffaloairport.com",
  "dep": [
   {
@@ -311,6 +311,26 @@
    "sched": "2026-12-23T16:10:00Z",
    "est": "2026-12-23T16:10:00Z",
    "cancelled": false
+  },
+  {
+   "type": "passenger",
+   "code": "AA",
+   "flight": "AA 5868",
+   "city": "Philadelphia",
+   "gate": "5",
+   "sched": "2026-12-23T16:24:00Z",
+   "est": "2026-12-23T16:24:00Z",
+   "cancelled": false
+  },
+  {
+   "type": "passenger",
+   "code": "AA",
+   "flight": "AA 1203",
+   "city": "Charlotte",
+   "gate": "6",
+   "sched": "2026-12-23T16:25:00Z",
+   "est": "2026-12-23T16:25:00Z",
+   "cancelled": false
   }
  ],
  "arr": [
@@ -361,7 +381,7 @@
    "city": "Tampa",
    "gate": "21",
    "sched": "2026-12-23T03:35:00Z",
-   "est": "2026-12-23T05:06:00Z",
+   "est": "2026-12-23T05:05:00Z",
    "cancelled": false
   },
   {
@@ -391,7 +411,7 @@
    "city": "Dallas/Ft Worth",
    "gate": "6",
    "sched": "2026-12-23T03:47:00Z",
-   "est": "2026-12-23T06:46:00Z",
+   "est": "2026-12-23T06:54:00Z",
    "cancelled": false
   },
   {
@@ -401,7 +421,7 @@
    "city": "Charlotte",
    "gate": "5",
    "sched": "2026-12-23T04:06:00Z",
-   "est": "2026-12-23T04:08:00Z",
+   "est": "2026-12-23T04:15:00Z",
    "cancelled": false
   },
   {
@@ -421,7 +441,7 @@
    "city": "New York-JFK",
    "gate": "25",
    "sched": "2026-12-23T04:10:00Z",
-   "est": "2026-12-23T04:22:00Z",
+   "est": "2026-12-23T04:21:00Z",
    "cancelled": false
   },
   {
@@ -431,7 +451,7 @@
    "city": "Chicago-O'Hare",
    "gate": "4",
    "sched": "2026-12-23T04:42:00Z",
-   "est": "2026-12-23T04:15:00Z",
+   "est": "2026-12-23T04:21:00Z",
    "cancelled": false
   },
   {
@@ -633,6 +653,26 @@
    "sched": "2026-12-23T16:10:00Z",
    "est": "2026-12-23T15:59:00Z",
    "cancelled": false
+  },
+  {
+   "type": "passenger",
+   "code": "B6",
+   "flight": "B6 715",
+   "city": "Boston",
+   "gate": "7",
+   "sched": "2026-12-23T16:15:00Z",
+   "est": "2026-12-23T16:22:00Z",
+   "cancelled": false
+  },
+  {
+   "type": "passenger",
+   "code": "AA",
+   "flight": "AA 4395",
+   "city": "New York-LGA",
+   "gate": "5",
+   "sched": "2026-12-23T16:26:00Z",
+   "est": "2026-12-23T16:26:00Z",
+   "cancelled": false
   }
  ],
  "trains": [
@@ -645,9 +685,9 @@
    "live": true,
    "state": "enroute",
    "arr": "2026-12-23T05:56:00Z",
-   "miles": 129.75,
-   "mph": 0.0,
-   "posAt": "2026-12-23T04:07:40Z"
+   "miles": 121.3,
+   "mph": 74.7,
+   "posAt": "2026-12-23T04:22:40Z"
   },
   {
    "no": "280",
@@ -674,9 +714,9 @@
    "live": true,
    "state": "enroute",
    "arr": "2026-12-23T13:53:00Z",
-   "miles": 453.12,
-   "mph": 65.3,
-   "posAt": "2026-12-23T04:07:40Z"
+   "miles": 445.96,
+   "mph": 0.0,
+   "posAt": "2026-12-23T04:22:40Z"
   },
   {
    "no": "64",
