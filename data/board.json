@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T01:46:44Z",
+ "updated": "2026-12-23T02:00:01Z",
  "source": "buffaloairport.com",
  "dep": [
   {
@@ -30,16 +30,6 @@
    "gate": "15",
    "sched": "2026-12-22T23:40:00Z",
    "est": "2026-12-23T01:07:00Z",
-   "cancelled": false
-  },
-  {
-   "type": "passenger",
-   "code": "DL",
-   "flight": "DL 2050",
-   "city": "Atlanta",
-   "gate": "22",
-   "sched": "2026-12-22T23:59:00Z",
-   "est": "2026-12-23T00:00:00Z",
    "cancelled": false
   },
   {
@@ -341,6 +331,16 @@
    "sched": "2026-12-23T13:35:00Z",
    "est": "2026-12-23T13:35:00Z",
    "cancelled": false
+  },
+  {
+   "type": "passenger",
+   "code": "B6",
+   "flight": "B6 216",
+   "city": "Boston",
+   "gate": "8",
+   "sched": "2026-12-23T14:00:00Z",
+   "est": "2026-12-23T14:00:00Z",
+   "cancelled": false
   }
  ],
  "arr": [
@@ -352,26 +352,6 @@
    "gate": "15",
    "sched": "2026-12-22T23:00:00Z",
    "est": "2026-12-23T00:22:00Z",
-   "cancelled": false
-  },
-  {
-   "type": "passenger",
-   "code": "AA",
-   "flight": "AA 5585",
-   "city": "Charlotte",
-   "gate": "5",
-   "sched": "2026-12-22T23:47:00Z",
-   "est": "2026-12-22T23:53:00Z",
-   "cancelled": false
-  },
-  {
-   "type": "passenger",
-   "code": "WN",
-   "flight": "WN 830",
-   "city": "Baltimore",
-   "gate": "16",
-   "sched": "2026-12-22T23:50:00Z",
-   "est": "2026-12-22T23:37:00Z",
    "cancelled": false
   },
   {
@@ -461,7 +441,7 @@
    "city": "Chicago-Midway",
    "gate": "19",
    "sched": "2026-12-23T02:35:00Z",
-   "est": "2026-12-23T02:58:00Z",
+   "est": "2026-12-23T03:16:00Z",
    "cancelled": false
   },
   {
@@ -471,7 +451,7 @@
    "city": "Boston",
    "gate": "2",
    "sched": "2026-12-23T02:58:00Z",
-   "est": "2026-12-23T02:25:00Z",
+   "est": "2026-12-23T02:24:00Z",
    "cancelled": false
   },
   {
@@ -481,7 +461,7 @@
    "city": "Las Vegas",
    "gate": "16",
    "sched": "2026-12-23T03:00:00Z",
-   "est": "2026-12-23T05:18:00Z",
+   "est": "2026-12-23T05:23:00Z",
    "cancelled": false
   },
   {
@@ -491,7 +471,7 @@
    "city": "New York-LGA",
    "gate": "1",
    "sched": "2026-12-23T03:07:00Z",
-   "est": "2026-12-23T02:43:00Z",
+   "est": "2026-12-23T02:51:00Z",
    "cancelled": false
   },
   {
@@ -511,7 +491,7 @@
    "city": "New York-LGA",
    "gate": "20",
    "sched": "2026-12-23T03:36:00Z",
-   "est": "2026-12-23T03:00:00Z",
+   "est": "2026-12-23T02:58:00Z",
    "cancelled": false
   },
   {
@@ -591,7 +571,7 @@
    "city": "Miami",
    "gate": "3",
    "sched": "2026-12-23T04:49:00Z",
-   "est": "2026-12-23T04:59:00Z",
+   "est": "2026-12-23T04:56:00Z",
    "cancelled": false
   },
   {
