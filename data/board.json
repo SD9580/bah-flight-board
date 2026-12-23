@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T10:00:26Z",
+ "updated": "2026-12-23T10:13:44Z",
  "source": "buffaloairport.com",
  "dep": [
   {
@@ -9,7 +9,7 @@
    "city": "Miami",
    "gate": "3",
    "sched": "2026-12-23T10:00:00Z",
-   "est": "2026-12-23T10:00:00Z",
+   "est": "2026-12-23T10:02:00Z",
    "cancelled": false
   },
   {
@@ -943,19 +943,19 @@
    "sched": "2026-12-23T21:55:00Z",
    "est": "2026-12-23T21:55:00Z",
    "cancelled": false
+  },
+  {
+   "type": "passenger",
+   "code": "DL",
+   "flight": "DL 4642",
+   "city": "Detroit",
+   "gate": "25",
+   "sched": "2026-12-23T22:12:00Z",
+   "est": "2026-12-23T22:12:00Z",
+   "cancelled": false
   }
  ],
  "trains": [
-  {
-   "no": "280",
-   "name": "Empire Service",
-   "to": "New York",
-   "sched": "2026-12-23T09:45:00Z",
-   "late": 3,
-   "live": true,
-   "state": "departed",
-   "arr": "2026-12-23T09:43:00Z"
-  },
   {
    "no": "284",
    "name": "Empire Service",
@@ -975,9 +975,9 @@
    "live": true,
    "state": "enroute",
    "arr": "2026-12-23T13:53:00Z",
-   "miles": 202.62,
-   "mph": 0.0,
-   "posAt": "2026-12-23T09:55:39Z"
+   "miles": 194.8,
+   "mph": 69.2,
+   "posAt": "2026-12-23T10:10:39Z"
   },
   {
    "no": "64",
