@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T13:34:30Z",
+ "updated": "2026-12-23T13:47:47Z",
  "source": "buffaloairport.com",
  "dep": [
   {
@@ -89,7 +89,7 @@
    "city": "Denver",
    "gate": "16",
    "sched": "2026-12-23T13:35:00Z",
-   "est": "2026-12-23T13:45:00Z",
+   "est": "2026-12-23T13:46:00Z",
    "cancelled": false
   },
   {
@@ -329,7 +329,7 @@
    "city": "Las Vegas",
    "gate": "16",
    "sched": "2026-12-23T19:40:00Z",
-   "est": "2026-12-23T19:42:00Z",
+   "est": "2026-12-23T19:43:00Z",
    "cancelled": false
   },
   {
@@ -671,7 +671,7 @@
    "city": "Chicago-Midway",
    "gate": "16",
    "sched": "2026-12-23T15:05:00Z",
-   "est": "2026-12-23T14:58:00Z",
+   "est": "2026-12-23T14:59:00Z",
    "cancelled": false
   },
   {
@@ -791,7 +791,7 @@
    "city": "Baltimore",
    "gate": "16",
    "sched": "2026-12-23T16:40:00Z",
-   "est": "2026-12-23T16:40:00Z",
+   "est": "2026-12-23T16:30:00Z",
    "cancelled": false
   },
   {
@@ -811,7 +811,7 @@
    "city": "Fort Myers",
    "gate": "18",
    "sched": "2026-12-23T17:00:00Z",
-   "est": "2026-12-23T16:54:00Z",
+   "est": "2026-12-23T16:53:00Z",
    "cancelled": false
   },
   {
@@ -851,7 +851,7 @@
    "city": "Nashville",
    "gate": "16",
    "sched": "2026-12-23T19:05:00Z",
-   "est": "2026-12-23T19:07:00Z",
+   "est": "2026-12-23T19:08:00Z",
    "cancelled": false
   },
   {
@@ -1123,6 +1123,26 @@
    "sched": "2026-12-24T00:22:00Z",
    "est": "2026-12-24T00:22:00Z",
    "cancelled": false
+  },
+  {
+   "type": "passenger",
+   "code": "B6",
+   "flight": "B6 866",
+   "city": "Fort Lauderdale",
+   "gate": "7",
+   "sched": "2026-12-24T01:43:00Z",
+   "est": "2026-12-24T01:43:00Z",
+   "cancelled": false
+  },
+  {
+   "type": "passenger",
+   "code": "UA",
+   "flight": "UA 6043",
+   "city": "Chicago-O'Hare",
+   "gate": "10",
+   "sched": "2026-12-24T01:47:00Z",
+   "est": "2026-12-24T01:47:00Z",
+   "cancelled": false
   }
  ],
  "trains": [
@@ -1309,7 +1329,7 @@
  "weather": {
   "temp": 45,
   "desc": "Clear",
-  "at": "2026-12-23T13:00:00Z",
+  "at": "2026-12-23T13:20:00Z",
   "wind": "SE 11 mph",
   "feels": 39
  }
