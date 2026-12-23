@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T09:47:07Z",
+ "updated": "2026-12-23T10:00:26Z",
  "source": "buffaloairport.com",
  "dep": [
   {
@@ -19,7 +19,7 @@
    "city": "Tampa",
    "gate": "15",
    "sched": "2026-12-23T10:05:00Z",
-   "est": "2026-12-23T10:05:00Z",
+   "est": "2026-12-23T09:59:00Z",
    "cancelled": false
   },
   {
@@ -561,6 +561,16 @@
    "sched": "2026-12-23T21:47:00Z",
    "est": "2026-12-23T21:47:00Z",
    "cancelled": false
+  },
+  {
+   "type": "passenger",
+   "code": "F9",
+   "flight": "F9 1407",
+   "city": "Atlanta",
+   "gate": "3",
+   "sched": "2026-12-23T21:54:00Z",
+   "est": "2026-12-23T21:54:00Z",
+   "cancelled": false
   }
  ],
  "arr": [
@@ -913,6 +923,26 @@
    "sched": "2026-12-23T21:09:00Z",
    "est": "2026-12-23T21:09:00Z",
    "cancelled": false
+  },
+  {
+   "type": "passenger",
+   "code": "UA",
+   "flight": "UA 5380",
+   "city": "Chicago-O'Hare",
+   "gate": "12",
+   "sched": "2026-12-23T21:54:00Z",
+   "est": "2026-12-23T21:54:00Z",
+   "cancelled": false
+  },
+  {
+   "type": "passenger",
+   "code": "WN",
+   "flight": "WN 1481",
+   "city": "Orlando",
+   "gate": "18",
+   "sched": "2026-12-23T21:55:00Z",
+   "est": "2026-12-23T21:55:00Z",
+   "cancelled": false
   }
  ],
  "trains": [
@@ -945,9 +975,9 @@
    "live": true,
    "state": "enroute",
    "arr": "2026-12-23T13:53:00Z",
-   "miles": 205.15,
-   "mph": 77.9,
-   "posAt": "2026-12-23T09:49:39Z"
+   "miles": 202.62,
+   "mph": 0.0,
+   "posAt": "2026-12-23T09:55:39Z"
   },
   {
    "no": "64",
