@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T11:33:50Z",
+ "updated": "2026-12-23T11:47:09Z",
  "source": "buffaloairport.com",
  "dep": [
   {
@@ -69,7 +69,7 @@
    "city": "Orlando",
    "gate": "11",
    "sched": "2026-12-23T11:00:00Z",
-   "est": "2026-12-23T11:15:00Z",
+   "est": "2026-12-23T11:22:00Z",
    "cancelled": false
   },
   {
@@ -429,7 +429,7 @@
    "city": "Tampa",
    "gate": "18",
    "sched": "2026-12-23T17:40:00Z",
-   "est": "2026-12-23T17:48:00Z",
+   "est": "2026-12-23T17:50:00Z",
    "cancelled": false
   },
   {
@@ -489,7 +489,7 @@
    "city": "Baltimore",
    "gate": "18",
    "sched": "2026-12-23T20:05:00Z",
-   "est": "2026-12-23T20:10:00Z",
+   "est": "2026-12-23T20:07:00Z",
    "cancelled": false
   },
   {
@@ -641,6 +641,26 @@
    "sched": "2026-12-23T23:30:00Z",
    "est": "2026-12-23T23:30:00Z",
    "cancelled": false
+  },
+  {
+   "type": "passenger",
+   "code": "WN",
+   "flight": "WN 854",
+   "city": "Tampa",
+   "gate": "18",
+   "sched": "2026-12-23T23:40:00Z",
+   "est": "2026-12-23T23:45:00Z",
+   "cancelled": false
+  },
+  {
+   "type": "passenger",
+   "code": "AA",
+   "flight": "AA 6058",
+   "city": "Philadelphia",
+   "gate": "5",
+   "sched": "2026-12-23T23:44:00Z",
+   "est": "2026-12-23T23:44:00Z",
+   "cancelled": false
   }
  ],
  "arr": [
@@ -661,7 +681,7 @@
    "city": "Baltimore",
    "gate": "16",
    "sched": "2026-12-23T12:55:00Z",
-   "est": "2026-12-23T12:38:00Z",
+   "est": "2026-12-23T12:50:00Z",
    "cancelled": false
   },
   {
@@ -781,7 +801,7 @@
    "city": "Boston",
    "gate": "7",
    "sched": "2026-12-23T16:15:00Z",
-   "est": "2026-12-23T16:22:00Z",
+   "est": "2026-12-23T16:16:00Z",
    "cancelled": false
   },
   {
@@ -851,7 +871,7 @@
    "city": "Fort Myers",
    "gate": "18",
    "sched": "2026-12-23T17:00:00Z",
-   "est": "2026-12-23T17:08:00Z",
+   "est": "2026-12-23T17:10:00Z",
    "cancelled": false
   },
   {
@@ -921,7 +941,7 @@
    "city": "Dallas",
    "gate": "18",
    "sched": "2026-12-23T19:25:00Z",
-   "est": "2026-12-23T19:30:00Z",
+   "est": "2026-12-23T19:27:00Z",
    "cancelled": false
   },
   {
@@ -1115,9 +1135,9 @@
    "live": true,
    "state": "enroute",
    "arr": "2026-12-23T13:58:00Z",
-   "miles": 161.09,
-   "mph": 76.6,
-   "posAt": "2026-12-23T11:31:39Z"
+   "miles": 146.14,
+   "mph": 78.0,
+   "posAt": "2026-12-23T11:43:39Z"
   },
   {
    "no": "64",
