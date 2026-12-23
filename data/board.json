@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T04:53:02Z",
+ "updated": "2026-12-23T05:06:34Z",
  "source": "buffaloairport.com",
  "dep": [
   {
@@ -341,6 +341,26 @@
    "sched": "2026-12-23T16:35:00Z",
    "est": "2026-12-23T16:35:00Z",
    "cancelled": false
+  },
+  {
+   "type": "passenger",
+   "code": "AA",
+   "flight": "AA 4404",
+   "city": "New York-LGA",
+   "gate": "5",
+   "sched": "2026-12-23T16:56:00Z",
+   "est": "2026-12-23T16:56:00Z",
+   "cancelled": false
+  },
+  {
+   "type": "passenger",
+   "code": "B6",
+   "flight": "B6 2901",
+   "city": "New York-JFK",
+   "gate": "7",
+   "sched": "2026-12-23T17:05:00Z",
+   "est": "2026-12-23T17:05:00Z",
+   "cancelled": false
   }
  ],
  "arr": [
@@ -352,16 +372,6 @@
    "gate": "19",
    "sched": "2026-12-23T02:35:00Z",
    "est": "2026-12-23T03:22:00Z",
-   "cancelled": false
-  },
-  {
-   "type": "passenger",
-   "code": "AA",
-   "flight": "AA 4743",
-   "city": "Boston",
-   "gate": "2",
-   "sched": "2026-12-23T02:58:00Z",
-   "est": "2026-12-23T02:37:00Z",
    "cancelled": false
   },
   {
@@ -481,7 +491,7 @@
    "city": "Miami",
    "gate": "3",
    "sched": "2026-12-23T04:49:00Z",
-   "est": "2026-12-23T05:00:00Z",
+   "est": "2026-12-23T04:59:00Z",
    "cancelled": false
   },
   {
@@ -491,7 +501,7 @@
    "city": "Baltimore",
    "gate": "18",
    "sched": "2026-12-23T04:50:00Z",
-   "est": "2026-12-23T05:54:00Z",
+   "est": "2026-12-23T06:06:00Z",
    "cancelled": false
   },
   {
@@ -501,7 +511,7 @@
    "city": "Atlanta",
    "gate": "22",
    "sched": "2026-12-23T04:55:00Z",
-   "est": "2026-12-23T04:53:00Z",
+   "est": "2026-12-23T05:00:00Z",
    "cancelled": false
   },
   {
@@ -511,7 +521,7 @@
    "city": "Orlando",
    "gate": "15",
    "sched": "2026-12-23T04:55:00Z",
-   "est": "2026-12-23T05:18:00Z",
+   "est": "2026-12-23T05:20:00Z",
    "cancelled": false
   },
   {
@@ -723,6 +733,26 @@
    "sched": "2026-12-23T16:40:00Z",
    "est": "2026-12-23T16:40:00Z",
    "cancelled": false
+  },
+  {
+   "type": "passenger",
+   "code": "AA",
+   "flight": "AA 4079",
+   "city": "Boston",
+   "gate": "4",
+   "sched": "2026-12-23T17:00:00Z",
+   "est": "2026-12-23T17:00:00Z",
+   "cancelled": false
+  },
+  {
+   "type": "passenger",
+   "code": "WN",
+   "flight": "WN 3656",
+   "city": "Fort Myers",
+   "gate": "18",
+   "sched": "2026-12-23T17:00:00Z",
+   "est": "2026-12-23T17:00:00Z",
+   "cancelled": false
   }
  ],
  "trains": [
@@ -731,13 +761,13 @@
    "name": "Lake Shore Limited",
    "to": "Chicago",
    "sched": "2026-12-23T05:39:00Z",
-   "late": 42,
+   "late": 48,
    "live": true,
    "state": "enroute",
-   "arr": "2026-12-23T06:17:00Z",
-   "miles": 95.1,
-   "mph": 69.7,
-   "posAt": "2026-12-23T04:49:40Z"
+   "arr": "2026-12-23T06:23:00Z",
+   "miles": 83.36,
+   "mph": 55.5,
+   "posAt": "2026-12-23T05:04:39Z"
   },
   {
    "no": "280",
@@ -764,9 +794,9 @@
    "live": true,
    "state": "enroute",
    "arr": "2026-12-23T13:53:00Z",
-   "miles": 424.49,
-   "mph": 14.6,
-   "posAt": "2026-12-23T04:49:40Z"
+   "miles": 413.85,
+   "mph": 3.4,
+   "posAt": "2026-12-23T05:04:39Z"
   },
   {
    "no": "64",
@@ -886,10 +916,10 @@
   }
  ],
  "weather": {
-  "temp": 43,
-  "desc": "Partly Cloudy",
-  "at": "2026-12-23T03:54:00Z",
+  "temp": 45,
+  "desc": "Mostly Cloudy",
+  "at": "2026-12-23T04:50:00Z",
   "wind": "SE 10 mph",
-  "feels": 37
+  "feels": 39
  }
 }
