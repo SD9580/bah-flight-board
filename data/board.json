@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T07:33:31Z",
+ "updated": "2026-12-23T07:46:49Z",
  "source": "buffaloairport.com",
  "dep": [
   {
@@ -461,6 +461,16 @@
    "sched": "2026-12-23T18:55:00Z",
    "est": "2026-12-23T18:55:00Z",
    "cancelled": false
+  },
+  {
+   "type": "passenger",
+   "code": "WN",
+   "flight": "WN 125",
+   "city": "Las Vegas",
+   "gate": "16",
+   "sched": "2026-12-23T19:40:00Z",
+   "est": "2026-12-23T19:40:00Z",
+   "cancelled": false
   }
  ],
  "arr": [
@@ -791,9 +801,9 @@
    "live": true,
    "state": "enroute",
    "arr": "2026-12-23T13:53:00Z",
-   "miles": 310.06,
-   "mph": 78.0,
-   "posAt": "2026-12-23T07:28:39Z"
+   "miles": 290.86,
+   "mph": 77.2,
+   "posAt": "2026-12-23T07:43:39Z"
   },
   {
    "no": "64",
