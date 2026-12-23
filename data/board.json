@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T07:46:49Z",
+ "updated": "2026-12-23T08:00:08Z",
  "source": "buffaloairport.com",
  "dep": [
   {
@@ -471,6 +471,16 @@
    "sched": "2026-12-23T19:40:00Z",
    "est": "2026-12-23T19:40:00Z",
    "cancelled": false
+  },
+  {
+   "type": "passenger",
+   "code": "UA",
+   "flight": "UA 4291",
+   "city": "DC-Dulles",
+   "gate": "",
+   "sched": "2026-12-23T19:50:00Z",
+   "est": "2026-12-23T19:50:00Z",
+   "cancelled": false
   }
  ],
  "arr": [
@@ -501,7 +511,7 @@
    "city": "Los Angeles",
    "gate": "8",
    "sched": "2026-12-23T12:25:00Z",
-   "est": "2026-12-23T12:30:00Z",
+   "est": "2026-12-23T12:42:00Z",
    "cancelled": false
   },
   {
@@ -773,6 +783,26 @@
    "sched": "2026-12-23T19:25:00Z",
    "est": "2026-12-23T19:25:00Z",
    "cancelled": false
+  },
+  {
+   "type": "passenger",
+   "code": "AA",
+   "flight": "AA 3962",
+   "city": "Charlotte",
+   "gate": "4",
+   "sched": "2026-12-23T19:57:00Z",
+   "est": "2026-12-23T19:57:00Z",
+   "cancelled": false
+  },
+  {
+   "type": "passenger",
+   "code": "WN",
+   "flight": "WN 298",
+   "city": "Baltimore",
+   "gate": "16",
+   "sched": "2026-12-23T20:00:00Z",
+   "est": "2026-12-23T20:00:00Z",
+   "cancelled": false
   }
  ],
  "trains": [
@@ -801,9 +831,9 @@
    "live": true,
    "state": "enroute",
    "arr": "2026-12-23T13:53:00Z",
-   "miles": 290.86,
-   "mph": 77.2,
-   "posAt": "2026-12-23T07:43:39Z"
+   "miles": 275.51,
+   "mph": 78.1,
+   "posAt": "2026-12-23T07:55:39Z"
   },
   {
    "no": "64",
