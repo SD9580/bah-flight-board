@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T20:28:24Z",
+ "updated": "2026-12-23T20:41:43Z",
  "source": "buffaloairport.com",
  "dep": [
   {
@@ -99,7 +99,7 @@
    "city": "Philadelphia",
    "gate": "5",
    "sched": "2026-12-23T20:41:00Z",
-   "est": "2026-12-23T20:41:00Z",
+   "est": "2026-12-23T20:28:00Z",
    "cancelled": false
   },
   {
@@ -169,7 +169,7 @@
    "city": "Baltimore",
    "gate": "16",
    "sched": "2026-12-23T22:40:00Z",
-   "est": "2026-12-23T23:24:00Z",
+   "est": "2026-12-23T23:19:00Z",
    "cancelled": false
   },
   {
@@ -259,7 +259,7 @@
    "city": "Chicago-Midway",
    "gate": "18",
    "sched": "2026-12-24T00:25:00Z",
-   "est": "2026-12-24T00:25:00Z",
+   "est": "2026-12-24T00:29:00Z",
    "cancelled": false
   },
   {
@@ -401,7 +401,7 @@
    "city": "Chicago-Midway",
    "gate": "18",
    "sched": "2026-12-23T20:35:00Z",
-   "est": "2026-12-23T20:24:00Z",
+   "est": "2026-12-23T20:25:00Z",
    "cancelled": false
   },
   {
@@ -441,7 +441,7 @@
    "city": "Chicago-O'Hare",
    "gate": "12",
    "sched": "2026-12-23T21:54:00Z",
-   "est": "2026-12-23T21:28:00Z",
+   "est": "2026-12-23T21:36:00Z",
    "cancelled": false
   },
   {
@@ -451,7 +451,7 @@
    "city": "Orlando",
    "gate": "16",
    "sched": "2026-12-23T21:55:00Z",
-   "est": "2026-12-23T22:44:00Z",
+   "est": "2026-12-23T22:39:00Z",
    "cancelled": false
   },
   {
@@ -491,7 +491,7 @@
    "city": "New York-LGA",
    "gate": "5",
    "sched": "2026-12-23T22:37:00Z",
-   "est": "2026-12-23T22:36:00Z",
+   "est": "2026-12-23T22:33:00Z",
    "cancelled": false
   },
   {
@@ -501,7 +501,7 @@
    "city": "Denver",
    "gate": "16",
    "sched": "2026-12-23T22:45:00Z",
-   "est": "2026-12-23T23:00:00Z",
+   "est": "2026-12-23T22:56:00Z",
    "cancelled": false
   },
   {
@@ -511,7 +511,7 @@
    "city": "Atlanta",
    "gate": "25",
    "sched": "2026-12-23T22:54:00Z",
-   "est": "2026-12-23T22:47:00Z",
+   "est": "2026-12-23T22:42:00Z",
    "cancelled": false
   },
   {
@@ -551,7 +551,7 @@
    "city": "Baltimore",
    "gate": "18",
    "sched": "2026-12-23T23:50:00Z",
-   "est": "2026-12-23T23:49:00Z",
+   "est": "2026-12-23T23:54:00Z",
    "cancelled": false
   },
   {
@@ -827,16 +827,6 @@
  ],
  "trains": [
   {
-   "no": "63",
-   "name": "Maple Leaf",
-   "to": "Toronto",
-   "sched": "2026-12-23T20:19:00Z",
-   "late": 0,
-   "live": true,
-   "state": "departed",
-   "arr": "2026-12-23T20:12:00Z"
-  },
-  {
    "no": "281",
    "name": "Empire Service",
    "to": "Niagara Falls",
@@ -845,9 +835,9 @@
    "live": true,
    "state": "enroute",
    "arr": "2026-12-23T23:34:00Z",
-   "miles": 161.45,
-   "mph": 76.7,
-   "posAt": "2026-12-23T20:26:10Z"
+   "miles": 147.83,
+   "mph": 76.5,
+   "posAt": "2026-12-23T20:38:11Z"
   },
   {
    "no": "283",
@@ -858,9 +848,9 @@
    "live": true,
    "state": "enroute",
    "arr": "2026-12-24T02:21:00Z",
-   "miles": 254.73,
-   "mph": 0.0,
-   "posAt": "2026-12-23T20:25:40Z"
+   "miles": 253.77,
+   "mph": 98.7,
+   "posAt": "2026-12-23T20:38:10Z"
   },
   {
    "no": "49",
@@ -1001,7 +991,7 @@
  ],
  "weather": {
   "temp": 57,
-  "desc": "Light Rain",
-  "at": "2026-12-23T20:05:00Z"
+  "desc": "Cloudy",
+  "at": "2026-12-23T20:20:00Z"
  }
 }
