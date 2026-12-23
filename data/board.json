@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T00:52:39Z",
+ "updated": "2026-12-23T01:05:55Z",
  "source": "buffaloairport.com",
  "dep": [
   {
@@ -99,7 +99,7 @@
    "city": "Charlotte",
    "gate": "5",
    "sched": "2026-12-23T00:33:00Z",
-   "est": "2026-12-23T00:43:00Z",
+   "est": "2026-12-23T00:55:00Z",
    "cancelled": false
   },
   {
@@ -366,26 +366,6 @@
   },
   {
    "type": "passenger",
-   "code": "DL",
-   "flight": "DL 5113",
-   "city": "New York-LGA",
-   "gate": "23",
-   "sched": "2026-12-22T22:19:00Z",
-   "est": "2026-12-22T22:59:00Z",
-   "cancelled": false
-  },
-  {
-   "type": "passenger",
-   "code": "DL",
-   "flight": "DL 2050",
-   "city": "Atlanta",
-   "gate": "22",
-   "sched": "2026-12-22T22:54:00Z",
-   "est": "2026-12-22T22:33:00Z",
-   "cancelled": false
-  },
-  {
-   "type": "passenger",
    "code": "WN",
    "flight": "WN 854",
    "city": "Phoenix",
@@ -481,7 +461,7 @@
    "city": "Fort Myers",
    "gate": "9",
    "sched": "2026-12-23T01:22:00Z",
-   "est": "2026-12-23T00:56:00Z",
+   "est": "2026-12-23T00:55:00Z",
    "cancelled": false
   },
   {
@@ -521,7 +501,7 @@
    "city": "Boston",
    "gate": "2",
    "sched": "2026-12-23T02:58:00Z",
-   "est": "2026-12-23T02:41:00Z",
+   "est": "2026-12-23T02:34:00Z",
    "cancelled": false
   },
   {
@@ -531,7 +511,7 @@
    "city": "Las Vegas",
    "gate": "16",
    "sched": "2026-12-23T03:00:00Z",
-   "est": "2026-12-23T04:38:00Z",
+   "est": "2026-12-23T04:56:00Z",
    "cancelled": false
   },
   {
@@ -571,7 +551,7 @@
    "city": "Denver",
    "gate": "12",
    "sched": "2026-12-23T03:45:00Z",
-   "est": "2026-12-23T03:49:00Z",
+   "est": "2026-12-23T03:45:00Z",
    "cancelled": false
   },
   {
@@ -581,7 +561,7 @@
    "city": "Dallas/Ft Worth",
    "gate": "6",
    "sched": "2026-12-23T03:47:00Z",
-   "est": "2026-12-23T05:10:00Z",
+   "est": "2026-12-23T05:03:00Z",
    "cancelled": false
   },
   {
@@ -591,7 +571,7 @@
    "city": "Charlotte",
    "gate": "5",
    "sched": "2026-12-23T04:06:00Z",
-   "est": "2026-12-23T04:06:00Z",
+   "est": "2026-12-23T04:00:00Z",
    "cancelled": false
   },
   {
@@ -611,7 +591,7 @@
    "city": "New York-JFK",
    "gate": "25",
    "sched": "2026-12-23T04:10:00Z",
-   "est": "2026-12-23T04:10:00Z",
+   "est": "2026-12-23T03:55:00Z",
    "cancelled": false
   },
   {
@@ -703,6 +683,16 @@
    "sched": "2026-12-23T12:25:00Z",
    "est": "2026-12-23T12:25:00Z",
    "cancelled": false
+  },
+  {
+   "type": "passenger",
+   "code": "WN",
+   "flight": "WN 1316",
+   "city": "Baltimore",
+   "gate": "16",
+   "sched": "2026-12-23T12:55:00Z",
+   "est": "2026-12-23T12:55:00Z",
+   "cancelled": false
   }
  ],
  "trains": [
@@ -715,22 +705,22 @@
    "live": true,
    "state": "enroute",
    "arr": "2026-12-23T02:21:00Z",
-   "miles": 81.36,
-   "mph": 75.0,
-   "posAt": "2026-12-23T00:49:40Z"
+   "miles": 67.78,
+   "mph": 78.0,
+   "posAt": "2026-12-23T01:02:12Z"
   },
   {
    "no": "49",
    "name": "Lake Shore Limited",
    "to": "Chicago",
    "sched": "2026-12-23T05:39:00Z",
-   "late": 0,
+   "late": 13,
    "live": true,
    "state": "enroute",
-   "arr": "2026-12-23T05:30:00Z",
-   "miles": 253.46,
-   "mph": 0.0,
-   "posAt": "2026-12-23T00:50:10Z"
+   "arr": "2026-12-23T05:48:00Z",
+   "miles": 253.47,
+   "mph": 14.7,
+   "posAt": "2026-12-23T01:02:11Z"
   },
   {
    "no": "280",
@@ -870,7 +860,7 @@
  "weather": {
   "temp": 46,
   "desc": "Clear",
-  "at": "2026-12-23T00:05:00Z",
+  "at": "2026-12-23T00:55:00Z",
   "wind": "SE 10 mph",
   "feels": 41
  }
