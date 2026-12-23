@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T08:53:50Z",
+ "updated": "2026-12-23T09:07:09Z",
  "source": "buffaloairport.com",
  "dep": [
   {
@@ -536,16 +536,6 @@
  "arr": [
   {
    "type": "passenger",
-   "code": "AA",
-   "flight": "AA 2401",
-   "city": "Dallas/Ft Worth",
-   "gate": "6",
-   "sched": "2026-12-23T03:47:00Z",
-   "est": "2026-12-23T07:00:00Z",
-   "cancelled": false
-  },
-  {
-   "type": "passenger",
    "code": "B6",
    "flight": "B6 492",
    "city": "Los Angeles",
@@ -863,6 +853,26 @@
    "sched": "2026-12-23T20:35:00Z",
    "est": "2026-12-23T20:35:00Z",
    "cancelled": false
+  },
+  {
+   "type": "passenger",
+   "code": "WN",
+   "flight": "WN 1158",
+   "city": "Tampa",
+   "gate": "16",
+   "sched": "2026-12-23T20:55:00Z",
+   "est": "2026-12-23T20:55:00Z",
+   "cancelled": false
+  },
+  {
+   "type": "passenger",
+   "code": "UA",
+   "flight": "UA 4459",
+   "city": "Newark",
+   "gate": "10",
+   "sched": "2026-12-23T21:04:00Z",
+   "est": "2026-12-23T21:04:00Z",
+   "cancelled": false
   }
  ],
  "trains": [
@@ -875,9 +885,9 @@
    "live": true,
    "state": "enroute",
    "arr": "2026-12-23T09:45:00Z",
-   "miles": 19.41,
-   "mph": 54.0,
-   "posAt": "2026-12-23T09:01:39Z"
+   "miles": 18.42,
+   "mph": 47.8,
+   "posAt": "2026-12-23T09:04:39Z"
   },
   {
    "no": "284",
@@ -896,9 +906,9 @@
    "live": true,
    "state": "enroute",
    "arr": "2026-12-23T13:53:00Z",
-   "miles": 239.03,
-   "mph": 79.7,
-   "posAt": "2026-12-23T09:01:39Z"
+   "miles": 236.78,
+   "mph": 41.3,
+   "posAt": "2026-12-23T09:04:39Z"
   },
   {
    "no": "64",
