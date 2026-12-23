@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T00:12:43Z",
+ "updated": "2026-12-23T00:26:04Z",
  "source": "buffaloairport.com",
  "dep": [
   {
@@ -361,6 +361,16 @@
    "sched": "2026-12-23T12:03:00Z",
    "est": "2026-12-23T12:03:00Z",
    "cancelled": false
+  },
+  {
+   "type": "passenger",
+   "code": "WN",
+   "flight": "WN 845",
+   "city": "Chicago-Midway",
+   "gate": "19",
+   "sched": "2026-12-23T12:20:00Z",
+   "est": "2026-12-23T12:20:00Z",
+   "cancelled": false
   }
  ],
  "arr": [
@@ -431,7 +441,7 @@
    "city": "Phoenix",
    "gate": "15",
    "sched": "2026-12-22T23:00:00Z",
-   "est": "2026-12-23T00:23:00Z",
+   "est": "2026-12-23T00:22:00Z",
    "cancelled": false
   },
   {
@@ -481,7 +491,7 @@
    "city": "DC-Dulles",
    "gate": "12",
    "sched": "2026-12-23T00:05:00Z",
-   "est": "2026-12-23T00:04:00Z",
+   "est": "2026-12-23T00:07:00Z",
    "cancelled": false
   },
   {
@@ -501,7 +511,7 @@
    "city": "Boston",
    "gate": "8",
    "sched": "2026-12-23T00:12:00Z",
-   "est": "2026-12-23T00:18:00Z",
+   "est": "2026-12-23T00:19:00Z",
    "cancelled": false
   },
   {
@@ -581,7 +591,7 @@
    "city": "New York-LGA",
    "gate": "1",
    "sched": "2026-12-23T03:07:00Z",
-   "est": "2026-12-23T03:07:00Z",
+   "est": "2026-12-23T02:39:00Z",
    "cancelled": false
   },
   {
@@ -591,7 +601,7 @@
    "city": "Tampa",
    "gate": "21",
    "sched": "2026-12-23T03:35:00Z",
-   "est": "2026-12-23T04:19:00Z",
+   "est": "2026-12-23T04:54:00Z",
    "cancelled": false
   },
   {
@@ -621,7 +631,7 @@
    "city": "Dallas/Ft Worth",
    "gate": "6",
    "sched": "2026-12-23T03:47:00Z",
-   "est": "2026-12-23T05:04:00Z",
+   "est": "2026-12-23T05:10:00Z",
    "cancelled": false
   },
   {
@@ -711,7 +721,7 @@
    "city": "Orlando",
    "gate": "15",
    "sched": "2026-12-23T04:55:00Z",
-   "est": "2026-12-23T05:22:00Z",
+   "est": "2026-12-23T05:32:00Z",
    "cancelled": false
   },
   {
@@ -733,6 +743,16 @@
    "sched": "2026-12-23T05:01:00Z",
    "est": "2026-12-23T05:01:00Z",
    "cancelled": false
+  },
+  {
+   "type": "passenger",
+   "code": "B6",
+   "flight": "B6 492",
+   "city": "Los Angeles",
+   "gate": "8",
+   "sched": "2026-12-23T12:25:00Z",
+   "est": "2026-12-23T12:25:00Z",
+   "cancelled": false
   }
  ],
  "trains": [
@@ -745,9 +765,9 @@
    "live": true,
    "state": "enroute",
    "arr": "2026-12-23T02:21:00Z",
-   "miles": 119.48,
-   "mph": 76.3,
-   "posAt": "2026-12-23T00:10:41Z"
+   "miles": 105.66,
+   "mph": 30.0,
+   "posAt": "2026-12-23T00:23:11Z"
   },
   {
    "no": "49",
@@ -758,9 +778,9 @@
    "live": true,
    "state": "enroute",
    "arr": "2026-12-23T05:29:00Z",
-   "miles": 253.4,
-   "mph": 96.7,
-   "posAt": "2026-12-23T00:10:40Z"
+   "miles": 253.38,
+   "mph": 55.5,
+   "posAt": "2026-12-23T00:17:40Z"
   },
   {
    "no": "280",
