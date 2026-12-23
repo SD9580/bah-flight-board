@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T01:19:38Z",
+ "updated": "2026-12-23T01:33:11Z",
  "source": "buffaloairport.com",
  "dep": [
   {
@@ -501,7 +501,7 @@
    "city": "Boston",
    "gate": "2",
    "sched": "2026-12-23T02:58:00Z",
-   "est": "2026-12-23T02:19:00Z",
+   "est": "2026-12-23T02:25:00Z",
    "cancelled": false
   },
   {
@@ -511,7 +511,7 @@
    "city": "Las Vegas",
    "gate": "16",
    "sched": "2026-12-23T03:00:00Z",
-   "est": "2026-12-23T05:08:00Z",
+   "est": "2026-12-23T05:16:00Z",
    "cancelled": false
   },
   {
@@ -541,7 +541,7 @@
    "city": "New York-LGA",
    "gate": "20",
    "sched": "2026-12-23T03:36:00Z",
-   "est": "2026-12-23T03:20:00Z",
+   "est": "2026-12-23T03:00:00Z",
    "cancelled": false
   },
   {
@@ -571,7 +571,7 @@
    "city": "Charlotte",
    "gate": "5",
    "sched": "2026-12-23T04:06:00Z",
-   "est": "2026-12-23T04:00:00Z",
+   "est": "2026-12-23T04:09:00Z",
    "cancelled": false
   },
   {
@@ -591,7 +591,7 @@
    "city": "New York-JFK",
    "gate": "25",
    "sched": "2026-12-23T04:10:00Z",
-   "est": "2026-12-23T03:59:00Z",
+   "est": "2026-12-23T03:58:00Z",
    "cancelled": false
   },
   {
@@ -621,7 +621,7 @@
    "city": "Miami",
    "gate": "3",
    "sched": "2026-12-23T04:49:00Z",
-   "est": "2026-12-23T04:24:00Z",
+   "est": "2026-12-23T04:39:00Z",
    "cancelled": false
   },
   {
@@ -641,7 +641,7 @@
    "city": "Atlanta",
    "gate": "22",
    "sched": "2026-12-23T04:55:00Z",
-   "est": "2026-12-23T04:45:00Z",
+   "est": "2026-12-23T04:41:00Z",
    "cancelled": false
   },
   {
@@ -858,10 +858,10 @@
   }
  ],
  "weather": {
-  "temp": 46,
+  "temp": 45,
   "desc": "Clear",
-  "at": "2026-12-23T00:55:00Z",
+  "at": "2026-12-23T01:05:00Z",
   "wind": "SE 10 mph",
-  "feels": 41
+  "feels": 39
  }
 }
