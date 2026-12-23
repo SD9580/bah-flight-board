@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T17:21:35Z",
+ "updated": "2026-12-23T17:34:55Z",
  "source": "buffaloairport.com",
  "dep": [
   {
@@ -149,7 +149,7 @@
    "city": "Atlanta",
    "gate": "22",
    "sched": "2026-12-23T17:20:00Z",
-   "est": "2026-12-23T17:20:00Z",
+   "est": "2026-12-23T17:23:00Z",
    "cancelled": false
   },
   {
@@ -169,7 +169,7 @@
    "city": "Boston",
    "gate": "5",
    "sched": "2026-12-23T17:30:00Z",
-   "est": "2026-12-23T17:30:00Z",
+   "est": "2026-12-23T17:43:00Z",
    "cancelled": false
   },
   {
@@ -339,7 +339,7 @@
    "city": "Baltimore",
    "gate": "18",
    "sched": "2026-12-23T22:40:00Z",
-   "est": "2026-12-23T22:40:00Z",
+   "est": "2026-12-23T22:41:00Z",
    "cancelled": false
   },
   {
@@ -359,7 +359,7 @@
    "city": "New York-LGA",
    "gate": "23",
    "sched": "2026-12-23T22:59:00Z",
-   "est": "2026-12-24T00:11:00Z",
+   "est": "2026-12-24T00:25:00Z",
    "cancelled": false
   },
   {
@@ -641,7 +641,7 @@
    "city": "Tampa",
    "gate": "3",
    "sched": "2026-12-23T18:08:00Z",
-   "est": "2026-12-23T17:26:00Z",
+   "est": "2026-12-23T17:28:00Z",
    "cancelled": false
   },
   {
@@ -771,7 +771,7 @@
    "city": "Orlando",
    "gate": "18",
    "sched": "2026-12-23T21:55:00Z",
-   "est": "2026-12-23T21:58:00Z",
+   "est": "2026-12-23T22:01:00Z",
    "cancelled": false
   },
   {
@@ -791,7 +791,7 @@
    "city": "New York-LGA",
    "gate": "23",
    "sched": "2026-12-23T22:19:00Z",
-   "est": "2026-12-23T23:35:00Z",
+   "est": "2026-12-23T23:49:00Z",
    "cancelled": false
   },
   {
@@ -841,7 +841,7 @@
    "city": "Phoenix",
    "gate": "18",
    "sched": "2026-12-23T23:00:00Z",
-   "est": "2026-12-23T22:50:00Z",
+   "est": "2026-12-23T22:51:00Z",
    "cancelled": false
   },
   {
@@ -981,7 +981,7 @@
    "city": "Las Vegas",
    "gate": "",
    "sched": "2026-12-24T03:00:00Z",
-   "est": "2026-12-24T03:20:00Z",
+   "est": "2026-12-24T03:30:00Z",
    "cancelled": false
   },
   {
@@ -1001,7 +1001,7 @@
    "city": "Tampa",
    "gate": "",
    "sched": "2026-12-24T03:35:00Z",
-   "est": "2026-12-24T04:11:00Z",
+   "est": "2026-12-24T04:23:00Z",
    "cancelled": false
   },
   {
