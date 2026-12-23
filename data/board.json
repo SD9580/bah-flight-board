@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T06:26:51Z",
+ "updated": "2026-12-23T06:40:07Z",
  "source": "buffaloairport.com",
  "dep": [
   {
@@ -431,6 +431,16 @@
    "sched": "2026-12-23T17:40:00Z",
    "est": "2026-12-23T17:40:00Z",
    "cancelled": false
+  },
+  {
+   "type": "passenger",
+   "code": "UA",
+   "flight": "UA 4735",
+   "city": "Chicago-O'Hare",
+   "gate": "",
+   "sched": "2026-12-23T18:38:00Z",
+   "est": "2026-12-23T18:38:00Z",
+   "cancelled": false
   }
  ],
  "arr": [
@@ -795,9 +805,9 @@
    "live": true,
    "state": "enroute",
    "arr": "2026-12-23T06:50:00Z",
-   "miles": 21.69,
-   "mph": 74.9,
-   "posAt": "2026-12-23T06:34:39Z"
+   "miles": 17.91,
+   "mph": 76.0,
+   "posAt": "2026-12-23T06:37:39Z"
   },
   {
    "no": "280",
@@ -824,9 +834,9 @@
    "live": true,
    "state": "enroute",
    "arr": "2026-12-23T13:53:00Z",
-   "miles": 354.08,
-   "mph": 77.1,
-   "posAt": "2026-12-23T06:34:39Z"
+   "miles": 350.53,
+   "mph": 75.1,
+   "posAt": "2026-12-23T06:37:39Z"
   },
   {
    "no": "64",
@@ -954,10 +964,10 @@
   }
  ],
  "weather": {
-  "temp": 45,
-  "desc": "Mostly Cloudy",
-  "at": "2026-12-23T05:30:00Z",
-  "wind": "SE 10 mph",
-  "feels": 39
+  "temp": 43,
+  "desc": "Clear",
+  "at": "2026-12-23T06:15:00Z",
+  "wind": "SE 9 mph",
+  "feels": 37
  }
 }
