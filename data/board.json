@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T02:26:41Z",
+ "updated": "2026-12-23T02:40:00Z",
  "source": "buffaloairport.com",
  "dep": [
   {
@@ -371,7 +371,7 @@
    "city": "Boston",
    "gate": "2",
    "sched": "2026-12-23T02:58:00Z",
-   "est": "2026-12-23T02:23:00Z",
+   "est": "2026-12-23T02:37:00Z",
    "cancelled": false
   },
   {
@@ -391,7 +391,7 @@
    "city": "New York-LGA",
    "gate": "1",
    "sched": "2026-12-23T03:07:00Z",
-   "est": "2026-12-23T02:50:00Z",
+   "est": "2026-12-23T02:49:00Z",
    "cancelled": false
   },
   {
@@ -401,7 +401,7 @@
    "city": "Tampa",
    "gate": "21",
    "sched": "2026-12-23T03:35:00Z",
-   "est": "2026-12-23T04:54:00Z",
+   "est": "2026-12-23T05:00:00Z",
    "cancelled": false
   },
   {
@@ -431,7 +431,7 @@
    "city": "Dallas/Ft Worth",
    "gate": "6",
    "sched": "2026-12-23T03:47:00Z",
-   "est": "2026-12-23T05:24:00Z",
+   "est": "2026-12-23T05:39:00Z",
    "cancelled": false
   },
   {
@@ -451,7 +451,7 @@
    "city": "Newark",
    "gate": "14",
    "sched": "2026-12-23T04:09:00Z",
-   "est": "2026-12-23T04:09:00Z",
+   "est": "2026-12-23T04:03:00Z",
    "cancelled": false
   },
   {
@@ -471,7 +471,7 @@
    "city": "Chicago-O'Hare",
    "gate": "4",
    "sched": "2026-12-23T04:42:00Z",
-   "est": "2026-12-23T04:11:00Z",
+   "est": "2026-12-23T04:04:00Z",
    "cancelled": false
   },
   {
@@ -577,27 +577,17 @@
  ],
  "trains": [
   {
-   "no": "283",
-   "name": "Empire Service",
-   "to": "Niagara Falls",
-   "sched": "2026-12-23T02:21:00Z",
-   "late": 0,
-   "live": true,
-   "state": "station",
-   "arr": "2026-12-23T02:09:00Z"
-  },
-  {
    "no": "49",
    "name": "Lake Shore Limited",
    "to": "Chicago",
    "sched": "2026-12-23T05:39:00Z",
-   "late": 19,
+   "late": 22,
    "live": true,
    "state": "enroute",
-   "arr": "2026-12-23T05:54:00Z",
-   "miles": 190.59,
-   "mph": 70.3,
-   "posAt": "2026-12-23T02:29:10Z"
+   "arr": "2026-12-23T05:57:00Z",
+   "miles": 181.92,
+   "mph": 76.6,
+   "posAt": "2026-12-23T02:38:10Z"
   },
   {
    "no": "280",
