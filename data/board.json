@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T03:46:37Z",
+ "updated": "2026-12-23T03:59:56Z",
  "source": "buffaloairport.com",
  "dep": [
   {
@@ -281,19 +281,19 @@
    "sched": "2026-12-23T15:45:00Z",
    "est": "2026-12-23T15:45:00Z",
    "cancelled": false
+  },
+  {
+   "type": "passenger",
+   "code": "B6",
+   "flight": "B6 716",
+   "city": "Boston",
+   "gate": "7",
+   "sched": "2026-12-23T15:50:00Z",
+   "est": "2026-12-23T15:50:00Z",
+   "cancelled": false
   }
  ],
  "arr": [
-  {
-   "type": "passenger",
-   "code": "UA",
-   "flight": "UA 6043",
-   "city": "Chicago-O'Hare",
-   "gate": "10",
-   "sched": "2026-12-23T01:47:00Z",
-   "est": "2026-12-23T01:32:00Z",
-   "cancelled": false
-  },
   {
    "type": "passenger",
    "code": "WN",
@@ -411,7 +411,7 @@
    "city": "Chicago-O'Hare",
    "gate": "4",
    "sched": "2026-12-23T04:42:00Z",
-   "est": "2026-12-23T04:17:00Z",
+   "est": "2026-12-23T04:16:00Z",
    "cancelled": false
   },
   {
@@ -481,7 +481,7 @@
    "city": "Detroit",
    "gate": "23",
    "sched": "2026-12-23T05:01:00Z",
-   "est": "2026-12-23T04:45:00Z",
+   "est": "2026-12-23T04:40:00Z",
    "cancelled": false
   },
   {
@@ -583,6 +583,16 @@
    "sched": "2026-12-23T15:40:00Z",
    "est": "2026-12-23T15:40:00Z",
    "cancelled": false
+  },
+  {
+   "type": "passenger",
+   "code": "AA",
+   "flight": "AA 5868",
+   "city": "Philadelphia",
+   "gate": "5",
+   "sched": "2026-12-23T15:56:00Z",
+   "est": "2026-12-23T15:56:00Z",
+   "cancelled": false
   }
  ],
  "trains": [
@@ -591,13 +601,13 @@
    "name": "Lake Shore Limited",
    "to": "Chicago",
    "sched": "2026-12-23T05:39:00Z",
-   "late": 30,
+   "late": 21,
    "live": true,
    "state": "enroute",
-   "arr": "2026-12-23T06:05:00Z",
-   "miles": 129.76,
-   "mph": 5.9,
-   "posAt": "2026-12-23T03:44:10Z"
+   "arr": "2026-12-23T05:56:00Z",
+   "miles": 129.75,
+   "mph": 0.0,
+   "posAt": "2026-12-23T03:55:40Z"
   },
   {
    "no": "280",
@@ -624,9 +634,9 @@
    "live": true,
    "state": "enroute",
    "arr": "2026-12-23T13:53:00Z",
-   "miles": 460.96,
-   "mph": 27.8,
-   "posAt": "2026-12-23T03:44:10Z"
+   "miles": 457.44,
+   "mph": 28.7,
+   "posAt": "2026-12-23T03:55:40Z"
   },
   {
    "no": "64",
@@ -747,8 +757,8 @@
  ],
  "weather": {
   "temp": 43,
-  "desc": "Mostly Clear",
-  "at": "2026-12-23T02:54:00Z",
+  "desc": "Clear",
+  "at": "2026-12-23T03:40:00Z",
   "wind": "SE 11 mph",
   "feels": 37
  }
