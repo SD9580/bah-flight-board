@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T12:14:02Z",
+ "updated": "2026-12-23T12:27:35Z",
  "source": "buffaloairport.com",
  "dep": [
   {
@@ -149,7 +149,7 @@
    "city": "San Juan",
    "gate": "9",
    "sched": "2026-12-23T12:00:00Z",
-   "est": "2026-12-23T12:00:00Z",
+   "est": "2026-12-23T12:04:00Z",
    "cancelled": false
   },
   {
@@ -179,7 +179,7 @@
    "city": "Chicago-Midway",
    "gate": "19",
    "sched": "2026-12-23T12:20:00Z",
-   "est": "2026-12-23T12:20:00Z",
+   "est": "2026-12-23T12:26:00Z",
    "cancelled": false
   },
   {
@@ -209,7 +209,7 @@
    "city": "Denver",
    "gate": "16",
    "sched": "2026-12-23T13:35:00Z",
-   "est": "2026-12-23T13:46:00Z",
+   "est": "2026-12-23T13:53:00Z",
    "cancelled": false
   },
   {
@@ -629,7 +629,7 @@
    "city": "Tampa",
    "gate": "18",
    "sched": "2026-12-23T23:40:00Z",
-   "est": "2026-12-23T23:45:00Z",
+   "est": "2026-12-23T23:49:00Z",
    "cancelled": false
   },
   {
@@ -651,6 +651,16 @@
    "sched": "2026-12-23T23:59:00Z",
    "est": "2026-12-23T23:59:00Z",
    "cancelled": false
+  },
+  {
+   "type": "passenger",
+   "code": "WN",
+   "flight": "WN 830",
+   "city": "Chicago-Midway",
+   "gate": "16",
+   "sched": "2026-12-24T00:25:00Z",
+   "est": "2026-12-24T00:25:00Z",
+   "cancelled": false
   }
  ],
  "arr": [
@@ -671,7 +681,7 @@
    "city": "Baltimore",
    "gate": "16",
    "sched": "2026-12-23T12:55:00Z",
-   "est": "2026-12-23T13:06:00Z",
+   "est": "2026-12-23T13:13:00Z",
    "cancelled": false
   },
   {
@@ -731,7 +741,7 @@
    "city": "Fort Lauderdale",
    "gate": "8",
    "sched": "2026-12-23T15:09:00Z",
-   "est": "2026-12-23T15:03:00Z",
+   "est": "2026-12-23T15:00:00Z",
    "cancelled": false
   },
   {
@@ -1091,7 +1101,7 @@
    "city": "Phoenix",
    "gate": "18",
    "sched": "2026-12-23T23:00:00Z",
-   "est": "2026-12-23T23:05:00Z",
+   "est": "2026-12-23T23:09:00Z",
    "cancelled": false
   },
   {
@@ -1163,6 +1173,16 @@
    "sched": "2026-12-24T00:12:00Z",
    "est": "2026-12-24T00:12:00Z",
    "cancelled": false
+  },
+  {
+   "type": "passenger",
+   "code": "AA",
+   "flight": "AA 3956",
+   "city": "DC-Reagan",
+   "gate": "4",
+   "sched": "2026-12-24T00:22:00Z",
+   "est": "2026-12-24T00:22:00Z",
+   "cancelled": false
   }
  ],
  "trains": [
@@ -1175,9 +1195,9 @@
    "live": true,
    "state": "enroute",
    "arr": "2026-12-23T12:39:00Z",
-   "miles": 7.77,
+   "miles": 7.67,
    "mph": 0.0,
-   "posAt": "2026-12-23T12:22:40Z"
+   "posAt": "2026-12-23T12:25:43Z"
   },
   {
    "no": "48",
@@ -1188,9 +1208,9 @@
    "live": true,
    "state": "enroute",
    "arr": "2026-12-23T13:57:00Z",
-   "miles": 101.17,
-   "mph": 78.5,
-   "posAt": "2026-12-23T12:22:39Z"
+   "miles": 97.33,
+   "mph": 78.1,
+   "posAt": "2026-12-23T12:25:42Z"
   },
   {
    "no": "64",
@@ -1211,9 +1231,9 @@
    "live": true,
    "state": "enroute",
    "arr": "2026-12-23T20:19:00Z",
-   "miles": 285.44,
-   "mph": 14.0,
-   "posAt": "2026-12-23T12:20:40Z"
+   "miles": 284.98,
+   "mph": 31.3,
+   "posAt": "2026-12-23T12:25:09Z"
   },
   {
    "no": "281",
@@ -1351,8 +1371,8 @@
  "weather": {
   "temp": 45,
   "desc": "Clear",
-  "at": "2026-12-23T11:10:00Z",
-  "wind": "SE 14 mph",
+  "at": "2026-12-23T11:55:00Z",
+  "wind": "SE 13 mph",
   "feels": 38
  }
 }
