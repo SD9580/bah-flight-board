@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T22:28:46Z",
+ "updated": "2026-12-23T22:42:04Z",
  "source": "buffaloairport.com",
  "dep": [
   {
@@ -20,16 +20,6 @@
    "gate": "16",
    "sched": "2026-12-23T20:35:00Z",
    "est": "2026-12-23T21:02:00Z",
-   "cancelled": false
-  },
-  {
-   "type": "passenger",
-   "code": "AA",
-   "flight": "AA 5866",
-   "city": "Philadelphia",
-   "gate": "5",
-   "sched": "2026-12-23T20:41:00Z",
-   "est": "2026-12-23T20:28:00Z",
    "cancelled": false
   },
   {
@@ -89,7 +79,7 @@
    "city": "Chicago-O'Hare",
    "gate": "12",
    "sched": "2026-12-23T22:35:00Z",
-   "est": "2026-12-23T22:35:00Z",
+   "est": "2026-12-23T22:29:00Z",
    "cancelled": false
   },
   {
@@ -99,7 +89,7 @@
    "city": "Baltimore",
    "gate": "16",
    "sched": "2026-12-23T22:40:00Z",
-   "est": "2026-12-23T23:24:00Z",
+   "est": "2026-12-23T23:27:00Z",
    "cancelled": false
   },
   {
@@ -167,7 +157,7 @@
    "code": "AA",
    "flight": "AA 6058",
    "city": "Philadelphia",
-   "gate": "5",
+   "gate": "4",
    "sched": "2026-12-23T23:44:00Z",
    "est": "2026-12-23T23:44:00Z",
    "cancelled": false
@@ -261,29 +251,19 @@
    "sched": "2026-12-24T10:00:00Z",
    "est": "2026-12-24T10:00:00Z",
    "cancelled": false
+  },
+  {
+   "type": "passenger",
+   "code": "UA",
+   "flight": "UA 4171",
+   "city": "Newark",
+   "gate": "",
+   "sched": "2026-12-24T10:30:00Z",
+   "est": "2026-12-24T10:30:00Z",
+   "cancelled": false
   }
  ],
  "arr": [
-  {
-   "type": "passenger",
-   "code": "AA",
-   "flight": "AA 3962",
-   "city": "Charlotte",
-   "gate": "5",
-   "sched": "2026-12-23T19:57:00Z",
-   "est": "2026-12-23T20:41:00Z",
-   "cancelled": false
-  },
-  {
-   "type": "passenger",
-   "code": "WN",
-   "flight": "WN 4517",
-   "city": "Chicago-Midway",
-   "gate": "18",
-   "sched": "2026-12-23T20:35:00Z",
-   "est": "2026-12-23T20:25:00Z",
-   "cancelled": false
-  },
   {
    "type": "passenger",
    "code": "WN",
@@ -331,7 +311,7 @@
    "city": "Orlando",
    "gate": "16",
    "sched": "2026-12-23T21:55:00Z",
-   "est": "2026-12-23T22:44:00Z",
+   "est": "2026-12-23T22:47:00Z",
    "cancelled": false
   },
   {
@@ -361,7 +341,7 @@
    "city": "Orlando",
    "gate": "3",
    "sched": "2026-12-23T22:29:00Z",
-   "est": "2026-12-23T22:40:00Z",
+   "est": "2026-12-23T22:27:00Z",
    "cancelled": false
   },
   {
@@ -371,7 +351,7 @@
    "city": "New York-LGA",
    "gate": "5",
    "sched": "2026-12-23T22:37:00Z",
-   "est": "2026-12-23T22:54:00Z",
+   "est": "2026-12-23T22:56:00Z",
    "cancelled": false
   },
   {
@@ -409,9 +389,9 @@
    "code": "AA",
    "flight": "AA 5853",
    "city": "Philadelphia",
-   "gate": "5",
+   "gate": "4",
    "sched": "2026-12-23T23:17:00Z",
-   "est": "2026-12-23T23:04:00Z",
+   "est": "2026-12-23T23:07:00Z",
    "cancelled": false
   },
   {
@@ -471,7 +451,7 @@
    "city": "Boston",
    "gate": "8",
    "sched": "2026-12-24T00:12:00Z",
-   "est": "2026-12-24T00:14:00Z",
+   "est": "2026-12-24T00:03:00Z",
    "cancelled": false
   },
   {
@@ -521,7 +501,7 @@
    "city": "San Juan",
    "gate": "9",
    "sched": "2026-12-24T02:47:00Z",
-   "est": "2026-12-24T02:47:00Z",
+   "est": "2026-12-24T02:49:00Z",
    "cancelled": false
   },
   {
@@ -711,13 +691,13 @@
    "name": "Empire Service",
    "to": "Niagara Falls",
    "sched": "2026-12-23T23:34:00Z",
-   "late": 2,
+   "late": 0,
    "live": true,
    "state": "enroute",
    "arr": "2026-12-23T23:34:00Z",
-   "miles": 63.01,
-   "mph": 76.0,
-   "posAt": "2026-12-23T22:26:10Z"
+   "miles": 57.37,
+   "mph": 52.7,
+   "posAt": "2026-12-23T22:41:10Z"
   },
   {
    "no": "283",
@@ -728,9 +708,9 @@
    "live": true,
    "state": "enroute",
    "arr": "2026-12-24T02:21:00Z",
-   "miles": 206.64,
-   "mph": 70.4,
-   "posAt": "2026-12-23T22:26:10Z"
+   "miles": 191.51,
+   "mph": 70.3,
+   "posAt": "2026-12-23T22:41:11Z"
   },
   {
    "no": "49",
@@ -741,9 +721,9 @@
    "live": true,
    "state": "enroute",
    "arr": "2026-12-24T05:29:00Z",
-   "miles": 252.88,
-   "mph": 0.0,
-   "posAt": "2026-12-23T22:25:40Z"
+   "miles": 251.96,
+   "mph": 88.2,
+   "posAt": "2026-12-23T22:40:40Z"
   },
   {
    "no": "280",
@@ -874,8 +854,8 @@
  ],
  "weather": {
   "temp": 57,
-  "desc": "Cloudy and Windy",
-  "at": "2026-12-23T22:10:00Z",
-  "wind": "S 20 mph"
+  "desc": "Cloudy",
+  "at": "2026-12-23T22:20:00Z",
+  "wind": "SE 17 mph"
  }
 }
