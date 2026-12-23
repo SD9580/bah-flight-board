@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T07:20:12Z",
+ "updated": "2026-12-23T07:33:31Z",
  "source": "buffaloairport.com",
  "dep": [
   {
@@ -466,16 +466,6 @@
  "arr": [
   {
    "type": "passenger",
-   "code": "WN",
-   "flight": "WN 4469",
-   "city": "Las Vegas",
-   "gate": "16",
-   "sched": "2026-12-23T03:00:00Z",
-   "est": "2026-12-23T05:30:00Z",
-   "cancelled": false
-  },
-  {
-   "type": "passenger",
    "code": "AA",
    "flight": "AA 2401",
    "city": "Dallas/Ft Worth",
@@ -763,19 +753,19 @@
    "sched": "2026-12-23T19:18:00Z",
    "est": "2026-12-23T19:16:00Z",
    "cancelled": false
+  },
+  {
+   "type": "passenger",
+   "code": "WN",
+   "flight": "WN 2381",
+   "city": "Dallas",
+   "gate": "18",
+   "sched": "2026-12-23T19:25:00Z",
+   "est": "2026-12-23T19:25:00Z",
+   "cancelled": false
   }
  ],
  "trains": [
-  {
-   "no": "49",
-   "name": "Lake Shore Limited",
-   "to": "Chicago",
-   "sched": "2026-12-23T05:39:00Z",
-   "late": 92,
-   "live": true,
-   "state": "departed",
-   "arr": "2026-12-23T06:53:00Z"
-  },
   {
    "no": "280",
    "name": "Empire Service",
@@ -801,9 +791,9 @@
    "live": true,
    "state": "enroute",
    "arr": "2026-12-23T13:53:00Z",
-   "miles": 315.77,
-   "mph": 75.7,
-   "posAt": "2026-12-23T07:16:39Z"
+   "miles": 310.06,
+   "mph": 78.0,
+   "posAt": "2026-12-23T07:28:39Z"
   },
   {
    "no": "64",
@@ -933,8 +923,8 @@
  "weather": {
   "temp": 45,
   "desc": "Clear",
-  "at": "2026-12-23T06:55:00Z",
-  "wind": "SE 7 mph",
-  "feels": 41
+  "at": "2026-12-23T07:15:00Z",
+  "wind": "SE 9 mph",
+  "feels": 40
  }
 }
