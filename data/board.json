@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T15:21:17Z",
+ "updated": "2026-12-23T15:34:35Z",
  "source": "buffaloairport.com",
  "dep": [
   {
@@ -611,7 +611,7 @@
    "city": "Philadelphia",
    "gate": "4",
    "sched": "2026-12-23T15:56:00Z",
-   "est": "2026-12-23T15:33:00Z",
+   "est": "2026-12-23T15:27:00Z",
    "cancelled": false
   },
   {
@@ -661,7 +661,7 @@
    "city": "Detroit",
    "gate": "25",
    "sched": "2026-12-23T16:27:00Z",
-   "est": "2026-12-23T16:12:00Z",
+   "est": "2026-12-23T16:06:00Z",
    "cancelled": false
   },
   {
@@ -671,7 +671,7 @@
    "city": "New York-LGA",
    "gate": "23",
    "sched": "2026-12-23T16:33:00Z",
-   "est": "2026-12-23T16:24:00Z",
+   "est": "2026-12-23T16:23:00Z",
    "cancelled": false
   },
   {
@@ -681,7 +681,7 @@
    "city": "DC-Reagan",
    "gate": "4",
    "sched": "2026-12-23T16:35:00Z",
-   "est": "2026-12-23T16:26:00Z",
+   "est": "2026-12-23T16:25:00Z",
    "cancelled": false
   },
   {
@@ -691,7 +691,7 @@
    "city": "Baltimore",
    "gate": "16",
    "sched": "2026-12-23T16:40:00Z",
-   "est": "2026-12-23T16:30:00Z",
+   "est": "2026-12-23T16:35:00Z",
    "cancelled": false
   },
   {
@@ -701,7 +701,7 @@
    "city": "Boston",
    "gate": "5",
    "sched": "2026-12-23T17:00:00Z",
-   "est": "2026-12-23T16:55:00Z",
+   "est": "2026-12-23T17:09:00Z",
    "cancelled": false
   },
   {
@@ -871,7 +871,7 @@
    "city": "Orlando",
    "gate": "18",
    "sched": "2026-12-23T21:55:00Z",
-   "est": "2026-12-23T21:55:00Z",
+   "est": "2026-12-23T21:56:00Z",
    "cancelled": false
   },
   {
@@ -1105,9 +1105,9 @@
    "live": true,
    "state": "enroute",
    "arr": "2026-12-23T17:36:00Z",
-   "miles": 32.39,
-   "mph": 57.6,
-   "posAt": "2026-12-23T15:20:10Z"
+   "miles": 28.63,
+   "mph": 8.0,
+   "posAt": "2026-12-23T15:32:10Z"
   },
   {
    "no": "63",
@@ -1118,9 +1118,9 @@
    "live": true,
    "state": "enroute",
    "arr": "2026-12-23T20:19:00Z",
-   "miles": 251.74,
-   "mph": 48.8,
-   "posAt": "2026-12-23T15:20:10Z"
+   "miles": 242.11,
+   "mph": 28.3,
+   "posAt": "2026-12-23T15:32:10Z"
   },
   {
    "no": "281",
@@ -1130,7 +1130,10 @@
    "late": 2,
    "live": true,
    "state": "enroute",
-   "arr": "2026-12-23T23:34:00Z"
+   "arr": "2026-12-23T23:34:00Z",
+   "miles": 284.98,
+   "mph": 18.2,
+   "posAt": "2026-12-23T15:27:40Z"
   },
   {
    "no": "283",
@@ -1264,10 +1267,9 @@
   }
  ],
  "weather": {
-  "temp": 46,
-  "desc": "Clear",
-  "at": "2026-12-23T13:55:00Z",
-  "wind": "SE 10 mph",
-  "feels": 41
+  "temp": 52,
+  "desc": "Light Rain",
+  "at": "2026-12-23T15:15:00Z",
+  "wind": "SE 13 mph"
  }
 }
