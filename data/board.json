@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T02:40:00Z",
+ "updated": "2026-12-23T02:53:22Z",
  "source": "buffaloairport.com",
  "dep": [
   {
@@ -20,36 +20,6 @@
    "gate": "5",
    "sched": "2026-12-23T00:33:00Z",
    "est": "2026-12-23T00:55:00Z",
-   "cancelled": false
-  },
-  {
-   "type": "passenger",
-   "code": "AA",
-   "flight": "AA 6308",
-   "city": "Chicago-O'Hare",
-   "gate": "4",
-   "sched": "2026-12-23T00:43:00Z",
-   "est": "2026-12-23T00:40:00Z",
-   "cancelled": false
-  },
-  {
-   "type": "passenger",
-   "code": "AA",
-   "flight": "AA 3711",
-   "city": "DC-Reagan",
-   "gate": "6",
-   "sched": "2026-12-23T00:52:00Z",
-   "est": "2026-12-23T00:51:00Z",
-   "cancelled": false
-  },
-  {
-   "type": "passenger",
-   "code": "UA",
-   "flight": "UA 4270",
-   "city": "DC-Dulles",
-   "gate": "12",
-   "sched": "2026-12-23T00:52:00Z",
-   "est": "2026-12-23T00:42:00Z",
    "cancelled": false
   },
   {
@@ -381,7 +351,7 @@
    "city": "Las Vegas",
    "gate": "16",
    "sched": "2026-12-23T03:00:00Z",
-   "est": "2026-12-23T05:23:00Z",
+   "est": "2026-12-23T05:30:00Z",
    "cancelled": false
   },
   {
@@ -391,7 +361,7 @@
    "city": "New York-LGA",
    "gate": "1",
    "sched": "2026-12-23T03:07:00Z",
-   "est": "2026-12-23T02:49:00Z",
+   "est": "2026-12-23T02:48:00Z",
    "cancelled": false
   },
   {
@@ -401,7 +371,7 @@
    "city": "Tampa",
    "gate": "21",
    "sched": "2026-12-23T03:35:00Z",
-   "est": "2026-12-23T05:00:00Z",
+   "est": "2026-12-23T05:02:00Z",
    "cancelled": false
   },
   {
@@ -441,7 +411,7 @@
    "city": "Charlotte",
    "gate": "5",
    "sched": "2026-12-23T04:06:00Z",
-   "est": "2026-12-23T04:16:00Z",
+   "est": "2026-12-23T04:13:00Z",
    "cancelled": false
   },
   {
@@ -451,7 +421,7 @@
    "city": "Newark",
    "gate": "14",
    "sched": "2026-12-23T04:09:00Z",
-   "est": "2026-12-23T04:03:00Z",
+   "est": "2026-12-23T04:04:00Z",
    "cancelled": false
   },
   {
@@ -511,7 +481,7 @@
    "city": "Atlanta",
    "gate": "22",
    "sched": "2026-12-23T04:55:00Z",
-   "est": "2026-12-23T04:36:00Z",
+   "est": "2026-12-23T04:41:00Z",
    "cancelled": false
   },
   {
@@ -573,6 +543,26 @@
    "sched": "2026-12-23T13:40:00Z",
    "est": "2026-12-23T13:40:00Z",
    "cancelled": false
+  },
+  {
+   "type": "passenger",
+   "code": "UA",
+   "flight": "UA 4322",
+   "city": "DC-Dulles",
+   "gate": "",
+   "sched": "2026-12-23T14:45:00Z",
+   "est": "2026-12-23T14:45:00Z",
+   "cancelled": false
+  },
+  {
+   "type": "passenger",
+   "code": "UA",
+   "flight": "UA 4633",
+   "city": "Chicago-O'Hare",
+   "gate": "",
+   "sched": "2026-12-23T14:48:00Z",
+   "est": "2026-12-23T14:48:00Z",
+   "cancelled": false
   }
  ],
  "trains": [
@@ -581,13 +571,13 @@
    "name": "Lake Shore Limited",
    "to": "Chicago",
    "sched": "2026-12-23T05:39:00Z",
-   "late": 22,
+   "late": 27,
    "live": true,
    "state": "enroute",
-   "arr": "2026-12-23T05:57:00Z",
-   "miles": 181.92,
-   "mph": 76.6,
-   "posAt": "2026-12-23T02:38:10Z"
+   "arr": "2026-12-23T06:02:00Z",
+   "miles": 176.75,
+   "mph": 44.8,
+   "posAt": "2026-12-23T02:49:40Z"
   },
   {
    "no": "280",
@@ -734,9 +724,9 @@
  ],
  "weather": {
   "temp": 43,
-  "desc": "Mostly Clear",
-  "at": "2026-12-23T01:54:00Z",
-  "wind": "SE 9 mph",
-  "feels": 38
+  "desc": "Clear",
+  "at": "2026-12-23T02:30:00Z",
+  "wind": "SE 11 mph",
+  "feels": 37
  }
 }
