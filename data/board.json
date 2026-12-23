@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T04:26:29Z",
+ "updated": "2026-12-23T04:39:45Z",
  "source": "buffaloairport.com",
  "dep": [
   {
@@ -331,6 +331,16 @@
    "sched": "2026-12-23T16:25:00Z",
    "est": "2026-12-23T16:25:00Z",
    "cancelled": false
+  },
+  {
+   "type": "passenger",
+   "code": "WN",
+   "flight": "WN 1323",
+   "city": "Baltimore",
+   "gate": "18",
+   "sched": "2026-12-23T16:35:00Z",
+   "est": "2026-12-23T16:35:00Z",
+   "cancelled": false
   }
  ],
  "arr": [
@@ -361,7 +371,7 @@
    "city": "Las Vegas",
    "gate": "16",
    "sched": "2026-12-23T03:00:00Z",
-   "est": "2026-12-23T05:32:00Z",
+   "est": "2026-12-23T05:28:00Z",
    "cancelled": false
   },
   {
@@ -411,7 +421,7 @@
    "city": "Dallas/Ft Worth",
    "gate": "6",
    "sched": "2026-12-23T03:47:00Z",
-   "est": "2026-12-23T06:54:00Z",
+   "est": "2026-12-23T06:59:00Z",
    "cancelled": false
   },
   {
@@ -481,7 +491,7 @@
    "city": "Baltimore",
    "gate": "18",
    "sched": "2026-12-23T04:50:00Z",
-   "est": "2026-12-23T05:36:00Z",
+   "est": "2026-12-23T05:42:00Z",
    "cancelled": false
   },
   {
@@ -511,7 +521,7 @@
    "city": "Orlando",
    "gate": "11",
    "sched": "2026-12-23T04:56:00Z",
-   "est": "2026-12-23T04:36:00Z",
+   "est": "2026-12-23T04:32:00Z",
    "cancelled": false
   },
   {
@@ -673,6 +683,36 @@
    "sched": "2026-12-23T16:26:00Z",
    "est": "2026-12-23T16:26:00Z",
    "cancelled": false
+  },
+  {
+   "type": "passenger",
+   "code": "DL",
+   "flight": "DL 4636",
+   "city": "Detroit",
+   "gate": "22",
+   "sched": "2026-12-23T16:27:00Z",
+   "est": "2026-12-23T16:27:00Z",
+   "cancelled": false
+  },
+  {
+   "type": "passenger",
+   "code": "DL",
+   "flight": "DL 5694",
+   "city": "New York-LGA",
+   "gate": "23",
+   "sched": "2026-12-23T16:33:00Z",
+   "est": "2026-12-23T16:23:00Z",
+   "cancelled": false
+  },
+  {
+   "type": "passenger",
+   "code": "AA",
+   "flight": "AA 3987",
+   "city": "DC-Reagan",
+   "gate": "",
+   "sched": "2026-12-23T16:35:00Z",
+   "est": "2026-12-23T16:35:00Z",
+   "cancelled": false
   }
  ],
  "trains": [
@@ -681,13 +721,13 @@
    "name": "Lake Shore Limited",
    "to": "Chicago",
    "sched": "2026-12-23T05:39:00Z",
-   "late": 21,
+   "late": 42,
    "live": true,
    "state": "enroute",
-   "arr": "2026-12-23T05:56:00Z",
-   "miles": 121.3,
-   "mph": 74.7,
-   "posAt": "2026-12-23T04:22:40Z"
+   "arr": "2026-12-23T06:17:00Z",
+   "miles": 103.4,
+   "mph": 44.8,
+   "posAt": "2026-12-23T04:37:40Z"
   },
   {
    "no": "280",
@@ -714,9 +754,9 @@
    "live": true,
    "state": "enroute",
    "arr": "2026-12-23T13:53:00Z",
-   "miles": 445.96,
-   "mph": 0.0,
-   "posAt": "2026-12-23T04:22:40Z"
+   "miles": 434.51,
+   "mph": 69.3,
+   "posAt": "2026-12-23T04:37:40Z"
   },
   {
    "no": "64",
@@ -837,9 +877,9 @@
  ],
  "weather": {
   "temp": 43,
-  "desc": "Clear",
-  "at": "2026-12-23T03:40:00Z",
-  "wind": "SE 11 mph",
+  "desc": "Partly Cloudy",
+  "at": "2026-12-23T03:54:00Z",
+  "wind": "SE 10 mph",
   "feels": 37
  }
 }
