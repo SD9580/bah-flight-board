@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T13:07:34Z",
+ "updated": "2026-12-23T13:21:09Z",
  "source": "buffaloairport.com",
  "dep": [
   {
@@ -10,26 +10,6 @@
    "gate": "11",
    "sched": "2026-12-23T11:00:00Z",
    "est": "2026-12-23T11:22:00Z",
-   "cancelled": false
-  },
-  {
-   "type": "passenger",
-   "code": "AA",
-   "flight": "AA 4619",
-   "city": "New York-LGA",
-   "gate": "1",
-   "sched": "2026-12-23T11:12:00Z",
-   "est": "2026-12-23T11:06:00Z",
-   "cancelled": false
-  },
-  {
-   "type": "passenger",
-   "code": "DL",
-   "flight": "DL 2664",
-   "city": "Atlanta",
-   "gate": "22",
-   "sched": "2026-12-23T11:15:00Z",
-   "est": "2026-12-23T11:20:00Z",
    "cancelled": false
   },
   {
@@ -129,7 +109,7 @@
    "city": "Denver",
    "gate": "12",
    "sched": "2026-12-23T13:15:00Z",
-   "est": "2026-12-23T13:15:00Z",
+   "est": "2026-12-23T13:11:00Z",
    "cancelled": false
   },
   {
@@ -379,7 +359,7 @@
    "city": "Las Vegas",
    "gate": "16",
    "sched": "2026-12-23T19:40:00Z",
-   "est": "2026-12-23T19:47:00Z",
+   "est": "2026-12-23T19:40:00Z",
    "cancelled": false
   },
   {
@@ -681,7 +661,7 @@
    "city": "Tampa",
    "gate": "18",
    "sched": "2026-12-23T13:40:00Z",
-   "est": "2026-12-23T13:34:00Z",
+   "est": "2026-12-23T13:32:00Z",
    "cancelled": false
   },
   {
@@ -691,7 +671,7 @@
    "city": "DC-Dulles",
    "gate": "12",
    "sched": "2026-12-23T14:45:00Z",
-   "est": "2026-12-23T14:45:00Z",
+   "est": "2026-12-23T14:30:00Z",
    "cancelled": false
   },
   {
@@ -751,7 +731,7 @@
    "city": "Charlotte",
    "gate": "5",
    "sched": "2026-12-23T15:40:00Z",
-   "est": "2026-12-23T15:46:00Z",
+   "est": "2026-12-23T15:36:00Z",
    "cancelled": false
   },
   {
@@ -771,7 +751,7 @@
    "city": "Orlando",
    "gate": "18",
    "sched": "2026-12-23T16:00:00Z",
-   "est": "2026-12-23T15:42:00Z",
+   "est": "2026-12-23T15:47:00Z",
    "cancelled": false
   },
   {
@@ -791,7 +771,7 @@
    "city": "Boston",
    "gate": "7",
    "sched": "2026-12-23T16:15:00Z",
-   "est": "2026-12-23T16:16:00Z",
+   "est": "2026-12-23T16:09:00Z",
    "cancelled": false
   },
   {
@@ -861,7 +841,7 @@
    "city": "Fort Myers",
    "gate": "18",
    "sched": "2026-12-23T17:00:00Z",
-   "est": "2026-12-23T16:53:00Z",
+   "est": "2026-12-23T16:54:00Z",
    "cancelled": false
   },
   {
@@ -891,7 +871,7 @@
    "city": "Tampa",
    "gate": "3",
    "sched": "2026-12-23T18:08:00Z",
-   "est": "2026-12-23T18:08:00Z",
+   "est": "2026-12-23T17:37:00Z",
    "cancelled": false
   },
   {
@@ -901,7 +881,7 @@
    "city": "Nashville",
    "gate": "16",
    "sched": "2026-12-23T19:05:00Z",
-   "est": "2026-12-23T19:12:00Z",
+   "est": "2026-12-23T19:05:00Z",
    "cancelled": false
   },
   {
@@ -1356,7 +1336,7 @@
  "weather": {
   "temp": 45,
   "desc": "Clear",
-  "at": "2026-12-23T12:35:00Z",
+  "at": "2026-12-23T13:00:00Z",
   "wind": "SE 11 mph",
   "feels": 39
  }
