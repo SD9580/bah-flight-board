@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T11:07:07Z",
+ "updated": "2026-12-23T11:20:30Z",
  "source": "buffaloairport.com",
  "dep": [
   {
@@ -109,7 +109,7 @@
    "city": "New York-LGA",
    "gate": "1",
    "sched": "2026-12-23T11:12:00Z",
-   "est": "2026-12-23T11:12:00Z",
+   "est": "2026-12-23T11:06:00Z",
    "cancelled": false
   },
   {
@@ -119,7 +119,7 @@
    "city": "Atlanta",
    "gate": "22",
    "sched": "2026-12-23T11:15:00Z",
-   "est": "2026-12-23T11:10:00Z",
+   "est": "2026-12-23T11:15:00Z",
    "cancelled": false
   },
   {
@@ -429,7 +429,7 @@
    "city": "Tampa",
    "gate": "18",
    "sched": "2026-12-23T17:40:00Z",
-   "est": "2026-12-23T17:40:00Z",
+   "est": "2026-12-23T17:43:00Z",
    "cancelled": false
   },
   {
@@ -651,7 +651,7 @@
    "city": "Tampa",
    "gate": "18",
    "sched": "2026-12-23T13:40:00Z",
-   "est": "2026-12-23T13:25:00Z",
+   "est": "2026-12-23T13:29:00Z",
    "cancelled": false
   },
   {
@@ -741,7 +741,7 @@
    "city": "Orlando",
    "gate": "18",
    "sched": "2026-12-23T16:00:00Z",
-   "est": "2026-12-23T16:00:00Z",
+   "est": "2026-12-23T15:42:00Z",
    "cancelled": false
   },
   {
@@ -831,7 +831,7 @@
    "city": "Fort Myers",
    "gate": "18",
    "sched": "2026-12-23T17:00:00Z",
-   "est": "2026-12-23T17:00:00Z",
+   "est": "2026-12-23T17:03:00Z",
    "cancelled": false
   },
   {
@@ -1063,6 +1063,16 @@
    "sched": "2026-12-23T23:00:00Z",
    "est": "2026-12-23T23:05:00Z",
    "cancelled": false
+  },
+  {
+   "type": "passenger",
+   "code": "AA",
+   "flight": "AA 5853",
+   "city": "Philadelphia",
+   "gate": "5",
+   "sched": "2026-12-23T23:17:00Z",
+   "est": "2026-12-23T23:17:00Z",
+   "cancelled": false
   }
  ],
  "trains": [
@@ -1085,9 +1095,9 @@
    "live": true,
    "state": "enroute",
    "arr": "2026-12-23T13:57:00Z",
-   "miles": 180.24,
-   "mph": 0.0,
-   "posAt": "2026-12-23T11:05:09Z"
+   "miles": 175.72,
+   "mph": 70.2,
+   "posAt": "2026-12-23T11:16:39Z"
   },
   {
    "no": "64",
@@ -1243,10 +1253,10 @@
   }
  ],
  "weather": {
-  "temp": 43,
-  "desc": "Clear",
-  "at": "2026-12-23T10:35:00Z",
-  "wind": "SE 11 mph",
-  "feels": 37
+  "temp": 44,
+  "desc": "Mostly Cloudy",
+  "at": "2026-12-23T10:54:00Z",
+  "wind": "SE 13 mph",
+  "feels": 38
  }
 }
