@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T06:53:36Z",
+ "updated": "2026-12-23T07:06:55Z",
  "source": "buffaloairport.com",
  "dep": [
   {
@@ -451,6 +451,16 @@
    "sched": "2026-12-23T18:53:00Z",
    "est": "2026-12-23T18:53:00Z",
    "cancelled": false
+  },
+  {
+   "type": "passenger",
+   "code": "B6",
+   "flight": "B6 1085",
+   "city": "Orlando",
+   "gate": "8",
+   "sched": "2026-12-23T18:55:00Z",
+   "est": "2026-12-23T18:55:00Z",
+   "cancelled": false
   }
  ],
  "arr": [
@@ -466,22 +476,12 @@
   },
   {
    "type": "passenger",
-   "code": "WN",
-   "flight": "WN 4229",
-   "city": "Tampa",
-   "gate": "21",
-   "sched": "2026-12-23T03:35:00Z",
-   "est": "2026-12-23T05:04:00Z",
-   "cancelled": false
-  },
-  {
-   "type": "passenger",
    "code": "AA",
    "flight": "AA 2401",
    "city": "Dallas/Ft Worth",
    "gate": "6",
    "sched": "2026-12-23T03:47:00Z",
-   "est": "2026-12-23T06:54:00Z",
+   "est": "2026-12-23T07:00:00Z",
    "cancelled": false
   },
   {
@@ -506,42 +506,12 @@
   },
   {
    "type": "passenger",
-   "code": "DL",
-   "flight": "DL 2334",
-   "city": "Atlanta",
-   "gate": "22",
-   "sched": "2026-12-23T04:55:00Z",
-   "est": "2026-12-23T05:00:00Z",
-   "cancelled": false
-  },
-  {
-   "type": "passenger",
    "code": "WN",
    "flight": "WN 4611",
    "city": "Orlando",
    "gate": "15",
    "sched": "2026-12-23T04:55:00Z",
    "est": "2026-12-23T05:19:00Z",
-   "cancelled": false
-  },
-  {
-   "type": "passenger",
-   "code": "B6",
-   "flight": "B6 1586",
-   "city": "Orlando",
-   "gate": "11",
-   "sched": "2026-12-23T04:56:00Z",
-   "est": "2026-12-23T04:32:00Z",
-   "cancelled": false
-  },
-  {
-   "type": "passenger",
-   "code": "DL",
-   "flight": "DL 978",
-   "city": "Detroit",
-   "gate": "23",
-   "sched": "2026-12-23T05:01:00Z",
-   "est": "2026-12-23T04:44:00Z",
    "cancelled": false
   },
   {
@@ -783,6 +753,16 @@
    "sched": "2026-12-23T18:08:00Z",
    "est": "2026-12-23T18:08:00Z",
    "cancelled": false
+  },
+  {
+   "type": "passenger",
+   "code": "WN",
+   "flight": "WN 125",
+   "city": "Nashville",
+   "gate": "16",
+   "sched": "2026-12-23T19:05:00Z",
+   "est": "2026-12-23T19:05:00Z",
+   "cancelled": false
   }
  ],
  "trains": [
@@ -821,9 +801,9 @@
    "live": true,
    "state": "enroute",
    "arr": "2026-12-23T13:53:00Z",
-   "miles": 334.46,
-   "mph": 77.7,
-   "posAt": "2026-12-23T07:01:39Z"
+   "miles": 330.87,
+   "mph": 77.6,
+   "posAt": "2026-12-23T07:04:39Z"
   },
   {
    "no": "64",
