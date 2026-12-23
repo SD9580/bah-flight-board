@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T06:13:34Z",
+ "updated": "2026-12-23T06:26:51Z",
  "source": "buffaloairport.com",
  "dep": [
   {
@@ -461,27 +461,7 @@
    "city": "Dallas/Ft Worth",
    "gate": "6",
    "sched": "2026-12-23T03:47:00Z",
-   "est": "2026-12-23T06:59:00Z",
-   "cancelled": false
-  },
-  {
-   "type": "passenger",
-   "code": "AA",
-   "flight": "AA 2429",
-   "city": "Charlotte",
-   "gate": "5",
-   "sched": "2026-12-23T04:06:00Z",
-   "est": "2026-12-23T04:15:00Z",
-   "cancelled": false
-  },
-  {
-   "type": "passenger",
-   "code": "DL",
-   "flight": "DL 5264",
-   "city": "New York-JFK",
-   "gate": "25",
-   "sched": "2026-12-23T04:10:00Z",
-   "est": "2026-12-23T04:21:00Z",
+   "est": "2026-12-23T06:54:00Z",
    "cancelled": false
   },
   {
@@ -521,7 +501,7 @@
    "city": "Baltimore",
    "gate": "18",
    "sched": "2026-12-23T04:50:00Z",
-   "est": "2026-12-23T06:46:00Z",
+   "est": "2026-12-23T06:51:00Z",
    "cancelled": false
   },
   {
