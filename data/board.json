@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T09:07:09Z",
+ "updated": "2026-12-23T09:20:30Z",
  "source": "buffaloairport.com",
  "dep": [
   {
@@ -307,7 +307,7 @@
    "code": "AA",
    "flight": "AA 4969",
    "city": "Chicago-O'Hare",
-   "gate": "4",
+   "gate": "6",
    "sched": "2026-12-23T16:10:00Z",
    "est": "2026-12-23T16:10:00Z",
    "cancelled": false
@@ -317,7 +317,7 @@
    "code": "AA",
    "flight": "AA 5868",
    "city": "Philadelphia",
-   "gate": "5",
+   "gate": "4",
    "sched": "2026-12-23T16:24:00Z",
    "est": "2026-12-23T16:24:00Z",
    "cancelled": false
@@ -327,7 +327,7 @@
    "code": "AA",
    "flight": "AA 1203",
    "city": "Charlotte",
-   "gate": "6",
+   "gate": "5",
    "sched": "2026-12-23T16:25:00Z",
    "est": "2026-12-23T16:25:00Z",
    "cancelled": false
@@ -489,7 +489,7 @@
    "city": "Baltimore",
    "gate": "18",
    "sched": "2026-12-23T20:05:00Z",
-   "est": "2026-12-23T20:05:00Z",
+   "est": "2026-12-23T20:10:00Z",
    "cancelled": false
   },
   {
@@ -531,6 +531,16 @@
    "sched": "2026-12-23T20:41:00Z",
    "est": "2026-12-23T20:41:00Z",
    "cancelled": false
+  },
+  {
+   "type": "passenger",
+   "code": "WN",
+   "flight": "WN 1472",
+   "city": "Dallas",
+   "gate": "18",
+   "sched": "2026-12-23T21:10:00Z",
+   "est": "2026-12-23T21:10:00Z",
+   "cancelled": false
   }
  ],
  "arr": [
@@ -551,7 +561,7 @@
    "city": "Baltimore",
    "gate": "16",
    "sched": "2026-12-23T12:55:00Z",
-   "est": "2026-12-23T12:55:00Z",
+   "est": "2026-12-23T12:38:00Z",
    "cancelled": false
   },
   {
@@ -619,7 +629,7 @@
    "code": "AA",
    "flight": "AA 4969",
    "city": "Chicago-O'Hare",
-   "gate": "4",
+   "gate": "6",
    "sched": "2026-12-23T15:17:00Z",
    "est": "2026-12-23T15:17:00Z",
    "cancelled": false
@@ -629,7 +639,7 @@
    "code": "AA",
    "flight": "AA 1203",
    "city": "Charlotte",
-   "gate": "6",
+   "gate": "5",
    "sched": "2026-12-23T15:40:00Z",
    "est": "2026-12-23T15:40:00Z",
    "cancelled": false
@@ -639,7 +649,7 @@
    "code": "AA",
    "flight": "AA 5868",
    "city": "Philadelphia",
-   "gate": "5",
+   "gate": "4",
    "sched": "2026-12-23T15:56:00Z",
    "est": "2026-12-23T15:56:00Z",
    "cancelled": false
@@ -811,7 +821,7 @@
    "city": "Dallas",
    "gate": "18",
    "sched": "2026-12-23T19:25:00Z",
-   "est": "2026-12-23T19:25:00Z",
+   "est": "2026-12-23T19:30:00Z",
    "cancelled": false
   },
   {
@@ -873,6 +883,16 @@
    "sched": "2026-12-23T21:04:00Z",
    "est": "2026-12-23T21:04:00Z",
    "cancelled": false
+  },
+  {
+   "type": "passenger",
+   "code": "F9",
+   "flight": "F9 1408",
+   "city": "Atlanta",
+   "gate": "3",
+   "sched": "2026-12-23T21:09:00Z",
+   "est": "2026-12-23T21:09:00Z",
+   "cancelled": false
   }
  ],
  "trains": [
@@ -885,9 +905,9 @@
    "live": true,
    "state": "enroute",
    "arr": "2026-12-23T09:45:00Z",
-   "miles": 10.4,
-   "mph": 39.8,
-   "posAt": "2026-12-23T09:16:39Z"
+   "miles": 9.29,
+   "mph": 59.6,
+   "posAt": "2026-12-23T09:19:39Z"
   },
   {
    "no": "284",
@@ -908,9 +928,9 @@
    "live": true,
    "state": "enroute",
    "arr": "2026-12-23T13:53:00Z",
-   "miles": 229.66,
-   "mph": 63.7,
-   "posAt": "2026-12-23T09:16:39Z"
+   "miles": 228.07,
+   "mph": 1.8,
+   "posAt": "2026-12-23T09:19:39Z"
   },
   {
    "no": "64",
