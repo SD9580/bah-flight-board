@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T11:20:30Z",
+ "updated": "2026-12-23T11:33:50Z",
  "source": "buffaloairport.com",
  "dep": [
   {
@@ -119,7 +119,7 @@
    "city": "Atlanta",
    "gate": "22",
    "sched": "2026-12-23T11:15:00Z",
-   "est": "2026-12-23T11:15:00Z",
+   "est": "2026-12-23T11:20:00Z",
    "cancelled": false
   },
   {
@@ -129,7 +129,7 @@
    "city": "Chicago-O'Hare",
    "gate": "2",
    "sched": "2026-12-23T11:25:00Z",
-   "est": "2026-12-23T11:25:00Z",
+   "est": "2026-12-23T11:26:00Z",
    "cancelled": false
   },
   {
@@ -139,7 +139,7 @@
    "city": "Chicago-O'Hare",
    "gate": "10",
    "sched": "2026-12-23T11:30:00Z",
-   "est": "2026-12-23T11:30:00Z",
+   "est": "2026-12-23T11:26:00Z",
    "cancelled": false
   },
   {
@@ -429,7 +429,7 @@
    "city": "Tampa",
    "gate": "18",
    "sched": "2026-12-23T17:40:00Z",
-   "est": "2026-12-23T17:43:00Z",
+   "est": "2026-12-23T17:48:00Z",
    "cancelled": false
   },
   {
@@ -621,6 +621,26 @@
    "sched": "2026-12-23T23:07:00Z",
    "est": "2026-12-23T23:07:00Z",
    "cancelled": false
+  },
+  {
+   "type": "passenger",
+   "code": "F9",
+   "flight": "F9 1691",
+   "city": "Orlando",
+   "gate": "3",
+   "sched": "2026-12-23T23:24:00Z",
+   "est": "2026-12-23T23:24:00Z",
+   "cancelled": false
+  },
+  {
+   "type": "passenger",
+   "code": "WN",
+   "flight": "WN 988",
+   "city": "Orlando",
+   "gate": "16",
+   "sched": "2026-12-23T23:30:00Z",
+   "est": "2026-12-23T23:30:00Z",
+   "cancelled": false
   }
  ],
  "arr": [
@@ -651,7 +671,7 @@
    "city": "Tampa",
    "gate": "18",
    "sched": "2026-12-23T13:40:00Z",
-   "est": "2026-12-23T13:29:00Z",
+   "est": "2026-12-23T13:27:00Z",
    "cancelled": false
   },
   {
@@ -831,7 +851,7 @@
    "city": "Fort Myers",
    "gate": "18",
    "sched": "2026-12-23T17:00:00Z",
-   "est": "2026-12-23T17:03:00Z",
+   "est": "2026-12-23T17:08:00Z",
    "cancelled": false
   },
   {
@@ -1091,13 +1111,13 @@
    "name": "Lake Shore Limited",
    "to": "New York",
    "sched": "2026-12-23T14:05:00Z",
-   "late": 2,
+   "late": 3,
    "live": true,
    "state": "enroute",
-   "arr": "2026-12-23T13:57:00Z",
-   "miles": 175.72,
-   "mph": 70.2,
-   "posAt": "2026-12-23T11:16:39Z"
+   "arr": "2026-12-23T13:58:00Z",
+   "miles": 161.09,
+   "mph": 76.6,
+   "posAt": "2026-12-23T11:31:39Z"
   },
   {
    "no": "64",
@@ -1253,10 +1273,10 @@
   }
  ],
  "weather": {
-  "temp": 44,
-  "desc": "Mostly Cloudy",
-  "at": "2026-12-23T10:54:00Z",
-  "wind": "SE 13 mph",
+  "temp": 45,
+  "desc": "Clear",
+  "at": "2026-12-23T11:10:00Z",
+  "wind": "SE 14 mph",
   "feels": 38
  }
 }
