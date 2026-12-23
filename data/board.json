@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T09:20:30Z",
+ "updated": "2026-12-23T09:33:49Z",
  "source": "buffaloairport.com",
  "dep": [
   {
@@ -541,6 +541,16 @@
    "sched": "2026-12-23T21:10:00Z",
    "est": "2026-12-23T21:10:00Z",
    "cancelled": false
+  },
+  {
+   "type": "passenger",
+   "code": "WN",
+   "flight": "WN 1973",
+   "city": "Nashville",
+   "gate": "16",
+   "sched": "2026-12-23T21:30:00Z",
+   "est": "2026-12-23T21:30:00Z",
+   "cancelled": false
   }
  ],
  "arr": [
@@ -571,7 +581,7 @@
    "city": "Tampa",
    "gate": "18",
    "sched": "2026-12-23T13:40:00Z",
-   "est": "2026-12-23T13:40:00Z",
+   "est": "2026-12-23T13:25:00Z",
    "cancelled": false
   },
   {
