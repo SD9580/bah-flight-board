@@ -1,17 +1,7 @@
 {
- "updated": "2026-12-23T12:27:35Z",
+ "updated": "2026-12-23T12:40:57Z",
  "source": "buffaloairport.com",
  "dep": [
-  {
-   "type": "passenger",
-   "code": "UA",
-   "flight": "UA 4171",
-   "city": "Newark",
-   "gate": "14",
-   "sched": "2026-12-23T10:30:00Z",
-   "est": "2026-12-23T10:22:00Z",
-   "cancelled": false
-  },
   {
    "type": "passenger",
    "code": "WN",
@@ -179,7 +169,7 @@
    "city": "Chicago-Midway",
    "gate": "19",
    "sched": "2026-12-23T12:20:00Z",
-   "est": "2026-12-23T12:26:00Z",
+   "est": "2026-12-23T12:29:00Z",
    "cancelled": false
   },
   {
@@ -529,7 +519,7 @@
    "city": "Nashville",
    "gate": "16",
    "sched": "2026-12-23T21:30:00Z",
-   "est": "2026-12-23T21:30:00Z",
+   "est": "2026-12-23T22:12:00Z",
    "cancelled": false
   },
   {
@@ -671,7 +661,7 @@
    "city": "Los Angeles",
    "gate": "8",
    "sched": "2026-12-23T12:25:00Z",
-   "est": "2026-12-23T12:32:00Z",
+   "est": "2026-12-23T12:37:00Z",
    "cancelled": false
   },
   {
@@ -751,7 +741,7 @@
    "city": "Chicago-O'Hare",
    "gate": "6",
    "sched": "2026-12-23T15:17:00Z",
-   "est": "2026-12-23T15:17:00Z",
+   "est": "2026-12-23T15:08:00Z",
    "cancelled": false
   },
   {
@@ -831,7 +821,7 @@
    "city": "New York-LGA",
    "gate": "23",
    "sched": "2026-12-23T16:33:00Z",
-   "est": "2026-12-23T16:23:00Z",
+   "est": "2026-12-23T16:11:00Z",
    "cancelled": false
   },
   {
@@ -991,7 +981,7 @@
    "city": "Tampa",
    "gate": "16",
    "sched": "2026-12-23T20:55:00Z",
-   "est": "2026-12-23T20:55:00Z",
+   "est": "2026-12-23T21:37:00Z",
    "cancelled": false
   },
   {
@@ -1031,7 +1021,7 @@
    "city": "Orlando",
    "gate": "18",
    "sched": "2026-12-23T21:55:00Z",
-   "est": "2026-12-23T21:55:00Z",
+   "est": "2026-12-23T21:56:00Z",
    "cancelled": false
   },
   {
