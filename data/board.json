@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T08:27:09Z",
+ "updated": "2026-12-23T08:40:31Z",
  "source": "buffaloairport.com",
  "dep": [
   {
@@ -511,6 +511,16 @@
    "sched": "2026-12-23T20:27:00Z",
    "est": "2026-12-23T20:27:00Z",
    "cancelled": false
+  },
+  {
+   "type": "passenger",
+   "code": "WN",
+   "flight": "WN 298",
+   "city": "Chicago-Midway",
+   "gate": "16",
+   "sched": "2026-12-23T20:35:00Z",
+   "est": "2026-12-23T20:35:00Z",
+   "cancelled": false
   }
  ],
  "arr": [
@@ -843,6 +853,16 @@
    "sched": "2026-12-23T20:11:00Z",
    "est": "2026-12-23T20:11:00Z",
    "cancelled": false
+  },
+  {
+   "type": "passenger",
+   "code": "WN",
+   "flight": "WN 4517",
+   "city": "Chicago-Midway",
+   "gate": "18",
+   "sched": "2026-12-23T20:35:00Z",
+   "est": "2026-12-23T20:35:00Z",
+   "cancelled": false
   }
  ],
  "trains": [
@@ -852,7 +872,8 @@
    "to": "New York",
    "sched": "2026-12-23T09:45:00Z",
    "late": 0,
-   "live": false
+   "live": true,
+   "state": "enroute"
   },
   {
    "no": "284",
@@ -871,9 +892,9 @@
    "live": true,
    "state": "enroute",
    "arr": "2026-12-23T13:53:00Z",
-   "miles": 261.23,
-   "mph": 0.1,
-   "posAt": "2026-12-23T08:25:39Z"
+   "miles": 260.28,
+   "mph": 29.1,
+   "posAt": "2026-12-23T08:37:39Z"
   },
   {
    "no": "64",
@@ -1003,7 +1024,7 @@
  "weather": {
   "temp": 45,
   "desc": "Mostly Clear",
-  "at": "2026-12-23T08:05:00Z",
+  "at": "2026-12-23T08:15:00Z",
   "wind": "SE 13 mph",
   "feels": 38
  }
