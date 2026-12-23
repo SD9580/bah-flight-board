@@ -1,37 +1,7 @@
 {
- "updated": "2026-12-23T13:21:09Z",
+ "updated": "2026-12-23T13:34:30Z",
  "source": "buffaloairport.com",
  "dep": [
-  {
-   "type": "passenger",
-   "code": "B6",
-   "flight": "B6 85",
-   "city": "Orlando",
-   "gate": "11",
-   "sched": "2026-12-23T11:00:00Z",
-   "est": "2026-12-23T11:22:00Z",
-   "cancelled": false
-  },
-  {
-   "type": "passenger",
-   "code": "AA",
-   "flight": "AA 4447",
-   "city": "Chicago-O'Hare",
-   "gate": "2",
-   "sched": "2026-12-23T11:25:00Z",
-   "est": "2026-12-23T11:26:00Z",
-   "cancelled": false
-  },
-  {
-   "type": "passenger",
-   "code": "UA",
-   "flight": "UA 4681",
-   "city": "Chicago-O'Hare",
-   "gate": "10",
-   "sched": "2026-12-23T11:30:00Z",
-   "est": "2026-12-23T11:26:00Z",
-   "cancelled": false
-  },
   {
    "type": "passenger",
    "code": "AA",
@@ -359,7 +329,7 @@
    "city": "Las Vegas",
    "gate": "16",
    "sched": "2026-12-23T19:40:00Z",
-   "est": "2026-12-23T19:40:00Z",
+   "est": "2026-12-23T19:42:00Z",
    "cancelled": false
   },
   {
@@ -661,7 +631,7 @@
    "city": "Tampa",
    "gate": "18",
    "sched": "2026-12-23T13:40:00Z",
-   "est": "2026-12-23T13:32:00Z",
+   "est": "2026-12-23T13:30:00Z",
    "cancelled": false
   },
   {
@@ -671,7 +641,7 @@
    "city": "DC-Dulles",
    "gate": "12",
    "sched": "2026-12-23T14:45:00Z",
-   "est": "2026-12-23T14:30:00Z",
+   "est": "2026-12-23T14:45:00Z",
    "cancelled": false
   },
   {
@@ -681,7 +651,7 @@
    "city": "Chicago-O'Hare",
    "gate": "10",
    "sched": "2026-12-23T14:48:00Z",
-   "est": "2026-12-23T15:08:00Z",
+   "est": "2026-12-23T15:28:00Z",
    "cancelled": false
   },
   {
@@ -721,7 +691,7 @@
    "city": "Chicago-O'Hare",
    "gate": "6",
    "sched": "2026-12-23T15:17:00Z",
-   "est": "2026-12-23T15:08:00Z",
+   "est": "2026-12-23T15:04:00Z",
    "cancelled": false
   },
   {
@@ -741,7 +711,7 @@
    "city": "Philadelphia",
    "gate": "4",
    "sched": "2026-12-23T15:56:00Z",
-   "est": "2026-12-23T15:56:00Z",
+   "est": "2026-12-23T15:33:00Z",
    "cancelled": false
   },
   {
@@ -751,7 +721,7 @@
    "city": "Orlando",
    "gate": "18",
    "sched": "2026-12-23T16:00:00Z",
-   "est": "2026-12-23T15:47:00Z",
+   "est": "2026-12-23T15:55:00Z",
    "cancelled": false
   },
   {
@@ -761,7 +731,7 @@
    "city": "Atlanta",
    "gate": "25",
    "sched": "2026-12-23T16:10:00Z",
-   "est": "2026-12-23T15:55:00Z",
+   "est": "2026-12-23T15:50:00Z",
    "cancelled": false
   },
   {
@@ -781,7 +751,7 @@
    "city": "New York-LGA",
    "gate": "5",
    "sched": "2026-12-23T16:26:00Z",
-   "est": "2026-12-23T16:26:00Z",
+   "est": "2026-12-23T15:40:00Z",
    "cancelled": false
   },
   {
@@ -881,7 +851,7 @@
    "city": "Nashville",
    "gate": "16",
    "sched": "2026-12-23T19:05:00Z",
-   "est": "2026-12-23T19:05:00Z",
+   "est": "2026-12-23T19:07:00Z",
    "cancelled": false
   },
   {
@@ -1161,13 +1131,13 @@
    "name": "Lake Shore Limited",
    "to": "New York",
    "sched": "2026-12-23T14:05:00Z",
-   "late": 4,
+   "late": 10,
    "live": true,
    "state": "enroute",
    "arr": "2026-12-23T13:59:00Z",
-   "miles": 31.12,
-   "mph": 75.8,
-   "posAt": "2026-12-23T13:29:09Z"
+   "miles": 27.9,
+   "mph": 78.3,
+   "posAt": "2026-12-23T13:32:10Z"
   },
   {
    "no": "64",
@@ -1178,9 +1148,9 @@
    "live": true,
    "state": "enroute",
    "arr": "2026-12-23T17:36:00Z",
-   "miles": 60.64,
-   "mph": 6.4,
-   "posAt": "2026-12-23T13:26:40Z"
+   "miles": 61.61,
+   "mph": 61.1,
+   "posAt": "2026-12-23T13:31:41Z"
   },
   {
    "no": "63",
@@ -1191,9 +1161,9 @@
    "live": true,
    "state": "enroute",
    "arr": "2026-12-23T20:19:00Z",
-   "miles": 262.28,
-   "mph": 80.0,
-   "posAt": "2026-12-23T13:29:10Z"
+   "miles": 261.06,
+   "mph": 72.4,
+   "posAt": "2026-12-23T13:31:42Z"
   },
   {
    "no": "281",
