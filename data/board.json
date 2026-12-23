@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T09:33:49Z",
+ "updated": "2026-12-23T09:47:07Z",
  "source": "buffaloairport.com",
  "dep": [
   {
@@ -551,6 +551,16 @@
    "sched": "2026-12-23T21:30:00Z",
    "est": "2026-12-23T21:30:00Z",
    "cancelled": false
+  },
+  {
+   "type": "passenger",
+   "code": "UA",
+   "flight": "UA 4418",
+   "city": "Newark",
+   "gate": "10",
+   "sched": "2026-12-23T21:47:00Z",
+   "est": "2026-12-23T21:47:00Z",
+   "cancelled": false
   }
  ],
  "arr": [
@@ -1093,10 +1103,10 @@
   }
  ],
  "weather": {
-  "temp": 45,
-  "desc": "Mostly Clear",
-  "at": "2026-12-23T08:40:00Z",
+  "temp": 43,
+  "desc": "Clear",
+  "at": "2026-12-23T09:30:00Z",
   "wind": "SE 11 mph",
-  "feels": 39
+  "feels": 37
  }
 }
