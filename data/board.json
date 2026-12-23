@@ -1,17 +1,7 @@
 {
- "updated": "2026-12-23T03:19:58Z",
+ "updated": "2026-12-23T03:33:17Z",
  "source": "buffaloairport.com",
  "dep": [
-  {
-   "type": "passenger",
-   "code": "B6",
-   "flight": "B6 491",
-   "city": "Los Angeles",
-   "gate": "8",
-   "sched": "2026-12-23T01:05:00Z",
-   "est": "2026-12-23T01:25:00Z",
-   "cancelled": false
-  },
   {
    "type": "passenger",
    "code": "AA",
@@ -261,19 +251,19 @@
    "sched": "2026-12-23T14:20:00Z",
    "est": "2026-12-23T14:20:00Z",
    "cancelled": false
+  },
+  {
+   "type": "passenger",
+   "code": "UA",
+   "flight": "UA 4935",
+   "city": "DC-Dulles",
+   "gate": "",
+   "sched": "2026-12-23T15:20:00Z",
+   "est": "2026-12-23T15:20:00Z",
+   "cancelled": false
   }
  ],
  "arr": [
-  {
-   "type": "passenger",
-   "code": "B6",
-   "flight": "B6 2050",
-   "city": "Fort Myers",
-   "gate": "9",
-   "sched": "2026-12-23T01:22:00Z",
-   "est": "2026-12-23T00:55:00Z",
-   "cancelled": false
-  },
   {
    "type": "passenger",
    "code": "B6",
@@ -301,7 +291,7 @@
    "city": "Chicago-Midway",
    "gate": "19",
    "sched": "2026-12-23T02:35:00Z",
-   "est": "2026-12-23T03:23:00Z",
+   "est": "2026-12-23T03:22:00Z",
    "cancelled": false
   },
   {
@@ -391,7 +381,7 @@
    "city": "Newark",
    "gate": "14",
    "sched": "2026-12-23T04:09:00Z",
-   "est": "2026-12-23T03:45:00Z",
+   "est": "2026-12-23T03:41:00Z",
    "cancelled": false
   },
   {
@@ -401,7 +391,7 @@
    "city": "New York-JFK",
    "gate": "25",
    "sched": "2026-12-23T04:10:00Z",
-   "est": "2026-12-23T04:01:00Z",
+   "est": "2026-12-23T04:22:00Z",
    "cancelled": false
   },
   {
@@ -451,7 +441,7 @@
    "city": "Atlanta",
    "gate": "22",
    "sched": "2026-12-23T04:55:00Z",
-   "est": "2026-12-23T04:56:00Z",
+   "est": "2026-12-23T04:53:00Z",
    "cancelled": false
   },
   {
@@ -461,7 +451,7 @@
    "city": "Orlando",
    "gate": "15",
    "sched": "2026-12-23T04:55:00Z",
-   "est": "2026-12-23T05:21:00Z",
+   "est": "2026-12-23T05:18:00Z",
    "cancelled": false
   },
   {
@@ -581,13 +571,13 @@
    "name": "Lake Shore Limited",
    "to": "Chicago",
    "sched": "2026-12-23T05:39:00Z",
-   "late": 24,
+   "late": 27,
    "live": true,
    "state": "enroute",
-   "arr": "2026-12-23T05:59:00Z",
-   "miles": 149.87,
-   "mph": 77.6,
-   "posAt": "2026-12-23T03:16:40Z"
+   "arr": "2026-12-23T06:02:00Z",
+   "miles": 137.39,
+   "mph": 48.2,
+   "posAt": "2026-12-23T03:31:40Z"
   },
   {
    "no": "280",
@@ -613,7 +603,10 @@
    "late": 0,
    "live": true,
    "state": "enroute",
-   "arr": "2026-12-23T13:53:00Z"
+   "arr": "2026-12-23T13:53:00Z",
+   "miles": 460.18,
+   "mph": 1.2,
+   "posAt": "2026-12-23T03:31:40Z"
   },
   {
    "no": "64",
@@ -734,8 +727,8 @@
  ],
  "weather": {
   "temp": 43,
-  "desc": "Clear",
-  "at": "2026-12-23T02:30:00Z",
+  "desc": "Mostly Clear",
+  "at": "2026-12-23T02:54:00Z",
   "wind": "SE 11 mph",
   "feels": 37
  }
