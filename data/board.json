@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T16:54:53Z",
+ "updated": "2026-12-23T17:08:11Z",
  "source": "buffaloairport.com",
  "dep": [
   {
@@ -89,7 +89,7 @@
    "city": "Charlotte",
    "gate": "5",
    "sched": "2026-12-23T16:25:00Z",
-   "est": "2026-12-23T16:48:00Z",
+   "est": "2026-12-23T17:06:00Z",
    "cancelled": false
   },
   {
@@ -99,7 +99,7 @@
    "city": "Baltimore",
    "gate": "18",
    "sched": "2026-12-23T16:35:00Z",
-   "est": "2026-12-23T16:50:00Z",
+   "est": "2026-12-23T16:56:00Z",
    "cancelled": false
   },
   {
@@ -109,7 +109,7 @@
    "city": "New York-LGA",
    "gate": "6",
    "sched": "2026-12-23T16:56:00Z",
-   "est": "2026-12-23T16:56:00Z",
+   "est": "2026-12-23T16:59:00Z",
    "cancelled": false
   },
   {
@@ -119,7 +119,7 @@
    "city": "New York-JFK",
    "gate": "7",
    "sched": "2026-12-23T17:05:00Z",
-   "est": "2026-12-23T17:05:00Z",
+   "est": "2026-12-23T16:55:00Z",
    "cancelled": false
   },
   {
@@ -139,7 +139,7 @@
    "city": "Detroit",
    "gate": "25",
    "sched": "2026-12-23T17:07:00Z",
-   "est": "2026-12-23T17:07:00Z",
+   "est": "2026-12-23T17:00:00Z",
    "cancelled": false
   },
   {
@@ -199,7 +199,7 @@
    "city": "Chicago-O'Hare",
    "gate": "10",
    "sched": "2026-12-23T18:38:00Z",
-   "est": "2026-12-23T18:38:00Z",
+   "est": "2026-12-23T19:00:00Z",
    "cancelled": false
   },
   {
@@ -229,7 +229,7 @@
    "city": "Las Vegas",
    "gate": "16",
    "sched": "2026-12-23T19:40:00Z",
-   "est": "2026-12-23T20:10:00Z",
+   "est": "2026-12-23T20:04:00Z",
    "cancelled": false
   },
   {
@@ -526,16 +526,6 @@
   },
   {
    "type": "passenger",
-   "code": "WN",
-   "flight": "WN 1051",
-   "city": "Chicago-Midway",
-   "gate": "16",
-   "sched": "2026-12-23T15:05:00Z",
-   "est": "2026-12-23T15:07:00Z",
-   "cancelled": false
-  },
-  {
-   "type": "passenger",
    "code": "B6",
    "flight": "B6 2086",
    "city": "Fort Lauderdale",
@@ -651,7 +641,7 @@
    "city": "Baltimore",
    "gate": "16",
    "sched": "2026-12-23T16:40:00Z",
-   "est": "2026-12-23T16:56:00Z",
+   "est": "2026-12-23T16:54:00Z",
    "cancelled": false
   },
   {
@@ -661,7 +651,7 @@
    "city": "Boston",
    "gate": "5",
    "sched": "2026-12-23T17:00:00Z",
-   "est": "2026-12-23T17:05:00Z",
+   "est": "2026-12-23T17:06:00Z",
    "cancelled": false
   },
   {
@@ -671,7 +661,7 @@
    "city": "Fort Myers",
    "gate": "18",
    "sched": "2026-12-23T17:00:00Z",
-   "est": "2026-12-23T16:53:00Z",
+   "est": "2026-12-23T17:02:00Z",
    "cancelled": false
   },
   {
@@ -681,7 +671,7 @@
    "city": "Chicago-O'Hare",
    "gate": "10",
    "sched": "2026-12-23T18:03:00Z",
-   "est": "2026-12-23T18:18:00Z",
+   "est": "2026-12-23T18:11:00Z",
    "cancelled": false
   },
   {
@@ -711,7 +701,7 @@
    "city": "Nashville",
    "gate": "16",
    "sched": "2026-12-23T19:05:00Z",
-   "est": "2026-12-23T19:35:00Z",
+   "est": "2026-12-23T19:29:00Z",
    "cancelled": false
   },
   {
@@ -741,7 +731,7 @@
    "city": "Dallas",
    "gate": "18",
    "sched": "2026-12-23T19:25:00Z",
-   "est": "2026-12-23T19:17:00Z",
+   "est": "2026-12-23T19:20:00Z",
    "cancelled": false
   },
   {
@@ -901,7 +891,7 @@
    "city": "Phoenix",
    "gate": "18",
    "sched": "2026-12-23T23:00:00Z",
-   "est": "2026-12-23T23:00:00Z",
+   "est": "2026-12-23T22:51:00Z",
    "cancelled": false
   },
   {
@@ -1061,7 +1051,7 @@
    "city": "Tampa",
    "gate": "",
    "sched": "2026-12-24T03:35:00Z",
-   "est": "2026-12-24T03:47:00Z",
+   "est": "2026-12-24T03:59:00Z",
    "cancelled": false
   },
   {
@@ -1163,6 +1153,46 @@
    "sched": "2026-12-24T04:50:00Z",
    "est": "2026-12-24T04:50:00Z",
    "cancelled": false
+  },
+  {
+   "type": "passenger",
+   "code": "DL",
+   "flight": "DL 2334",
+   "city": "Atlanta",
+   "gate": "22",
+   "sched": "2026-12-24T04:55:00Z",
+   "est": "2026-12-24T04:45:00Z",
+   "cancelled": false
+  },
+  {
+   "type": "passenger",
+   "code": "WN",
+   "flight": "WN 4611",
+   "city": "Orlando",
+   "gate": "",
+   "sched": "2026-12-24T04:55:00Z",
+   "est": "2026-12-24T04:56:00Z",
+   "cancelled": false
+  },
+  {
+   "type": "passenger",
+   "code": "B6",
+   "flight": "B6 1586",
+   "city": "Orlando",
+   "gate": "11",
+   "sched": "2026-12-24T04:56:00Z",
+   "est": "2026-12-24T04:56:00Z",
+   "cancelled": false
+  },
+  {
+   "type": "passenger",
+   "code": "DL",
+   "flight": "DL 978",
+   "city": "Detroit",
+   "gate": "23",
+   "sched": "2026-12-24T05:01:00Z",
+   "est": "2026-12-24T04:58:00Z",
+   "cancelled": false
   }
  ],
  "trains": [
@@ -1175,9 +1205,9 @@
    "live": true,
    "state": "enroute",
    "arr": "2026-12-23T18:00:00Z",
-   "miles": 21.72,
+   "miles": 21.73,
    "mph": 0.0,
-   "posAt": "2026-12-23T16:59:10Z"
+   "posAt": "2026-12-23T17:05:10Z"
   },
   {
    "no": "63",
@@ -1188,9 +1218,9 @@
    "live": true,
    "state": "enroute",
    "arr": "2026-12-23T20:19:00Z",
-   "miles": 177.46,
-   "mph": 17.9,
-   "posAt": "2026-12-23T16:59:11Z"
+   "miles": 173.56,
+   "mph": 64.4,
+   "posAt": "2026-12-23T17:05:10Z"
   },
   {
    "no": "281",
@@ -1201,9 +1231,9 @@
    "live": true,
    "state": "enroute",
    "arr": "2026-12-23T23:34:00Z",
-   "miles": 255.37,
-   "mph": 93.3,
-   "posAt": "2026-12-23T16:59:11Z"
+   "miles": 252.86,
+   "mph": 0.0,
+   "posAt": "2026-12-23T17:05:10Z"
   },
   {
    "no": "283",
