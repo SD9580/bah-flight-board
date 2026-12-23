@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T06:40:07Z",
+ "updated": "2026-12-23T06:53:36Z",
  "source": "buffaloairport.com",
  "dep": [
   {
@@ -441,6 +441,16 @@
    "sched": "2026-12-23T18:38:00Z",
    "est": "2026-12-23T18:38:00Z",
    "cancelled": false
+  },
+  {
+   "type": "passenger",
+   "code": "F9",
+   "flight": "F9 1243",
+   "city": "Tampa",
+   "gate": "3",
+   "sched": "2026-12-23T18:53:00Z",
+   "est": "2026-12-23T18:53:00Z",
+   "cancelled": false
   }
  ],
  "arr": [
@@ -477,26 +487,6 @@
   {
    "type": "passenger",
    "code": "AA",
-   "flight": "AA 4408",
-   "city": "Chicago-O'Hare",
-   "gate": "4",
-   "sched": "2026-12-23T04:42:00Z",
-   "est": "2026-12-23T04:21:00Z",
-   "cancelled": false
-  },
-  {
-   "type": "passenger",
-   "code": "B6",
-   "flight": "B6 1602",
-   "city": "New York-JFK",
-   "gate": "8",
-   "sched": "2026-12-23T04:47:00Z",
-   "est": "2026-12-23T04:38:00Z",
-   "cancelled": false
-  },
-  {
-   "type": "passenger",
-   "code": "AA",
    "flight": "AA 3765",
    "city": "Miami",
    "gate": "3",
@@ -511,7 +501,7 @@
    "city": "Baltimore",
    "gate": "18",
    "sched": "2026-12-23T04:50:00Z",
-   "est": "2026-12-23T06:51:00Z",
+   "est": "2026-12-23T06:43:00Z",
    "cancelled": false
   },
   {
