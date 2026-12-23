@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T19:34:51Z",
+ "updated": "2026-12-23T19:48:07Z",
  "source": "buffaloairport.com",
  "dep": [
   {
@@ -10,16 +10,6 @@
    "gate": "16",
    "sched": "2026-12-23T17:20:00Z",
    "est": "2026-12-23T17:55:00Z",
-   "cancelled": false
-  },
-  {
-   "type": "passenger",
-   "code": "AA",
-   "flight": "AA 4026",
-   "city": "Boston",
-   "gate": "5",
-   "sched": "2026-12-23T17:30:00Z",
-   "est": "2026-12-23T17:39:00Z",
    "cancelled": false
   },
   {
@@ -59,7 +49,7 @@
    "city": "Orlando",
    "gate": "8",
    "sched": "2026-12-23T18:55:00Z",
-   "est": "2026-12-23T19:21:00Z",
+   "est": "2026-12-23T19:35:00Z",
    "cancelled": false
   },
   {
@@ -137,7 +127,7 @@
    "code": "WN",
    "flight": "WN 4205",
    "city": "Tampa",
-   "gate": "E16",
+   "gate": "E20",
    "sched": "2026-12-23T20:55:00Z",
    "est": "2026-12-23T21:57:00Z",
    "cancelled": false
@@ -199,7 +189,7 @@
    "city": "Baltimore",
    "gate": "16",
    "sched": "2026-12-23T22:40:00Z",
-   "est": "2026-12-23T22:40:00Z",
+   "est": "2026-12-23T22:41:00Z",
    "cancelled": false
   },
   {
@@ -229,7 +219,7 @@
    "city": "New York-LGA",
    "gate": "5",
    "sched": "2026-12-23T23:07:00Z",
-   "est": "2026-12-23T23:07:00Z",
+   "est": "2026-12-23T23:43:00Z",
    "cancelled": false
   },
   {
@@ -491,7 +481,7 @@
    "city": "Atlanta",
    "gate": "3",
    "sched": "2026-12-23T21:09:00Z",
-   "est": "2026-12-23T21:12:00Z",
+   "est": "2026-12-23T21:11:00Z",
    "cancelled": false
   },
   {
@@ -511,7 +501,7 @@
    "city": "Orlando",
    "gate": "16",
    "sched": "2026-12-23T21:55:00Z",
-   "est": "2026-12-23T21:55:00Z",
+   "est": "2026-12-23T22:01:00Z",
    "cancelled": false
   },
   {
@@ -521,7 +511,7 @@
    "city": "Detroit",
    "gate": "23",
    "sched": "2026-12-23T22:12:00Z",
-   "est": "2026-12-23T22:12:00Z",
+   "est": "2026-12-23T21:59:00Z",
    "cancelled": false
   },
   {
@@ -541,7 +531,7 @@
    "city": "Orlando",
    "gate": "3",
    "sched": "2026-12-23T22:29:00Z",
-   "est": "2026-12-23T21:50:00Z",
+   "est": "2026-12-23T21:49:00Z",
    "cancelled": false
   },
   {
@@ -551,7 +541,7 @@
    "city": "New York-LGA",
    "gate": "5",
    "sched": "2026-12-23T22:37:00Z",
-   "est": "2026-12-23T23:08:00Z",
+   "est": "2026-12-23T23:28:00Z",
    "cancelled": false
   },
   {
@@ -691,7 +681,7 @@
    "city": "Chicago-Midway",
    "gate": "16",
    "sched": "2026-12-24T02:35:00Z",
-   "est": "2026-12-24T03:25:00Z",
+   "est": "2026-12-24T03:28:00Z",
    "cancelled": false
   },
   {
@@ -721,7 +711,7 @@
    "city": "Las Vegas",
    "gate": "15",
    "sched": "2026-12-24T03:00:00Z",
-   "est": "2026-12-24T03:47:00Z",
+   "est": "2026-12-24T03:49:00Z",
    "cancelled": false
   },
   {
@@ -1055,9 +1045,9 @@
   }
  ],
  "weather": {
-  "temp": 54,
-  "desc": "Light Rain",
-  "at": "2026-12-23T17:54:00Z",
-  "wind": "S 14 mph"
+  "temp": 56,
+  "desc": "",
+  "at": "2026-12-23T18:54:00Z",
+  "wind": "SE 16 mph"
  }
 }
