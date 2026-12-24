@@ -1,17 +1,7 @@
 {
- "updated": "2026-12-24T13:48:54Z",
+ "updated": "2026-12-24T14:02:13Z",
  "source": "buffaloairport.com",
  "dep": [
-  {
-   "type": "passenger",
-   "code": "AA",
-   "flight": "AA 4788",
-   "city": "Boston",
-   "gate": "4",
-   "sched": "2026-12-24T12:00:00Z",
-   "est": "2026-12-24T11:52:00Z",
-   "cancelled": false
-  },
   {
    "type": "passenger",
    "code": "DL",
@@ -20,16 +10,6 @@
    "gate": "20",
    "sched": "2026-12-24T12:00:00Z",
    "est": "2026-12-24T12:23:00Z",
-   "cancelled": false
-  },
-  {
-   "type": "passenger",
-   "code": "B6",
-   "flight": "B6 865",
-   "city": "Fort Lauderdale",
-   "gate": "8",
-   "sched": "2026-12-24T12:00:00Z",
-   "est": "2026-12-24T11:58:00Z",
    "cancelled": false
   },
   {
@@ -99,7 +79,7 @@
    "city": "Tampa",
    "gate": "16",
    "sched": "2026-12-24T13:25:00Z",
-   "est": "2026-12-24T13:45:00Z",
+   "est": "2026-12-24T13:53:00Z",
    "cancelled": false
   },
   {
@@ -481,7 +461,7 @@
    "city": "Atlanta",
    "gate": "",
    "sched": "2026-12-24T14:34:00Z",
-   "est": "2026-12-24T15:10:00Z",
+   "est": "2026-12-24T14:59:00Z",
    "cancelled": false
   },
   {
@@ -491,7 +471,7 @@
    "city": "DC-Dulles",
    "gate": "10",
    "sched": "2026-12-24T14:45:00Z",
-   "est": "2026-12-24T14:49:00Z",
+   "est": "2026-12-24T14:37:00Z",
    "cancelled": false
   },
   {
@@ -511,7 +491,7 @@
    "city": "Chicago-O'Hare",
    "gate": "12",
    "sched": "2026-12-24T15:00:00Z",
-   "est": "2026-12-24T15:14:00Z",
+   "est": "2026-12-24T15:29:00Z",
    "cancelled": false
   },
   {
@@ -531,7 +511,7 @@
    "city": "Charlotte",
    "gate": "5",
    "sched": "2026-12-24T15:40:00Z",
-   "est": "2026-12-24T15:39:00Z",
+   "est": "2026-12-24T15:35:00Z",
    "cancelled": false
   },
   {
@@ -581,7 +561,7 @@
    "city": "DC-Reagan",
    "gate": "4",
    "sched": "2026-12-24T16:42:00Z",
-   "est": "2026-12-24T16:42:00Z",
+   "est": "2026-12-24T16:40:00Z",
    "cancelled": false
   },
   {
@@ -883,6 +863,26 @@
    "sched": "2026-12-25T01:47:00Z",
    "est": "2026-12-25T01:47:00Z",
    "cancelled": false
+  },
+  {
+   "type": "passenger",
+   "code": "WN",
+   "flight": "WN 988",
+   "city": "Denver",
+   "gate": "",
+   "sched": "2026-12-25T01:50:00Z",
+   "est": "2026-12-25T01:50:00Z",
+   "cancelled": false
+  },
+  {
+   "type": "passenger",
+   "code": "WN",
+   "flight": "WN 2042",
+   "city": "Chicago-Midway",
+   "gate": "",
+   "sched": "2026-12-25T01:55:00Z",
+   "est": "2026-12-25T01:55:00Z",
+   "cancelled": false
   }
  ],
  "trains": [
@@ -895,9 +895,9 @@
    "live": true,
    "state": "enroute",
    "arr": "2026-12-24T15:02:00Z",
-   "miles": 87.4,
-   "mph": 34.0,
-   "posAt": "2026-12-24T13:44:09Z"
+   "miles": 70.06,
+   "mph": 68.0,
+   "posAt": "2026-12-24T13:59:09Z"
   },
   {
    "no": "64",
@@ -908,9 +908,9 @@
    "live": true,
    "state": "enroute",
    "arr": "2026-12-24T17:36:00Z",
-   "miles": 61.88,
-   "mph": 78.8,
-   "posAt": "2026-12-24T13:43:40Z"
+   "miles": 61.39,
+   "mph": 73.1,
+   "posAt": "2026-12-24T13:55:40Z"
   },
   {
    "no": "63",
@@ -921,9 +921,9 @@
    "live": true,
    "state": "enroute",
    "arr": "2026-12-24T20:19:00Z",
-   "miles": 259.34,
-   "mph": 78.9,
-   "posAt": "2026-12-24T13:44:10Z"
+   "miles": 253.28,
+   "mph": 79.2,
+   "posAt": "2026-12-24T13:59:09Z"
   },
   {
    "no": "281",
