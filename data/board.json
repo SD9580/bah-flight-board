@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T04:42:07Z",
+ "updated": "2026-12-24T04:55:22Z",
  "source": "buffaloairport.com",
  "dep": [
   {
@@ -301,7 +301,7 @@
    "city": "Chicago-Midway",
    "gate": "16",
    "sched": "2026-12-24T02:35:00Z",
-   "est": "2026-12-24T07:12:00Z",
+   "est": "2026-12-24T07:17:00Z",
    "cancelled": false
   },
   {
@@ -381,7 +381,7 @@
    "city": "Dallas/Ft Worth",
    "gate": "6",
    "sched": "2026-12-24T03:47:00Z",
-   "est": "2026-12-24T04:40:00Z",
+   "est": "2026-12-24T04:41:00Z",
    "cancelled": false
   },
   {
@@ -491,7 +491,7 @@
    "city": "Detroit",
    "gate": "23",
    "sched": "2026-12-24T05:01:00Z",
-   "est": "2026-12-24T04:46:00Z",
+   "est": "2026-12-24T04:47:00Z",
    "cancelled": false
   },
   {
@@ -625,9 +625,9 @@
    "live": true,
    "state": "enroute",
    "arr": "2026-12-24T05:29:00Z",
-   "miles": 46.24,
-   "mph": 40.4,
-   "posAt": "2026-12-24T04:49:40Z"
+   "miles": 44.36,
+   "mph": 40.2,
+   "posAt": "2026-12-24T04:52:40Z"
   },
   {
    "no": "280",
@@ -654,9 +654,9 @@
    "live": true,
    "state": "enroute",
    "arr": "2026-12-24T13:53:00Z",
-   "miles": 404.92,
-   "mph": 43.5,
-   "posAt": "2026-12-24T04:49:40Z"
+   "miles": 402.72,
+   "mph": 75.3,
+   "posAt": "2026-12-24T04:52:40Z"
   },
   {
    "no": "64",
@@ -777,7 +777,8 @@
  ],
  "weather": {
   "temp": 63,
-  "desc": "",
-  "at": "2026-12-24T03:54:00Z"
+  "desc": "Rain",
+  "at": "2026-12-24T04:35:00Z",
+  "wind": "S 20 mph"
  }
 }
