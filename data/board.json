@@ -911,26 +911,26 @@
    "name": "Empire Service",
    "to": "New York",
    "sched": "2026-12-24T12:39:00Z",
-   "late": 4,
+   "late": 3,
    "live": true,
    "state": "enroute",
-   "arr": "2026-12-24T12:41:00Z",
-   "miles": 7.93,
-   "mph": 26.0,
-   "posAt": "2026-12-24T12:29:11Z"
+   "arr": "2026-12-24T12:40:00Z",
+   "miles": 7.67,
+   "mph": 0.0,
+   "posAt": "2026-12-24T12:32:09Z"
   },
   {
    "no": "48",
    "name": "Lake Shore Limited",
    "to": "New York",
    "sched": "2026-12-24T14:05:00Z",
-   "late": 66,
+   "late": 65,
    "live": true,
    "state": "enroute",
-   "arr": "2026-12-24T15:01:00Z",
-   "miles": 165.61,
-   "mph": 78.6,
-   "posAt": "2026-12-24T12:29:13Z"
+   "arr": "2026-12-24T15:00:00Z",
+   "miles": 162.51,
+   "mph": 70.2,
+   "posAt": "2026-12-24T12:32:09Z"
   },
   {
    "no": "64",
@@ -951,9 +951,9 @@
    "live": true,
    "state": "enroute",
    "arr": "2026-12-24T20:19:00Z",
-   "miles": 285.04,
-   "mph": 26.1,
-   "posAt": "2026-12-24T12:25:39Z"
+   "miles": 284.48,
+   "mph": 52.3,
+   "posAt": "2026-12-24T12:32:09Z"
   },
   {
    "no": "281",
