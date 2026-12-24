@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T10:55:24Z",
+ "updated": "2026-12-24T11:09:02Z",
  "source": "buffaloairport.com",
  "dep": [
   {
@@ -49,7 +49,7 @@
    "city": "Orlando",
    "gate": "7",
    "sched": "2026-12-24T11:00:00Z",
-   "est": "2026-12-24T11:00:00Z",
+   "est": "2026-12-24T10:52:00Z",
    "cancelled": false
   },
   {
@@ -69,7 +69,7 @@
    "city": "Charlotte",
    "gate": "5",
    "sched": "2026-12-24T11:01:00Z",
-   "est": "2026-12-24T11:01:00Z",
+   "est": "2026-12-24T11:00:00Z",
    "cancelled": false
   },
   {
@@ -79,7 +79,7 @@
    "city": "Atlanta",
    "gate": "22",
    "sched": "2026-12-24T11:15:00Z",
-   "est": "2026-12-24T11:10:00Z",
+   "est": "2026-12-24T11:07:00Z",
    "cancelled": false
   },
   {
@@ -491,7 +491,7 @@
    "city": "Los Angeles",
    "gate": "7",
    "sched": "2026-12-24T12:25:00Z",
-   "est": "2026-12-24T15:30:00Z",
+   "est": "2026-12-24T15:29:00Z",
    "cancelled": false
   },
   {
@@ -801,13 +801,13 @@
    "name": "Lake Shore Limited",
    "to": "New York",
    "sched": "2026-12-24T14:05:00Z",
-   "late": 29,
+   "late": 41,
    "live": true,
    "state": "enroute",
-   "arr": "2026-12-24T14:24:00Z",
-   "miles": 208.29,
-   "mph": 0.0,
-   "posAt": "2026-12-24T10:52:39Z"
+   "arr": "2026-12-24T14:36:00Z",
+   "miles": 207.66,
+   "mph": 21.0,
+   "posAt": "2026-12-24T11:04:39Z"
   },
   {
    "no": "64",
