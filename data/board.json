@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T08:41:32Z",
+ "updated": "2026-12-24T08:55:12Z",
  "source": "buffaloairport.com",
  "dep": [
   {
@@ -421,6 +421,16 @@
    "sched": "2026-12-24T20:41:00Z",
    "est": "2026-12-24T20:41:00Z",
    "cancelled": false
+  },
+  {
+   "type": "passenger",
+   "code": "WN",
+   "flight": "WN 498",
+   "city": "Baltimore",
+   "gate": "18",
+   "sched": "2026-12-24T20:55:00Z",
+   "est": "2026-12-24T20:56:00Z",
+   "cancelled": false
   }
  ],
  "arr": [
@@ -651,7 +661,7 @@
    "city": "Nashville",
    "gate": "18",
    "sched": "2026-12-24T20:15:00Z",
-   "est": "2026-12-24T20:15:00Z",
+   "est": "2026-12-24T20:16:00Z",
    "cancelled": false
   },
   {
@@ -692,9 +702,9 @@
    "live": true,
    "state": "enroute",
    "arr": "2026-12-24T13:53:00Z",
-   "miles": 261.13,
-   "mph": 0.0,
-   "posAt": "2026-12-24T08:40:39Z"
+   "miles": 260.56,
+   "mph": 24.4,
+   "posAt": "2026-12-24T08:52:39Z"
   },
   {
    "no": "64",
