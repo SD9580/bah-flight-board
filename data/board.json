@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T07:35:00Z",
+ "updated": "2026-12-24T07:48:20Z",
  "source": "buffaloairport.com",
  "dep": [
   {
@@ -401,6 +401,16 @@
    "sched": "2026-12-24T19:20:00Z",
    "est": "2026-12-24T19:20:00Z",
    "cancelled": false
+  },
+  {
+   "type": "passenger",
+   "code": "WN",
+   "flight": "WN 818",
+   "city": "Denver",
+   "gate": "16",
+   "sched": "2026-12-24T19:40:00Z",
+   "est": "2026-12-24T19:40:00Z",
+   "cancelled": false
   }
  ],
  "arr": [
@@ -411,7 +421,7 @@
    "city": "Chicago-Midway",
    "gate": "16",
    "sched": "2026-12-24T02:35:00Z",
-   "est": "2026-12-24T07:52:00Z",
+   "est": "2026-12-24T07:59:00Z",
    "cancelled": false
   },
   {
@@ -651,9 +661,9 @@
    "live": true,
    "state": "enroute",
    "arr": "2026-12-24T13:53:00Z",
-   "miles": 277.04,
-   "mph": 0.0,
-   "posAt": "2026-12-24T07:31:39Z"
+   "miles": 267.36,
+   "mph": 28.5,
+   "posAt": "2026-12-24T07:46:39Z"
   },
   {
    "no": "64",
