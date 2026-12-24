@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T07:21:41Z",
+ "updated": "2026-12-24T07:35:00Z",
  "source": "buffaloairport.com",
  "dep": [
   {
@@ -209,7 +209,7 @@
    "city": "Boston",
    "gate": "7",
    "sched": "2026-12-24T14:00:00Z",
-   "est": "2026-12-24T14:00:00Z",
+   "est": "2026-12-24T15:35:00Z",
    "cancelled": false
   },
   {
@@ -651,9 +651,9 @@
    "live": true,
    "state": "enroute",
    "arr": "2026-12-24T13:53:00Z",
-   "miles": 281.12,
-   "mph": 30.0,
-   "posAt": "2026-12-24T07:19:39Z"
+   "miles": 277.04,
+   "mph": 0.0,
+   "posAt": "2026-12-24T07:31:39Z"
   },
   {
    "no": "64",
