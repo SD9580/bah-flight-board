@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T16:16:00Z",
+ "updated": "2026-12-24T16:29:21Z",
  "source": "buffaloairport.com",
  "dep": [
   {
@@ -14,22 +14,12 @@
   },
   {
    "type": "passenger",
-   "code": "WN",
-   "flight": "WN 1538",
-   "city": "Baltimore",
-   "gate": "18",
-   "sched": "2026-12-24T14:10:00Z",
-   "est": "2026-12-24T14:25:00Z",
-   "cancelled": false
-  },
-  {
-   "type": "passenger",
    "code": "UA",
    "flight": "UA 4935",
    "city": "DC-Dulles",
-   "gate": "10",
+   "gate": "",
    "sched": "2026-12-24T15:20:00Z",
-   "est": "2026-12-24T16:01:00Z",
+   "est": "2026-12-24T15:20:00Z",
    "cancelled": false
   },
   {
@@ -39,7 +29,7 @@
    "city": "Chicago-O'Hare",
    "gate": "12",
    "sched": "2026-12-24T15:42:00Z",
-   "est": "2026-12-24T16:10:00Z",
+   "est": "2026-12-24T16:25:00Z",
    "cancelled": false
   },
   {
@@ -69,7 +59,7 @@
    "city": "Orlando",
    "gate": "18",
    "sched": "2026-12-24T16:20:00Z",
-   "est": "2026-12-24T16:21:00Z",
+   "est": "2026-12-24T16:28:00Z",
    "cancelled": false
   },
   {
@@ -89,7 +79,7 @@
    "city": "Charlotte",
    "gate": "5",
    "sched": "2026-12-24T16:25:00Z",
-   "est": "2026-12-24T16:25:00Z",
+   "est": "2026-12-24T16:17:00Z",
    "cancelled": false
   },
   {
@@ -159,7 +149,7 @@
    "city": "New York-LGA",
    "gate": "23",
    "sched": "2026-12-24T18:35:00Z",
-   "est": "2026-12-24T20:30:00Z",
+   "est": "2026-12-24T21:10:00Z",
    "cancelled": false
   },
   {
@@ -229,7 +219,7 @@
    "city": "Baltimore",
    "gate": "18",
    "sched": "2026-12-24T20:55:00Z",
-   "est": "2026-12-24T21:05:00Z",
+   "est": "2026-12-24T20:55:00Z",
    "cancelled": false
   },
   {
@@ -279,7 +269,7 @@
    "city": "Detroit",
    "gate": "23",
    "sched": "2026-12-24T22:52:00Z",
-   "est": "2026-12-24T22:52:00Z",
+   "est": "2026-12-24T23:30:00Z",
    "cancelled": false
   },
   {
@@ -481,7 +471,7 @@
    "city": "Boston",
    "gate": "2",
    "sched": "2026-12-24T17:05:00Z",
-   "est": "2026-12-24T16:47:00Z",
+   "est": "2026-12-24T16:48:00Z",
    "cancelled": false
   },
   {
@@ -491,7 +481,7 @@
    "city": "Baltimore",
    "gate": "16",
    "sched": "2026-12-24T17:05:00Z",
-   "est": "2026-12-24T17:04:00Z",
+   "est": "2026-12-24T17:07:00Z",
    "cancelled": false
   },
   {
@@ -501,7 +491,7 @@
    "city": "New York-LGA",
    "gate": "23",
    "sched": "2026-12-24T17:53:00Z",
-   "est": "2026-12-24T19:56:00Z",
+   "est": "2026-12-24T20:38:00Z",
    "cancelled": false
   },
   {
@@ -511,7 +501,7 @@
    "city": "Atlanta",
    "gate": "22",
    "sched": "2026-12-24T18:03:00Z",
-   "est": "2026-12-24T17:36:00Z",
+   "est": "2026-12-24T17:31:00Z",
    "cancelled": false
   },
   {
@@ -551,7 +541,7 @@
    "city": "Tampa",
    "gate": "16",
    "sched": "2026-12-24T19:00:00Z",
-   "est": "2026-12-24T19:02:00Z",
+   "est": "2026-12-24T19:01:00Z",
    "cancelled": false
   },
   {
@@ -571,7 +561,7 @@
    "city": "Nashville",
    "gate": "18",
    "sched": "2026-12-24T20:15:00Z",
-   "est": "2026-12-24T20:25:00Z",
+   "est": "2026-12-24T20:03:00Z",
    "cancelled": false
   },
   {
@@ -631,7 +621,7 @@
    "city": "Detroit",
    "gate": "23",
    "sched": "2026-12-24T22:12:00Z",
-   "est": "2026-12-24T22:12:00Z",
+   "est": "2026-12-24T22:42:00Z",
    "cancelled": false
   },
   {
@@ -811,7 +801,7 @@
    "city": "Orlando",
    "gate": "",
    "sched": "2026-12-25T03:25:00Z",
-   "est": "2026-12-25T04:34:00Z",
+   "est": "2026-12-25T04:38:00Z",
    "cancelled": false
   },
   {
@@ -898,9 +888,9 @@
    "live": true,
    "state": "enroute",
    "arr": "2026-12-24T20:19:00Z",
-   "miles": 216.11,
-   "mph": 63.5,
-   "posAt": "2026-12-24T16:11:10Z"
+   "miles": 204.12,
+   "mph": 71.4,
+   "posAt": "2026-12-24T16:26:10Z"
   },
   {
    "no": "281",
@@ -911,9 +901,9 @@
    "live": true,
    "state": "enroute",
    "arr": "2026-12-24T23:34:00Z",
-   "miles": 274.99,
-   "mph": 38.1,
-   "posAt": "2026-12-24T16:11:10Z"
+   "miles": 266.89,
+   "mph": 65.9,
+   "posAt": "2026-12-24T16:26:10Z"
   },
   {
    "no": "283",
@@ -1049,6 +1039,6 @@
  "weather": {
   "temp": 41,
   "desc": "Cloudy",
-  "at": "2026-12-24T15:55:00Z"
+  "at": "2026-12-24T16:15:00Z"
  }
 }
