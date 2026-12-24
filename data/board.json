@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T02:55:35Z",
+ "updated": "2026-12-24T03:08:53Z",
  "source": "buffaloairport.com",
  "dep": [
   {
@@ -10,16 +10,6 @@
    "gate": "23",
    "sched": "2026-12-23T22:59:00Z",
    "est": "2026-12-24T02:10:00Z",
-   "cancelled": false
-  },
-  {
-   "type": "passenger",
-   "code": "AA",
-   "flight": "AA 6308",
-   "city": "Chicago-O'Hare",
-   "gate": "4",
-   "sched": "2026-12-24T00:43:00Z",
-   "est": "2026-12-24T01:04:00Z",
    "cancelled": false
   },
   {
@@ -50,16 +40,6 @@
    "gate": "7",
    "sched": "2026-12-24T01:00:00Z",
    "est": "2026-12-24T01:36:00Z",
-   "cancelled": false
-  },
-  {
-   "type": "passenger",
-   "code": "B6",
-   "flight": "B6 491",
-   "city": "Los Angeles",
-   "gate": "8",
-   "sched": "2026-12-24T01:05:00Z",
-   "est": "2026-12-24T01:01:00Z",
    "cancelled": false
   },
   {
@@ -331,7 +311,7 @@
    "city": "Chicago-Midway",
    "gate": "16",
    "sched": "2026-12-24T02:35:00Z",
-   "est": "2026-12-24T07:03:00Z",
+   "est": "2026-12-24T07:06:00Z",
    "cancelled": false
   },
   {
@@ -341,7 +321,7 @@
    "city": "San Juan",
    "gate": "11",
    "sched": "2026-12-24T02:47:00Z",
-   "est": "2026-12-24T02:55:00Z",
+   "est": "2026-12-24T03:08:00Z",
    "cancelled": false
   },
   {
@@ -351,7 +331,7 @@
    "city": "Boston",
    "gate": "2",
    "sched": "2026-12-24T02:58:00Z",
-   "est": "2026-12-24T02:46:00Z",
+   "est": "2026-12-24T02:56:00Z",
    "cancelled": false
   },
   {
@@ -421,7 +401,7 @@
    "city": "Charlotte",
    "gate": "5",
    "sched": "2026-12-24T04:06:00Z",
-   "est": "2026-12-24T04:05:00Z",
+   "est": "2026-12-24T04:11:00Z",
    "cancelled": false
   },
   {
@@ -441,7 +421,7 @@
    "city": "New York-JFK",
    "gate": "25",
    "sched": "2026-12-24T04:10:00Z",
-   "est": "2026-12-24T03:58:00Z",
+   "est": "2026-12-24T04:18:00Z",
    "cancelled": false
   },
   {
@@ -451,7 +431,7 @@
    "city": "Chicago-O'Hare",
    "gate": "4",
    "sched": "2026-12-24T04:42:00Z",
-   "est": "2026-12-24T04:12:00Z",
+   "est": "2026-12-24T04:22:00Z",
    "cancelled": false
   },
   {
@@ -481,7 +461,7 @@
    "city": "Baltimore",
    "gate": "21",
    "sched": "2026-12-24T04:50:00Z",
-   "est": "2026-12-24T05:31:00Z",
+   "est": "2026-12-24T05:38:00Z",
    "cancelled": false
   },
   {
@@ -491,7 +471,7 @@
    "city": "Atlanta",
    "gate": "22",
    "sched": "2026-12-24T04:55:00Z",
-   "est": "2026-12-24T04:37:00Z",
+   "est": "2026-12-24T04:36:00Z",
    "cancelled": false
   },
   {
@@ -553,19 +533,29 @@
    "sched": "2026-12-24T14:45:00Z",
    "est": "2026-12-24T14:45:00Z",
    "cancelled": false
+  },
+  {
+   "type": "passenger",
+   "code": "B6",
+   "flight": "B6 2902",
+   "city": "New York-JFK",
+   "gate": "8",
+   "sched": "2026-12-24T14:59:00Z",
+   "est": "2026-12-24T14:59:00Z",
+   "cancelled": false
+  },
+  {
+   "type": "passenger",
+   "code": "UA",
+   "flight": "UA 4633",
+   "city": "Chicago-O'Hare",
+   "gate": "",
+   "sched": "2026-12-24T15:00:00Z",
+   "est": "2026-12-24T15:00:00Z",
+   "cancelled": false
   }
  ],
  "trains": [
-  {
-   "no": "283",
-   "name": "Empire Service",
-   "to": "Niagara Falls",
-   "sched": "2026-12-24T02:21:00Z",
-   "late": 26,
-   "live": true,
-   "state": "departed",
-   "arr": "2026-12-24T02:42:00Z"
-  },
   {
    "no": "49",
    "name": "Lake Shore Limited",
@@ -575,9 +565,9 @@
    "live": true,
    "state": "enroute",
    "arr": "2026-12-24T05:29:00Z",
-   "miles": 129.73,
-   "mph": 0.1,
-   "posAt": "2026-12-24T02:53:10Z"
+   "miles": 129.68,
+   "mph": 0.4,
+   "posAt": "2026-12-24T03:05:10Z"
   },
   {
    "no": "280",
@@ -723,8 +713,9 @@
   }
  ],
  "weather": {
-  "temp": 62,
-  "desc": "Cloudy",
-  "at": "2026-12-24T01:54:00Z"
+  "temp": 63,
+  "desc": "Light Rain",
+  "at": "2026-12-24T02:35:00Z",
+  "wind": "S 22 mph"
  }
 }
