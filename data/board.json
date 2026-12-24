@@ -1,17 +1,7 @@
 {
- "updated": "2026-12-24T12:28:50Z",
+ "updated": "2026-12-24T12:42:09Z",
  "source": "buffaloairport.com",
  "dep": [
-  {
-   "type": "passenger",
-   "code": "UA",
-   "flight": "UA 4171",
-   "city": "Newark",
-   "gate": "14",
-   "sched": "2026-12-24T10:30:00Z",
-   "est": "2026-12-24T10:21:00Z",
-   "cancelled": false
-  },
   {
    "type": "passenger",
    "code": "WN",
@@ -139,7 +129,7 @@
    "city": "Orlando",
    "gate": "21",
    "sched": "2026-12-24T12:05:00Z",
-   "est": "2026-12-24T12:22:00Z",
+   "est": "2026-12-24T12:28:00Z",
    "cancelled": false
   },
   {
@@ -159,7 +149,7 @@
    "city": "Baltimore",
    "gate": "18",
    "sched": "2026-12-24T12:25:00Z",
-   "est": "2026-12-24T12:25:00Z",
+   "est": "2026-12-24T12:29:00Z",
    "cancelled": false
   },
   {
@@ -419,7 +409,7 @@
    "city": "Baltimore",
    "gate": "18",
    "sched": "2026-12-24T20:55:00Z",
-   "est": "2026-12-24T20:57:00Z",
+   "est": "2026-12-24T21:10:00Z",
    "cancelled": false
   },
   {
@@ -581,7 +571,7 @@
    "city": "Chicago-O'Hare",
    "gate": "6",
    "sched": "2026-12-24T15:17:00Z",
-   "est": "2026-12-24T15:17:00Z",
+   "est": "2026-12-24T15:05:00Z",
    "cancelled": false
   },
   {
@@ -741,7 +731,7 @@
    "city": "Nashville",
    "gate": "18",
    "sched": "2026-12-24T20:15:00Z",
-   "est": "2026-12-24T20:17:00Z",
+   "est": "2026-12-24T20:30:00Z",
    "cancelled": false
   },
   {
@@ -1097,8 +1087,9 @@
   }
  ],
  "weather": {
-  "temp": 64,
-  "desc": "Light Rain",
-  "at": "2026-12-24T12:00:00Z"
+  "temp": 55,
+  "desc": "Rain and Fog/Mist",
+  "at": "2026-12-24T12:18:00Z",
+  "wind": "SW 29 mph"
  }
 }
