@@ -845,22 +845,22 @@
    "live": true,
    "state": "enroute",
    "arr": "2026-12-24T12:39:00Z",
-   "miles": 20.5,
-   "mph": 30.1,
-   "posAt": "2026-12-24T11:53:09Z"
+   "miles": 19.64,
+   "mph": 38.4,
+   "posAt": "2026-12-24T11:56:09Z"
   },
   {
    "no": "48",
    "name": "Lake Shore Limited",
    "to": "New York",
    "sched": "2026-12-24T14:05:00Z",
-   "late": 57,
+   "late": 58,
    "live": true,
    "state": "enroute",
-   "arr": "2026-12-24T14:52:00Z",
-   "miles": 181.48,
-   "mph": 24.6,
-   "posAt": "2026-12-24T11:53:09Z"
+   "arr": "2026-12-24T14:53:00Z",
+   "miles": 180.14,
+   "mph": 11.0,
+   "posAt": "2026-12-24T11:56:09Z"
   },
   {
    "no": "64",
