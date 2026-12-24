@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T12:15:33Z",
+ "updated": "2026-12-24T12:28:50Z",
  "source": "buffaloairport.com",
  "dep": [
   {
@@ -109,7 +109,7 @@
    "city": "New York-LGA",
    "gate": "20",
    "sched": "2026-12-24T12:00:00Z",
-   "est": "2026-12-24T12:15:00Z",
+   "est": "2026-12-24T12:23:00Z",
    "cancelled": false
   },
   {
@@ -129,7 +129,7 @@
    "city": "Dallas/Ft Worth",
    "gate": "6",
    "sched": "2026-12-24T12:03:00Z",
-   "est": "2026-12-24T12:13:00Z",
+   "est": "2026-12-24T12:19:00Z",
    "cancelled": false
   },
   {
@@ -139,7 +139,7 @@
    "city": "Orlando",
    "gate": "21",
    "sched": "2026-12-24T12:05:00Z",
-   "est": "2026-12-24T12:10:00Z",
+   "est": "2026-12-24T12:22:00Z",
    "cancelled": false
   },
   {
@@ -149,7 +149,7 @@
    "city": "New York-LGA",
    "gate": "1",
    "sched": "2026-12-24T12:25:00Z",
-   "est": "2026-12-24T12:25:00Z",
+   "est": "2026-12-24T12:23:00Z",
    "cancelled": false
   },
   {
@@ -189,7 +189,7 @@
    "city": "Tampa",
    "gate": "18",
    "sched": "2026-12-24T13:25:00Z",
-   "est": "2026-12-24T13:53:00Z",
+   "est": "2026-12-24T14:03:00Z",
    "cancelled": false
   },
   {
@@ -217,7 +217,7 @@
    "code": "UA",
    "flight": "UA 4935",
    "city": "DC-Dulles",
-   "gate": "",
+   "gate": "10",
    "sched": "2026-12-24T15:20:00Z",
    "est": "2026-12-24T15:20:00Z",
    "cancelled": false
@@ -227,7 +227,7 @@
    "code": "UA",
    "flight": "UA 5223",
    "city": "Chicago-O'Hare",
-   "gate": "",
+   "gate": "12",
    "sched": "2026-12-24T15:42:00Z",
    "est": "2026-12-24T15:42:00Z",
    "cancelled": false
@@ -297,7 +297,7 @@
    "code": "DL",
    "flight": "DL 4636",
    "city": "Detroit",
-   "gate": "25",
+   "gate": "23",
    "sched": "2026-12-24T17:07:00Z",
    "est": "2026-12-24T17:07:00Z",
    "cancelled": false
@@ -357,7 +357,7 @@
    "code": "UA",
    "flight": "UA 4735",
    "city": "Chicago-O'Hare",
-   "gate": "",
+   "gate": "12",
    "sched": "2026-12-24T18:38:00Z",
    "est": "2026-12-24T18:38:00Z",
    "cancelled": false
@@ -427,7 +427,7 @@
    "code": "UA",
    "flight": "UA 4418",
    "city": "Newark",
-   "gate": "",
+   "gate": "12",
    "sched": "2026-12-24T21:47:00Z",
    "est": "2026-12-24T21:47:00Z",
    "cancelled": false
@@ -531,7 +531,7 @@
    "city": "Baltimore",
    "gate": "18",
    "sched": "2026-12-24T13:25:00Z",
-   "est": "2026-12-24T13:13:00Z",
+   "est": "2026-12-24T13:23:00Z",
    "cancelled": false
   },
   {
@@ -549,7 +549,7 @@
    "code": "UA",
    "flight": "UA 4322",
    "city": "DC-Dulles",
-   "gate": "",
+   "gate": "10",
    "sched": "2026-12-24T14:45:00Z",
    "est": "2026-12-24T14:45:00Z",
    "cancelled": false
@@ -569,9 +569,9 @@
    "code": "UA",
    "flight": "UA 4633",
    "city": "Chicago-O'Hare",
-   "gate": "",
+   "gate": "12",
    "sched": "2026-12-24T15:00:00Z",
-   "est": "2026-12-24T15:00:00Z",
+   "est": "2026-12-24T14:55:00Z",
    "cancelled": false
   },
   {
@@ -629,7 +629,7 @@
    "code": "DL",
    "flight": "DL 4636",
    "city": "Detroit",
-   "gate": "25",
+   "gate": "23",
    "sched": "2026-12-24T16:27:00Z",
    "est": "2026-12-24T16:17:00Z",
    "cancelled": false
@@ -689,7 +689,7 @@
    "code": "UA",
    "flight": "UA 6047",
    "city": "Chicago-O'Hare",
-   "gate": "",
+   "gate": "12",
    "sched": "2026-12-24T18:03:00Z",
    "est": "2026-12-24T18:03:00Z",
    "cancelled": false
@@ -769,7 +769,7 @@
    "code": "UA",
    "flight": "UA 4459",
    "city": "Newark",
-   "gate": "",
+   "gate": "12",
    "sched": "2026-12-24T21:04:00Z",
    "est": "2026-12-24T21:04:00Z",
    "cancelled": false
@@ -1089,9 +1089,8 @@
   }
  ],
  "weather": {
-  "temp": 63,
-  "desc": "Mostly Cloudy",
-  "at": "2026-12-24T10:54:00Z",
-  "wind": "S 17 mph"
+  "temp": 64,
+  "desc": "Light Rain",
+  "at": "2026-12-24T12:00:00Z"
  }
 }
