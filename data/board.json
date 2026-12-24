@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T09:21:50Z",
+ "updated": "2026-12-24T09:35:25Z",
  "source": "buffaloairport.com",
  "dep": [
   {
@@ -692,6 +692,16 @@
    "gate": "",
    "sched": "2026-12-24T21:04:00Z",
    "est": "2026-12-24T21:04:00Z",
+   "cancelled": false
+  },
+  {
+   "type": "passenger",
+   "code": "WN",
+   "flight": "WN 298",
+   "city": "Baltimore",
+   "gate": "18",
+   "sched": "2026-12-24T21:30:00Z",
+   "est": "2026-12-24T21:30:00Z",
    "cancelled": false
   }
  ],
