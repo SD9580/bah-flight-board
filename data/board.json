@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T08:28:16Z",
+ "updated": "2026-12-24T08:41:32Z",
  "source": "buffaloairport.com",
  "dep": [
   {
@@ -411,6 +411,16 @@
    "sched": "2026-12-24T19:40:00Z",
    "est": "2026-12-24T19:40:00Z",
    "cancelled": false
+  },
+  {
+   "type": "passenger",
+   "code": "AA",
+   "flight": "AA 5866",
+   "city": "Philadelphia",
+   "gate": "",
+   "sched": "2026-12-24T20:41:00Z",
+   "est": "2026-12-24T20:41:00Z",
+   "cancelled": false
   }
  ],
  "arr": [
@@ -643,6 +653,16 @@
    "sched": "2026-12-24T20:15:00Z",
    "est": "2026-12-24T20:15:00Z",
    "cancelled": false
+  },
+  {
+   "type": "passenger",
+   "code": "AA",
+   "flight": "AA 4496",
+   "city": "New York-LGA",
+   "gate": "",
+   "sched": "2026-12-24T20:38:00Z",
+   "est": "2026-12-24T20:38:00Z",
+   "cancelled": false
   }
  ],
  "trains": [
@@ -652,7 +672,8 @@
    "to": "New York",
    "sched": "2026-12-24T09:45:00Z",
    "late": 0,
-   "live": false
+   "live": true,
+   "state": "enroute"
   },
   {
    "no": "284",
@@ -671,9 +692,9 @@
    "live": true,
    "state": "enroute",
    "arr": "2026-12-24T13:53:00Z",
-   "miles": 261.22,
+   "miles": 261.13,
    "mph": 0.0,
-   "posAt": "2026-12-24T08:25:39Z"
+   "posAt": "2026-12-24T08:40:39Z"
   },
   {
    "no": "64",
