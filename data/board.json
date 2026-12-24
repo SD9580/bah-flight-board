@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T06:01:51Z",
+ "updated": "2026-12-24T06:15:10Z",
  "source": "buffaloairport.com",
  "dep": [
   {
@@ -331,6 +331,16 @@
    "sched": "2026-12-24T17:45:00Z",
    "est": "2026-12-24T17:45:00Z",
    "cancelled": false
+  },
+  {
+   "type": "passenger",
+   "code": "DL",
+   "flight": "DL 5296",
+   "city": "New York-JFK",
+   "gate": "23",
+   "sched": "2026-12-24T18:10:00Z",
+   "est": "2026-12-24T18:10:00Z",
+   "cancelled": false
   }
  ],
  "arr": [
@@ -341,17 +351,7 @@
    "city": "Chicago-Midway",
    "gate": "16",
    "sched": "2026-12-24T02:35:00Z",
-   "est": "2026-12-24T07:30:00Z",
-   "cancelled": false
-  },
-  {
-   "type": "passenger",
-   "code": "WN",
-   "flight": "WN 4469",
-   "city": "Las Vegas",
-   "gate": "15",
-   "sched": "2026-12-24T03:00:00Z",
-   "est": "2026-12-24T04:06:00Z",
+   "est": "2026-12-24T07:36:00Z",
    "cancelled": false
   },
   {
@@ -362,26 +362,6 @@
    "gate": "6",
    "sched": "2026-12-24T03:47:00Z",
    "est": "2026-12-24T04:41:00Z",
-   "cancelled": false
-  },
-  {
-   "type": "passenger",
-   "code": "AA",
-   "flight": "AA 2429",
-   "city": "Charlotte",
-   "gate": "5",
-   "sched": "2026-12-24T04:06:00Z",
-   "est": "2026-12-24T04:06:00Z",
-   "cancelled": false
-  },
-  {
-   "type": "passenger",
-   "code": "UA",
-   "flight": "UA 4186",
-   "city": "Newark",
-   "gate": "14",
-   "sched": "2026-12-24T04:09:00Z",
-   "est": "2026-12-24T03:59:00Z",
    "cancelled": false
   },
   {
@@ -431,7 +411,7 @@
    "city": "Baltimore",
    "gate": "21",
    "sched": "2026-12-24T04:50:00Z",
-   "est": "2026-12-24T06:11:00Z",
+   "est": "2026-12-24T06:13:00Z",
    "cancelled": false
   },
   {
@@ -623,6 +603,46 @@
    "sched": "2026-12-24T17:53:00Z",
    "est": "2026-12-24T17:41:00Z",
    "cancelled": false
+  },
+  {
+   "type": "passenger",
+   "code": "DL",
+   "flight": "DL 1384",
+   "city": "Atlanta",
+   "gate": "22",
+   "sched": "2026-12-24T18:03:00Z",
+   "est": "2026-12-24T17:57:00Z",
+   "cancelled": false
+  },
+  {
+   "type": "passenger",
+   "code": "UA",
+   "flight": "UA 6047",
+   "city": "Chicago-O'Hare",
+   "gate": "",
+   "sched": "2026-12-24T18:03:00Z",
+   "est": "2026-12-24T18:03:00Z",
+   "cancelled": false
+  },
+  {
+   "type": "passenger",
+   "code": "B6",
+   "flight": "B6 1086",
+   "city": "Orlando",
+   "gate": "7",
+   "sched": "2026-12-24T18:04:00Z",
+   "est": "2026-12-24T18:04:00Z",
+   "cancelled": false
+  },
+  {
+   "type": "passenger",
+   "code": "WN",
+   "flight": "WN 2448",
+   "city": "Orlando",
+   "gate": "18",
+   "sched": "2026-12-24T18:05:00Z",
+   "est": "2026-12-24T18:05:00Z",
+   "cancelled": false
   }
  ],
  "trains": [
@@ -631,7 +651,7 @@
    "name": "Lake Shore Limited",
    "to": "Chicago",
    "sched": "2026-12-24T05:39:00Z",
-   "late": 15,
+   "late": 26,
    "live": true,
    "state": "departed",
    "arr": "2026-12-24T05:47:00Z"
@@ -661,9 +681,9 @@
    "live": true,
    "state": "enroute",
    "arr": "2026-12-24T13:53:00Z",
-   "miles": 358.54,
-   "mph": 78.9,
-   "posAt": "2026-12-24T05:58:39Z"
+   "miles": 340.71,
+   "mph": 78.4,
+   "posAt": "2026-12-24T06:13:39Z"
   },
   {
    "no": "64",
@@ -791,8 +811,8 @@
   }
  ],
  "weather": {
-  "temp": 63,
-  "desc": "Mostly Cloudy",
-  "at": "2026-12-24T04:54:00Z"
+  "temp": 64,
+  "desc": "Cloudy",
+  "at": "2026-12-24T05:55:00Z"
  }
 }
