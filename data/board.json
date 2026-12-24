@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T23:22:48Z",
+ "updated": "2026-12-24T23:36:10Z",
  "source": "buffaloairport.com",
  "dep": [
   {
@@ -9,7 +9,7 @@
    "city": "New York-LGA",
    "gate": "23",
    "sched": "2026-12-24T18:35:00Z",
-   "est": "2026-12-24T23:25:00Z",
+   "est": "2026-12-24T23:33:00Z",
    "cancelled": false
   },
   {
@@ -19,7 +19,7 @@
    "city": "Newark",
    "gate": "12",
    "sched": "2026-12-24T21:47:00Z",
-   "est": "2026-12-25T00:20:00Z",
+   "est": "2026-12-25T00:35:00Z",
    "cancelled": false
   },
   {
@@ -59,7 +59,7 @@
    "city": "Detroit",
    "gate": "23",
    "sched": "2026-12-24T22:52:00Z",
-   "est": "2026-12-25T01:10:00Z",
+   "est": "2026-12-25T01:25:00Z",
    "cancelled": false
   },
   {
@@ -281,6 +281,26 @@
    "sched": "2026-12-25T11:15:00Z",
    "est": "2026-12-25T11:15:00Z",
    "cancelled": false
+  },
+  {
+   "type": "passenger",
+   "code": "AA",
+   "flight": "AA 4447",
+   "city": "Chicago-O'Hare",
+   "gate": "2",
+   "sched": "2026-12-25T11:25:00Z",
+   "est": "2026-12-25T11:25:00Z",
+   "cancelled": false
+  },
+  {
+   "type": "passenger",
+   "code": "UA",
+   "flight": "UA 4681",
+   "city": "Chicago-O'Hare",
+   "gate": "",
+   "sched": "2026-12-25T11:30:00Z",
+   "est": "2026-12-25T11:30:00Z",
+   "cancelled": true
   }
  ],
  "arr": [
@@ -292,16 +312,6 @@
    "gate": "23",
    "sched": "2026-12-24T17:53:00Z",
    "est": "2026-12-24T22:52:00Z",
-   "cancelled": false
-  },
-  {
-   "type": "passenger",
-   "code": "WN",
-   "flight": "WN 298",
-   "city": "Baltimore",
-   "gate": "18",
-   "sched": "2026-12-24T21:30:00Z",
-   "est": "2026-12-24T21:10:00Z",
    "cancelled": false
   },
   {
@@ -371,7 +381,7 @@
    "city": "Charlotte",
    "gate": "5",
    "sched": "2026-12-24T23:50:00Z",
-   "est": "2026-12-24T23:28:00Z",
+   "est": "2026-12-24T23:29:00Z",
    "cancelled": false
   },
   {
@@ -391,7 +401,7 @@
    "city": "DC-Dulles",
    "gate": "10",
    "sched": "2026-12-25T00:05:00Z",
-   "est": "2026-12-25T00:22:00Z",
+   "est": "2026-12-25T00:05:00Z",
    "cancelled": false
   },
   {
@@ -421,7 +431,7 @@
    "city": "New York-LGA",
    "gate": "20",
    "sched": "2026-12-25T00:13:00Z",
-   "est": "2026-12-25T01:41:00Z",
+   "est": "2026-12-25T01:45:00Z",
    "cancelled": false
   },
   {
@@ -613,11 +623,8 @@
    "sched": "2026-12-24T23:34:00Z",
    "late": 0,
    "live": true,
-   "state": "enroute",
-   "arr": "2026-12-24T23:34:00Z",
-   "miles": 0.06,
-   "mph": 15.6,
-   "posAt": "2026-12-24T23:32:11Z"
+   "state": "station",
+   "arr": "2026-12-24T23:32:00Z"
   },
   {
    "no": "283",
@@ -628,9 +635,9 @@
    "live": true,
    "state": "enroute",
    "arr": "2026-12-25T02:21:00Z",
-   "miles": 170.48,
-   "mph": 77.2,
-   "posAt": "2026-12-24T23:32:11Z"
+   "miles": 167.03,
+   "mph": 42.5,
+   "posAt": "2026-12-24T23:35:10Z"
   },
   {
    "no": "49",
