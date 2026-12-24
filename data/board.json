@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T14:55:49Z",
+ "updated": "2026-12-24T15:09:23Z",
  "source": "buffaloairport.com",
  "dep": [
   {
@@ -79,7 +79,7 @@
    "city": "Boston",
    "gate": "8",
    "sched": "2026-12-24T15:50:00Z",
-   "est": "2026-12-24T17:15:00Z",
+   "est": "2026-12-24T16:30:00Z",
    "cancelled": false
   },
   {
@@ -89,7 +89,7 @@
    "city": "Chicago-O'Hare",
    "gate": "6",
    "sched": "2026-12-24T16:10:00Z",
-   "est": "2026-12-24T16:10:00Z",
+   "est": "2026-12-24T16:36:00Z",
    "cancelled": false
   },
   {
@@ -411,7 +411,7 @@
    "city": "Atlanta",
    "gate": "",
    "sched": "2026-12-24T14:34:00Z",
-   "est": "2026-12-24T14:55:00Z",
+   "est": "2026-12-24T14:59:00Z",
    "cancelled": false
   },
   {
@@ -451,7 +451,7 @@
    "city": "Chicago-O'Hare",
    "gate": "6",
    "sched": "2026-12-24T15:17:00Z",
-   "est": "2026-12-24T15:54:00Z",
+   "est": "2026-12-24T16:06:00Z",
    "cancelled": false
   },
   {
@@ -501,7 +501,7 @@
    "city": "Detroit",
    "gate": "23",
    "sched": "2026-12-24T16:27:00Z",
-   "est": "2026-12-24T16:06:00Z",
+   "est": "2026-12-24T16:03:00Z",
    "cancelled": false
   },
   {
@@ -761,7 +761,7 @@
    "city": "Boston",
    "gate": "8",
    "sched": "2026-12-25T00:12:00Z",
-   "est": "2026-12-25T01:28:00Z",
+   "est": "2026-12-25T02:10:00Z",
    "cancelled": false
   },
   {
@@ -832,6 +832,16 @@
    "gate": "",
    "sched": "2026-12-25T01:55:00Z",
    "est": "2026-12-25T01:55:00Z",
+   "cancelled": false
+  },
+  {
+   "type": "passenger",
+   "code": "WN",
+   "flight": "WN 4310",
+   "city": "Baltimore",
+   "gate": "",
+   "sched": "2026-12-25T03:00:00Z",
+   "est": "2026-12-25T03:00:00Z",
    "cancelled": false
   }
  ],
@@ -1017,10 +1027,8 @@
   }
  ],
  "weather": {
-  "temp": 45,
+  "temp": 41,
   "desc": "Light Rain",
-  "at": "2026-12-24T14:11:00Z",
-  "wind": "SW 17 mph",
-  "feels": 38
+  "at": "2026-12-24T14:55:00Z"
  }
 }
