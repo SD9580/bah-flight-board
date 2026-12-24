@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T23:36:10Z",
+ "updated": "2026-12-24T23:49:28Z",
  "source": "buffaloairport.com",
  "dep": [
   {
@@ -9,7 +9,7 @@
    "city": "New York-LGA",
    "gate": "23",
    "sched": "2026-12-24T18:35:00Z",
-   "est": "2026-12-24T23:33:00Z",
+   "est": "2026-12-24T23:45:00Z",
    "cancelled": false
   },
   {
@@ -89,7 +89,7 @@
    "city": "Philadelphia",
    "gate": "4",
    "sched": "2026-12-24T23:44:00Z",
-   "est": "2026-12-24T23:44:00Z",
+   "est": "2026-12-24T23:38:00Z",
    "cancelled": false
   },
   {
@@ -381,7 +381,7 @@
    "city": "Charlotte",
    "gate": "5",
    "sched": "2026-12-24T23:50:00Z",
-   "est": "2026-12-24T23:29:00Z",
+   "est": "2026-12-24T23:32:00Z",
    "cancelled": false
   },
   {
@@ -411,7 +411,7 @@
    "city": "Chicago-O'Hare",
    "gate": "4",
    "sched": "2026-12-25T00:08:00Z",
-   "est": "2026-12-25T00:19:00Z",
+   "est": "2026-12-25T00:17:00Z",
    "cancelled": false
   },
   {
@@ -481,7 +481,7 @@
    "city": "Denver",
    "gate": "16",
    "sched": "2026-12-25T01:50:00Z",
-   "est": "2026-12-25T01:35:00Z",
+   "est": "2026-12-25T01:34:00Z",
    "cancelled": false
   },
   {
@@ -501,7 +501,7 @@
    "city": "Baltimore",
    "gate": "18",
    "sched": "2026-12-25T03:00:00Z",
-   "est": "2026-12-25T03:00:00Z",
+   "est": "2026-12-25T02:44:00Z",
    "cancelled": false
   },
   {
@@ -631,13 +631,13 @@
    "name": "Empire Service",
    "to": "Niagara Falls",
    "sched": "2026-12-25T02:21:00Z",
-   "late": 2,
+   "late": 13,
    "live": true,
    "state": "enroute",
-   "arr": "2026-12-25T02:21:00Z",
-   "miles": 166.69,
-   "mph": 0.0,
-   "posAt": "2026-12-24T23:38:13Z"
+   "arr": "2026-12-25T02:32:00Z",
+   "miles": 160.18,
+   "mph": 76.1,
+   "posAt": "2026-12-24T23:47:10Z"
   },
   {
    "no": "49",
