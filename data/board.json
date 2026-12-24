@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T10:15:26Z",
+ "updated": "2026-12-24T10:28:43Z",
  "source": "buffaloairport.com",
  "dep": [
   {
@@ -19,7 +19,7 @@
    "city": "Newark",
    "gate": "14",
    "sched": "2026-12-24T10:30:00Z",
-   "est": "2026-12-24T10:30:00Z",
+   "est": "2026-12-24T10:21:00Z",
    "cancelled": false
   },
   {
@@ -300,7 +300,7 @@
    "gate": "7",
    "sched": "2026-12-24T17:05:00Z",
    "est": "2026-12-24T17:05:00Z",
-   "cancelled": false
+   "cancelled": true
   },
   {
    "type": "passenger",
@@ -502,7 +502,7 @@
    "gate": "8",
    "sched": "2026-12-24T14:59:00Z",
    "est": "2026-12-24T14:59:00Z",
-   "cancelled": false
+   "cancelled": true
   },
   {
    "type": "passenger",
@@ -761,13 +761,13 @@
    "name": "Lake Shore Limited",
    "to": "New York",
    "sched": "2026-12-24T14:05:00Z",
-   "late": 0,
+   "late": 5,
    "live": true,
    "state": "enroute",
-   "arr": "2026-12-24T13:53:00Z",
+   "arr": "2026-12-24T14:00:00Z",
    "miles": 209.84,
    "mph": 0.0,
-   "posAt": "2026-12-24T10:10:39Z"
+   "posAt": "2026-12-24T10:25:39Z"
   },
   {
    "no": "64",
