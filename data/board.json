@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T11:22:28Z",
+ "updated": "2026-12-24T11:35:45Z",
  "source": "buffaloairport.com",
  "dep": [
   {
@@ -99,7 +99,7 @@
    "city": "Chicago-O'Hare",
    "gate": "10",
    "sched": "2026-12-24T11:30:00Z",
-   "est": "2026-12-24T11:30:00Z",
+   "est": "2026-12-24T11:27:00Z",
    "cancelled": false
   },
   {
@@ -481,6 +481,26 @@
    "sched": "2026-12-24T22:52:00Z",
    "est": "2026-12-24T22:52:00Z",
    "cancelled": false
+  },
+  {
+   "type": "passenger",
+   "code": "WN",
+   "flight": "WN 854",
+   "city": "Tampa",
+   "gate": "16",
+   "sched": "2026-12-24T23:30:00Z",
+   "est": "2026-12-24T23:30:00Z",
+   "cancelled": false
+  },
+  {
+   "type": "passenger",
+   "code": "F9",
+   "flight": "F9 1691",
+   "city": "Orlando",
+   "gate": "3",
+   "sched": "2026-12-24T23:35:00Z",
+   "est": "2026-12-24T23:35:00Z",
+   "cancelled": false
   }
  ],
  "arr": [
@@ -821,13 +841,13 @@
    "name": "Lake Shore Limited",
    "to": "New York",
    "sched": "2026-12-24T14:05:00Z",
-   "late": 49,
+   "late": 54,
    "live": true,
    "state": "enroute",
-   "arr": "2026-12-24T14:44:00Z",
-   "miles": 202.6,
-   "mph": 0.0,
-   "posAt": "2026-12-24T11:19:39Z"
+   "arr": "2026-12-24T14:49:00Z",
+   "miles": 195.09,
+   "mph": 32.8,
+   "posAt": "2026-12-24T11:31:39Z"
   },
   {
    "no": "64",
