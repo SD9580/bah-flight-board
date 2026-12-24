@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T14:42:30Z",
+ "updated": "2026-12-24T14:55:49Z",
  "source": "buffaloairport.com",
  "dep": [
   {
@@ -451,7 +451,7 @@
    "city": "Chicago-O'Hare",
    "gate": "6",
    "sched": "2026-12-24T15:17:00Z",
-   "est": "2026-12-24T15:48:00Z",
+   "est": "2026-12-24T15:54:00Z",
    "cancelled": false
   },
   {
@@ -691,7 +691,7 @@
    "city": "Orlando",
    "gate": "16",
    "sched": "2026-12-24T22:40:00Z",
-   "est": "2026-12-24T22:43:00Z",
+   "est": "2026-12-24T22:40:00Z",
    "cancelled": false
   },
   {
