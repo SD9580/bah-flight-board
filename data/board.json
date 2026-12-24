@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T06:15:10Z",
+ "updated": "2026-12-24T06:28:28Z",
  "source": "buffaloairport.com",
  "dep": [
   {
@@ -351,7 +351,7 @@
    "city": "Chicago-Midway",
    "gate": "16",
    "sched": "2026-12-24T02:35:00Z",
-   "est": "2026-12-24T07:36:00Z",
+   "est": "2026-12-24T07:44:00Z",
    "cancelled": false
   },
   {
@@ -411,7 +411,7 @@
    "city": "Baltimore",
    "gate": "21",
    "sched": "2026-12-24T04:50:00Z",
-   "est": "2026-12-24T06:13:00Z",
+   "est": "2026-12-24T06:12:00Z",
    "cancelled": false
   },
   {
@@ -647,16 +647,6 @@
  ],
  "trains": [
   {
-   "no": "49",
-   "name": "Lake Shore Limited",
-   "to": "Chicago",
-   "sched": "2026-12-24T05:39:00Z",
-   "late": 26,
-   "live": true,
-   "state": "departed",
-   "arr": "2026-12-24T05:47:00Z"
-  },
-  {
    "no": "280",
    "name": "Empire Service",
    "to": "New York",
@@ -681,9 +671,9 @@
    "live": true,
    "state": "enroute",
    "arr": "2026-12-24T13:53:00Z",
-   "miles": 340.71,
-   "mph": 78.4,
-   "posAt": "2026-12-24T06:13:39Z"
+   "miles": 335.88,
+   "mph": 78.5,
+   "posAt": "2026-12-24T06:25:39Z"
   },
   {
    "no": "64",
@@ -813,6 +803,6 @@
  "weather": {
   "temp": 64,
   "desc": "Cloudy",
-  "at": "2026-12-24T05:55:00Z"
+  "at": "2026-12-24T06:05:00Z"
  }
 }
