@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T02:42:19Z",
+ "updated": "2026-12-24T02:55:35Z",
  "source": "buffaloairport.com",
  "dep": [
   {
@@ -30,16 +30,6 @@
    "gate": "5",
    "sched": "2026-12-24T00:47:00Z",
    "est": "2026-12-24T01:30:00Z",
-   "cancelled": false
-  },
-  {
-   "type": "passenger",
-   "code": "UA",
-   "flight": "UA 4270",
-   "city": "DC-Dulles",
-   "gate": "12",
-   "sched": "2026-12-24T00:52:00Z",
-   "est": "2026-12-24T00:43:00Z",
    "cancelled": false
   },
   {
@@ -401,7 +391,7 @@
    "city": "New York-LGA",
    "gate": "20",
    "sched": "2026-12-24T03:36:00Z",
-   "est": "2026-12-24T03:24:00Z",
+   "est": "2026-12-24T03:18:00Z",
    "cancelled": false
   },
   {
@@ -431,7 +421,7 @@
    "city": "Charlotte",
    "gate": "5",
    "sched": "2026-12-24T04:06:00Z",
-   "est": "2026-12-24T04:04:00Z",
+   "est": "2026-12-24T04:05:00Z",
    "cancelled": false
   },
   {
@@ -441,7 +431,7 @@
    "city": "Newark",
    "gate": "14",
    "sched": "2026-12-24T04:09:00Z",
-   "est": "2026-12-24T03:48:00Z",
+   "est": "2026-12-24T03:36:00Z",
    "cancelled": false
   },
   {
@@ -451,7 +441,7 @@
    "city": "New York-JFK",
    "gate": "25",
    "sched": "2026-12-24T04:10:00Z",
-   "est": "2026-12-24T03:50:00Z",
+   "est": "2026-12-24T03:58:00Z",
    "cancelled": false
   },
   {
@@ -461,7 +451,7 @@
    "city": "Chicago-O'Hare",
    "gate": "4",
    "sched": "2026-12-24T04:42:00Z",
-   "est": "2026-12-24T04:15:00Z",
+   "est": "2026-12-24T04:12:00Z",
    "cancelled": false
   },
   {
@@ -491,7 +481,7 @@
    "city": "Baltimore",
    "gate": "21",
    "sched": "2026-12-24T04:50:00Z",
-   "est": "2026-12-24T05:20:00Z",
+   "est": "2026-12-24T05:31:00Z",
    "cancelled": false
   },
   {
@@ -501,7 +491,7 @@
    "city": "Atlanta",
    "gate": "22",
    "sched": "2026-12-24T04:55:00Z",
-   "est": "2026-12-24T04:36:00Z",
+   "est": "2026-12-24T04:37:00Z",
    "cancelled": false
   },
   {
@@ -553,6 +543,16 @@
    "sched": "2026-12-24T13:25:00Z",
    "est": "2026-12-24T13:25:00Z",
    "cancelled": false
+  },
+  {
+   "type": "passenger",
+   "code": "UA",
+   "flight": "UA 4322",
+   "city": "DC-Dulles",
+   "gate": "",
+   "sched": "2026-12-24T14:45:00Z",
+   "est": "2026-12-24T14:45:00Z",
+   "cancelled": false
   }
  ],
  "trains": [
@@ -576,8 +576,8 @@
    "state": "enroute",
    "arr": "2026-12-24T05:29:00Z",
    "miles": 129.73,
-   "mph": 0.0,
-   "posAt": "2026-12-24T02:50:10Z"
+   "mph": 0.1,
+   "posAt": "2026-12-24T02:53:10Z"
   },
   {
    "no": "280",
