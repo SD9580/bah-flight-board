@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T21:22:53Z",
+ "updated": "2026-12-24T21:36:12Z",
  "source": "buffaloairport.com",
  "dep": [
   {
@@ -19,7 +19,7 @@
    "city": "New York-LGA",
    "gate": "23",
    "sched": "2026-12-24T18:35:00Z",
-   "est": "2026-12-24T23:00:00Z",
+   "est": "2026-12-24T23:25:00Z",
    "cancelled": false
   },
   {
@@ -69,7 +69,7 @@
    "city": "Newark",
    "gate": "12",
    "sched": "2026-12-24T21:47:00Z",
-   "est": "2026-12-24T21:47:00Z",
+   "est": "2026-12-25T03:30:00Z",
    "cancelled": false
   },
   {
@@ -97,7 +97,7 @@
    "code": "UA",
    "flight": "UA 4683",
    "city": "Chicago-O'Hare",
-   "gate": "12",
+   "gate": "10",
    "sched": "2026-12-24T22:35:00Z",
    "est": "2026-12-24T22:35:00Z",
    "cancelled": false
@@ -214,6 +214,16 @@
   },
   {
    "type": "passenger",
+   "code": "UA",
+   "flight": "UA 6090",
+   "city": "Chicago-O'Hare",
+   "gate": "",
+   "sched": "2026-12-25T04:00:00Z",
+   "est": "2026-12-25T04:00:00Z",
+   "cancelled": false
+  },
+  {
+   "type": "passenger",
    "code": "WN",
    "flight": "WN 8508",
    "city": "Tampa",
@@ -241,17 +251,7 @@
    "city": "New York-LGA",
    "gate": "23",
    "sched": "2026-12-24T17:53:00Z",
-   "est": "2026-12-24T22:42:00Z",
-   "cancelled": false
-  },
-  {
-   "type": "passenger",
-   "code": "WN",
-   "flight": "WN 818",
-   "city": "Tampa",
-   "gate": "16",
-   "sched": "2026-12-24T19:00:00Z",
-   "est": "2026-12-24T19:24:00Z",
+   "est": "2026-12-24T22:52:00Z",
    "cancelled": false
   },
   {
@@ -329,7 +329,7 @@
    "code": "UA",
    "flight": "UA 5380",
    "city": "Chicago-O'Hare",
-   "gate": "12",
+   "gate": "10",
    "sched": "2026-12-24T21:54:00Z",
    "est": "2026-12-24T22:11:00Z",
    "cancelled": false
@@ -421,7 +421,7 @@
    "city": "Chicago-O'Hare",
    "gate": "4",
    "sched": "2026-12-25T00:08:00Z",
-   "est": "2026-12-24T23:40:00Z",
+   "est": "2026-12-24T23:38:00Z",
    "cancelled": false
   },
   {
@@ -481,7 +481,7 @@
    "city": "Chicago-O'Hare",
    "gate": "",
    "sched": "2026-12-25T01:47:00Z",
-   "est": "2026-12-25T03:51:00Z",
+   "est": "2026-12-25T03:31:00Z",
    "cancelled": false
   },
   {
@@ -581,7 +581,7 @@
    "city": "Newark",
    "gate": "",
    "sched": "2026-12-25T04:09:00Z",
-   "est": "2026-12-25T04:09:00Z",
+   "est": "2026-12-25T05:04:00Z",
    "cancelled": false
   },
   {
@@ -635,9 +635,9 @@
    "live": true,
    "state": "enroute",
    "arr": "2026-12-24T23:34:00Z",
-   "miles": 130.48,
-   "mph": 41.0,
-   "posAt": "2026-12-24T21:20:11Z"
+   "miles": 129.77,
+   "mph": 0.0,
+   "posAt": "2026-12-24T21:26:10Z"
   },
   {
    "no": "283",
@@ -648,9 +648,9 @@
    "live": true,
    "state": "enroute",
    "arr": "2026-12-25T02:21:00Z",
-   "miles": 253.44,
-   "mph": 0.0,
-   "posAt": "2026-12-24T21:20:10Z"
+   "miles": 253.42,
+   "mph": 15.4,
+   "posAt": "2026-12-24T21:25:41Z"
   },
   {
    "no": "49",
@@ -661,9 +661,9 @@
    "live": true,
    "state": "enroute",
    "arr": "2026-12-25T05:29:00Z",
-   "miles": 276.5,
-   "mph": 68.1,
-   "posAt": "2026-12-24T21:20:10Z"
+   "miles": 275.39,
+   "mph": 0.0,
+   "posAt": "2026-12-24T21:26:12Z"
   },
   {
    "no": "280",
@@ -794,9 +794,7 @@
  ],
  "weather": {
   "temp": 37,
-  "desc": "Mostly Cloudy and Windy",
-  "at": "2026-12-24T21:05:00Z",
-  "wind": "SW 20 mph",
-  "feels": 27
+  "desc": "Mostly Cloudy",
+  "at": "2026-12-24T21:10:00Z"
  }
 }
