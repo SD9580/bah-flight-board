@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T21:36:12Z",
+ "updated": "2026-12-24T21:49:30Z",
  "source": "buffaloairport.com",
  "dep": [
   {
@@ -157,7 +157,7 @@
    "code": "UA",
    "flight": "UA 4270",
    "city": "DC-Dulles",
-   "gate": "12",
+   "gate": "10",
    "sched": "2026-12-25T00:52:00Z",
    "est": "2026-12-25T00:52:00Z",
    "cancelled": false
@@ -239,7 +239,7 @@
    "city": "Baltimore",
    "gate": "15",
    "sched": "2026-12-25T05:00:00Z",
-   "est": "2026-12-25T05:13:00Z",
+   "est": "2026-12-25T05:00:00Z",
    "cancelled": false
   }
  ],
@@ -381,7 +381,7 @@
    "city": "Philadelphia",
    "gate": "4",
    "sched": "2026-12-24T23:17:00Z",
-   "est": "2026-12-24T22:59:00Z",
+   "est": "2026-12-24T22:49:00Z",
    "cancelled": false
   },
   {
@@ -409,7 +409,7 @@
    "code": "UA",
    "flight": "UA 4823",
    "city": "DC-Dulles",
-   "gate": "12",
+   "gate": "10",
    "sched": "2026-12-25T00:05:00Z",
    "est": "2026-12-25T00:05:00Z",
    "cancelled": false
@@ -521,7 +521,7 @@
    "city": "Orlando",
    "gate": "15",
    "sched": "2026-12-25T03:25:00Z",
-   "est": "2026-12-25T04:43:00Z",
+   "est": "2026-12-25T04:28:00Z",
    "cancelled": false
   },
   {
@@ -794,7 +794,9 @@
  ],
  "weather": {
   "temp": 37,
-  "desc": "Mostly Cloudy",
-  "at": "2026-12-24T21:10:00Z"
+  "desc": "Cloudy and Windy",
+  "at": "2026-12-24T21:35:00Z",
+  "wind": "SW 21 mph",
+  "feels": 27
  }
 }
