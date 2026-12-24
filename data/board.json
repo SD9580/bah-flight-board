@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T14:02:13Z",
+ "updated": "2026-12-24T14:15:50Z",
  "source": "buffaloairport.com",
  "dep": [
   {
@@ -289,7 +289,7 @@
    "city": "Denver",
    "gate": "16",
    "sched": "2026-12-24T19:40:00Z",
-   "est": "2026-12-24T19:40:00Z",
+   "est": "2026-12-24T19:46:00Z",
    "cancelled": false
   },
   {
@@ -309,7 +309,7 @@
    "city": "Baltimore",
    "gate": "18",
    "sched": "2026-12-24T20:55:00Z",
-   "est": "2026-12-24T20:55:00Z",
+   "est": "2026-12-24T20:56:00Z",
    "cancelled": false
   },
   {
@@ -461,7 +461,7 @@
    "city": "Atlanta",
    "gate": "",
    "sched": "2026-12-24T14:34:00Z",
-   "est": "2026-12-24T14:59:00Z",
+   "est": "2026-12-24T14:58:00Z",
    "cancelled": false
   },
   {
@@ -491,7 +491,7 @@
    "city": "Chicago-O'Hare",
    "gate": "12",
    "sched": "2026-12-24T15:00:00Z",
-   "est": "2026-12-24T15:29:00Z",
+   "est": "2026-12-24T15:44:00Z",
    "cancelled": false
   },
   {
@@ -511,7 +511,7 @@
    "city": "Charlotte",
    "gate": "5",
    "sched": "2026-12-24T15:40:00Z",
-   "est": "2026-12-24T15:35:00Z",
+   "est": "2026-12-24T15:29:00Z",
    "cancelled": false
   },
   {
@@ -521,7 +521,7 @@
    "city": "Chicago-Midway",
    "gate": "18",
    "sched": "2026-12-24T15:40:00Z",
-   "est": "2026-12-24T15:27:00Z",
+   "est": "2026-12-24T15:19:00Z",
    "cancelled": false
   },
   {
@@ -531,7 +531,7 @@
    "city": "Philadelphia",
    "gate": "4",
    "sched": "2026-12-24T15:56:00Z",
-   "est": "2026-12-24T16:21:00Z",
+   "est": "2026-12-24T15:57:00Z",
    "cancelled": false
   },
   {
@@ -551,7 +551,7 @@
    "city": "Detroit",
    "gate": "23",
    "sched": "2026-12-24T16:27:00Z",
-   "est": "2026-12-24T16:17:00Z",
+   "est": "2026-12-24T16:21:00Z",
    "cancelled": false
   },
   {
@@ -571,7 +571,7 @@
    "city": "Boston",
    "gate": "2",
    "sched": "2026-12-24T17:05:00Z",
-   "est": "2026-12-24T17:05:00Z",
+   "est": "2026-12-24T16:42:00Z",
    "cancelled": false
   },
   {
@@ -581,7 +581,7 @@
    "city": "Baltimore",
    "gate": "16",
    "sched": "2026-12-24T17:05:00Z",
-   "est": "2026-12-24T17:05:00Z",
+   "est": "2026-12-24T16:53:00Z",
    "cancelled": false
   },
   {
@@ -621,7 +621,7 @@
    "city": "Orlando",
    "gate": "7",
    "sched": "2026-12-24T18:04:00Z",
-   "est": "2026-12-24T18:04:00Z",
+   "est": "2026-12-24T17:44:00Z",
    "cancelled": false
   },
   {
@@ -641,7 +641,7 @@
    "city": "Tampa",
    "gate": "16",
    "sched": "2026-12-24T19:00:00Z",
-   "est": "2026-12-24T19:00:00Z",
+   "est": "2026-12-24T19:11:00Z",
    "cancelled": false
   },
   {
@@ -661,7 +661,7 @@
    "city": "Nashville",
    "gate": "18",
    "sched": "2026-12-24T20:15:00Z",
-   "est": "2026-12-24T20:15:00Z",
+   "est": "2026-12-24T20:16:00Z",
    "cancelled": false
   },
   {
@@ -895,9 +895,9 @@
    "live": true,
    "state": "enroute",
    "arr": "2026-12-24T15:05:00Z",
-   "miles": 62.64,
-   "mph": 75.1,
-   "posAt": "2026-12-24T14:08:09Z"
+   "miles": 55.26,
+   "mph": 73.7,
+   "posAt": "2026-12-24T14:14:12Z"
   },
   {
    "no": "64",
@@ -921,9 +921,9 @@
    "live": true,
    "state": "enroute",
    "arr": "2026-12-24T20:19:00Z",
-   "miles": 251.75,
-   "mph": 89.5,
-   "posAt": "2026-12-24T14:11:10Z"
+   "miles": 251.18,
+   "mph": 79.4,
+   "posAt": "2026-12-24T14:14:11Z"
   },
   {
    "no": "281",
@@ -1067,8 +1067,10 @@
   }
  ],
  "weather": {
-  "temp": 47,
+  "temp": 45,
   "desc": "Light Rain",
-  "at": "2026-12-24T13:12:00Z"
+  "at": "2026-12-24T13:55:00Z",
+  "wind": "SW 17 mph",
+  "feels": 37
  }
 }
