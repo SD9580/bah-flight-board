@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T16:02:32Z",
+ "updated": "2026-12-24T16:16:00Z",
  "source": "buffaloairport.com",
  "dep": [
   {
@@ -229,7 +229,7 @@
    "city": "Baltimore",
    "gate": "18",
    "sched": "2026-12-24T20:55:00Z",
-   "est": "2026-12-24T21:07:00Z",
+   "est": "2026-12-24T21:05:00Z",
    "cancelled": false
   },
   {
@@ -461,7 +461,7 @@
    "city": "Detroit",
    "gate": "23",
    "sched": "2026-12-24T16:27:00Z",
-   "est": "2026-12-24T16:52:00Z",
+   "est": "2026-12-24T16:45:00Z",
    "cancelled": false
   },
   {
@@ -491,7 +491,7 @@
    "city": "Baltimore",
    "gate": "16",
    "sched": "2026-12-24T17:05:00Z",
-   "est": "2026-12-24T16:59:00Z",
+   "est": "2026-12-24T17:04:00Z",
    "cancelled": false
   },
   {
@@ -521,7 +521,7 @@
    "city": "Chicago-O'Hare",
    "gate": "12",
    "sched": "2026-12-24T18:03:00Z",
-   "est": "2026-12-24T18:24:00Z",
+   "est": "2026-12-24T18:22:00Z",
    "cancelled": false
   },
   {
@@ -551,7 +551,7 @@
    "city": "Tampa",
    "gate": "16",
    "sched": "2026-12-24T19:00:00Z",
-   "est": "2026-12-24T19:01:00Z",
+   "est": "2026-12-24T19:02:00Z",
    "cancelled": false
   },
   {
@@ -571,7 +571,7 @@
    "city": "Nashville",
    "gate": "18",
    "sched": "2026-12-24T20:15:00Z",
-   "est": "2026-12-24T20:27:00Z",
+   "est": "2026-12-24T20:25:00Z",
    "cancelled": false
   },
   {
@@ -721,7 +721,7 @@
    "city": "Boston",
    "gate": "8",
    "sched": "2026-12-25T00:12:00Z",
-   "est": "2026-12-25T02:10:00Z",
+   "est": "2026-12-25T02:02:00Z",
    "cancelled": false
   },
   {
@@ -731,7 +731,7 @@
    "city": "New York-LGA",
    "gate": "20",
    "sched": "2026-12-25T00:13:00Z",
-   "est": "2026-12-24T23:51:00Z",
+   "est": "2026-12-25T00:13:00Z",
    "cancelled": false
   },
   {
@@ -811,7 +811,7 @@
    "city": "Orlando",
    "gate": "",
    "sched": "2026-12-25T03:25:00Z",
-   "est": "2026-12-25T04:49:00Z",
+   "est": "2026-12-25T04:34:00Z",
    "cancelled": false
   },
   {
@@ -863,6 +863,16 @@
    "sched": "2026-12-25T03:57:00Z",
    "est": "2026-12-25T03:57:00Z",
    "cancelled": false
+  },
+  {
+   "type": "passenger",
+   "code": "UA",
+   "flight": "UA 4186",
+   "city": "Newark",
+   "gate": "",
+   "sched": "2026-12-25T04:09:00Z",
+   "est": "2026-12-25T04:09:00Z",
+   "cancelled": false
   }
  ],
  "trains": [
@@ -877,7 +887,7 @@
    "arr": "2026-12-24T17:36:00Z",
    "miles": 21.72,
    "mph": 0.0,
-   "posAt": "2026-12-24T15:59:10Z"
+   "posAt": "2026-12-24T16:06:42Z"
   },
   {
    "no": "63",
@@ -888,9 +898,9 @@
    "live": true,
    "state": "enroute",
    "arr": "2026-12-24T20:19:00Z",
-   "miles": 226.54,
-   "mph": 43.9,
-   "posAt": "2026-12-24T15:59:10Z"
+   "miles": 216.11,
+   "mph": 63.5,
+   "posAt": "2026-12-24T16:11:10Z"
   },
   {
    "no": "281",
@@ -901,9 +911,9 @@
    "live": true,
    "state": "enroute",
    "arr": "2026-12-24T23:34:00Z",
-   "miles": 280.26,
-   "mph": 54.9,
-   "posAt": "2026-12-24T15:59:11Z"
+   "miles": 274.99,
+   "mph": 38.1,
+   "posAt": "2026-12-24T16:11:10Z"
   },
   {
    "no": "283",
@@ -1038,9 +1048,7 @@
  ],
  "weather": {
   "temp": 41,
-  "desc": "Light Rain",
-  "at": "2026-12-24T15:30:00Z",
-  "wind": "SW 15 mph",
-  "feels": 33
+  "desc": "Cloudy",
+  "at": "2026-12-24T15:55:00Z"
  }
 }
