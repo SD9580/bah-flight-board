@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T10:02:06Z",
+ "updated": "2026-12-24T10:15:26Z",
  "source": "buffaloairport.com",
  "dep": [
   {
@@ -257,7 +257,7 @@
    "code": "AA",
    "flight": "AA 4969",
    "city": "Chicago-O'Hare",
-   "gate": "4",
+   "gate": "6",
    "sched": "2026-12-24T16:10:00Z",
    "est": "2026-12-24T16:10:00Z",
    "cancelled": false
@@ -277,7 +277,7 @@
    "code": "AA",
    "flight": "AA 5868",
    "city": "Philadelphia",
-   "gate": "5",
+   "gate": "4",
    "sched": "2026-12-24T16:24:00Z",
    "est": "2026-12-24T16:24:00Z",
    "cancelled": false
@@ -287,7 +287,7 @@
    "code": "AA",
    "flight": "AA 1203",
    "city": "Charlotte",
-   "gate": "6",
+   "gate": "5",
    "sched": "2026-12-24T16:25:00Z",
    "est": "2026-12-24T16:25:00Z",
    "cancelled": false
@@ -317,7 +317,7 @@
    "code": "AA",
    "flight": "AA 5661",
    "city": "DC-Reagan",
-   "gate": "5",
+   "gate": "4",
    "sched": "2026-12-24T17:19:00Z",
    "est": "2026-12-24T17:19:00Z",
    "cancelled": false
@@ -417,7 +417,7 @@
    "code": "AA",
    "flight": "AA 5866",
    "city": "Philadelphia",
-   "gate": "",
+   "gate": "4",
    "sched": "2026-12-24T20:41:00Z",
    "est": "2026-12-24T20:41:00Z",
    "cancelled": false
@@ -450,6 +450,16 @@
    "gate": "16",
    "sched": "2026-12-24T22:00:00Z",
    "est": "2026-12-24T22:00:00Z",
+   "cancelled": false
+  },
+  {
+   "type": "passenger",
+   "code": "WN",
+   "flight": "WN 298",
+   "city": "Orlando",
+   "gate": "18",
+   "sched": "2026-12-24T22:10:00Z",
+   "est": "2026-12-24T22:10:00Z",
    "cancelled": false
   }
  ],
@@ -509,7 +519,7 @@
    "code": "AA",
    "flight": "AA 4969",
    "city": "Chicago-O'Hare",
-   "gate": "4",
+   "gate": "6",
    "sched": "2026-12-24T15:17:00Z",
    "est": "2026-12-24T15:17:00Z",
    "cancelled": false
@@ -519,7 +529,7 @@
    "code": "AA",
    "flight": "AA 1203",
    "city": "Charlotte",
-   "gate": "6",
+   "gate": "5",
    "sched": "2026-12-24T15:40:00Z",
    "est": "2026-12-24T15:40:00Z",
    "cancelled": false
@@ -539,7 +549,7 @@
    "code": "AA",
    "flight": "AA 5868",
    "city": "Philadelphia",
-   "gate": "5",
+   "gate": "4",
    "sched": "2026-12-24T15:56:00Z",
    "est": "2026-12-24T15:56:00Z",
    "cancelled": false
@@ -569,7 +579,7 @@
    "code": "AA",
    "flight": "AA 5661",
    "city": "DC-Reagan",
-   "gate": "5",
+   "gate": "4",
    "sched": "2026-12-24T16:42:00Z",
    "est": "2026-12-24T16:42:00Z",
    "cancelled": false
@@ -579,7 +589,7 @@
    "code": "AA",
    "flight": "AA 4367",
    "city": "Boston",
-   "gate": "4",
+   "gate": "5",
    "sched": "2026-12-24T17:05:00Z",
    "est": "2026-12-24T17:05:00Z",
    "cancelled": false
@@ -659,7 +669,7 @@
    "code": "AA",
    "flight": "AA 5866",
    "city": "Philadelphia",
-   "gate": "",
+   "gate": "4",
    "sched": "2026-12-24T20:11:00Z",
    "est": "2026-12-24T20:11:00Z",
    "cancelled": false
@@ -679,7 +689,7 @@
    "code": "AA",
    "flight": "AA 4496",
    "city": "New York-LGA",
-   "gate": "",
+   "gate": "5",
    "sched": "2026-12-24T20:38:00Z",
    "est": "2026-12-24T20:38:00Z",
    "cancelled": false
@@ -723,6 +733,16 @@
    "sched": "2026-12-24T21:54:00Z",
    "est": "2026-12-24T21:54:00Z",
    "cancelled": false
+  },
+  {
+   "type": "passenger",
+   "code": "DL",
+   "flight": "DL 4642",
+   "city": "Detroit",
+   "gate": "23",
+   "sched": "2026-12-24T22:12:00Z",
+   "est": "2026-12-24T22:12:00Z",
+   "cancelled": false
   }
  ],
  "trains": [
@@ -745,9 +765,9 @@
    "live": true,
    "state": "enroute",
    "arr": "2026-12-24T13:53:00Z",
-   "miles": 212.61,
-   "mph": 48.8,
-   "posAt": "2026-12-24T09:58:39Z"
+   "miles": 209.84,
+   "mph": 0.0,
+   "posAt": "2026-12-24T10:10:39Z"
   },
   {
    "no": "64",
