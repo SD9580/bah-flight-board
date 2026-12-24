@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T13:35:37Z",
+ "updated": "2026-12-24T13:48:54Z",
  "source": "buffaloairport.com",
  "dep": [
   {
@@ -79,7 +79,7 @@
    "city": "Chicago-Midway",
    "gate": "19",
    "sched": "2026-12-24T13:05:00Z",
-   "est": "2026-12-24T13:34:00Z",
+   "est": "2026-12-24T13:40:00Z",
    "cancelled": false
   },
   {
@@ -119,7 +119,7 @@
    "city": "Baltimore",
    "gate": "18",
    "sched": "2026-12-24T14:10:00Z",
-   "est": "2026-12-24T14:11:00Z",
+   "est": "2026-12-24T14:27:00Z",
    "cancelled": false
   },
   {
@@ -471,7 +471,7 @@
    "city": "Baltimore",
    "gate": "18",
    "sched": "2026-12-24T13:25:00Z",
-   "est": "2026-12-24T13:31:00Z",
+   "est": "2026-12-24T13:30:00Z",
    "cancelled": false
   },
   {
@@ -481,7 +481,7 @@
    "city": "Atlanta",
    "gate": "",
    "sched": "2026-12-24T14:34:00Z",
-   "est": "2026-12-24T14:34:00Z",
+   "est": "2026-12-24T15:10:00Z",
    "cancelled": false
   },
   {
@@ -491,7 +491,7 @@
    "city": "DC-Dulles",
    "gate": "10",
    "sched": "2026-12-24T14:45:00Z",
-   "est": "2026-12-24T14:34:00Z",
+   "est": "2026-12-24T14:49:00Z",
    "cancelled": false
   },
   {
@@ -511,7 +511,7 @@
    "city": "Chicago-O'Hare",
    "gate": "12",
    "sched": "2026-12-24T15:00:00Z",
-   "est": "2026-12-24T14:59:00Z",
+   "est": "2026-12-24T15:14:00Z",
    "cancelled": false
   },
   {
@@ -521,7 +521,7 @@
    "city": "Chicago-O'Hare",
    "gate": "6",
    "sched": "2026-12-24T15:17:00Z",
-   "est": "2026-12-24T15:32:00Z",
+   "est": "2026-12-24T15:17:00Z",
    "cancelled": false
   },
   {
@@ -611,7 +611,7 @@
    "city": "New York-LGA",
    "gate": "",
    "sched": "2026-12-24T17:53:00Z",
-   "est": "2026-12-24T17:41:00Z",
+   "est": "2026-12-24T18:16:00Z",
    "cancelled": false
   },
   {
@@ -853,6 +853,36 @@
    "sched": "2026-12-25T01:22:00Z",
    "est": "2026-12-25T01:22:00Z",
    "cancelled": false
+  },
+  {
+   "type": "passenger",
+   "code": "B6",
+   "flight": "B6 866",
+   "city": "Fort Lauderdale",
+   "gate": "11",
+   "sched": "2026-12-25T01:43:00Z",
+   "est": "2026-12-25T01:43:00Z",
+   "cancelled": false
+  },
+  {
+   "type": "passenger",
+   "code": "DL",
+   "flight": "DL 5071",
+   "city": "New York-JFK",
+   "gate": "25",
+   "sched": "2026-12-25T01:45:00Z",
+   "est": "2026-12-25T01:09:00Z",
+   "cancelled": false
+  },
+  {
+   "type": "passenger",
+   "code": "UA",
+   "flight": "UA 6043",
+   "city": "Chicago-O'Hare",
+   "gate": "",
+   "sched": "2026-12-25T01:47:00Z",
+   "est": "2026-12-25T01:47:00Z",
+   "cancelled": false
   }
  ],
  "trains": [
@@ -861,13 +891,13 @@
    "name": "Lake Shore Limited",
    "to": "New York",
    "sched": "2026-12-24T14:05:00Z",
-   "late": 65,
+   "late": 67,
    "live": true,
    "state": "enroute",
-   "arr": "2026-12-24T15:00:00Z",
-   "miles": 90.66,
-   "mph": 54.2,
-   "posAt": "2026-12-24T13:32:09Z"
+   "arr": "2026-12-24T15:02:00Z",
+   "miles": 87.4,
+   "mph": 34.0,
+   "posAt": "2026-12-24T13:44:09Z"
   },
   {
    "no": "64",
@@ -878,9 +908,9 @@
    "live": true,
    "state": "enroute",
    "arr": "2026-12-24T17:36:00Z",
-   "miles": 62.6,
-   "mph": 39.0,
-   "posAt": "2026-12-24T13:30:40Z"
+   "miles": 61.88,
+   "mph": 78.8,
+   "posAt": "2026-12-24T13:43:40Z"
   },
   {
    "no": "63",
@@ -891,9 +921,9 @@
    "live": true,
    "state": "enroute",
    "arr": "2026-12-24T20:19:00Z",
-   "miles": 262.01,
-   "mph": 78.2,
-   "posAt": "2026-12-24T13:32:09Z"
+   "miles": 259.34,
+   "mph": 78.9,
+   "posAt": "2026-12-24T13:44:10Z"
   },
   {
    "no": "281",
@@ -1037,9 +1067,8 @@
   }
  ],
  "weather": {
-  "temp": 55,
-  "desc": "Rain and Fog/Mist",
-  "at": "2026-12-24T12:18:00Z",
-  "wind": "SW 29 mph"
+  "temp": 47,
+  "desc": "Light Rain",
+  "at": "2026-12-24T13:12:00Z"
  }
 }
