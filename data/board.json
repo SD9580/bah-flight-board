@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T09:48:47Z",
+ "updated": "2026-12-24T10:02:06Z",
  "source": "buffaloairport.com",
  "dep": [
   {
@@ -9,7 +9,7 @@
    "city": "Miami",
    "gate": "3",
    "sched": "2026-12-24T10:00:00Z",
-   "est": "2026-12-24T10:00:00Z",
+   "est": "2026-12-24T09:51:00Z",
    "cancelled": false
   },
   {
@@ -249,7 +249,7 @@
    "city": "Boston",
    "gate": "8",
    "sched": "2026-12-24T15:50:00Z",
-   "est": "2026-12-24T15:50:00Z",
+   "est": "2026-12-24T17:15:00Z",
    "cancelled": false
   },
   {
@@ -337,7 +337,7 @@
    "code": "DL",
    "flight": "DL 5296",
    "city": "New York-JFK",
-   "gate": "23",
+   "gate": "25",
    "sched": "2026-12-24T18:10:00Z",
    "est": "2026-12-24T18:10:00Z",
    "cancelled": false
@@ -429,7 +429,7 @@
    "city": "Baltimore",
    "gate": "18",
    "sched": "2026-12-24T20:55:00Z",
-   "est": "2026-12-24T20:55:00Z",
+   "est": "2026-12-24T20:57:00Z",
    "cancelled": false
   },
   {
@@ -441,19 +441,19 @@
    "sched": "2026-12-24T21:47:00Z",
    "est": "2026-12-24T21:47:00Z",
    "cancelled": false
-  }
- ],
- "arr": [
+  },
   {
    "type": "passenger",
    "code": "WN",
-   "flight": "WN 4340",
-   "city": "Chicago-Midway",
+   "flight": "WN 711",
+   "city": "Nashville",
    "gate": "16",
-   "sched": "2026-12-24T02:35:00Z",
-   "est": "2026-12-24T07:52:00Z",
+   "sched": "2026-12-24T22:00:00Z",
+   "est": "2026-12-24T22:00:00Z",
    "cancelled": false
-  },
+  }
+ ],
+ "arr": [
   {
    "type": "passenger",
    "code": "B6",
@@ -671,7 +671,7 @@
    "city": "Nashville",
    "gate": "18",
    "sched": "2026-12-24T20:15:00Z",
-   "est": "2026-12-24T20:15:00Z",
+   "est": "2026-12-24T20:17:00Z",
    "cancelled": false
   },
   {
@@ -713,19 +713,19 @@
    "sched": "2026-12-24T21:30:00Z",
    "est": "2026-12-24T21:30:00Z",
    "cancelled": false
+  },
+  {
+   "type": "passenger",
+   "code": "UA",
+   "flight": "UA 5380",
+   "city": "Chicago-O'Hare",
+   "gate": "",
+   "sched": "2026-12-24T21:54:00Z",
+   "est": "2026-12-24T21:54:00Z",
+   "cancelled": false
   }
  ],
  "trains": [
-  {
-   "no": "280",
-   "name": "Empire Service",
-   "to": "New York",
-   "sched": "2026-12-24T09:45:00Z",
-   "late": 2,
-   "live": true,
-   "state": "departed",
-   "arr": "2026-12-24T09:44:00Z"
-  },
   {
    "no": "284",
    "name": "Empire Service",
@@ -745,9 +745,9 @@
    "live": true,
    "state": "enroute",
    "arr": "2026-12-24T13:53:00Z",
-   "miles": 222.18,
-   "mph": 64.0,
-   "posAt": "2026-12-24T09:49:39Z"
+   "miles": 212.61,
+   "mph": 48.8,
+   "posAt": "2026-12-24T09:58:39Z"
   },
   {
    "no": "64",
@@ -904,7 +904,8 @@
  ],
  "weather": {
   "temp": 63,
-  "desc": "Mostly Clear",
-  "at": "2026-12-24T07:00:00Z"
+  "desc": "Partly Cloudy",
+  "at": "2026-12-24T09:50:00Z",
+  "wind": "SE 18 mph"
  }
 }
