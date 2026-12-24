@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T08:55:12Z",
+ "updated": "2026-12-24T09:08:31Z",
  "source": "buffaloairport.com",
  "dep": [
   {
@@ -199,7 +199,7 @@
    "city": "Tampa",
    "gate": "18",
    "sched": "2026-12-24T13:25:00Z",
-   "est": "2026-12-24T13:25:00Z",
+   "est": "2026-12-24T14:05:00Z",
    "cancelled": false
   },
   {
@@ -672,6 +672,26 @@
    "gate": "",
    "sched": "2026-12-24T20:38:00Z",
    "est": "2026-12-24T20:38:00Z",
+   "cancelled": false
+  },
+  {
+   "type": "passenger",
+   "code": "WN",
+   "flight": "WN 1417",
+   "city": "Chicago-Midway",
+   "gate": "16",
+   "sched": "2026-12-24T21:00:00Z",
+   "est": "2026-12-24T21:00:00Z",
+   "cancelled": false
+  },
+  {
+   "type": "passenger",
+   "code": "UA",
+   "flight": "UA 4459",
+   "city": "Newark",
+   "gate": "",
+   "sched": "2026-12-24T21:04:00Z",
+   "est": "2026-12-24T21:04:00Z",
    "cancelled": false
   }
  ],
