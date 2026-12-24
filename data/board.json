@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T11:35:45Z",
+ "updated": "2026-12-24T11:49:00Z",
  "source": "buffaloairport.com",
  "dep": [
   {
@@ -501,6 +501,16 @@
    "sched": "2026-12-24T23:35:00Z",
    "est": "2026-12-24T23:35:00Z",
    "cancelled": false
+  },
+  {
+   "type": "passenger",
+   "code": "AA",
+   "flight": "AA 6058",
+   "city": "Philadelphia",
+   "gate": "4",
+   "sched": "2026-12-24T23:44:00Z",
+   "est": "2026-12-24T23:44:00Z",
+   "cancelled": false
   }
  ],
  "arr": [
@@ -845,9 +855,9 @@
    "live": true,
    "state": "enroute",
    "arr": "2026-12-24T14:49:00Z",
-   "miles": 195.09,
-   "mph": 32.8,
-   "posAt": "2026-12-24T11:31:39Z"
+   "miles": 185.15,
+   "mph": 76.6,
+   "posAt": "2026-12-24T11:47:09Z"
   },
   {
    "no": "64",
