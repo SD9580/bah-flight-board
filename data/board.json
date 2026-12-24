@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T04:55:22Z",
+ "updated": "2026-12-24T05:08:39Z",
  "source": "buffaloairport.com",
  "dep": [
   {
@@ -291,6 +291,26 @@
    "sched": "2026-12-24T16:25:00Z",
    "est": "2026-12-24T16:25:00Z",
    "cancelled": false
+  },
+  {
+   "type": "passenger",
+   "code": "B6",
+   "flight": "B6 2901",
+   "city": "New York-JFK",
+   "gate": "7",
+   "sched": "2026-12-24T17:05:00Z",
+   "est": "2026-12-24T17:05:00Z",
+   "cancelled": false
+  },
+  {
+   "type": "passenger",
+   "code": "DL",
+   "flight": "DL 4636",
+   "city": "Detroit",
+   "gate": "25",
+   "sched": "2026-12-24T17:07:00Z",
+   "est": "2026-12-24T17:07:00Z",
+   "cancelled": false
   }
  ],
  "arr": [
@@ -306,42 +326,12 @@
   },
   {
    "type": "passenger",
-   "code": "B6",
-   "flight": "B6 634",
-   "city": "San Juan",
-   "gate": "11",
-   "sched": "2026-12-24T02:47:00Z",
-   "est": "2026-12-24T03:01:00Z",
-   "cancelled": false
-  },
-  {
-   "type": "passenger",
-   "code": "AA",
-   "flight": "AA 4743",
-   "city": "Boston",
-   "gate": "2",
-   "sched": "2026-12-24T02:58:00Z",
-   "est": "2026-12-24T02:56:00Z",
-   "cancelled": false
-  },
-  {
-   "type": "passenger",
    "code": "WN",
    "flight": "WN 4469",
    "city": "Las Vegas",
    "gate": "15",
    "sched": "2026-12-24T03:00:00Z",
    "est": "2026-12-24T04:06:00Z",
-   "cancelled": false
-  },
-  {
-   "type": "passenger",
-   "code": "AA",
-   "flight": "AA 4772",
-   "city": "New York-LGA",
-   "gate": "1",
-   "sched": "2026-12-24T03:07:00Z",
-   "est": "2026-12-24T02:38:00Z",
    "cancelled": false
   },
   {
@@ -411,7 +401,7 @@
    "city": "New York-JFK",
    "gate": "25",
    "sched": "2026-12-24T04:10:00Z",
-   "est": "2026-12-24T05:03:00Z",
+   "est": "2026-12-24T05:01:00Z",
    "cancelled": false
   },
   {
@@ -431,7 +421,7 @@
    "city": "New York-JFK",
    "gate": "8",
    "sched": "2026-12-24T04:47:00Z",
-   "est": "2026-12-24T04:59:00Z",
+   "est": "2026-12-24T04:57:00Z",
    "cancelled": false
   },
   {
@@ -451,7 +441,7 @@
    "city": "Baltimore",
    "gate": "21",
    "sched": "2026-12-24T04:50:00Z",
-   "est": "2026-12-24T05:55:00Z",
+   "est": "2026-12-24T06:06:00Z",
    "cancelled": false
   },
   {
@@ -481,7 +471,7 @@
    "city": "Orlando",
    "gate": "7",
    "sched": "2026-12-24T04:56:00Z",
-   "est": "2026-12-24T04:53:00Z",
+   "est": "2026-12-24T04:51:00Z",
    "cancelled": false
   },
   {
@@ -613,6 +603,26 @@
    "sched": "2026-12-24T16:42:00Z",
    "est": "2026-12-24T16:42:00Z",
    "cancelled": false
+  },
+  {
+   "type": "passenger",
+   "code": "AA",
+   "flight": "AA 4367",
+   "city": "Boston",
+   "gate": "4",
+   "sched": "2026-12-24T17:05:00Z",
+   "est": "2026-12-24T17:05:00Z",
+   "cancelled": false
+  },
+  {
+   "type": "passenger",
+   "code": "WN",
+   "flight": "WN 1655",
+   "city": "Baltimore",
+   "gate": "16",
+   "sched": "2026-12-24T17:05:00Z",
+   "est": "2026-12-24T17:05:00Z",
+   "cancelled": false
   }
  ],
  "trains": [
@@ -625,9 +635,9 @@
    "live": true,
    "state": "enroute",
    "arr": "2026-12-24T05:29:00Z",
-   "miles": 34.06,
-   "mph": 77.0,
-   "posAt": "2026-12-24T05:04:39Z"
+   "miles": 30.83,
+   "mph": 77.6,
+   "posAt": "2026-12-24T05:07:39Z"
   },
   {
    "no": "280",
@@ -654,9 +664,9 @@
    "live": true,
    "state": "enroute",
    "arr": "2026-12-24T13:53:00Z",
-   "miles": 395.52,
-   "mph": 3.9,
-   "posAt": "2026-12-24T05:02:11Z"
+   "miles": 395.47,
+   "mph": 4.9,
+   "posAt": "2026-12-24T05:06:41Z"
   },
   {
    "no": "64",
