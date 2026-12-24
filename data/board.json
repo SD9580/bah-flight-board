@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T05:08:39Z",
+ "updated": "2026-12-24T05:21:59Z",
  "source": "buffaloairport.com",
  "dep": [
   {
@@ -311,6 +311,16 @@
    "sched": "2026-12-24T17:07:00Z",
    "est": "2026-12-24T17:07:00Z",
    "cancelled": false
+  },
+  {
+   "type": "passenger",
+   "code": "AA",
+   "flight": "AA 5661",
+   "city": "DC-Reagan",
+   "gate": "5",
+   "sched": "2026-12-24T17:19:00Z",
+   "est": "2026-12-24T17:19:00Z",
+   "cancelled": false
   }
  ],
  "arr": [
@@ -321,7 +331,7 @@
    "city": "Chicago-Midway",
    "gate": "16",
    "sched": "2026-12-24T02:35:00Z",
-   "est": "2026-12-24T07:17:00Z",
+   "est": "2026-12-24T07:25:00Z",
    "cancelled": false
   },
   {
@@ -431,7 +441,7 @@
    "city": "Miami",
    "gate": "3",
    "sched": "2026-12-24T04:49:00Z",
-   "est": "2026-12-24T04:25:00Z",
+   "est": "2026-12-24T05:14:00Z",
    "cancelled": false
   },
   {
@@ -441,7 +451,7 @@
    "city": "Baltimore",
    "gate": "21",
    "sched": "2026-12-24T04:50:00Z",
-   "est": "2026-12-24T06:06:00Z",
+   "est": "2026-12-24T06:16:00Z",
    "cancelled": false
   },
   {
