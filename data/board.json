@@ -1,17 +1,7 @@
 {
- "updated": "2026-12-24T11:49:00Z",
+ "updated": "2026-12-24T12:02:15Z",
  "source": "buffaloairport.com",
  "dep": [
-  {
-   "type": "passenger",
-   "code": "AA",
-   "flight": "AA 3733",
-   "city": "Miami",
-   "gate": "3",
-   "sched": "2026-12-24T10:00:00Z",
-   "est": "2026-12-24T09:51:00Z",
-   "cancelled": false
-  },
   {
    "type": "passenger",
    "code": "UA",
@@ -109,7 +99,7 @@
    "city": "Boston",
    "gate": "4",
    "sched": "2026-12-24T12:00:00Z",
-   "est": "2026-12-24T12:00:00Z",
+   "est": "2026-12-24T11:52:00Z",
    "cancelled": false
   },
   {
@@ -129,7 +119,7 @@
    "city": "Fort Lauderdale",
    "gate": "8",
    "sched": "2026-12-24T12:00:00Z",
-   "est": "2026-12-24T12:00:00Z",
+   "est": "2026-12-24T11:58:00Z",
    "cancelled": false
   },
   {
@@ -511,6 +501,16 @@
    "sched": "2026-12-24T23:44:00Z",
    "est": "2026-12-24T23:44:00Z",
    "cancelled": false
+  },
+  {
+   "type": "passenger",
+   "code": "WN",
+   "flight": "WN 383",
+   "city": "Chicago-Midway",
+   "gate": "18",
+   "sched": "2026-12-24T23:55:00Z",
+   "est": "2026-12-24T23:55:00Z",
+   "cancelled": false
   }
  ],
  "arr": [
@@ -833,6 +833,26 @@
    "sched": "2026-12-24T23:17:00Z",
    "est": "2026-12-24T23:17:00Z",
    "cancelled": false
+  },
+  {
+   "type": "passenger",
+   "code": "AA",
+   "flight": "AA 799",
+   "city": "Charlotte",
+   "gate": "5",
+   "sched": "2026-12-24T23:50:00Z",
+   "est": "2026-12-24T23:50:00Z",
+   "cancelled": false
+  },
+  {
+   "type": "passenger",
+   "code": "B6",
+   "flight": "B6 1202",
+   "city": "New York-JFK",
+   "gate": "7",
+   "sched": "2026-12-24T23:58:00Z",
+   "est": "2026-12-24T23:58:00Z",
+   "cancelled": true
   }
  ],
  "trains": [
