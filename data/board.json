@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T17:49:12Z",
+ "updated": "2026-12-24T18:02:30Z",
  "source": "buffaloairport.com",
  "dep": [
   {
@@ -109,7 +109,7 @@
    "city": "Baltimore",
    "gate": "16",
    "sched": "2026-12-24T17:45:00Z",
-   "est": "2026-12-24T17:45:00Z",
+   "est": "2026-12-24T17:51:00Z",
    "cancelled": false
   },
   {
@@ -347,16 +347,6 @@
   {
    "type": "passenger",
    "code": "AA",
-   "flight": "AA 4969",
-   "city": "Chicago-O'Hare",
-   "gate": "6",
-   "sched": "2026-12-24T15:17:00Z",
-   "est": "2026-12-24T15:59:00Z",
-   "cancelled": false
-  },
-  {
-   "type": "passenger",
-   "code": "AA",
    "flight": "AA 5868",
    "city": "Philadelphia",
    "gate": "4",
@@ -441,7 +431,7 @@
    "city": "Chicago-O'Hare",
    "gate": "12",
    "sched": "2026-12-24T18:03:00Z",
-   "est": "2026-12-24T19:23:00Z",
+   "est": "2026-12-24T19:01:00Z",
    "cancelled": false
   },
   {
@@ -491,7 +481,7 @@
    "city": "Nashville",
    "gate": "18",
    "sched": "2026-12-24T20:15:00Z",
-   "est": "2026-12-24T20:09:00Z",
+   "est": "2026-12-24T20:07:00Z",
    "cancelled": false
   },
   {
@@ -581,7 +571,7 @@
    "city": "Orlando",
    "gate": "16",
    "sched": "2026-12-24T22:40:00Z",
-   "est": "2026-12-24T22:10:00Z",
+   "est": "2026-12-24T22:18:00Z",
    "cancelled": false
   },
   {
@@ -867,7 +857,7 @@
    "arr": "2026-12-24T20:19:00Z",
    "miles": 130.97,
    "mph": 0.0,
-   "posAt": "2026-12-24T17:56:10Z"
+   "posAt": "2026-12-24T17:59:10Z"
   },
   {
    "no": "281",
@@ -878,9 +868,9 @@
    "live": true,
    "state": "enroute",
    "arr": "2026-12-24T23:34:00Z",
-   "miles": 253.56,
-   "mph": 89.0,
-   "posAt": "2026-12-24T17:56:09Z"
+   "miles": 253.48,
+   "mph": 101.9,
+   "posAt": "2026-12-24T17:59:10Z"
   },
   {
    "no": "283",
@@ -1023,7 +1013,9 @@
  ],
  "weather": {
   "temp": 39,
-  "desc": "Light Rain",
-  "at": "2026-12-24T17:05:00Z"
+  "desc": "Cloudy and Windy",
+  "at": "2026-12-24T17:40:00Z",
+  "wind": "W 22 mph",
+  "feels": 29
  }
 }
