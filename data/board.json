@@ -841,13 +841,13 @@
    "name": "Lake Shore Limited",
    "to": "New York",
    "sched": "2026-12-24T14:05:00Z",
-   "late": 70,
+   "late": 75,
    "live": true,
    "state": "enroute",
    "arr": "2026-12-24T15:05:00Z",
-   "miles": 37.68,
-   "mph": 77.8,
-   "posAt": "2026-12-24T14:29:09Z"
+   "miles": 34.14,
+   "mph": 73.3,
+   "posAt": "2026-12-24T14:32:09Z"
   },
   {
    "no": "64",
@@ -858,9 +858,9 @@
    "live": true,
    "state": "enroute",
    "arr": "2026-12-24T17:36:00Z",
-   "miles": 61.03,
-   "mph": 30.1,
-   "posAt": "2026-12-24T14:25:40Z"
+   "miles": 58.59,
+   "mph": 24.4,
+   "posAt": "2026-12-24T14:30:40Z"
   },
   {
    "no": "63",
@@ -871,9 +871,9 @@
    "live": true,
    "state": "enroute",
    "arr": "2026-12-24T20:19:00Z",
-   "miles": 255.51,
-   "mph": 87.0,
-   "posAt": "2026-12-24T14:29:10Z"
+   "miles": 254.25,
+   "mph": 85.0,
+   "posAt": "2026-12-24T14:32:10Z"
   },
   {
    "no": "281",
