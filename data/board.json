@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T07:08:21Z",
+ "updated": "2026-12-24T07:21:41Z",
  "source": "buffaloairport.com",
  "dep": [
   {
@@ -391,6 +391,16 @@
    "sched": "2026-12-24T19:00:00Z",
    "est": "2026-12-24T19:00:00Z",
    "cancelled": false
+  },
+  {
+   "type": "passenger",
+   "code": "DL",
+   "flight": "DL 1384",
+   "city": "Atlanta",
+   "gate": "22",
+   "sched": "2026-12-24T19:20:00Z",
+   "est": "2026-12-24T19:20:00Z",
+   "cancelled": false
   }
  ],
  "arr": [
@@ -402,16 +412,6 @@
    "gate": "16",
    "sched": "2026-12-24T02:35:00Z",
    "est": "2026-12-24T07:52:00Z",
-   "cancelled": false
-  },
-  {
-   "type": "passenger",
-   "code": "AA",
-   "flight": "AA 3765",
-   "city": "Miami",
-   "gate": "3",
-   "sched": "2026-12-24T04:49:00Z",
-   "est": "2026-12-24T05:14:00Z",
    "cancelled": false
   },
   {
@@ -431,7 +431,7 @@
    "city": "Los Angeles",
    "gate": "7",
    "sched": "2026-12-24T12:25:00Z",
-   "est": "2026-12-24T12:25:00Z",
+   "est": "2026-12-24T14:45:00Z",
    "cancelled": false
   },
   {
@@ -651,9 +651,9 @@
    "live": true,
    "state": "enroute",
    "arr": "2026-12-24T13:53:00Z",
-   "miles": 297.79,
-   "mph": 78.8,
-   "posAt": "2026-12-24T07:04:39Z"
+   "miles": 281.12,
+   "mph": 30.0,
+   "posAt": "2026-12-24T07:19:39Z"
   },
   {
    "no": "64",
@@ -781,8 +781,8 @@
   }
  ],
  "weather": {
-  "temp": 64,
-  "desc": "Cloudy",
-  "at": "2026-12-24T06:35:00Z"
+  "temp": 63,
+  "desc": "Mostly Clear",
+  "at": "2026-12-24T07:00:00Z"
  }
 }
