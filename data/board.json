@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T17:35:57Z",
+ "updated": "2026-12-24T17:49:12Z",
  "source": "buffaloairport.com",
  "dep": [
   {
@@ -89,7 +89,7 @@
    "city": "Detroit",
    "gate": "23",
    "sched": "2026-12-24T17:07:00Z",
-   "est": "2026-12-24T17:40:00Z",
+   "est": "2026-12-24T17:45:00Z",
    "cancelled": false
   },
   {
@@ -346,42 +346,12 @@
  "arr": [
   {
    "type": "passenger",
-   "code": "UA",
-   "flight": "UA 4633",
-   "city": "Chicago-O'Hare",
-   "gate": "12",
-   "sched": "2026-12-24T15:00:00Z",
-   "est": "2026-12-24T15:46:00Z",
-   "cancelled": false
-  },
-  {
-   "type": "passenger",
    "code": "AA",
    "flight": "AA 4969",
    "city": "Chicago-O'Hare",
    "gate": "6",
    "sched": "2026-12-24T15:17:00Z",
    "est": "2026-12-24T15:59:00Z",
-   "cancelled": false
-  },
-  {
-   "type": "passenger",
-   "code": "AA",
-   "flight": "AA 1203",
-   "city": "Charlotte",
-   "gate": "5",
-   "sched": "2026-12-24T15:40:00Z",
-   "est": "2026-12-24T15:28:00Z",
-   "cancelled": false
-  },
-  {
-   "type": "passenger",
-   "code": "WN",
-   "flight": "WN 1374",
-   "city": "Chicago-Midway",
-   "gate": "18",
-   "sched": "2026-12-24T15:40:00Z",
-   "est": "2026-12-24T15:39:00Z",
    "cancelled": false
   },
   {
@@ -471,7 +441,7 @@
    "city": "Chicago-O'Hare",
    "gate": "12",
    "sched": "2026-12-24T18:03:00Z",
-   "est": "2026-12-24T19:08:00Z",
+   "est": "2026-12-24T19:23:00Z",
    "cancelled": false
   },
   {
@@ -481,7 +451,7 @@
    "city": "Orlando",
    "gate": "7",
    "sched": "2026-12-24T18:04:00Z",
-   "est": "2026-12-24T17:41:00Z",
+   "est": "2026-12-24T17:37:00Z",
    "cancelled": false
   },
   {
@@ -491,7 +461,7 @@
    "city": "Orlando",
    "gate": "18",
    "sched": "2026-12-24T18:05:00Z",
-   "est": "2026-12-24T17:33:00Z",
+   "est": "2026-12-24T17:31:00Z",
    "cancelled": false
   },
   {
@@ -521,7 +491,7 @@
    "city": "Nashville",
    "gate": "18",
    "sched": "2026-12-24T20:15:00Z",
-   "est": "2026-12-24T20:08:00Z",
+   "est": "2026-12-24T20:09:00Z",
    "cancelled": false
   },
   {
@@ -611,7 +581,7 @@
    "city": "Orlando",
    "gate": "16",
    "sched": "2026-12-24T22:40:00Z",
-   "est": "2026-12-24T22:13:00Z",
+   "est": "2026-12-24T22:10:00Z",
    "cancelled": false
   },
   {
@@ -771,7 +741,7 @@
    "city": "Orlando",
    "gate": "",
    "sched": "2026-12-25T03:25:00Z",
-   "est": "2026-12-25T04:30:00Z",
+   "est": "2026-12-25T04:27:00Z",
    "cancelled": false
   },
   {
@@ -885,9 +855,9 @@
    "live": true,
    "state": "enroute",
    "arr": "2026-12-24T17:48:00Z",
-   "miles": 3.68,
-   "mph": 46.4,
-   "posAt": "2026-12-24T17:44:10Z"
+   "miles": 1.21,
+   "mph": 29.3,
+   "posAt": "2026-12-24T17:47:10Z"
   },
   {
    "no": "63",
@@ -898,9 +868,9 @@
    "live": true,
    "state": "enroute",
    "arr": "2026-12-24T20:19:00Z",
-   "miles": 134.91,
-   "mph": 39.3,
-   "posAt": "2026-12-24T17:44:10Z"
+   "miles": 133.32,
+   "mph": 31.9,
+   "posAt": "2026-12-24T17:47:11Z"
   },
   {
    "no": "281",
@@ -911,9 +881,9 @@
    "live": true,
    "state": "enroute",
    "arr": "2026-12-24T23:34:00Z",
-   "miles": 255.14,
-   "mph": 54.9,
-   "posAt": "2026-12-24T17:44:11Z"
+   "miles": 255.05,
+   "mph": 73.6,
+   "posAt": "2026-12-24T17:47:10Z"
   },
   {
    "no": "283",
