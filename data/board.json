@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T00:28:26Z",
+ "updated": "2026-12-24T00:41:43Z",
  "source": "buffaloairport.com",
  "dep": [
   {
@@ -20,16 +20,6 @@
    "gate": "E20",
    "sched": "2026-12-23T20:55:00Z",
    "est": "2026-12-23T23:07:00Z",
-   "cancelled": false
-  },
-  {
-   "type": "passenger",
-   "code": "UA",
-   "flight": "UA 4683",
-   "city": "Chicago-O'Hare",
-   "gate": "12",
-   "sched": "2026-12-23T22:35:00Z",
-   "est": "2026-12-23T22:29:00Z",
    "cancelled": false
   },
   {
@@ -386,16 +376,6 @@
   },
   {
    "type": "passenger",
-   "code": "F9",
-   "flight": "F9 1692",
-   "city": "Orlando",
-   "gate": "3",
-   "sched": "2026-12-23T22:29:00Z",
-   "est": "2026-12-23T22:27:00Z",
-   "cancelled": false
-  },
-  {
-   "type": "passenger",
    "code": "AA",
    "flight": "AA 4474",
    "city": "New York-LGA",
@@ -511,7 +491,7 @@
    "city": "DC-Reagan",
    "gate": "4",
    "sched": "2026-12-24T00:22:00Z",
-   "est": "2026-12-24T00:37:00Z",
+   "est": "2026-12-24T00:40:00Z",
    "cancelled": false
   },
   {
@@ -531,7 +511,7 @@
    "city": "Chicago-O'Hare",
    "gate": "10",
    "sched": "2026-12-24T01:47:00Z",
-   "est": "2026-12-24T01:29:00Z",
+   "est": "2026-12-24T01:39:00Z",
    "cancelled": false
   },
   {
@@ -611,7 +591,7 @@
    "city": "Denver",
    "gate": "12",
    "sched": "2026-12-24T03:45:00Z",
-   "est": "2026-12-24T03:24:00Z",
+   "est": "2026-12-24T03:22:00Z",
    "cancelled": false
   },
   {
@@ -751,13 +731,13 @@
    "name": "Empire Service",
    "to": "Niagara Falls",
    "sched": "2026-12-24T02:21:00Z",
-   "late": 2,
+   "late": 16,
    "live": true,
    "state": "enroute",
-   "arr": "2026-12-24T02:21:00Z",
-   "miles": 129.77,
-   "mph": 0.0,
-   "posAt": "2026-12-24T00:26:11Z"
+   "arr": "2026-12-24T02:35:00Z",
+   "miles": 128.64,
+   "mph": 52.6,
+   "posAt": "2026-12-24T00:38:11Z"
   },
   {
    "no": "49",
@@ -768,9 +748,9 @@
    "live": true,
    "state": "enroute",
    "arr": "2026-12-24T05:29:00Z",
-   "miles": 241.96,
-   "mph": 34.8,
-   "posAt": "2026-12-24T00:26:10Z"
+   "miles": 240.01,
+   "mph": 83.1,
+   "posAt": "2026-12-24T00:38:10Z"
   },
   {
    "no": "280",
