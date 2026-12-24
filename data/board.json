@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T15:09:23Z",
+ "updated": "2026-12-24T15:22:43Z",
  "source": "buffaloairport.com",
  "dep": [
   {
@@ -10,16 +10,6 @@
    "gate": "19",
    "sched": "2026-12-24T13:05:00Z",
    "est": "2026-12-24T13:40:00Z",
-   "cancelled": false
-  },
-  {
-   "type": "passenger",
-   "code": "UA",
-   "flight": "UA 1727",
-   "city": "Denver",
-   "gate": "12",
-   "sched": "2026-12-24T13:15:00Z",
-   "est": "2026-12-24T13:10:00Z",
    "cancelled": false
   },
   {
@@ -39,7 +29,7 @@
    "city": "Boston",
    "gate": "7",
    "sched": "2026-12-24T14:00:00Z",
-   "est": "2026-12-24T15:35:00Z",
+   "est": "2026-12-24T16:14:00Z",
    "cancelled": false
   },
   {
@@ -59,7 +49,7 @@
    "city": "DC-Dulles",
    "gate": "10",
    "sched": "2026-12-24T15:20:00Z",
-   "est": "2026-12-24T15:20:00Z",
+   "est": "2026-12-24T15:16:00Z",
    "cancelled": false
   },
   {
@@ -79,7 +69,7 @@
    "city": "Boston",
    "gate": "8",
    "sched": "2026-12-24T15:50:00Z",
-   "est": "2026-12-24T16:30:00Z",
+   "est": "2026-12-24T16:39:00Z",
    "cancelled": false
   },
   {
@@ -471,7 +461,7 @@
    "city": "Chicago-Midway",
    "gate": "18",
    "sched": "2026-12-24T15:40:00Z",
-   "est": "2026-12-24T15:31:00Z",
+   "est": "2026-12-24T15:33:00Z",
    "cancelled": false
   },
   {
@@ -481,7 +471,7 @@
    "city": "Philadelphia",
    "gate": "4",
    "sched": "2026-12-24T15:56:00Z",
-   "est": "2026-12-24T16:17:00Z",
+   "est": "2026-12-24T16:52:00Z",
    "cancelled": false
   },
   {
@@ -511,7 +501,7 @@
    "city": "DC-Reagan",
    "gate": "4",
    "sched": "2026-12-24T16:42:00Z",
-   "est": "2026-12-24T16:40:00Z",
+   "est": "2026-12-24T16:36:00Z",
    "cancelled": false
   },
   {
@@ -521,7 +511,7 @@
    "city": "Boston",
    "gate": "2",
    "sched": "2026-12-24T17:05:00Z",
-   "est": "2026-12-24T16:42:00Z",
+   "est": "2026-12-24T16:38:00Z",
    "cancelled": false
   },
   {
@@ -561,7 +551,7 @@
    "city": "Chicago-O'Hare",
    "gate": "12",
    "sched": "2026-12-24T18:03:00Z",
-   "est": "2026-12-24T18:03:00Z",
+   "est": "2026-12-24T17:55:00Z",
    "cancelled": false
   },
   {
@@ -571,7 +561,7 @@
    "city": "Orlando",
    "gate": "7",
    "sched": "2026-12-24T18:04:00Z",
-   "est": "2026-12-24T17:44:00Z",
+   "est": "2026-12-24T17:46:00Z",
    "cancelled": false
   },
   {
@@ -581,7 +571,7 @@
    "city": "Orlando",
    "gate": "18",
    "sched": "2026-12-24T18:05:00Z",
-   "est": "2026-12-24T17:32:00Z",
+   "est": "2026-12-24T17:31:00Z",
    "cancelled": false
   },
   {
@@ -851,9 +841,9 @@
    "name": "Lake Shore Limited",
    "to": "New York",
    "sched": "2026-12-24T14:05:00Z",
-   "late": 80,
+   "late": 74,
    "live": true,
-   "state": "station",
+   "state": "departed",
    "arr": "2026-12-24T15:15:00Z"
   },
   {
@@ -878,9 +868,9 @@
    "live": true,
    "state": "enroute",
    "arr": "2026-12-24T20:19:00Z",
-   "miles": 252.88,
-   "mph": 34.3,
-   "posAt": "2026-12-24T15:17:09Z"
+   "miles": 250.93,
+   "mph": 67.9,
+   "posAt": "2026-12-24T15:20:11Z"
   },
   {
    "no": "281",
