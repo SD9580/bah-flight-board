@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T22:42:43Z",
+ "updated": "2026-12-24T22:56:13Z",
  "source": "buffaloairport.com",
  "dep": [
   {
@@ -10,16 +10,6 @@
    "gate": "23",
    "sched": "2026-12-24T18:35:00Z",
    "est": "2026-12-24T23:25:00Z",
-   "cancelled": false
-  },
-  {
-   "type": "passenger",
-   "code": "WN",
-   "flight": "WN 498",
-   "city": "Baltimore",
-   "gate": "18",
-   "sched": "2026-12-24T20:55:00Z",
-   "est": "2026-12-24T20:55:00Z",
    "cancelled": false
   },
   {
@@ -231,6 +221,16 @@
    "sched": "2026-12-25T10:30:00Z",
    "est": "2026-12-25T10:30:00Z",
    "cancelled": false
+  },
+  {
+   "type": "passenger",
+   "code": "WN",
+   "flight": "WN 1355",
+   "city": "Baltimore",
+   "gate": "15",
+   "sched": "2026-12-25T10:55:00Z",
+   "est": "2026-12-25T10:55:00Z",
+   "cancelled": true
   }
  ],
  "arr": [
@@ -241,7 +241,7 @@
    "city": "New York-LGA",
    "gate": "23",
    "sched": "2026-12-24T17:53:00Z",
-   "est": "2026-12-24T22:48:00Z",
+   "est": "2026-12-24T22:52:00Z",
    "cancelled": false
   },
   {
@@ -301,7 +301,7 @@
    "city": "Detroit",
    "gate": "23",
    "sched": "2026-12-24T22:12:00Z",
-   "est": "2026-12-25T00:35:00Z",
+   "est": "2026-12-25T00:55:00Z",
    "cancelled": false
   },
   {
@@ -321,7 +321,7 @@
    "city": "Orlando",
    "gate": "16",
    "sched": "2026-12-24T22:40:00Z",
-   "est": "2026-12-24T22:47:00Z",
+   "est": "2026-12-24T22:46:00Z",
    "cancelled": false
   },
   {
@@ -331,7 +331,7 @@
    "city": "Baltimore",
    "gate": "18",
    "sched": "2026-12-24T23:10:00Z",
-   "est": "2026-12-24T23:04:00Z",
+   "est": "2026-12-24T22:59:00Z",
    "cancelled": false
   },
   {
@@ -341,7 +341,7 @@
    "city": "Philadelphia",
    "gate": "4",
    "sched": "2026-12-24T23:17:00Z",
-   "est": "2026-12-24T23:13:00Z",
+   "est": "2026-12-24T23:11:00Z",
    "cancelled": false
   },
   {
@@ -371,7 +371,7 @@
    "city": "DC-Dulles",
    "gate": "10",
    "sched": "2026-12-25T00:05:00Z",
-   "est": "2026-12-24T23:52:00Z",
+   "est": "2026-12-25T00:07:00Z",
    "cancelled": false
   },
   {
@@ -391,7 +391,7 @@
    "city": "Boston",
    "gate": "8",
    "sched": "2026-12-25T00:12:00Z",
-   "est": "2026-12-25T03:09:00Z",
+   "est": "2026-12-25T03:07:00Z",
    "cancelled": false
   },
   {
@@ -431,7 +431,7 @@
    "city": "New York-JFK",
    "gate": "25",
    "sched": "2026-12-25T01:45:00Z",
-   "est": "2026-12-25T01:45:00Z",
+   "est": "2026-12-25T01:17:00Z",
    "cancelled": false
   },
   {
@@ -451,7 +451,7 @@
    "city": "Denver",
    "gate": "16",
    "sched": "2026-12-25T01:50:00Z",
-   "est": "2026-12-25T01:41:00Z",
+   "est": "2026-12-25T01:36:00Z",
    "cancelled": false
   },
   {
@@ -521,7 +521,7 @@
    "city": "Tampa",
    "gate": "16",
    "sched": "2026-12-25T03:50:00Z",
-   "est": "2026-12-25T03:50:00Z",
+   "est": "2026-12-25T03:07:00Z",
    "cancelled": false
   },
   {
@@ -581,8 +581,8 @@
    "city": "Orlando",
    "gate": "9",
    "sched": "2026-12-25T04:56:00Z",
-   "est": "2026-12-25T07:35:00Z",
-   "cancelled": false
+   "est": "2026-12-25T04:56:00Z",
+   "cancelled": true
   }
  ],
  "trains": [
@@ -591,13 +591,13 @@
    "name": "Empire Service",
    "to": "Niagara Falls",
    "sched": "2026-12-24T23:34:00Z",
-   "late": 8,
+   "late": 5,
    "live": true,
    "state": "enroute",
-   "arr": "2026-12-24T23:42:00Z",
-   "miles": 51.61,
-   "mph": 78.7,
-   "posAt": "2026-12-24T22:50:11Z"
+   "arr": "2026-12-24T23:39:00Z",
+   "miles": 47.76,
+   "mph": 78.0,
+   "posAt": "2026-12-24T22:53:11Z"
   },
   {
    "no": "283",
@@ -608,9 +608,9 @@
    "live": true,
    "state": "enroute",
    "arr": "2026-12-25T02:21:00Z",
-   "miles": 203.66,
-   "mph": 73.4,
-   "posAt": "2026-12-24T22:50:11Z"
+   "miles": 200.18,
+   "mph": 69.2,
+   "posAt": "2026-12-24T22:53:11Z"
   },
   {
    "no": "49",
@@ -621,9 +621,9 @@
    "live": true,
    "state": "enroute",
    "arr": "2026-12-25T05:29:00Z",
-   "miles": 255.14,
-   "mph": 83.0,
-   "posAt": "2026-12-24T22:50:10Z"
+   "miles": 253.86,
+   "mph": 74.2,
+   "posAt": "2026-12-24T22:53:10Z"
   },
   {
    "no": "280",
@@ -755,6 +755,8 @@
  "weather": {
   "temp": 37,
   "desc": "Cloudy",
-  "at": "2026-12-24T22:05:00Z"
+  "at": "2026-12-24T22:40:00Z",
+  "wind": "W 16 mph",
+  "feels": 28
  }
 }
