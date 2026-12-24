@@ -1,27 +1,7 @@
 {
- "updated": "2026-12-24T13:22:05Z",
+ "updated": "2026-12-24T13:35:37Z",
  "source": "buffaloairport.com",
  "dep": [
-  {
-   "type": "passenger",
-   "code": "AA",
-   "flight": "AA 4447",
-   "city": "Chicago-O'Hare",
-   "gate": "2",
-   "sched": "2026-12-24T11:25:00Z",
-   "est": "2026-12-24T11:19:00Z",
-   "cancelled": false
-  },
-  {
-   "type": "passenger",
-   "code": "UA",
-   "flight": "UA 4681",
-   "city": "Chicago-O'Hare",
-   "gate": "10",
-   "sched": "2026-12-24T11:30:00Z",
-   "est": "2026-12-24T11:27:00Z",
-   "cancelled": false
-  },
   {
    "type": "passenger",
    "code": "AA",
@@ -99,7 +79,7 @@
    "city": "Chicago-Midway",
    "gate": "19",
    "sched": "2026-12-24T13:05:00Z",
-   "est": "2026-12-24T13:16:00Z",
+   "est": "2026-12-24T13:34:00Z",
    "cancelled": false
   },
   {
@@ -139,7 +119,7 @@
    "city": "Baltimore",
    "gate": "18",
    "sched": "2026-12-24T14:10:00Z",
-   "est": "2026-12-24T14:10:00Z",
+   "est": "2026-12-24T14:11:00Z",
    "cancelled": false
   },
   {
@@ -491,7 +471,7 @@
    "city": "Baltimore",
    "gate": "18",
    "sched": "2026-12-24T13:25:00Z",
-   "est": "2026-12-24T13:28:00Z",
+   "est": "2026-12-24T13:31:00Z",
    "cancelled": false
   },
   {
@@ -541,7 +521,7 @@
    "city": "Chicago-O'Hare",
    "gate": "6",
    "sched": "2026-12-24T15:17:00Z",
-   "est": "2026-12-24T15:05:00Z",
+   "est": "2026-12-24T15:32:00Z",
    "cancelled": false
   },
   {
@@ -885,9 +865,9 @@
    "live": true,
    "state": "enroute",
    "arr": "2026-12-24T15:00:00Z",
-   "miles": 104.62,
-   "mph": 71.3,
-   "posAt": "2026-12-24T13:20:09Z"
+   "miles": 90.66,
+   "mph": 54.2,
+   "posAt": "2026-12-24T13:32:09Z"
   },
   {
    "no": "64",
@@ -897,7 +877,10 @@
    "late": 0,
    "live": true,
    "state": "enroute",
-   "arr": "2026-12-24T17:36:00Z"
+   "arr": "2026-12-24T17:36:00Z",
+   "miles": 62.6,
+   "mph": 39.0,
+   "posAt": "2026-12-24T13:30:40Z"
   },
   {
    "no": "63",
@@ -908,9 +891,9 @@
    "live": true,
    "state": "enroute",
    "arr": "2026-12-24T20:19:00Z",
-   "miles": 267.34,
-   "mph": 56.2,
-   "posAt": "2026-12-24T13:20:10Z"
+   "miles": 262.01,
+   "mph": 78.2,
+   "posAt": "2026-12-24T13:32:09Z"
   },
   {
    "no": "281",
