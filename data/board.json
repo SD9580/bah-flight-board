@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T06:28:28Z",
+ "updated": "2026-12-24T06:41:45Z",
  "source": "buffaloairport.com",
  "dep": [
   {
@@ -341,6 +341,36 @@
    "sched": "2026-12-24T18:10:00Z",
    "est": "2026-12-24T18:10:00Z",
    "cancelled": false
+  },
+  {
+   "type": "passenger",
+   "code": "B6",
+   "flight": "B6 2049",
+   "city": "Fort Myers",
+   "gate": "11",
+   "sched": "2026-12-24T18:30:00Z",
+   "est": "2026-12-24T18:30:00Z",
+   "cancelled": false
+  },
+  {
+   "type": "passenger",
+   "code": "DL",
+   "flight": "DL 5245",
+   "city": "New York-LGA",
+   "gate": "",
+   "sched": "2026-12-24T18:35:00Z",
+   "est": "2026-12-24T18:35:00Z",
+   "cancelled": false
+  },
+  {
+   "type": "passenger",
+   "code": "UA",
+   "flight": "UA 4735",
+   "city": "Chicago-O'Hare",
+   "gate": "",
+   "sched": "2026-12-24T18:38:00Z",
+   "est": "2026-12-24T18:38:00Z",
+   "cancelled": false
   }
  ],
  "arr": [
@@ -351,17 +381,7 @@
    "city": "Chicago-Midway",
    "gate": "16",
    "sched": "2026-12-24T02:35:00Z",
-   "est": "2026-12-24T07:44:00Z",
-   "cancelled": false
-  },
-  {
-   "type": "passenger",
-   "code": "AA",
-   "flight": "AA 2401",
-   "city": "Dallas/Ft Worth",
-   "gate": "6",
-   "sched": "2026-12-24T03:47:00Z",
-   "est": "2026-12-24T04:41:00Z",
+   "est": "2026-12-24T07:49:00Z",
    "cancelled": false
   },
   {
@@ -671,9 +691,9 @@
    "live": true,
    "state": "enroute",
    "arr": "2026-12-24T13:53:00Z",
-   "miles": 335.88,
-   "mph": 78.5,
-   "posAt": "2026-12-24T06:25:39Z"
+   "miles": 320.68,
+   "mph": 78.1,
+   "posAt": "2026-12-24T06:37:39Z"
   },
   {
    "no": "64",
@@ -803,6 +823,6 @@
  "weather": {
   "temp": 64,
   "desc": "Cloudy",
-  "at": "2026-12-24T06:05:00Z"
+  "at": "2026-12-24T06:15:00Z"
  }
 }
