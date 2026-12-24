@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T09:08:31Z",
+ "updated": "2026-12-24T09:21:50Z",
  "source": "buffaloairport.com",
  "dep": [
   {
@@ -167,7 +167,7 @@
    "code": "WN",
    "flight": "WN 2165",
    "city": "Baltimore",
-   "gate": "16",
+   "gate": "18",
    "sched": "2026-12-24T12:25:00Z",
    "est": "2026-12-24T12:25:00Z",
    "cancelled": false
@@ -459,7 +459,7 @@
    "code": "WN",
    "flight": "WN 3865",
    "city": "Baltimore",
-   "gate": "16",
+   "gate": "18",
    "sched": "2026-12-24T13:25:00Z",
    "est": "2026-12-24T13:25:00Z",
    "cancelled": false
@@ -705,9 +705,9 @@
    "live": true,
    "state": "enroute",
    "arr": "2026-12-24T09:45:00Z",
-   "miles": 10.29,
-   "mph": 42.0,
-   "posAt": "2026-12-24T09:17:09Z"
+   "miles": 9.36,
+   "mph": 58.3,
+   "posAt": "2026-12-24T09:19:39Z"
   },
   {
    "no": "284",
@@ -726,9 +726,9 @@
    "live": true,
    "state": "enroute",
    "arr": "2026-12-24T13:53:00Z",
-   "miles": 240.37,
-   "mph": 77.6,
-   "posAt": "2026-12-24T09:17:09Z"
+   "miles": 237.44,
+   "mph": 36.0,
+   "posAt": "2026-12-24T09:19:39Z"
   },
   {
    "no": "64",
