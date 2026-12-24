@@ -1,17 +1,7 @@
 {
- "updated": "2026-12-24T19:48:59Z",
+ "updated": "2026-12-24T20:02:29Z",
  "source": "buffaloairport.com",
  "dep": [
-  {
-   "type": "passenger",
-   "code": "WN",
-   "flight": "WN 2381",
-   "city": "Baltimore",
-   "gate": "16",
-   "sched": "2026-12-24T17:45:00Z",
-   "est": "2026-12-24T17:51:00Z",
-   "cancelled": false
-  },
   {
    "type": "passenger",
    "code": "DL",
@@ -59,7 +49,7 @@
    "city": "Chicago-O'Hare",
    "gate": "12",
    "sched": "2026-12-24T18:38:00Z",
-   "est": "2026-12-24T19:58:00Z",
+   "est": "2026-12-24T19:53:00Z",
    "cancelled": false
   },
   {
@@ -361,7 +351,7 @@
    "city": "Philadelphia",
    "gate": "4",
    "sched": "2026-12-24T20:11:00Z",
-   "est": "2026-12-24T19:50:00Z",
+   "est": "2026-12-24T19:51:00Z",
    "cancelled": false
   },
   {
@@ -371,7 +361,7 @@
    "city": "Nashville",
    "gate": "18",
    "sched": "2026-12-24T20:15:00Z",
-   "est": "2026-12-24T20:09:00Z",
+   "est": "2026-12-24T20:10:00Z",
    "cancelled": false
   },
   {
@@ -391,7 +381,7 @@
    "city": "Chicago-Midway",
    "gate": "16",
    "sched": "2026-12-24T21:00:00Z",
-   "est": "2026-12-24T20:59:00Z",
+   "est": "2026-12-24T21:00:00Z",
    "cancelled": false
   },
   {
@@ -431,7 +421,7 @@
    "city": "Chicago-O'Hare",
    "gate": "12",
    "sched": "2026-12-24T21:54:00Z",
-   "est": "2026-12-24T21:46:00Z",
+   "est": "2026-12-24T21:53:00Z",
    "cancelled": false
   },
   {
@@ -471,7 +461,7 @@
    "city": "Baltimore",
    "gate": "18",
    "sched": "2026-12-24T23:10:00Z",
-   "est": "2026-12-24T23:10:00Z",
+   "est": "2026-12-24T22:57:00Z",
    "cancelled": false
   },
   {
@@ -551,7 +541,7 @@
    "city": "Fort Myers",
    "gate": "7",
    "sched": "2026-12-25T01:22:00Z",
-   "est": "2026-12-25T01:38:00Z",
+   "est": "2026-12-25T01:43:00Z",
    "cancelled": false
   },
   {
