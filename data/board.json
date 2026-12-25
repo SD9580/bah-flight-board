@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T10:55:42Z",
+ "updated": "2026-12-25T11:09:00Z",
  "source": "buffaloairport.com",
  "dep": [
   {
@@ -79,7 +79,7 @@
    "city": "Charlotte",
    "gate": "5",
    "sched": "2026-12-25T11:01:00Z",
-   "est": "2026-12-25T11:30:00Z",
+   "est": "2026-12-25T11:06:00Z",
    "cancelled": false
   },
   {
@@ -863,6 +863,16 @@
    "sched": "2026-12-25T22:48:00Z",
    "est": "2026-12-25T22:48:00Z",
    "cancelled": true
+  },
+  {
+   "type": "passenger",
+   "code": "AA",
+   "flight": "AA 4474",
+   "city": "New York-LGA",
+   "gate": "1",
+   "sched": "2026-12-25T23:07:00Z",
+   "est": "2026-12-25T23:07:00Z",
+   "cancelled": false
   }
  ],
  "trains": [
@@ -885,9 +895,9 @@
    "live": true,
    "state": "enroute",
    "arr": "2026-12-25T13:53:00Z",
-   "miles": 178.38,
-   "mph": 66.4,
-   "posAt": "2026-12-25T10:53:09Z"
+   "miles": 166.57,
+   "mph": 79.0,
+   "posAt": "2026-12-25T11:05:09Z"
   },
   {
    "no": "64",
