@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T19:21:47Z",
+ "updated": "2026-12-25T19:35:05Z",
  "source": "buffaloairport.com",
  "dep": [
   {
@@ -19,7 +19,7 @@
    "city": "New York-LGA",
    "gate": "20",
    "sched": "2026-12-25T12:00:00Z",
-   "est": "2026-12-25T18:09:00Z",
+   "est": "2026-12-25T18:10:00Z",
    "cancelled": false
   },
   {
@@ -39,7 +39,7 @@
    "city": "Charlotte",
    "gate": "5",
    "sched": "2026-12-25T16:25:00Z",
-   "est": "2026-12-25T22:04:00Z",
+   "est": "2026-12-25T22:24:00Z",
    "cancelled": false
   },
   {
@@ -49,7 +49,7 @@
    "city": "New York-JFK",
    "gate": "9",
    "sched": "2026-12-25T17:05:00Z",
-   "est": "2026-12-25T19:30:00Z",
+   "est": "2026-12-25T19:01:00Z",
    "cancelled": false
   },
   {
@@ -69,7 +69,7 @@
    "city": "New York-JFK",
    "gate": "25",
    "sched": "2026-12-25T18:10:00Z",
-   "est": "2026-12-25T19:10:00Z",
+   "est": "2026-12-25T19:35:00Z",
    "cancelled": false
   },
   {
@@ -391,7 +391,7 @@
    "city": "Newark",
    "gate": "12",
    "sched": "2026-12-25T21:04:00Z",
-   "est": "2026-12-25T21:04:00Z",
+   "est": "2026-12-25T20:46:00Z",
    "cancelled": false
   },
   {
@@ -721,13 +721,13 @@
    "name": "Maple Leaf",
    "to": "Toronto",
    "sched": "2026-12-25T20:19:00Z",
-   "late": 16,
+   "late": 9,
    "live": true,
    "state": "enroute",
-   "arr": "2026-12-25T20:33:00Z",
-   "miles": 75.82,
-   "mph": 65.2,
-   "posAt": "2026-12-25T19:20:10Z"
+   "arr": "2026-12-25T20:26:00Z",
+   "miles": 62.88,
+   "mph": 78.9,
+   "posAt": "2026-12-25T19:32:10Z"
   },
   {
    "no": "281",
@@ -738,9 +738,9 @@
    "live": true,
    "state": "enroute",
    "arr": "2026-12-25T23:34:00Z",
-   "miles": 225.81,
-   "mph": 53.9,
-   "posAt": "2026-12-25T19:20:10Z"
+   "miles": 215.41,
+   "mph": 49.7,
+   "posAt": "2026-12-25T19:32:11Z"
   },
   {
    "no": "283",
@@ -751,9 +751,9 @@
    "live": true,
    "state": "enroute",
    "arr": "2026-12-26T02:21:00Z",
-   "miles": 266.76,
-   "mph": 60.7,
-   "posAt": "2026-12-25T19:20:10Z"
+   "miles": 262.38,
+   "mph": 36.5,
+   "posAt": "2026-12-25T19:32:10Z"
   },
   {
    "no": "49",
@@ -885,10 +885,8 @@
   }
  ],
  "weather": {
-  "temp": 28,
-  "desc": "Heavy Snow",
-  "at": "2026-12-25T18:35:00Z",
-  "wind": "W 20 mph",
-  "feels": 15
+  "temp": 30,
+  "desc": "Light Snow",
+  "at": "2026-12-25T19:15:00Z"
  }
 }
