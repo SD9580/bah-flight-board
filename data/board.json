@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T16:01:51Z",
+ "updated": "2026-12-25T16:15:10Z",
  "source": "buffaloairport.com",
  "dep": [
   {
@@ -54,6 +54,16 @@
   },
   {
    "type": "passenger",
+   "code": "DL",
+   "flight": "DL 4670",
+   "city": "New York-LGA",
+   "gate": "20",
+   "sched": "2026-12-25T12:00:00Z",
+   "est": "2026-12-25T17:00:00Z",
+   "cancelled": false
+  },
+  {
+   "type": "passenger",
    "code": "UA",
    "flight": "UA 1727",
    "city": "Denver",
@@ -64,22 +74,12 @@
   },
   {
    "type": "passenger",
-   "code": "WN",
-   "flight": "WN 1538",
-   "city": "Baltimore",
-   "gate": "16",
-   "sched": "2026-12-25T14:10:00Z",
-   "est": "2026-12-25T14:10:00Z",
-   "cancelled": true
-  },
-  {
-   "type": "passenger",
    "code": "AA",
    "flight": "AA 4404",
    "city": "New York-LGA",
    "gate": "2A",
    "sched": "2026-12-25T14:16:00Z",
-   "est": "2026-12-25T16:00:00Z",
+   "est": "2026-12-25T16:10:00Z",
    "cancelled": false
   },
   {
@@ -169,7 +169,7 @@
    "city": "Charlotte",
    "gate": "5",
    "sched": "2026-12-25T16:25:00Z",
-   "est": "2026-12-25T19:02:00Z",
+   "est": "2026-12-25T19:37:00Z",
    "cancelled": false
   },
   {
@@ -481,7 +481,7 @@
    "city": "Chicago-O'Hare",
    "gate": "6",
    "sched": "2026-12-25T15:17:00Z",
-   "est": "2026-12-25T17:02:00Z",
+   "est": "2026-12-25T18:11:00Z",
    "cancelled": false
   },
   {
@@ -491,7 +491,7 @@
    "city": "Charlotte",
    "gate": "5",
    "sched": "2026-12-25T15:40:00Z",
-   "est": "2026-12-25T18:39:00Z",
+   "est": "2026-12-25T19:07:00Z",
    "cancelled": false
   },
   {
@@ -511,8 +511,8 @@
    "city": "Philadelphia",
    "gate": "4",
    "sched": "2026-12-25T15:56:00Z",
-   "est": "2026-12-25T17:34:00Z",
-   "cancelled": false
+   "est": "2026-12-25T15:56:00Z",
+   "cancelled": true
   },
   {
    "type": "passenger",
@@ -571,7 +571,7 @@
    "city": "Chicago-O'Hare",
    "gate": "12",
    "sched": "2026-12-25T18:03:00Z",
-   "est": "2026-12-25T17:57:00Z",
+   "est": "2026-12-25T17:56:00Z",
    "cancelled": false
   },
   {
@@ -581,7 +581,7 @@
    "city": "Orlando",
    "gate": "7",
    "sched": "2026-12-25T18:04:00Z",
-   "est": "2026-12-25T17:50:00Z",
+   "est": "2026-12-25T17:44:00Z",
    "cancelled": false
   },
   {
@@ -923,6 +923,16 @@
    "sched": "2026-12-26T03:50:00Z",
    "est": "2026-12-26T03:50:00Z",
    "cancelled": false
+  },
+  {
+   "type": "passenger",
+   "code": "UA",
+   "flight": "UA 4186",
+   "city": "Newark",
+   "gate": "",
+   "sched": "2026-12-26T04:09:00Z",
+   "est": "2026-12-26T04:09:00Z",
+   "cancelled": false
   }
  ],
  "trains": [
@@ -935,9 +945,9 @@
    "live": true,
    "state": "enroute",
    "arr": "2026-12-25T17:36:00Z",
-   "miles": 22.06,
-   "mph": 0.0,
-   "posAt": "2026-12-25T15:59:10Z"
+   "miles": 21.75,
+   "mph": 9.4,
+   "posAt": "2026-12-25T16:10:41Z"
   },
   {
    "no": "63",
@@ -948,9 +958,9 @@
    "live": true,
    "state": "enroute",
    "arr": "2026-12-25T20:19:00Z",
-   "miles": 229.77,
-   "mph": 0.0,
-   "posAt": "2026-12-25T15:59:10Z"
+   "miles": 225.53,
+   "mph": 61.1,
+   "posAt": "2026-12-25T16:11:10Z"
   },
   {
    "no": "281",
@@ -961,9 +971,9 @@
    "live": true,
    "state": "enroute",
    "arr": "2026-12-25T23:34:00Z",
-   "miles": 276.93,
-   "mph": 67.9,
-   "posAt": "2026-12-25T15:59:10Z"
+   "miles": 270.71,
+   "mph": 68.0,
+   "posAt": "2026-12-25T16:11:10Z"
   },
   {
    "no": "283",
