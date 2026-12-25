@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T22:01:49Z",
+ "updated": "2026-12-25T22:15:06Z",
  "source": "buffaloairport.com",
  "dep": [
   {
@@ -27,7 +27,7 @@
    "code": "AA",
    "flight": "AA 1203",
    "city": "Charlotte",
-   "gate": "5",
+   "gate": "B10",
    "sched": "2026-12-25T16:25:00Z",
    "est": "2026-12-25T21:09:00Z",
    "cancelled": false
@@ -69,7 +69,7 @@
    "city": "Newark",
    "gate": "10",
    "sched": "2026-12-25T21:47:00Z",
-   "est": "2026-12-25T22:15:00Z",
+   "est": "2026-12-25T22:01:00Z",
    "cancelled": false
   },
   {
@@ -181,6 +181,16 @@
    "sched": "2026-12-26T10:00:00Z",
    "est": "2026-12-26T15:58:00Z",
    "cancelled": false
+  },
+  {
+   "type": "passenger",
+   "code": "WN",
+   "flight": "WN 1316",
+   "city": "Denver",
+   "gate": "21",
+   "sched": "2026-12-26T10:10:00Z",
+   "est": "2026-12-26T10:10:00Z",
+   "cancelled": false
   }
  ],
  "arr": [
@@ -193,16 +203,6 @@
    "sched": "2026-12-25T15:40:00Z",
    "est": "2026-12-25T21:39:00Z",
    "cancelled": false
-  },
-  {
-   "type": "passenger",
-   "code": "WN",
-   "flight": "WN 498",
-   "city": "Nashville",
-   "gate": "18",
-   "sched": "2026-12-25T20:15:00Z",
-   "est": "2026-12-25T20:15:00Z",
-   "cancelled": true
   },
   {
    "type": "passenger",
@@ -555,9 +555,9 @@
    "live": true,
    "state": "enroute",
    "arr": "2026-12-25T23:34:00Z",
-   "miles": 86.36,
-   "mph": 66.9,
-   "posAt": "2026-12-25T21:59:11Z"
+   "miles": 74.74,
+   "mph": 70.2,
+   "posAt": "2026-12-25T22:11:13Z"
   },
   {
    "no": "283",
@@ -568,9 +568,9 @@
    "live": true,
    "state": "enroute",
    "arr": "2026-12-26T02:21:00Z",
-   "miles": 225.71,
-   "mph": 65.5,
-   "posAt": "2026-12-25T21:59:11Z"
+   "miles": 214.73,
+   "mph": 56.5,
+   "posAt": "2026-12-25T22:11:12Z"
   },
   {
    "no": "49",
@@ -581,9 +581,9 @@
    "live": true,
    "state": "enroute",
    "arr": "2026-12-26T05:29:00Z",
-   "miles": 260.67,
-   "mph": 75.2,
-   "posAt": "2026-12-25T21:55:41Z"
+   "miles": 258.29,
+   "mph": 0.0,
+   "posAt": "2026-12-25T22:10:40Z"
   },
   {
    "no": "280",
@@ -714,8 +714,8 @@
  ],
  "weather": {
   "temp": 27,
-  "desc": "Light Snow and Fog/Mist",
-  "at": "2026-12-25T21:30:00Z",
+  "desc": "Light Snow",
+  "at": "2026-12-25T21:50:00Z",
   "wind": "W 16 mph",
   "feels": 14
  }
