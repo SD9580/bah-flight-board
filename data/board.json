@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T03:09:10Z",
+ "updated": "2026-12-25T03:22:30Z",
  "source": "buffaloairport.com",
  "dep": [
   {
@@ -39,7 +39,7 @@
    "city": "Chicago-Midway",
    "gate": "18",
    "sched": "2026-12-25T03:35:00Z",
-   "est": "2026-12-25T03:35:00Z",
+   "est": "2026-12-25T03:21:00Z",
    "cancelled": false
   },
   {
@@ -321,6 +321,16 @@
    "sched": "2026-12-25T14:47:00Z",
    "est": "2026-12-25T14:47:00Z",
    "cancelled": true
+  },
+  {
+   "type": "passenger",
+   "code": "UA",
+   "flight": "UA 4935",
+   "city": "DC-Dulles",
+   "gate": "",
+   "sched": "2026-12-25T15:20:00Z",
+   "est": "2026-12-25T15:20:00Z",
+   "cancelled": false
   }
  ],
  "arr": [
@@ -343,16 +353,6 @@
    "sched": "2026-12-25T00:13:00Z",
    "est": "2026-12-25T02:07:00Z",
    "cancelled": false
-  },
-  {
-   "type": "passenger",
-   "code": "B6",
-   "flight": "B6 2050",
-   "city": "Fort Myers",
-   "gate": "7",
-   "sched": "2026-12-25T01:22:00Z",
-   "est": "2026-12-25T01:22:00Z",
-   "cancelled": true
   },
   {
    "type": "passenger",
@@ -381,7 +381,7 @@
    "city": "Chicago-O'Hare",
    "gate": "10",
    "sched": "2026-12-25T01:47:00Z",
-   "est": "2026-12-25T04:36:00Z",
+   "est": "2026-12-25T04:51:00Z",
    "cancelled": false
   },
   {
@@ -471,7 +471,7 @@
    "city": "Philadelphia",
    "gate": "6",
    "sched": "2026-12-25T03:57:00Z",
-   "est": "2026-12-25T03:45:00Z",
+   "est": "2026-12-25T03:43:00Z",
    "cancelled": false
   },
   {
@@ -593,19 +593,19 @@
    "sched": "2026-12-25T15:09:00Z",
    "est": "2026-12-25T15:09:00Z",
    "cancelled": true
+  },
+  {
+   "type": "passenger",
+   "code": "AA",
+   "flight": "AA 4969",
+   "city": "Chicago-O'Hare",
+   "gate": "6",
+   "sched": "2026-12-25T15:17:00Z",
+   "est": "2026-12-25T15:17:00Z",
+   "cancelled": false
   }
  ],
  "trains": [
-  {
-   "no": "283",
-   "name": "Empire Service",
-   "to": "Niagara Falls",
-   "sched": "2026-12-25T02:21:00Z",
-   "late": 43,
-   "live": true,
-   "state": "departed",
-   "arr": "2026-12-25T03:01:00Z"
-  },
   {
    "no": "49",
    "name": "Lake Shore Limited",
@@ -617,7 +617,7 @@
    "arr": "2026-12-25T05:29:00Z",
    "miles": 129.8,
    "mph": 0.0,
-   "posAt": "2026-12-25T03:08:11Z"
+   "posAt": "2026-12-25T03:20:11Z"
   },
   {
    "no": "280",
@@ -763,8 +763,10 @@
   }
  ],
  "weather": {
-  "temp": 36,
+  "temp": 34,
   "desc": "Light Snow",
-  "at": "2026-12-25T02:50:00Z"
+  "at": "2026-12-25T03:00:00Z",
+  "wind": "W 20 mph",
+  "feels": 22
  }
 }
