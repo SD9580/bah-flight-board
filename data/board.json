@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T11:09:00Z",
+ "updated": "2026-12-25T11:22:19Z",
  "source": "buffaloairport.com",
  "dep": [
   {
@@ -89,7 +89,7 @@
    "city": "Atlanta",
    "gate": "22",
    "sched": "2026-12-25T11:15:00Z",
-   "est": "2026-12-25T11:15:00Z",
+   "est": "2026-12-25T11:20:00Z",
    "cancelled": false
   },
   {
@@ -873,6 +873,16 @@
    "sched": "2026-12-25T23:07:00Z",
    "est": "2026-12-25T23:07:00Z",
    "cancelled": false
+  },
+  {
+   "type": "passenger",
+   "code": "WN",
+   "flight": "WN 383",
+   "city": "Baltimore",
+   "gate": "",
+   "sched": "2026-12-25T23:10:00Z",
+   "est": "2026-12-25T23:10:00Z",
+   "cancelled": true
   }
  ],
  "trains": [
@@ -895,9 +905,9 @@
    "live": true,
    "state": "enroute",
    "arr": "2026-12-25T13:53:00Z",
-   "miles": 166.57,
-   "mph": 79.0,
-   "posAt": "2026-12-25T11:05:09Z"
+   "miles": 147.83,
+   "mph": 78.9,
+   "posAt": "2026-12-25T11:20:09Z"
   },
   {
    "no": "64",
