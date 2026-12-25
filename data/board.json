@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T10:02:05Z",
+ "updated": "2026-12-25T10:15:21Z",
  "source": "buffaloairport.com",
  "dep": [
   {
@@ -19,7 +19,7 @@
    "city": "Miami",
    "gate": "3",
    "sched": "2026-12-25T10:00:00Z",
-   "est": "2026-12-25T10:00:00Z",
+   "est": "2026-12-25T10:06:00Z",
    "cancelled": false
   },
   {
@@ -481,6 +481,16 @@
    "sched": "2026-12-25T22:00:00Z",
    "est": "2026-12-25T22:00:00Z",
    "cancelled": true
+  },
+  {
+   "type": "passenger",
+   "code": "WN",
+   "flight": "WN 298",
+   "city": "Orlando",
+   "gate": "18",
+   "sched": "2026-12-25T22:10:00Z",
+   "est": "2026-12-25T22:10:00Z",
+   "cancelled": true
   }
  ],
  "arr": [
@@ -783,6 +793,26 @@
    "sched": "2026-12-25T21:52:00Z",
    "est": "2026-12-25T21:52:00Z",
    "cancelled": false
+  },
+  {
+   "type": "passenger",
+   "code": "AA",
+   "flight": "AA 5317",
+   "city": "Philadelphia",
+   "gate": "2A",
+   "sched": "2026-12-25T22:08:00Z",
+   "est": "2026-12-25T22:08:00Z",
+   "cancelled": false
+  },
+  {
+   "type": "passenger",
+   "code": "DL",
+   "flight": "DL 4642",
+   "city": "Detroit",
+   "gate": "23",
+   "sched": "2026-12-25T22:12:00Z",
+   "est": "2026-12-25T22:12:00Z",
+   "cancelled": false
   }
  ],
  "trains": [
@@ -805,9 +835,9 @@
    "live": true,
    "state": "enroute",
    "arr": "2026-12-25T13:53:00Z",
-   "miles": 202.63,
-   "mph": 0.0,
-   "posAt": "2026-12-25T09:58:39Z"
+   "miles": 195.54,
+   "mph": 70.5,
+   "posAt": "2026-12-25T10:10:39Z"
   },
   {
    "no": "64",
@@ -964,9 +994,9 @@
  ],
  "weather": {
   "temp": 29,
-  "desc": "Windy",
-  "at": "2026-12-25T09:21:00Z",
-  "wind": "W 20 mph",
-  "feels": 16
+  "desc": "Light Snow",
+  "at": "2026-12-25T09:30:00Z",
+  "wind": "W 11 mph",
+  "feels": 19
  }
 }
