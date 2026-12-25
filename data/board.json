@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T20:55:12Z",
+ "updated": "2026-12-25T21:08:40Z",
  "source": "buffaloairport.com",
  "dep": [
   {
@@ -54,16 +54,6 @@
   },
   {
    "type": "passenger",
-   "code": "WN",
-   "flight": "WN 726",
-   "city": "Chicago-Midway",
-   "gate": "18",
-   "sched": "2026-12-25T19:00:00Z",
-   "est": "2026-12-25T19:00:00Z",
-   "cancelled": true
-  },
-  {
-   "type": "passenger",
    "code": "DL",
    "flight": "DL 1384",
    "city": "Atlanta",
@@ -87,9 +77,9 @@
    "code": "UA",
    "flight": "UA 4291",
    "city": "DC-Dulles",
-   "gate": "14",
+   "gate": "",
    "sched": "2026-12-25T19:50:00Z",
-   "est": "2026-12-25T21:05:00Z",
+   "est": "2026-12-25T19:50:00Z",
    "cancelled": false
   },
   {
@@ -223,16 +213,6 @@
    "sched": "2026-12-25T15:40:00Z",
    "est": "2026-12-25T21:39:00Z",
    "cancelled": false
-  },
-  {
-   "type": "passenger",
-   "code": "WN",
-   "flight": "WN 818",
-   "city": "Tampa",
-   "gate": "16",
-   "sched": "2026-12-25T19:00:00Z",
-   "est": "2026-12-25T19:00:00Z",
-   "cancelled": true
   },
   {
    "type": "passenger",
@@ -471,7 +451,7 @@
    "city": "Denver",
    "gate": "15",
    "sched": "2026-12-26T01:50:00Z",
-   "est": "2026-12-26T01:37:00Z",
+   "est": "2026-12-26T01:38:00Z",
    "cancelled": false
   },
   {
@@ -615,9 +595,9 @@
    "live": true,
    "state": "enroute",
    "arr": "2026-12-25T23:34:00Z",
-   "miles": 143.73,
-   "mph": 77.9,
-   "posAt": "2026-12-25T20:53:11Z"
+   "miles": 132.49,
+   "mph": 59.4,
+   "posAt": "2026-12-25T21:05:11Z"
   },
   {
    "no": "283",
@@ -630,7 +610,7 @@
    "arr": "2026-12-26T02:21:00Z",
    "miles": 253.44,
    "mph": 0.0,
-   "posAt": "2026-12-25T20:53:10Z"
+   "posAt": "2026-12-25T21:05:10Z"
   },
   {
    "no": "49",
@@ -641,9 +621,9 @@
    "live": true,
    "state": "enroute",
    "arr": "2026-12-26T05:29:00Z",
-   "miles": 284.56,
-   "mph": 59.5,
-   "posAt": "2026-12-25T20:50:40Z"
+   "miles": 283.06,
+   "mph": 56.1,
+   "posAt": "2026-12-25T21:02:10Z"
   },
   {
    "no": "280",
@@ -775,6 +755,6 @@
  "weather": {
   "temp": 30,
   "desc": "Snow",
-  "at": "2026-12-25T20:30:00Z"
+  "at": "2026-12-25T20:40:00Z"
  }
 }
