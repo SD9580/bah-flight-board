@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T17:21:58Z",
+ "updated": "2026-12-25T17:35:16Z",
  "source": "buffaloairport.com",
  "dep": [
   {
@@ -25,21 +25,11 @@
   {
    "type": "passenger",
    "code": "AA",
-   "flight": "AA 4788",
-   "city": "Boston",
-   "gate": "4",
-   "sched": "2026-12-25T12:00:00Z",
-   "est": "2026-12-25T15:34:00Z",
-   "cancelled": false
-  },
-  {
-   "type": "passenger",
-   "code": "AA",
    "flight": "AA 5294",
    "city": "Philadelphia",
    "gate": "6",
    "sched": "2026-12-25T12:00:00Z",
-   "est": "2026-12-25T17:17:00Z",
+   "est": "2026-12-25T17:32:00Z",
    "cancelled": false
   },
   {
@@ -257,7 +247,7 @@
    "code": "UA",
    "flight": "UA 4291",
    "city": "DC-Dulles",
-   "gate": "",
+   "gate": "10",
    "sched": "2026-12-25T19:50:00Z",
    "est": "2026-12-25T19:50:00Z",
    "cancelled": false
@@ -277,7 +267,7 @@
    "code": "UA",
    "flight": "UA 4418",
    "city": "Newark",
-   "gate": "",
+   "gate": "12",
    "sched": "2026-12-25T21:47:00Z",
    "est": "2026-12-25T21:47:00Z",
    "cancelled": false
@@ -307,7 +297,7 @@
    "code": "UA",
    "flight": "UA 4494",
    "city": "Chicago-O'Hare",
-   "gate": "",
+   "gate": "12",
    "sched": "2026-12-25T22:35:00Z",
    "est": "2026-12-25T22:35:00Z",
    "cancelled": false
@@ -357,7 +347,7 @@
    "code": "UA",
    "flight": "UA 4270",
    "city": "DC-Dulles",
-   "gate": "",
+   "gate": "12",
    "sched": "2026-12-26T00:52:00Z",
    "est": "2026-12-26T00:52:00Z",
    "cancelled": false
@@ -386,16 +376,6 @@
  "arr": [
   {
    "type": "passenger",
-   "code": "UA",
-   "flight": "UA 310",
-   "city": "Denver",
-   "gate": "14",
-   "sched": "2026-12-25T03:45:00Z",
-   "est": "2026-12-25T15:29:00Z",
-   "cancelled": false
-  },
-  {
-   "type": "passenger",
    "code": "AA",
    "flight": "AA 4969",
    "city": "Chicago-O'Hare",
@@ -411,7 +391,7 @@
    "city": "Charlotte",
    "gate": "5",
    "sched": "2026-12-25T15:40:00Z",
-   "est": "2026-12-25T19:10:00Z",
+   "est": "2026-12-25T19:18:00Z",
    "cancelled": false
   },
   {
@@ -491,7 +471,7 @@
    "city": "Chicago-O'Hare",
    "gate": "10",
    "sched": "2026-12-25T18:03:00Z",
-   "est": "2026-12-25T17:48:00Z",
+   "est": "2026-12-25T17:52:00Z",
    "cancelled": false
   },
   {
@@ -529,7 +509,7 @@
    "code": "UA",
    "flight": "UA 4335",
    "city": "DC-Dulles",
-   "gate": "",
+   "gate": "10",
    "sched": "2026-12-25T19:15:00Z",
    "est": "2026-12-25T19:15:00Z",
    "cancelled": false
@@ -569,7 +549,7 @@
    "code": "UA",
    "flight": "UA 4459",
    "city": "Newark",
-   "gate": "",
+   "gate": "12",
    "sched": "2026-12-25T21:04:00Z",
    "est": "2026-12-25T21:04:00Z",
    "cancelled": false
@@ -599,7 +579,7 @@
    "code": "UA",
    "flight": "UA 4590",
    "city": "Chicago-O'Hare",
-   "gate": "",
+   "gate": "12",
    "sched": "2026-12-25T21:52:00Z",
    "est": "2026-12-25T21:52:00Z",
    "cancelled": false
@@ -699,7 +679,7 @@
    "code": "UA",
    "flight": "UA 4823",
    "city": "DC-Dulles",
-   "gate": "",
+   "gate": "12",
    "sched": "2026-12-26T00:05:00Z",
    "est": "2026-12-26T00:05:00Z",
    "cancelled": false
@@ -749,7 +729,7 @@
    "code": "UA",
    "flight": "UA 6043",
    "city": "Chicago-O'Hare",
-   "gate": "",
+   "gate": "10",
    "sched": "2026-12-26T01:47:00Z",
    "est": "2026-12-26T01:47:00Z",
    "cancelled": false
@@ -801,7 +781,7 @@
    "city": "Orlando",
    "gate": "",
    "sched": "2026-12-26T03:25:00Z",
-   "est": "2026-12-26T03:28:00Z",
+   "est": "2026-12-26T03:34:00Z",
    "cancelled": false
   },
   {
@@ -901,13 +881,13 @@
    "name": "Maple Leaf",
    "to": "New York",
    "sched": "2026-12-25T17:40:00Z",
-   "late": 9,
+   "late": 11,
    "live": true,
    "state": "enroute",
-   "arr": "2026-12-25T17:47:00Z",
-   "miles": 9.18,
-   "mph": 41.7,
-   "posAt": "2026-12-25T17:29:10Z"
+   "arr": "2026-12-25T17:49:00Z",
+   "miles": 8.82,
+   "mph": 41.6,
+   "posAt": "2026-12-25T17:32:11Z"
   },
   {
    "no": "63",
@@ -918,9 +898,9 @@
    "live": true,
    "state": "enroute",
    "arr": "2026-12-25T20:19:00Z",
-   "miles": 166.71,
-   "mph": 9.2,
-   "posAt": "2026-12-25T17:29:10Z"
+   "miles": 166.67,
+   "mph": 5.6,
+   "posAt": "2026-12-25T17:32:12Z"
   },
   {
    "no": "281",
@@ -931,9 +911,9 @@
    "live": true,
    "state": "enroute",
    "arr": "2026-12-25T23:34:00Z",
-   "miles": 254.37,
-   "mph": 39.3,
-   "posAt": "2026-12-25T17:29:10Z"
+   "miles": 254.73,
+   "mph": 0.0,
+   "posAt": "2026-12-25T17:32:10Z"
   },
   {
    "no": "283",
@@ -1069,7 +1049,7 @@
  "weather": {
   "temp": 27,
   "desc": "Light Snow",
-  "at": "2026-12-25T16:55:00Z",
+  "at": "2026-12-25T17:15:00Z",
   "wind": "W 21 mph",
   "feels": 13
  }
