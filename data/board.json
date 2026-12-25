@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T07:35:45Z",
+ "updated": "2026-12-25T07:49:01Z",
  "source": "buffaloairport.com",
  "dep": [
   {
@@ -451,6 +451,16 @@
    "sched": "2026-12-25T19:20:00Z",
    "est": "2026-12-25T19:20:00Z",
    "cancelled": false
+  },
+  {
+   "type": "passenger",
+   "code": "WN",
+   "flight": "WN 818",
+   "city": "Denver",
+   "gate": "16",
+   "sched": "2026-12-25T19:45:00Z",
+   "est": "2026-12-25T19:45:00Z",
+   "cancelled": true
   }
  ],
  "arr": [
@@ -711,9 +721,9 @@
    "live": true,
    "state": "enroute",
    "arr": "2026-12-25T13:53:00Z",
-   "miles": 261.56,
-   "mph": 12.4,
-   "posAt": "2026-12-25T07:31:43Z"
+   "miles": 261.22,
+   "mph": 0.0,
+   "posAt": "2026-12-25T07:46:39Z"
   },
   {
    "no": "64",
