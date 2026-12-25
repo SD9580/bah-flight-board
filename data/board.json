@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T03:49:06Z",
+ "updated": "2026-12-25T04:02:23Z",
  "source": "buffaloairport.com",
  "dep": [
   {
@@ -49,7 +49,7 @@
    "city": "Chicago-O'Hare",
    "gate": "10",
    "sched": "2026-12-25T04:00:00Z",
-   "est": "2026-12-25T04:51:00Z",
+   "est": "2026-12-25T04:59:00Z",
    "cancelled": false
   },
   {
@@ -69,7 +69,7 @@
    "city": "Baltimore",
    "gate": "18",
    "sched": "2026-12-25T05:00:00Z",
-   "est": "2026-12-25T05:13:00Z",
+   "est": "2026-12-25T05:16:00Z",
    "cancelled": false
   },
   {
@@ -341,6 +341,26 @@
    "sched": "2026-12-25T15:42:00Z",
    "est": "2026-12-25T15:42:00Z",
    "cancelled": false
+  },
+  {
+   "type": "passenger",
+   "code": "B6",
+   "flight": "B6 716",
+   "city": "Boston",
+   "gate": "7",
+   "sched": "2026-12-25T15:50:00Z",
+   "est": "2026-12-25T15:50:00Z",
+   "cancelled": true
+  },
+  {
+   "type": "passenger",
+   "code": "B6",
+   "flight": "B6 2085",
+   "city": "Fort Lauderdale",
+   "gate": "8",
+   "sched": "2026-12-25T16:00:00Z",
+   "est": "2026-12-25T16:00:00Z",
+   "cancelled": true
   }
  ],
  "arr": [
@@ -367,26 +387,6 @@
   {
    "type": "passenger",
    "code": "WN",
-   "flight": "WN 988",
-   "city": "Denver",
-   "gate": "16",
-   "sched": "2026-12-25T01:50:00Z",
-   "est": "2026-12-25T01:35:00Z",
-   "cancelled": false
-  },
-  {
-   "type": "passenger",
-   "code": "WN",
-   "flight": "WN 2042",
-   "city": "Chicago-Midway",
-   "gate": "18",
-   "sched": "2026-12-25T01:55:00Z",
-   "est": "2026-12-25T01:38:00Z",
-   "cancelled": false
-  },
-  {
-   "type": "passenger",
-   "code": "WN",
    "flight": "WN 4310",
    "city": "Baltimore",
    "gate": "18",
@@ -401,7 +401,7 @@
    "city": "Orlando",
    "gate": "18",
    "sched": "2026-12-25T03:25:00Z",
-   "est": "2026-12-25T04:43:00Z",
+   "est": "2026-12-25T04:46:00Z",
    "cancelled": false
   },
   {
@@ -461,7 +461,7 @@
    "city": "Newark",
    "gate": "12",
    "sched": "2026-12-25T04:09:00Z",
-   "est": "2026-12-25T04:19:00Z",
+   "est": "2026-12-25T04:23:00Z",
    "cancelled": false
   },
   {
@@ -491,7 +491,7 @@
    "city": "Atlanta",
    "gate": "22",
    "sched": "2026-12-25T04:55:00Z",
-   "est": "2026-12-25T04:22:00Z",
+   "est": "2026-12-25T04:19:00Z",
    "cancelled": false
   },
   {
@@ -603,6 +603,16 @@
    "sched": "2026-12-25T15:40:00Z",
    "est": "2026-12-25T15:40:00Z",
    "cancelled": true
+  },
+  {
+   "type": "passenger",
+   "code": "AA",
+   "flight": "AA 5868",
+   "city": "Philadelphia",
+   "gate": "4",
+   "sched": "2026-12-25T15:56:00Z",
+   "est": "2026-12-25T15:56:00Z",
+   "cancelled": false
   }
  ],
  "trains": [
@@ -611,13 +621,13 @@
    "name": "Lake Shore Limited",
    "to": "Chicago",
    "sched": "2026-12-25T05:39:00Z",
-   "late": 7,
+   "late": 6,
    "live": true,
    "state": "enroute",
-   "arr": "2026-12-25T05:42:00Z",
-   "miles": 113.28,
-   "mph": 76.9,
-   "posAt": "2026-12-25T03:44:10Z"
+   "arr": "2026-12-25T05:41:00Z",
+   "miles": 100.68,
+   "mph": 50.9,
+   "posAt": "2026-12-25T03:59:10Z"
   },
   {
    "no": "280",
@@ -644,9 +654,9 @@
    "live": true,
    "state": "enroute",
    "arr": "2026-12-25T13:53:00Z",
-   "miles": 460.39,
-   "mph": 19.2,
-   "posAt": "2026-12-25T03:44:14Z"
+   "miles": 457.62,
+   "mph": 29.5,
+   "posAt": "2026-12-25T03:59:10Z"
   },
   {
    "no": "64",
