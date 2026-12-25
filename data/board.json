@@ -1,26 +1,16 @@
 {
- "updated": "2026-12-25T05:22:06Z",
+ "updated": "2026-12-25T05:35:22Z",
  "source": "buffaloairport.com",
  "dep": [
-  {
-   "type": "passenger",
-   "code": "WN",
-   "flight": "WN 8507",
-   "city": "Chicago-Midway",
-   "gate": "18",
-   "sched": "2026-12-25T03:35:00Z",
-   "est": "2026-12-25T03:21:00Z",
-   "cancelled": false
-  },
   {
    "type": "passenger",
    "code": "UA",
    "flight": "UA 6090",
    "city": "Chicago-O'Hare",
-   "gate": "10",
+   "gate": "",
    "sched": "2026-12-25T04:00:00Z",
-   "est": "2026-12-25T04:00:00Z",
-   "cancelled": true
+   "est": "2026-12-25T16:15:00Z",
+   "cancelled": false
   },
   {
    "type": "passenger",
@@ -29,7 +19,7 @@
    "city": "Tampa",
    "gate": "16",
    "sched": "2026-12-25T04:25:00Z",
-   "est": "2026-12-25T05:21:00Z",
+   "est": "2026-12-25T05:26:00Z",
    "cancelled": false
   },
   {
@@ -39,7 +29,7 @@
    "city": "Baltimore",
    "gate": "18",
    "sched": "2026-12-25T05:00:00Z",
-   "est": "2026-12-25T05:19:00Z",
+   "est": "2026-12-25T05:30:00Z",
    "cancelled": false
   },
   {
