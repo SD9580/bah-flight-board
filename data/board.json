@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T14:42:04Z",
+ "updated": "2026-12-25T14:55:21Z",
  "source": "buffaloairport.com",
  "dep": [
   {
@@ -99,7 +99,7 @@
    "city": "New York-LGA",
    "gate": "2A",
    "sched": "2026-12-25T14:16:00Z",
-   "est": "2026-12-25T14:40:00Z",
+   "est": "2026-12-25T14:50:00Z",
    "cancelled": false
   },
   {
@@ -531,7 +531,7 @@
    "city": "Charlotte",
    "gate": "5",
    "sched": "2026-12-25T15:40:00Z",
-   "est": "2026-12-25T17:13:00Z",
+   "est": "2026-12-25T17:17:00Z",
    "cancelled": false
   },
   {
@@ -571,7 +571,7 @@
    "city": "DC-Reagan",
    "gate": "4",
    "sched": "2026-12-25T16:42:00Z",
-   "est": "2026-12-25T17:12:00Z",
+   "est": "2026-12-25T16:56:00Z",
    "cancelled": false
   },
   {
@@ -893,6 +893,16 @@
    "sched": "2026-12-26T01:55:00Z",
    "est": "2026-12-26T01:55:00Z",
    "cancelled": false
+  },
+  {
+   "type": "passenger",
+   "code": "B6",
+   "flight": "B6 634",
+   "city": "San Juan",
+   "gate": "7",
+   "sched": "2026-12-26T02:47:00Z",
+   "est": "2026-12-26T03:12:00Z",
+   "cancelled": false
   }
  ],
  "trains": [
@@ -905,9 +915,9 @@
    "live": true,
    "state": "enroute",
    "arr": "2026-12-25T17:36:00Z",
-   "miles": 58.48,
-   "mph": 28.8,
-   "posAt": "2026-12-25T14:26:10Z"
+   "miles": 41.98,
+   "mph": 61.0,
+   "posAt": "2026-12-25T14:53:10Z"
   },
   {
    "no": "63",
@@ -918,9 +928,9 @@
    "live": true,
    "state": "enroute",
    "arr": "2026-12-25T20:19:00Z",
-   "miles": 255.21,
-   "mph": 68.1,
-   "posAt": "2026-12-25T14:26:10Z"
+   "miles": 253.46,
+   "mph": 0.0,
+   "posAt": "2026-12-25T14:53:10Z"
   },
   {
    "no": "281",
@@ -1064,8 +1074,8 @@
   }
  ],
  "weather": {
-  "temp": 28,
-  "desc": "Heavy Snow",
-  "at": "2026-12-25T13:50:00Z"
+  "temp": 30,
+  "desc": "Light Snow",
+  "at": "2026-12-25T14:40:00Z"
  }
 }
