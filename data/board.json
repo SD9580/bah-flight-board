@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T22:15:06Z",
+ "updated": "2026-12-25T22:28:23Z",
  "source": "buffaloairport.com",
  "dep": [
   {
@@ -39,7 +39,7 @@
    "city": "New York-JFK",
    "gate": "9",
    "sched": "2026-12-25T17:05:00Z",
-   "est": "2026-12-25T21:15:00Z",
+   "est": "2026-12-25T21:35:00Z",
    "cancelled": false
   },
   {
@@ -167,7 +167,7 @@
    "code": "B6",
    "flight": "B6 491",
    "city": "Los Angeles",
-   "gate": "8",
+   "gate": "11",
    "sched": "2026-12-26T01:05:00Z",
    "est": "2026-12-26T01:05:00Z",
    "cancelled": false
@@ -341,7 +341,7 @@
    "city": "New York-JFK",
    "gate": "7",
    "sched": "2026-12-25T23:58:00Z",
-   "est": "2026-12-25T23:51:00Z",
+   "est": "2026-12-25T23:52:00Z",
    "cancelled": false
   },
   {
@@ -359,9 +359,9 @@
    "code": "B6",
    "flight": "B6 415",
    "city": "Boston",
-   "gate": "8",
+   "gate": "11",
    "sched": "2026-12-26T00:12:00Z",
-   "est": "2026-12-26T00:09:00Z",
+   "est": "2026-12-26T00:02:00Z",
    "cancelled": false
   },
   {
@@ -555,9 +555,9 @@
    "live": true,
    "state": "enroute",
    "arr": "2026-12-25T23:34:00Z",
-   "miles": 74.74,
-   "mph": 70.2,
-   "posAt": "2026-12-25T22:11:13Z"
+   "miles": 62.13,
+   "mph": 74.0,
+   "posAt": "2026-12-25T22:23:11Z"
   },
   {
    "no": "283",
@@ -568,9 +568,9 @@
    "live": true,
    "state": "enroute",
    "arr": "2026-12-26T02:21:00Z",
-   "miles": 214.73,
-   "mph": 56.5,
-   "posAt": "2026-12-25T22:11:12Z"
+   "miles": 204.41,
+   "mph": 76.8,
+   "posAt": "2026-12-25T22:23:11Z"
   },
   {
    "no": "49",
@@ -581,9 +581,9 @@
    "live": true,
    "state": "enroute",
    "arr": "2026-12-26T05:29:00Z",
-   "miles": 258.29,
-   "mph": 0.0,
-   "posAt": "2026-12-25T22:10:40Z"
+   "miles": 256.24,
+   "mph": 68.3,
+   "posAt": "2026-12-25T22:20:40Z"
   },
   {
    "no": "280",
@@ -715,7 +715,7 @@
  "weather": {
   "temp": 27,
   "desc": "Light Snow",
-  "at": "2026-12-25T21:50:00Z",
+  "at": "2026-12-25T22:05:00Z",
   "wind": "W 16 mph",
   "feels": 14
  }
