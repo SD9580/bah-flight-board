@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T07:22:26Z",
+ "updated": "2026-12-25T07:35:45Z",
  "source": "buffaloairport.com",
  "dep": [
   {
@@ -10,16 +10,6 @@
    "gate": "",
    "sched": "2026-12-25T04:00:00Z",
    "est": "2026-12-25T16:15:00Z",
-   "cancelled": false
-  },
-  {
-   "type": "passenger",
-   "code": "WN",
-   "flight": "WN 8508",
-   "city": "Tampa",
-   "gate": "16",
-   "sched": "2026-12-25T04:25:00Z",
-   "est": "2026-12-25T05:26:00Z",
    "cancelled": false
   },
   {
@@ -721,9 +711,9 @@
    "live": true,
    "state": "enroute",
    "arr": "2026-12-25T13:53:00Z",
-   "miles": 271.11,
-   "mph": 76.4,
-   "posAt": "2026-12-25T07:20:09Z"
+   "miles": 261.56,
+   "mph": 12.4,
+   "posAt": "2026-12-25T07:31:43Z"
   },
   {
    "no": "64",
