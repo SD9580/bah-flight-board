@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T20:41:54Z",
+ "updated": "2026-12-25T20:55:12Z",
  "source": "buffaloairport.com",
  "dep": [
   {
@@ -9,7 +9,7 @@
    "city": "Newark",
    "gate": "12",
    "sched": "2026-12-25T10:30:00Z",
-   "est": "2026-12-25T20:45:00Z",
+   "est": "2026-12-25T20:46:00Z",
    "cancelled": false
   },
   {
@@ -19,7 +19,7 @@
    "city": "New York-LGA",
    "gate": "20",
    "sched": "2026-12-25T12:00:00Z",
-   "est": "2026-12-25T20:50:00Z",
+   "est": "2026-12-25T20:53:00Z",
    "cancelled": false
   },
   {
@@ -39,7 +39,7 @@
    "city": "New York-JFK",
    "gate": "9",
    "sched": "2026-12-25T17:05:00Z",
-   "est": "2026-12-25T20:45:00Z",
+   "est": "2026-12-25T21:15:00Z",
    "cancelled": false
   },
   {
@@ -50,26 +50,6 @@
    "gate": "25",
    "sched": "2026-12-25T18:10:00Z",
    "est": "2026-12-25T20:38:00Z",
-   "cancelled": false
-  },
-  {
-   "type": "passenger",
-   "code": "UA",
-   "flight": "UA 4735",
-   "city": "Chicago-O'Hare",
-   "gate": "10",
-   "sched": "2026-12-25T18:38:00Z",
-   "est": "2026-12-25T18:54:00Z",
-   "cancelled": false
-  },
-  {
-   "type": "passenger",
-   "code": "B6",
-   "flight": "B6 1085",
-   "city": "Orlando",
-   "gate": "11",
-   "sched": "2026-12-25T18:55:00Z",
-   "est": "2026-12-25T18:55:00Z",
    "cancelled": false
   },
   {
@@ -109,7 +89,7 @@
    "city": "DC-Dulles",
    "gate": "14",
    "sched": "2026-12-25T19:50:00Z",
-   "est": "2026-12-25T19:42:00Z",
+   "est": "2026-12-25T21:05:00Z",
    "cancelled": false
   },
   {
@@ -301,7 +281,7 @@
    "city": "Newark",
    "gate": "12",
    "sched": "2026-12-25T21:04:00Z",
-   "est": "2026-12-25T20:50:00Z",
+   "est": "2026-12-25T20:39:00Z",
    "cancelled": false
   },
   {
@@ -531,7 +511,7 @@
    "city": "Orlando",
    "gate": "21",
    "sched": "2026-12-26T03:25:00Z",
-   "est": "2026-12-26T03:31:00Z",
+   "est": "2026-12-26T03:25:00Z",
    "cancelled": false
   },
   {
@@ -541,7 +521,7 @@
    "city": "Denver",
    "gate": "",
    "sched": "2026-12-26T03:45:00Z",
-   "est": "2026-12-26T03:45:00Z",
+   "est": "2026-12-26T03:22:00Z",
    "cancelled": false
   },
   {
@@ -627,16 +607,6 @@
  ],
  "trains": [
   {
-   "no": "63",
-   "name": "Maple Leaf",
-   "to": "Toronto",
-   "sched": "2026-12-25T20:19:00Z",
-   "late": 18,
-   "live": true,
-   "state": "departed",
-   "arr": "2026-12-25T20:29:00Z"
-  },
-  {
    "no": "281",
    "name": "Empire Service",
    "to": "Niagara Falls",
@@ -645,9 +615,9 @@
    "live": true,
    "state": "enroute",
    "arr": "2026-12-25T23:34:00Z",
-   "miles": 158.27,
-   "mph": 74.4,
-   "posAt": "2026-12-25T20:41:11Z"
+   "miles": 143.73,
+   "mph": 77.9,
+   "posAt": "2026-12-25T20:53:11Z"
   },
   {
    "no": "283",
@@ -658,9 +628,9 @@
    "live": true,
    "state": "enroute",
    "arr": "2026-12-26T02:21:00Z",
-   "miles": 253.58,
-   "mph": 109.3,
-   "posAt": "2026-12-25T20:41:11Z"
+   "miles": 253.44,
+   "mph": 0.0,
+   "posAt": "2026-12-25T20:53:10Z"
   },
   {
    "no": "49",
@@ -671,9 +641,9 @@
    "live": true,
    "state": "enroute",
    "arr": "2026-12-26T05:29:00Z",
-   "miles": 285.46,
-   "mph": 0.7,
-   "posAt": "2026-12-25T20:40:40Z"
+   "miles": 284.56,
+   "mph": 59.5,
+   "posAt": "2026-12-25T20:50:40Z"
   },
   {
    "no": "280",
@@ -805,6 +775,6 @@
  "weather": {
   "temp": 30,
   "desc": "Snow",
-  "at": "2026-12-25T20:15:00Z"
+  "at": "2026-12-25T20:30:00Z"
  }
 }
