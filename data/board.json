@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T06:01:53Z",
+ "updated": "2026-12-25T06:15:23Z",
  "source": "buffaloairport.com",
  "dep": [
   {
@@ -29,7 +29,7 @@
    "city": "Baltimore",
    "gate": "18",
    "sched": "2026-12-25T05:00:00Z",
-   "est": "2026-12-25T06:00:00Z",
+   "est": "2026-12-25T06:12:00Z",
    "cancelled": false
   },
   {
@@ -401,6 +401,16 @@
    "sched": "2026-12-25T17:45:00Z",
    "est": "2026-12-25T17:45:00Z",
    "cancelled": true
+  },
+  {
+   "type": "passenger",
+   "code": "DL",
+   "flight": "DL 5296",
+   "city": "New York-JFK",
+   "gate": "25",
+   "sched": "2026-12-25T18:10:00Z",
+   "est": "2026-12-25T18:10:00Z",
+   "cancelled": false
   }
  ],
  "arr": [
@@ -653,19 +663,49 @@
    "sched": "2026-12-25T17:53:00Z",
    "est": "2026-12-25T17:53:00Z",
    "cancelled": false
+  },
+  {
+   "type": "passenger",
+   "code": "DL",
+   "flight": "DL 1384",
+   "city": "Atlanta",
+   "gate": "22",
+   "sched": "2026-12-25T18:03:00Z",
+   "est": "2026-12-25T17:57:00Z",
+   "cancelled": false
+  },
+  {
+   "type": "passenger",
+   "code": "UA",
+   "flight": "UA 6047",
+   "city": "Chicago-O'Hare",
+   "gate": "",
+   "sched": "2026-12-25T18:03:00Z",
+   "est": "2026-12-25T18:03:00Z",
+   "cancelled": false
+  },
+  {
+   "type": "passenger",
+   "code": "B6",
+   "flight": "B6 1086",
+   "city": "Orlando",
+   "gate": "7",
+   "sched": "2026-12-25T18:04:00Z",
+   "est": "2026-12-25T18:04:00Z",
+   "cancelled": false
+  },
+  {
+   "type": "passenger",
+   "code": "WN",
+   "flight": "WN 2448",
+   "city": "Orlando",
+   "gate": "18",
+   "sched": "2026-12-25T18:05:00Z",
+   "est": "2026-12-25T18:05:00Z",
+   "cancelled": true
   }
  ],
  "trains": [
-  {
-   "no": "49",
-   "name": "Lake Shore Limited",
-   "to": "Chicago",
-   "sched": "2026-12-25T05:39:00Z",
-   "late": 16,
-   "live": true,
-   "state": "departed",
-   "arr": "2026-12-25T05:42:00Z"
-  },
   {
    "no": "280",
    "name": "Empire Service",
@@ -691,9 +731,9 @@
    "live": true,
    "state": "enroute",
    "arr": "2026-12-25T13:53:00Z",
-   "miles": 356.54,
-   "mph": 76.4,
-   "posAt": "2026-12-25T05:59:09Z"
+   "miles": 342.53,
+   "mph": 78.5,
+   "posAt": "2026-12-25T06:10:39Z"
   },
   {
    "no": "64",
@@ -821,8 +861,8 @@
   }
  ],
  "weather": {
-  "temp": 34,
-  "desc": "Light Snow",
-  "at": "2026-12-25T04:50:00Z"
+  "temp": 28,
+  "desc": "Snow and Freezing Fog",
+  "at": "2026-12-25T05:55:00Z"
  }
 }
