@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T00:16:01Z",
+ "updated": "2026-12-25T00:29:19Z",
  "source": "buffaloairport.com",
  "dep": [
   {
@@ -39,7 +39,7 @@
    "city": "Detroit",
    "gate": "23",
    "sched": "2026-12-24T22:52:00Z",
-   "est": "2026-12-25T01:35:00Z",
+   "est": "2026-12-25T01:50:00Z",
    "cancelled": false
   },
   {
@@ -99,8 +99,8 @@
    "city": "New York-JFK",
    "gate": "8",
    "sched": "2026-12-25T01:00:00Z",
-   "est": "2026-12-25T02:47:00Z",
-   "cancelled": false
+   "est": "2026-12-25T01:00:00Z",
+   "cancelled": true
   },
   {
    "type": "passenger",
@@ -351,6 +351,16 @@
    "sched": "2026-12-25T12:05:00Z",
    "est": "2026-12-25T12:05:00Z",
    "cancelled": true
+  },
+  {
+   "type": "passenger",
+   "code": "WN",
+   "flight": "WN 2165",
+   "city": "Baltimore",
+   "gate": "16",
+   "sched": "2026-12-25T12:25:00Z",
+   "est": "2026-12-25T12:25:00Z",
+   "cancelled": true
   }
  ],
  "arr": [
@@ -371,7 +381,7 @@
    "city": "Detroit",
    "gate": "23",
    "sched": "2026-12-24T22:12:00Z",
-   "est": "2026-12-25T00:57:00Z",
+   "est": "2026-12-25T01:15:00Z",
    "cancelled": false
   },
   {
@@ -461,8 +471,8 @@
    "city": "Boston",
    "gate": "8",
    "sched": "2026-12-25T00:12:00Z",
-   "est": "2026-12-25T03:18:00Z",
-   "cancelled": false
+   "est": "2026-12-25T00:12:00Z",
+   "cancelled": true
   },
   {
    "type": "passenger",
@@ -501,7 +511,7 @@
    "city": "New York-JFK",
    "gate": "25",
    "sched": "2026-12-25T01:45:00Z",
-   "est": "2026-12-25T01:00:00Z",
+   "est": "2026-12-25T02:05:00Z",
    "cancelled": false
   },
   {
@@ -531,7 +541,7 @@
    "city": "Chicago-Midway",
    "gate": "18",
    "sched": "2026-12-25T01:55:00Z",
-   "est": "2026-12-25T01:35:00Z",
+   "est": "2026-12-25T01:36:00Z",
    "cancelled": false
   },
   {
@@ -561,7 +571,7 @@
    "city": "Denver",
    "gate": "",
    "sched": "2026-12-25T03:45:00Z",
-   "est": "2026-12-25T15:20:00Z",
+   "est": "2026-12-25T15:35:00Z",
    "cancelled": false
   },
   {
@@ -591,7 +601,7 @@
    "city": "Tampa",
    "gate": "16",
    "sched": "2026-12-25T03:50:00Z",
-   "est": "2026-12-25T03:12:00Z",
+   "est": "2026-12-25T03:24:00Z",
    "cancelled": false
   },
   {
@@ -653,6 +663,16 @@
    "sched": "2026-12-25T04:56:00Z",
    "est": "2026-12-25T04:56:00Z",
    "cancelled": true
+  },
+  {
+   "type": "passenger",
+   "code": "B6",
+   "flight": "B6 492",
+   "city": "Los Angeles",
+   "gate": "8",
+   "sched": "2026-12-25T12:25:00Z",
+   "est": "2026-12-25T12:25:00Z",
+   "cancelled": true
   }
  ],
  "trains": [
@@ -661,13 +681,13 @@
    "name": "Empire Service",
    "to": "Niagara Falls",
    "sched": "2026-12-25T02:21:00Z",
-   "late": 4,
+   "late": 2,
    "live": true,
    "state": "enroute",
-   "arr": "2026-12-25T02:23:00Z",
-   "miles": 133.12,
-   "mph": 56.9,
-   "posAt": "2026-12-25T00:14:11Z"
+   "arr": "2026-12-25T02:21:00Z",
+   "miles": 129.78,
+   "mph": 0.0,
+   "posAt": "2026-12-25T00:26:10Z"
   },
   {
    "no": "49",
@@ -678,9 +698,9 @@
    "live": true,
    "state": "enroute",
    "arr": "2026-12-25T05:29:00Z",
-   "miles": 253.47,
-   "mph": 0.0,
-   "posAt": "2026-12-25T00:14:10Z"
+   "miles": 253.48,
+   "mph": 15.2,
+   "posAt": "2026-12-25T00:26:11Z"
   },
   {
    "no": "280",
@@ -819,7 +839,9 @@
  ],
  "weather": {
   "temp": 37,
-  "desc": "Cloudy",
-  "at": "2026-12-24T23:05:00Z"
+  "desc": "Windy",
+  "at": "2026-12-24T23:54:00Z",
+  "wind": "W 22 mph",
+  "feels": 26
  }
 }
