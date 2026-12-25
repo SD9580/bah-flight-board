@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T09:35:15Z",
+ "updated": "2026-12-25T09:48:47Z",
  "source": "buffaloairport.com",
  "dep": [
   {
@@ -347,7 +347,7 @@
    "code": "DL",
    "flight": "DL 4636",
    "city": "Detroit",
-   "gate": "23",
+   "gate": "20",
    "sched": "2026-12-25T17:07:00Z",
    "est": "2026-12-25T17:07:00Z",
    "cancelled": false
@@ -461,6 +461,16 @@
    "sched": "2026-12-25T20:55:00Z",
    "est": "2026-12-25T20:55:00Z",
    "cancelled": true
+  },
+  {
+   "type": "passenger",
+   "code": "UA",
+   "flight": "UA 4418",
+   "city": "Newark",
+   "gate": "",
+   "sched": "2026-12-25T21:47:00Z",
+   "est": "2026-12-25T21:47:00Z",
+   "cancelled": false
   }
  ],
  "arr": [
@@ -599,7 +609,7 @@
    "code": "DL",
    "flight": "DL 4636",
    "city": "Detroit",
-   "gate": "23",
+   "gate": "20",
    "sched": "2026-12-25T16:27:00Z",
    "est": "2026-12-25T16:27:00Z",
    "cancelled": false
