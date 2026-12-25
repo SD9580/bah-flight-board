@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T05:35:22Z",
+ "updated": "2026-12-25T05:48:36Z",
  "source": "buffaloairport.com",
  "dep": [
   {
@@ -29,7 +29,7 @@
    "city": "Baltimore",
    "gate": "18",
    "sched": "2026-12-25T05:00:00Z",
-   "est": "2026-12-25T05:30:00Z",
+   "est": "2026-12-25T05:42:00Z",
    "cancelled": false
   },
   {
@@ -391,6 +391,16 @@
    "sched": "2026-12-25T17:19:00Z",
    "est": "2026-12-25T17:19:00Z",
    "cancelled": false
+  },
+  {
+   "type": "passenger",
+   "code": "WN",
+   "flight": "WN 2381",
+   "city": "Baltimore",
+   "gate": "16",
+   "sched": "2026-12-25T17:45:00Z",
+   "est": "2026-12-25T17:45:00Z",
+   "cancelled": true
   }
  ],
  "arr": [
@@ -423,16 +433,6 @@
    "sched": "2026-12-25T03:45:00Z",
    "est": "2026-12-25T15:45:00Z",
    "cancelled": false
-  },
-  {
-   "type": "passenger",
-   "code": "AA",
-   "flight": "AA 2401",
-   "city": "Dallas/Ft Worth",
-   "gate": "6",
-   "sched": "2026-12-25T03:47:00Z",
-   "est": "2026-12-25T03:47:00Z",
-   "cancelled": true
   },
   {
    "type": "passenger",
@@ -691,9 +691,9 @@
    "live": true,
    "state": "enroute",
    "arr": "2026-12-25T13:53:00Z",
-   "miles": 371.19,
-   "mph": 77.2,
-   "posAt": "2026-12-25T05:44:09Z"
+   "miles": 368.76,
+   "mph": 76.3,
+   "posAt": "2026-12-25T05:46:39Z"
   },
   {
    "no": "64",
