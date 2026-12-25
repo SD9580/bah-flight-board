@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T06:55:51Z",
+ "updated": "2026-12-25T07:09:10Z",
  "source": "buffaloairport.com",
  "dep": [
   {
@@ -169,7 +169,7 @@
    "city": "New York-LGA",
    "gate": "20",
    "sched": "2026-12-25T12:00:00Z",
-   "est": "2026-12-25T12:00:00Z",
+   "est": "2026-12-25T13:07:00Z",
    "cancelled": false
   },
   {
@@ -441,6 +441,16 @@
    "sched": "2026-12-25T18:55:00Z",
    "est": "2026-12-25T18:55:00Z",
    "cancelled": false
+  },
+  {
+   "type": "passenger",
+   "code": "WN",
+   "flight": "WN 726",
+   "city": "Chicago-Midway",
+   "gate": "18",
+   "sched": "2026-12-25T19:00:00Z",
+   "est": "2026-12-25T19:00:00Z",
+   "cancelled": true
   }
  ],
  "arr": [
@@ -463,16 +473,6 @@
    "sched": "2026-12-25T03:48:00Z",
    "est": "2026-12-25T16:56:00Z",
    "cancelled": false
-  },
-  {
-   "type": "passenger",
-   "code": "B6",
-   "flight": "B6 1586",
-   "city": "Orlando",
-   "gate": "9",
-   "sched": "2026-12-25T04:56:00Z",
-   "est": "2026-12-25T04:56:00Z",
-   "cancelled": true
   },
   {
    "type": "passenger",
@@ -663,6 +663,16 @@
    "sched": "2026-12-25T18:05:00Z",
    "est": "2026-12-25T18:05:00Z",
    "cancelled": true
+  },
+  {
+   "type": "passenger",
+   "code": "WN",
+   "flight": "WN 818",
+   "city": "Tampa",
+   "gate": "16",
+   "sched": "2026-12-25T19:00:00Z",
+   "est": "2026-12-25T19:00:00Z",
+   "cancelled": true
   }
  ],
  "trains": [
@@ -691,9 +701,9 @@
    "live": true,
    "state": "enroute",
    "arr": "2026-12-25T13:53:00Z",
-   "miles": 306.14,
-   "mph": 76.5,
-   "posAt": "2026-12-25T06:52:39Z"
+   "miles": 287.07,
+   "mph": 76.9,
+   "posAt": "2026-12-25T07:07:39Z"
   },
   {
    "no": "64",
@@ -822,9 +832,9 @@
  ],
  "weather": {
   "temp": 29,
-  "desc": "",
-  "at": "2026-12-25T06:14:00Z",
-  "wind": "W 14 mph",
-  "feels": 18
+  "desc": "Snow and Fog",
+  "at": "2026-12-25T06:37:00Z",
+  "wind": "W 17 mph",
+  "feels": 17
  }
 }
