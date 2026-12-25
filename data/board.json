@@ -1,17 +1,7 @@
 {
- "updated": "2026-12-25T04:02:23Z",
+ "updated": "2026-12-25T04:15:39Z",
  "source": "buffaloairport.com",
  "dep": [
-  {
-   "type": "passenger",
-   "code": "DL",
-   "flight": "DL 4642",
-   "city": "Detroit",
-   "gate": "23",
-   "sched": "2026-12-24T22:52:00Z",
-   "est": "2026-12-25T02:09:00Z",
-   "cancelled": false
-  },
   {
    "type": "passenger",
    "code": "WN",
@@ -59,7 +49,7 @@
    "city": "Tampa",
    "gate": "16",
    "sched": "2026-12-25T04:25:00Z",
-   "est": "2026-12-25T05:18:00Z",
+   "est": "2026-12-25T05:23:00Z",
    "cancelled": false
   },
   {
@@ -119,7 +109,7 @@
    "city": "Detroit",
    "gate": "23",
    "sched": "2026-12-25T11:00:00Z",
-   "est": "2026-12-25T11:00:00Z",
+   "est": "2026-12-25T17:30:00Z",
    "cancelled": false
   },
   {
@@ -361,19 +351,19 @@
    "sched": "2026-12-25T16:00:00Z",
    "est": "2026-12-25T16:00:00Z",
    "cancelled": true
+  },
+  {
+   "type": "passenger",
+   "code": "AA",
+   "flight": "AA 4969",
+   "city": "Chicago-O'Hare",
+   "gate": "6",
+   "sched": "2026-12-25T16:10:00Z",
+   "est": "2026-12-25T16:10:00Z",
+   "cancelled": false
   }
  ],
  "arr": [
-  {
-   "type": "passenger",
-   "code": "DL",
-   "flight": "DL 5397",
-   "city": "New York-LGA",
-   "gate": "20",
-   "sched": "2026-12-25T00:13:00Z",
-   "est": "2026-12-25T02:07:00Z",
-   "cancelled": false
-  },
   {
    "type": "passenger",
    "code": "UA",
@@ -429,9 +419,9 @@
    "code": "DL",
    "flight": "DL 978",
    "city": "Detroit",
-   "gate": "",
+   "gate": "23",
    "sched": "2026-12-25T03:48:00Z",
-   "est": "2026-12-25T03:48:00Z",
+   "est": "2026-12-25T16:56:00Z",
    "cancelled": false
   },
   {
@@ -441,7 +431,7 @@
    "city": "Tampa",
    "gate": "16",
    "sched": "2026-12-25T03:50:00Z",
-   "est": "2026-12-25T04:48:00Z",
+   "est": "2026-12-25T04:53:00Z",
    "cancelled": false
   },
   {
@@ -461,7 +451,7 @@
    "city": "Newark",
    "gate": "12",
    "sched": "2026-12-25T04:09:00Z",
-   "est": "2026-12-25T04:23:00Z",
+   "est": "2026-12-25T04:29:00Z",
    "cancelled": false
   },
   {
@@ -481,7 +471,7 @@
    "city": "Miami",
    "gate": "3",
    "sched": "2026-12-25T04:49:00Z",
-   "est": "2026-12-25T04:10:00Z",
+   "est": "2026-12-25T04:16:00Z",
    "cancelled": false
   },
   {
@@ -625,9 +615,9 @@
    "live": true,
    "state": "enroute",
    "arr": "2026-12-25T05:41:00Z",
-   "miles": 100.68,
-   "mph": 50.9,
-   "posAt": "2026-12-25T03:59:10Z"
+   "miles": 87.74,
+   "mph": 63.5,
+   "posAt": "2026-12-25T04:14:10Z"
   },
   {
    "no": "280",
@@ -654,9 +644,9 @@
    "live": true,
    "state": "enroute",
    "arr": "2026-12-25T13:53:00Z",
-   "miles": 457.62,
-   "mph": 29.5,
-   "posAt": "2026-12-25T03:59:10Z"
+   "miles": 450.91,
+   "mph": 77.4,
+   "posAt": "2026-12-25T04:14:10Z"
   },
   {
    "no": "64",
