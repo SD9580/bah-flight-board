@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T17:48:30Z",
+ "updated": "2026-12-25T18:01:45Z",
  "source": "buffaloairport.com",
  "dep": [
   {
@@ -59,28 +59,8 @@
    "city": "New York-LGA",
    "gate": "2A",
    "sched": "2026-12-25T14:16:00Z",
-   "est": "2026-12-25T17:50:00Z",
+   "est": "2026-12-25T17:59:00Z",
    "cancelled": false
-  },
-  {
-   "type": "passenger",
-   "code": "B6",
-   "flight": "B6 716",
-   "city": "Boston",
-   "gate": "7",
-   "sched": "2026-12-25T15:50:00Z",
-   "est": "2026-12-25T15:50:00Z",
-   "cancelled": true
-  },
-  {
-   "type": "passenger",
-   "code": "B6",
-   "flight": "B6 2085",
-   "city": "Fort Lauderdale",
-   "gate": "8",
-   "sched": "2026-12-25T16:00:00Z",
-   "est": "2026-12-25T16:00:00Z",
-   "cancelled": true
   },
   {
    "type": "passenger",
@@ -371,18 +351,8 @@
    "city": "Charlotte",
    "gate": "5",
    "sched": "2026-12-25T15:40:00Z",
-   "est": "2026-12-25T19:10:00Z",
+   "est": "2026-12-25T18:54:00Z",
    "cancelled": false
-  },
-  {
-   "type": "passenger",
-   "code": "AA",
-   "flight": "AA 5868",
-   "city": "Philadelphia",
-   "gate": "4",
-   "sched": "2026-12-25T15:56:00Z",
-   "est": "2026-12-25T15:56:00Z",
-   "cancelled": true
   },
   {
    "type": "passenger",
@@ -441,7 +411,7 @@
    "city": "Chicago-O'Hare",
    "gate": "10",
    "sched": "2026-12-25T18:03:00Z",
-   "est": "2026-12-25T17:52:00Z",
+   "est": "2026-12-25T17:56:00Z",
    "cancelled": false
   },
   {
@@ -451,7 +421,7 @@
    "city": "Orlando",
    "gate": "11",
    "sched": "2026-12-25T18:04:00Z",
-   "est": "2026-12-25T17:44:00Z",
+   "est": "2026-12-25T17:45:00Z",
    "cancelled": false
   },
   {
