@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T07:49:01Z",
+ "updated": "2026-12-25T08:02:20Z",
  "source": "buffaloairport.com",
  "dep": [
   {
@@ -21,16 +21,6 @@
    "sched": "2026-12-25T05:00:00Z",
    "est": "2026-12-25T06:12:00Z",
    "cancelled": false
-  },
-  {
-   "type": "passenger",
-   "code": "UA",
-   "flight": "UA 3384",
-   "city": "DC-Dulles",
-   "gate": "10",
-   "sched": "2026-12-25T06:00:00Z",
-   "est": "2026-12-25T06:00:00Z",
-   "cancelled": true
   },
   {
    "type": "passenger",
@@ -461,6 +451,16 @@
    "sched": "2026-12-25T19:45:00Z",
    "est": "2026-12-25T19:45:00Z",
    "cancelled": true
+  },
+  {
+   "type": "passenger",
+   "code": "UA",
+   "flight": "UA 4291",
+   "city": "DC-Dulles",
+   "gate": "",
+   "sched": "2026-12-25T19:50:00Z",
+   "est": "2026-12-25T19:50:00Z",
+   "cancelled": false
   }
  ],
  "arr": [
@@ -693,6 +693,16 @@
    "sched": "2026-12-25T19:15:00Z",
    "est": "2026-12-25T19:15:00Z",
    "cancelled": false
+  },
+  {
+   "type": "passenger",
+   "code": "UA",
+   "flight": "UA 3376",
+   "city": "DC-Dulles",
+   "gate": "",
+   "sched": "2026-12-25T20:00:00Z",
+   "est": "2026-12-25T20:00:00Z",
+   "cancelled": true
   }
  ],
  "trains": [
@@ -723,7 +733,7 @@
    "arr": "2026-12-25T13:53:00Z",
    "miles": 261.22,
    "mph": 0.0,
-   "posAt": "2026-12-25T07:46:39Z"
+   "posAt": "2026-12-25T07:58:39Z"
   },
   {
    "no": "64",
@@ -851,10 +861,10 @@
   }
  ],
  "weather": {
-  "temp": 29,
-  "desc": "Snow and Fog",
-  "at": "2026-12-25T06:37:00Z",
-  "wind": "W 17 mph",
-  "feels": 17
+  "temp": 30,
+  "desc": "",
+  "at": "2026-12-25T07:27:00Z",
+  "wind": "SW 15 mph",
+  "feels": 19
  }
 }
