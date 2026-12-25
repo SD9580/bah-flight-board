@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T12:15:23Z",
+ "updated": "2026-12-25T12:28:44Z",
  "source": "buffaloairport.com",
  "dep": [
   {
@@ -119,7 +119,7 @@
    "city": "Philadelphia",
    "gate": "6",
    "sched": "2026-12-25T12:00:00Z",
-   "est": "2026-12-25T12:10:00Z",
+   "est": "2026-12-25T12:21:00Z",
    "cancelled": false
   },
   {
@@ -541,7 +541,7 @@
    "city": "Denver",
    "gate": "",
    "sched": "2026-12-25T03:45:00Z",
-   "est": "2026-12-25T15:24:00Z",
+   "est": "2026-12-25T15:14:00Z",
    "cancelled": false
   },
   {
@@ -965,9 +965,9 @@
    "live": true,
    "state": "enroute",
    "arr": "2026-12-25T12:39:00Z",
-   "miles": 7.81,
-   "mph": 27.1,
-   "posAt": "2026-12-25T12:23:10Z"
+   "miles": 7.64,
+   "mph": 7.3,
+   "posAt": "2026-12-25T12:26:10Z"
   },
   {
    "no": "48",
@@ -977,10 +977,10 @@
    "late": 0,
    "live": true,
    "state": "enroute",
-   "arr": "2026-12-25T13:53:00Z",
-   "miles": 87.83,
-   "mph": 0.0,
-   "posAt": "2026-12-25T12:23:10Z"
+   "arr": "2026-12-25T13:43:00Z",
+   "miles": 86.57,
+   "mph": 59.3,
+   "posAt": "2026-12-25T12:26:09Z"
   },
   {
    "no": "64",
@@ -1001,9 +1001,9 @@
    "live": true,
    "state": "enroute",
    "arr": "2026-12-25T20:19:00Z",
-   "miles": 285.07,
-   "mph": 35.4,
-   "posAt": "2026-12-25T12:22:39Z"
+   "miles": 284.62,
+   "mph": 56.7,
+   "posAt": "2026-12-25T12:25:40Z"
   },
   {
    "no": "281",
@@ -1139,8 +1139,10 @@
   }
  ],
  "weather": {
-  "temp": 27,
+  "temp": 26,
   "desc": "Light Snow and Fog/Mist",
-  "at": "2026-12-25T11:50:00Z"
+  "at": "2026-12-25T11:54:00Z",
+  "wind": "W 11 mph",
+  "feels": 16
  }
 }
