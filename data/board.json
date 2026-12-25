@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T18:15:08Z",
+ "updated": "2026-12-25T18:28:32Z",
  "source": "buffaloairport.com",
  "dep": [
   {
@@ -64,26 +64,6 @@
   },
   {
    "type": "passenger",
-   "code": "WN",
-   "flight": "WN 1374",
-   "city": "Orlando",
-   "gate": "18",
-   "sched": "2026-12-25T16:20:00Z",
-   "est": "2026-12-25T16:20:00Z",
-   "cancelled": true
-  },
-  {
-   "type": "passenger",
-   "code": "AA",
-   "flight": "AA 5868",
-   "city": "Philadelphia",
-   "gate": "4",
-   "sched": "2026-12-25T16:24:00Z",
-   "est": "2026-12-25T16:24:00Z",
-   "cancelled": true
-  },
-  {
-   "type": "passenger",
    "code": "AA",
    "flight": "AA 1203",
    "city": "Charlotte",
@@ -99,7 +79,7 @@
    "city": "New York-JFK",
    "gate": "9",
    "sched": "2026-12-25T17:05:00Z",
-   "est": "2026-12-25T17:40:00Z",
+   "est": "2026-12-25T19:30:00Z",
    "cancelled": false
   },
   {
@@ -139,7 +119,7 @@
    "city": "New York-JFK",
    "gate": "25",
    "sched": "2026-12-25T18:10:00Z",
-   "est": "2026-12-25T18:10:00Z",
+   "est": "2026-12-25T18:40:00Z",
    "cancelled": false
   },
   {
@@ -207,7 +187,7 @@
    "code": "UA",
    "flight": "UA 4291",
    "city": "DC-Dulles",
-   "gate": "10",
+   "gate": "14",
    "sched": "2026-12-25T19:50:00Z",
    "est": "2026-12-25T19:50:00Z",
    "cancelled": false
@@ -337,22 +317,22 @@
   {
    "type": "passenger",
    "code": "AA",
+   "flight": "AA 4969",
+   "city": "Chicago-O'Hare",
+   "gate": "6",
+   "sched": "2026-12-25T15:17:00Z",
+   "est": "2026-12-25T18:11:00Z",
+   "cancelled": false
+  },
+  {
+   "type": "passenger",
+   "code": "AA",
    "flight": "AA 1203",
    "city": "Charlotte",
    "gate": "5",
    "sched": "2026-12-25T15:40:00Z",
    "est": "2026-12-25T18:54:00Z",
    "cancelled": false
-  },
-  {
-   "type": "passenger",
-   "code": "DL",
-   "flight": "DL 4636",
-   "city": "Detroit",
-   "gate": "20",
-   "sched": "2026-12-25T16:27:00Z",
-   "est": "2026-12-25T16:27:00Z",
-   "cancelled": true
   },
   {
    "type": "passenger",
@@ -439,7 +419,7 @@
    "code": "UA",
    "flight": "UA 4335",
    "city": "DC-Dulles",
-   "gate": "10",
+   "gate": "14",
    "sched": "2026-12-25T19:15:00Z",
    "est": "2026-12-25T18:54:00Z",
    "cancelled": false
@@ -811,13 +791,13 @@
    "name": "Maple Leaf",
    "to": "Toronto",
    "sched": "2026-12-25T20:19:00Z",
-   "late": 8,
+   "late": 7,
    "live": true,
    "state": "enroute",
-   "arr": "2026-12-25T20:25:00Z",
-   "miles": 131.08,
-   "mph": 37.1,
-   "posAt": "2026-12-25T18:14:10Z"
+   "arr": "2026-12-25T20:24:00Z",
+   "miles": 129.77,
+   "mph": 0.0,
+   "posAt": "2026-12-25T18:23:10Z"
   },
   {
    "no": "281",
@@ -830,7 +810,7 @@
    "arr": "2026-12-25T23:34:00Z",
    "miles": 253.45,
    "mph": 0.0,
-   "posAt": "2026-12-25T18:14:10Z"
+   "posAt": "2026-12-25T18:21:40Z"
   },
   {
    "no": "283",
@@ -840,7 +820,10 @@
    "late": 2,
    "live": true,
    "state": "enroute",
-   "arr": "2026-12-26T02:21:00Z"
+   "arr": "2026-12-26T02:21:00Z",
+   "miles": 287.86,
+   "mph": 19.9,
+   "posAt": "2026-12-25T18:23:11Z"
   },
   {
    "no": "49",
@@ -973,9 +956,9 @@
  ],
  "weather": {
   "temp": 26,
-  "desc": "Snow",
-  "at": "2026-12-25T17:39:00Z",
-  "wind": "W 23 mph",
-  "feels": 11
+  "desc": "Heavy Snow",
+  "at": "2026-12-25T17:54:00Z",
+  "wind": "W 17 mph",
+  "feels": 13
  }
 }
