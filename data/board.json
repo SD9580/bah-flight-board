@@ -1,17 +1,7 @@
 {
- "updated": "2026-12-25T01:35:46Z",
+ "updated": "2026-12-25T01:49:05Z",
  "source": "buffaloairport.com",
  "dep": [
-  {
-   "type": "passenger",
-   "code": "DL",
-   "flight": "DL 5245",
-   "city": "New York-LGA",
-   "gate": "23",
-   "sched": "2026-12-24T18:35:00Z",
-   "est": "2026-12-24T23:45:00Z",
-   "cancelled": false
-  },
   {
    "type": "passenger",
    "code": "UA",
@@ -40,16 +30,6 @@
    "gate": "3",
    "sched": "2026-12-24T23:35:00Z",
    "est": "2026-12-25T00:05:00Z",
-   "cancelled": false
-  },
-  {
-   "type": "passenger",
-   "code": "AA",
-   "flight": "AA 6058",
-   "city": "Philadelphia",
-   "gate": "4",
-   "sched": "2026-12-24T23:44:00Z",
-   "est": "2026-12-24T23:38:00Z",
    "cancelled": false
   },
   {
@@ -99,7 +79,7 @@
    "city": "Orlando",
    "gate": "16",
    "sched": "2026-12-25T02:25:00Z",
-   "est": "2026-12-25T02:25:00Z",
+   "est": "2026-12-25T02:05:00Z",
    "cancelled": false
   },
   {
@@ -109,7 +89,7 @@
    "city": "Baltimore",
    "gate": "18",
    "sched": "2026-12-25T02:30:00Z",
-   "est": "2026-12-25T02:30:00Z",
+   "est": "2026-12-25T02:10:00Z",
    "cancelled": false
   },
   {
@@ -441,7 +421,7 @@
    "city": "New York-LGA",
    "gate": "20",
    "sched": "2026-12-25T00:13:00Z",
-   "est": "2026-12-25T01:57:00Z",
+   "est": "2026-12-25T01:45:00Z",
    "cancelled": false
   },
   {
@@ -471,7 +451,7 @@
    "city": "New York-JFK",
    "gate": "25",
    "sched": "2026-12-25T01:45:00Z",
-   "est": "2026-12-25T01:33:00Z",
+   "est": "2026-12-25T01:44:00Z",
    "cancelled": false
   },
   {
@@ -481,7 +461,7 @@
    "city": "Chicago-O'Hare",
    "gate": "10",
    "sched": "2026-12-25T01:47:00Z",
-   "est": "2026-12-25T03:40:00Z",
+   "est": "2026-12-25T04:07:00Z",
    "cancelled": false
   },
   {
@@ -491,7 +471,7 @@
    "city": "Denver",
    "gate": "16",
    "sched": "2026-12-25T01:50:00Z",
-   "est": "2026-12-25T01:38:00Z",
+   "est": "2026-12-25T01:35:00Z",
    "cancelled": false
   },
   {
@@ -501,7 +481,7 @@
    "city": "Chicago-Midway",
    "gate": "18",
    "sched": "2026-12-25T01:55:00Z",
-   "est": "2026-12-25T01:42:00Z",
+   "est": "2026-12-25T01:38:00Z",
    "cancelled": false
   },
   {
@@ -511,7 +491,7 @@
    "city": "Baltimore",
    "gate": "18",
    "sched": "2026-12-25T03:00:00Z",
-   "est": "2026-12-25T02:44:00Z",
+   "est": "2026-12-25T02:49:00Z",
    "cancelled": false
   },
   {
@@ -521,7 +501,7 @@
    "city": "Orlando",
    "gate": "15",
    "sched": "2026-12-25T03:25:00Z",
-   "est": "2026-12-25T03:48:00Z",
+   "est": "2026-12-25T04:20:00Z",
    "cancelled": false
   },
   {
@@ -531,7 +511,7 @@
    "city": "Denver",
    "gate": "",
    "sched": "2026-12-25T03:45:00Z",
-   "est": "2026-12-25T15:39:00Z",
+   "est": "2026-12-25T15:45:00Z",
    "cancelled": false
   },
   {
@@ -561,7 +541,7 @@
    "city": "Tampa",
    "gate": "16",
    "sched": "2026-12-25T03:50:00Z",
-   "est": "2026-12-25T03:42:00Z",
+   "est": "2026-12-25T03:49:00Z",
    "cancelled": false
   },
   {
@@ -651,13 +631,13 @@
    "name": "Empire Service",
    "to": "Niagara Falls",
    "sched": "2026-12-25T02:21:00Z",
-   "late": 25,
+   "late": 32,
    "live": true,
    "state": "enroute",
-   "arr": "2026-12-25T02:44:00Z",
-   "miles": 83.84,
-   "mph": 65.3,
-   "posAt": "2026-12-25T01:32:10Z"
+   "arr": "2026-12-25T02:51:00Z",
+   "miles": 72.25,
+   "mph": 44.5,
+   "posAt": "2026-12-25T01:46:40Z"
   },
   {
    "no": "49",
@@ -668,9 +648,9 @@
    "live": true,
    "state": "enroute",
    "arr": "2026-12-25T05:29:00Z",
-   "miles": 207.02,
-   "mph": 68.5,
-   "posAt": "2026-12-25T01:32:10Z"
+   "miles": 191.69,
+   "mph": 69.7,
+   "posAt": "2026-12-25T01:47:11Z"
   },
   {
    "no": "280",
