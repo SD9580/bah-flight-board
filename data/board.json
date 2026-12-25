@@ -641,13 +641,13 @@
    "name": "Lake Shore Limited",
    "to": "Chicago",
    "sched": "2026-12-25T05:39:00Z",
-   "late": 2,
+   "late": 5,
    "live": true,
    "state": "enroute",
-   "arr": "2026-12-25T05:37:00Z",
-   "miles": 48.73,
-   "mph": 77.8,
-   "posAt": "2026-12-25T05:01:40Z"
+   "arr": "2026-12-25T05:40:00Z",
+   "miles": 45.01,
+   "mph": 77.4,
+   "posAt": "2026-12-25T05:05:09Z"
   },
   {
    "no": "280",
@@ -674,9 +674,9 @@
    "live": true,
    "state": "enroute",
    "arr": "2026-12-25T13:53:00Z",
-   "miles": 395.82,
-   "mph": 43.2,
-   "posAt": "2026-12-25T05:01:40Z"
+   "miles": 395.5,
+   "mph": 0.1,
+   "posAt": "2026-12-25T05:05:09Z"
   },
   {
    "no": "64",
