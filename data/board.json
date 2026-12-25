@@ -957,16 +957,6 @@
  ],
  "trains": [
   {
-   "no": "284",
-   "name": "Empire Service",
-   "to": "New York",
-   "sched": "2026-12-25T12:39:00Z",
-   "late": 4,
-   "live": true,
-   "state": "departed",
-   "arr": "2026-12-25T12:39:00Z"
-  },
-  {
    "no": "48",
    "name": "Lake Shore Limited",
    "to": "New York",
