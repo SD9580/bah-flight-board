@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T16:55:20Z",
+ "updated": "2026-12-25T17:08:40Z",
  "source": "buffaloairport.com",
  "dep": [
   {
@@ -69,7 +69,7 @@
    "city": "New York-LGA",
    "gate": "2A",
    "sched": "2026-12-25T14:16:00Z",
-   "est": "2026-12-25T16:50:00Z",
+   "est": "2026-12-25T17:00:00Z",
    "cancelled": false
   },
   {
@@ -169,7 +169,7 @@
    "city": "Detroit",
    "gate": "20",
    "sched": "2026-12-25T17:07:00Z",
-   "est": "2026-12-25T18:25:00Z",
+   "est": "2026-12-25T18:43:00Z",
    "cancelled": false
   },
   {
@@ -406,26 +406,6 @@
   },
   {
    "type": "passenger",
-   "code": "UA",
-   "flight": "UA 4633",
-   "city": "Chicago-O'Hare",
-   "gate": "11",
-   "sched": "2026-12-25T14:43:00Z",
-   "est": "2026-12-25T15:07:00Z",
-   "cancelled": false
-  },
-  {
-   "type": "passenger",
-   "code": "B6",
-   "flight": "B6 2902",
-   "city": "New York-JFK",
-   "gate": "7",
-   "sched": "2026-12-25T14:59:00Z",
-   "est": "2026-12-25T14:59:00Z",
-   "cancelled": true
-  },
-  {
-   "type": "passenger",
    "code": "B6",
    "flight": "B6 2086",
    "city": "Fort Lauderdale",
@@ -441,8 +421,8 @@
    "city": "Chicago-O'Hare",
    "gate": "6",
    "sched": "2026-12-25T15:17:00Z",
-   "est": "2026-12-25T15:17:00Z",
-   "cancelled": true
+   "est": "2026-12-25T18:11:00Z",
+   "cancelled": false
   },
   {
    "type": "passenger",
@@ -481,7 +461,7 @@
    "city": "Detroit",
    "gate": "20",
    "sched": "2026-12-25T16:27:00Z",
-   "est": "2026-12-25T17:56:00Z",
+   "est": "2026-12-25T18:13:00Z",
    "cancelled": false
   },
   {
@@ -531,7 +511,7 @@
    "city": "Chicago-O'Hare",
    "gate": "10",
    "sched": "2026-12-25T18:03:00Z",
-   "est": "2026-12-25T17:53:00Z",
+   "est": "2026-12-25T17:48:00Z",
    "cancelled": false
   },
   {
@@ -541,7 +521,7 @@
    "city": "Orlando",
    "gate": "11",
    "sched": "2026-12-25T18:04:00Z",
-   "est": "2026-12-25T17:49:00Z",
+   "est": "2026-12-25T17:44:00Z",
    "cancelled": false
   },
   {
@@ -923,6 +903,16 @@
    "sched": "2026-12-26T04:55:00Z",
    "est": "2026-12-26T04:45:00Z",
    "cancelled": false
+  },
+  {
+   "type": "passenger",
+   "code": "B6",
+   "flight": "B6 1586",
+   "city": "Orlando",
+   "gate": "9",
+   "sched": "2026-12-26T04:56:00Z",
+   "est": "2026-12-26T04:56:00Z",
+   "cancelled": false
   }
  ],
  "trains": [
@@ -1098,8 +1088,8 @@
  ],
  "weather": {
   "temp": 28,
-  "desc": "",
-  "at": "2026-12-25T16:27:00Z",
+  "desc": "Light Snow",
+  "at": "2026-12-25T16:44:00Z",
   "wind": "W 18 mph",
   "feels": 15
  }
