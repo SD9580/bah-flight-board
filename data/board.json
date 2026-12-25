@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T09:21:58Z",
+ "updated": "2026-12-25T09:35:15Z",
  "source": "buffaloairport.com",
  "dep": [
   {
@@ -409,7 +409,7 @@
    "city": "Orlando",
    "gate": "7",
    "sched": "2026-12-25T18:55:00Z",
-   "est": "2026-12-25T18:55:00Z",
+   "est": "2026-12-25T18:57:00Z",
    "cancelled": false
   },
   {
@@ -661,7 +661,7 @@
    "city": "Orlando",
    "gate": "7",
    "sched": "2026-12-25T18:04:00Z",
-   "est": "2026-12-25T18:04:00Z",
+   "est": "2026-12-25T18:12:00Z",
    "cancelled": false
   },
   {
@@ -732,6 +732,26 @@
    "gate": "",
    "sched": "2026-12-25T21:04:00Z",
    "est": "2026-12-25T21:04:00Z",
+   "cancelled": false
+  },
+  {
+   "type": "passenger",
+   "code": "WN",
+   "flight": "WN 298",
+   "city": "Baltimore",
+   "gate": "18",
+   "sched": "2026-12-25T21:30:00Z",
+   "est": "2026-12-25T21:30:00Z",
+   "cancelled": true
+  },
+  {
+   "type": "passenger",
+   "code": "AA",
+   "flight": "AA 4408",
+   "city": "Chicago-O'Hare",
+   "gate": "4",
+   "sched": "2026-12-25T21:32:00Z",
+   "est": "2026-12-25T21:32:00Z",
    "cancelled": false
   }
  ],
@@ -919,7 +939,7 @@
  ],
  "weather": {
   "temp": 29,
-  "desc": "",
+  "desc": "Heavy Snow and Fog",
   "at": "2026-12-25T08:41:00Z"
  }
 }
