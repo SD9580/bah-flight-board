@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T01:09:12Z",
+ "updated": "2026-12-25T01:22:27Z",
  "source": "buffaloairport.com",
  "dep": [
   {
@@ -189,7 +189,7 @@
    "city": "Newark",
    "gate": "",
    "sched": "2026-12-25T10:30:00Z",
-   "est": "2026-12-25T10:30:00Z",
+   "est": "2026-12-25T18:00:00Z",
    "cancelled": false
   },
   {
@@ -361,6 +361,16 @@
    "sched": "2026-12-25T13:05:00Z",
    "est": "2026-12-25T13:05:00Z",
    "cancelled": true
+  },
+  {
+   "type": "passenger",
+   "code": "UA",
+   "flight": "UA 1727",
+   "city": "Denver",
+   "gate": "",
+   "sched": "2026-12-25T13:15:00Z",
+   "est": "2026-12-25T16:00:00Z",
+   "cancelled": false
   }
  ],
  "arr": [
@@ -372,26 +382,6 @@
    "gate": "23",
    "sched": "2026-12-24T22:12:00Z",
    "est": "2026-12-25T01:35:00Z",
-   "cancelled": false
-  },
-  {
-   "type": "passenger",
-   "code": "WN",
-   "flight": "WN 383",
-   "city": "Baltimore",
-   "gate": "18",
-   "sched": "2026-12-24T23:10:00Z",
-   "est": "2026-12-24T22:59:00Z",
-   "cancelled": false
-  },
-  {
-   "type": "passenger",
-   "code": "AA",
-   "flight": "AA 5853",
-   "city": "Philadelphia",
-   "gate": "4",
-   "sched": "2026-12-24T23:17:00Z",
-   "est": "2026-12-24T23:10:00Z",
    "cancelled": false
   },
   {
@@ -451,7 +441,7 @@
    "city": "New York-LGA",
    "gate": "20",
    "sched": "2026-12-25T00:13:00Z",
-   "est": "2026-12-25T01:58:00Z",
+   "est": "2026-12-25T01:57:00Z",
    "cancelled": false
   },
   {
@@ -501,7 +491,7 @@
    "city": "Denver",
    "gate": "16",
    "sched": "2026-12-25T01:50:00Z",
-   "est": "2026-12-25T01:34:00Z",
+   "est": "2026-12-25T01:36:00Z",
    "cancelled": false
   },
   {
@@ -561,7 +551,7 @@
    "city": "Detroit",
    "gate": "23",
    "sched": "2026-12-25T03:48:00Z",
-   "est": "2026-12-25T03:39:00Z",
+   "est": "2026-12-25T03:36:00Z",
    "cancelled": false
   },
   {
@@ -611,7 +601,7 @@
    "city": "Miami",
    "gate": "3",
    "sched": "2026-12-25T04:49:00Z",
-   "est": "2026-12-25T04:00:00Z",
+   "est": "2026-12-25T03:54:00Z",
    "cancelled": false
   },
   {
@@ -621,7 +611,7 @@
    "city": "Atlanta",
    "gate": "22",
    "sched": "2026-12-25T04:55:00Z",
-   "est": "2026-12-25T04:45:00Z",
+   "est": "2026-12-25T04:35:00Z",
    "cancelled": false
   },
   {
@@ -655,9 +645,9 @@
    "live": true,
    "state": "enroute",
    "arr": "2026-12-25T02:32:00Z",
-   "miles": 102.78,
-   "mph": 23.9,
-   "posAt": "2026-12-25T01:05:10Z"
+   "miles": 91.55,
+   "mph": 39.7,
+   "posAt": "2026-12-25T01:20:11Z"
   },
   {
    "no": "49",
@@ -668,9 +658,9 @@
    "live": true,
    "state": "enroute",
    "arr": "2026-12-25T05:29:00Z",
-   "miles": 230.21,
-   "mph": 70.4,
-   "posAt": "2026-12-25T01:05:10Z"
+   "miles": 215.94,
+   "mph": 59.8,
+   "posAt": "2026-12-25T01:20:10Z"
   },
   {
    "no": "280",
@@ -810,6 +800,8 @@
  "weather": {
   "temp": 36,
   "desc": "Cloudy",
-  "at": "2026-12-25T00:20:00Z"
+  "at": "2026-12-25T01:05:00Z",
+  "wind": "W 14 mph",
+  "feels": 27
  }
 }
