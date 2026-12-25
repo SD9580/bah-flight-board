@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T09:48:47Z",
+ "updated": "2026-12-25T10:02:05Z",
  "source": "buffaloairport.com",
  "dep": [
   {
@@ -471,6 +471,16 @@
    "sched": "2026-12-25T21:47:00Z",
    "est": "2026-12-25T21:47:00Z",
    "cancelled": false
+  },
+  {
+   "type": "passenger",
+   "code": "WN",
+   "flight": "WN 711",
+   "city": "Nashville",
+   "gate": "16",
+   "sched": "2026-12-25T22:00:00Z",
+   "est": "2026-12-25T22:00:00Z",
+   "cancelled": true
   }
  ],
  "arr": [
@@ -763,19 +773,19 @@
    "sched": "2026-12-25T21:32:00Z",
    "est": "2026-12-25T21:32:00Z",
    "cancelled": false
+  },
+  {
+   "type": "passenger",
+   "code": "UA",
+   "flight": "UA 4590",
+   "city": "Chicago-O'Hare",
+   "gate": "",
+   "sched": "2026-12-25T21:52:00Z",
+   "est": "2026-12-25T21:52:00Z",
+   "cancelled": false
   }
  ],
  "trains": [
-  {
-   "no": "280",
-   "name": "Empire Service",
-   "to": "New York",
-   "sched": "2026-12-25T09:45:00Z",
-   "late": 0,
-   "live": true,
-   "state": "departed",
-   "arr": "2026-12-25T09:42:00Z"
-  },
   {
    "no": "284",
    "name": "Empire Service",
@@ -795,9 +805,9 @@
    "live": true,
    "state": "enroute",
    "arr": "2026-12-25T13:53:00Z",
-   "miles": 207.49,
-   "mph": 77.6,
-   "posAt": "2026-12-25T09:46:39Z"
+   "miles": 202.63,
+   "mph": 0.0,
+   "posAt": "2026-12-25T09:58:39Z"
   },
   {
    "no": "64",
@@ -954,7 +964,9 @@
  ],
  "weather": {
   "temp": 29,
-  "desc": "Heavy Snow and Fog",
-  "at": "2026-12-25T08:41:00Z"
+  "desc": "Windy",
+  "at": "2026-12-25T09:21:00Z",
+  "wind": "W 20 mph",
+  "feels": 16
  }
 }
