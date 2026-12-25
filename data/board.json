@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T19:08:31Z",
+ "updated": "2026-12-25T19:21:47Z",
  "source": "buffaloairport.com",
  "dep": [
   {
@@ -10,16 +10,6 @@
    "gate": "12",
    "sched": "2026-12-25T10:30:00Z",
    "est": "2026-12-25T20:14:00Z",
-   "cancelled": false
-  },
-  {
-   "type": "passenger",
-   "code": "AA",
-   "flight": "AA 5294",
-   "city": "Philadelphia",
-   "gate": "6",
-   "sched": "2026-12-25T12:00:00Z",
-   "est": "2026-12-25T17:17:00Z",
    "cancelled": false
   },
   {
@@ -49,7 +39,7 @@
    "city": "Charlotte",
    "gate": "5",
    "sched": "2026-12-25T16:25:00Z",
-   "est": "2026-12-25T19:37:00Z",
+   "est": "2026-12-25T22:04:00Z",
    "cancelled": false
   },
   {
@@ -61,16 +51,6 @@
    "sched": "2026-12-25T17:05:00Z",
    "est": "2026-12-25T19:30:00Z",
    "cancelled": false
-  },
-  {
-   "type": "passenger",
-   "code": "AA",
-   "flight": "AA 5661",
-   "city": "DC-Reagan",
-   "gate": "4",
-   "sched": "2026-12-25T17:19:00Z",
-   "est": "2026-12-25T17:19:00Z",
-   "cancelled": true
   },
   {
    "type": "passenger",
@@ -599,7 +579,7 @@
    "code": "WN",
    "flight": "WN 988",
    "city": "Denver",
-   "gate": "",
+   "gate": "15",
    "sched": "2026-12-26T01:50:00Z",
    "est": "2026-12-26T01:50:00Z",
    "cancelled": false
@@ -609,7 +589,7 @@
    "code": "WN",
    "flight": "WN 2042",
    "city": "Chicago-Midway",
-   "gate": "",
+   "gate": "16",
    "sched": "2026-12-26T01:55:00Z",
    "est": "2026-12-26T01:55:00Z",
    "cancelled": false
@@ -629,9 +609,9 @@
    "code": "WN",
    "flight": "WN 4310",
    "city": "Baltimore",
-   "gate": "",
+   "gate": "18",
    "sched": "2026-12-26T03:00:00Z",
-   "est": "2026-12-26T03:35:00Z",
+   "est": "2026-12-26T03:00:00Z",
    "cancelled": false
   },
   {
@@ -639,7 +619,7 @@
    "code": "WN",
    "flight": "WN 4611",
    "city": "Orlando",
-   "gate": "",
+   "gate": "21",
    "sched": "2026-12-26T03:25:00Z",
    "est": "2026-12-26T03:25:00Z",
    "cancelled": false
@@ -679,7 +659,7 @@
    "code": "WN",
    "flight": "WN 4229",
    "city": "Tampa",
-   "gate": "",
+   "gate": "19",
    "sched": "2026-12-26T03:50:00Z",
    "est": "2026-12-26T03:50:00Z",
    "cancelled": false
@@ -745,9 +725,9 @@
    "live": true,
    "state": "enroute",
    "arr": "2026-12-25T20:33:00Z",
-   "miles": 90.32,
-   "mph": 55.1,
-   "posAt": "2026-12-25T19:05:11Z"
+   "miles": 75.82,
+   "mph": 65.2,
+   "posAt": "2026-12-25T19:20:10Z"
   },
   {
    "no": "281",
@@ -758,9 +738,9 @@
    "live": true,
    "state": "enroute",
    "arr": "2026-12-25T23:34:00Z",
-   "miles": 236.28,
-   "mph": 81.4,
-   "posAt": "2026-12-25T19:05:10Z"
+   "miles": 225.81,
+   "mph": 53.9,
+   "posAt": "2026-12-25T19:20:10Z"
   },
   {
    "no": "283",
@@ -771,9 +751,9 @@
    "live": true,
    "state": "enroute",
    "arr": "2026-12-26T02:21:00Z",
-   "miles": 275.37,
-   "mph": 0.0,
-   "posAt": "2026-12-25T19:05:10Z"
+   "miles": 266.76,
+   "mph": 60.7,
+   "posAt": "2026-12-25T19:20:10Z"
   },
   {
    "no": "49",
