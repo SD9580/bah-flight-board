@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T23:21:34Z",
+ "updated": "2026-12-25T23:34:50Z",
  "source": "buffaloairport.com",
  "dep": [
   {
@@ -231,6 +231,26 @@
    "sched": "2026-12-26T11:15:00Z",
    "est": "2026-12-26T11:15:00Z",
    "cancelled": false
+  },
+  {
+   "type": "passenger",
+   "code": "AA",
+   "flight": "AA 4447",
+   "city": "Chicago-O'Hare",
+   "gate": "",
+   "sched": "2026-12-26T11:25:00Z",
+   "est": "2026-12-26T13:46:00Z",
+   "cancelled": false
+  },
+  {
+   "type": "passenger",
+   "code": "UA",
+   "flight": "UA 4681",
+   "city": "Chicago-O'Hare",
+   "gate": "",
+   "sched": "2026-12-26T11:30:00Z",
+   "est": "2026-12-26T11:30:00Z",
+   "cancelled": false
   }
  ],
  "arr": [
@@ -243,16 +263,6 @@
    "sched": "2026-12-25T15:40:00Z",
    "est": "2026-12-25T21:39:00Z",
    "cancelled": false
-  },
-  {
-   "type": "passenger",
-   "code": "WN",
-   "flight": "WN 298",
-   "city": "Baltimore",
-   "gate": "18",
-   "sched": "2026-12-25T21:30:00Z",
-   "est": "2026-12-25T21:30:00Z",
-   "cancelled": true
   },
   {
    "type": "passenger",
@@ -371,7 +381,7 @@
    "city": "DC-Dulles",
    "gate": "12",
    "sched": "2026-12-26T00:05:00Z",
-   "est": "2026-12-26T01:05:00Z",
+   "est": "2026-12-26T00:46:00Z",
    "cancelled": false
   },
   {
@@ -401,7 +411,7 @@
    "city": "Fort Lauderdale",
    "gate": "11",
    "sched": "2026-12-26T01:43:00Z",
-   "est": "2026-12-26T01:47:00Z",
+   "est": "2026-12-26T01:42:00Z",
    "cancelled": false
   },
   {
@@ -481,7 +491,7 @@
    "city": "Denver",
    "gate": "",
    "sched": "2026-12-26T03:45:00Z",
-   "est": "2026-12-26T03:22:00Z",
+   "est": "2026-12-26T03:23:00Z",
    "cancelled": false
   },
   {
@@ -641,6 +651,14 @@
    "name": "Maple Leaf",
    "to": "Toronto",
    "sched": "2026-12-26T20:19:00Z",
+   "late": 0,
+   "live": false
+  },
+  {
+   "no": "281",
+   "name": "Empire Service",
+   "to": "Niagara Falls",
+   "sched": "2026-12-26T23:34:00Z",
    "late": 0,
    "live": false
   }
