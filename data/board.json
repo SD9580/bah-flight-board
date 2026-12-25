@@ -1,17 +1,7 @@
 {
- "updated": "2026-12-25T18:28:32Z",
+ "updated": "2026-12-25T18:41:57Z",
  "source": "buffaloairport.com",
  "dep": [
-  {
-   "type": "passenger",
-   "code": "UA",
-   "flight": "UA 6090",
-   "city": "Chicago-O'Hare",
-   "gate": "10",
-   "sched": "2026-12-25T04:00:00Z",
-   "est": "2026-12-25T16:29:00Z",
-   "cancelled": false
-  },
   {
    "type": "passenger",
    "code": "UA",
@@ -421,7 +411,7 @@
    "city": "DC-Dulles",
    "gate": "14",
    "sched": "2026-12-25T19:15:00Z",
-   "est": "2026-12-25T18:54:00Z",
+   "est": "2026-12-25T18:59:00Z",
    "cancelled": false
   },
   {
@@ -481,7 +471,7 @@
    "city": "Chicago-O'Hare",
    "gate": "4",
    "sched": "2026-12-25T21:32:00Z",
-   "est": "2026-12-25T21:32:00Z",
+   "est": "2026-12-25T21:02:00Z",
    "cancelled": false
   },
   {
@@ -671,7 +661,7 @@
    "city": "San Juan",
    "gate": "7",
    "sched": "2026-12-26T02:47:00Z",
-   "est": "2026-12-26T03:00:00Z",
+   "est": "2026-12-26T03:12:00Z",
    "cancelled": false
   },
   {
@@ -791,13 +781,13 @@
    "name": "Maple Leaf",
    "to": "Toronto",
    "sched": "2026-12-25T20:19:00Z",
-   "late": 7,
+   "late": 16,
    "live": true,
    "state": "enroute",
-   "arr": "2026-12-25T20:24:00Z",
-   "miles": 129.77,
-   "mph": 0.0,
-   "posAt": "2026-12-25T18:23:10Z"
+   "arr": "2026-12-25T20:33:00Z",
+   "miles": 120.46,
+   "mph": 78.4,
+   "posAt": "2026-12-25T18:38:12Z"
   },
   {
    "no": "281",
@@ -808,9 +798,9 @@
    "live": true,
    "state": "enroute",
    "arr": "2026-12-25T23:34:00Z",
-   "miles": 253.45,
-   "mph": 0.0,
-   "posAt": "2026-12-25T18:21:40Z"
+   "miles": 253.06,
+   "mph": 24.7,
+   "posAt": "2026-12-25T18:38:13Z"
   },
   {
    "no": "283",
@@ -821,9 +811,9 @@
    "live": true,
    "state": "enroute",
    "arr": "2026-12-26T02:21:00Z",
-   "miles": 287.86,
-   "mph": 19.9,
-   "posAt": "2026-12-25T18:23:11Z"
+   "miles": 283.98,
+   "mph": 38.4,
+   "posAt": "2026-12-25T18:38:12Z"
   },
   {
    "no": "49",
@@ -955,10 +945,10 @@
   }
  ],
  "weather": {
-  "temp": 26,
-  "desc": "Heavy Snow",
-  "at": "2026-12-25T17:54:00Z",
-  "wind": "W 17 mph",
-  "feels": 13
+  "temp": 27,
+  "desc": "",
+  "at": "2026-12-25T18:05:00Z",
+  "wind": "W 18 mph",
+  "feels": 14
  }
 }
