@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T05:48:36Z",
+ "updated": "2026-12-25T06:01:53Z",
  "source": "buffaloairport.com",
  "dep": [
   {
@@ -29,7 +29,7 @@
    "city": "Baltimore",
    "gate": "18",
    "sched": "2026-12-25T05:00:00Z",
-   "est": "2026-12-25T05:42:00Z",
+   "est": "2026-12-25T06:00:00Z",
    "cancelled": false
   },
   {
@@ -456,16 +456,6 @@
   },
   {
    "type": "passenger",
-   "code": "AA",
-   "flight": "AA 5298",
-   "city": "Philadelphia",
-   "gate": "6",
-   "sched": "2026-12-25T03:57:00Z",
-   "est": "2026-12-25T03:46:00Z",
-   "cancelled": false
-  },
-  {
-   "type": "passenger",
    "code": "UA",
    "flight": "UA 4186",
    "city": "Newark",
@@ -653,6 +643,16 @@
    "sched": "2026-12-25T17:05:00Z",
    "est": "2026-12-25T17:05:00Z",
    "cancelled": true
+  },
+  {
+   "type": "passenger",
+   "code": "DL",
+   "flight": "DL 5245",
+   "city": "New York-LGA",
+   "gate": "23",
+   "sched": "2026-12-25T17:53:00Z",
+   "est": "2026-12-25T17:53:00Z",
+   "cancelled": false
   }
  ],
  "trains": [
@@ -661,7 +661,7 @@
    "name": "Lake Shore Limited",
    "to": "Chicago",
    "sched": "2026-12-25T05:39:00Z",
-   "late": 8,
+   "late": 16,
    "live": true,
    "state": "departed",
    "arr": "2026-12-25T05:42:00Z"
@@ -691,9 +691,9 @@
    "live": true,
    "state": "enroute",
    "arr": "2026-12-25T13:53:00Z",
-   "miles": 366.34,
-   "mph": 74.5,
-   "posAt": "2026-12-25T05:50:09Z"
+   "miles": 356.54,
+   "mph": 76.4,
+   "posAt": "2026-12-25T05:59:09Z"
   },
   {
    "no": "64",
