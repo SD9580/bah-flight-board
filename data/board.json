@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T14:28:43Z",
+ "updated": "2026-12-25T14:42:04Z",
  "source": "buffaloairport.com",
  "dep": [
   {
@@ -99,7 +99,7 @@
    "city": "New York-LGA",
    "gate": "2A",
    "sched": "2026-12-25T14:16:00Z",
-   "est": "2026-12-25T14:26:00Z",
+   "est": "2026-12-25T14:40:00Z",
    "cancelled": false
   },
   {
@@ -209,7 +209,7 @@
    "city": "Detroit",
    "gate": "20",
    "sched": "2026-12-25T17:07:00Z",
-   "est": "2026-12-25T17:19:00Z",
+   "est": "2026-12-25T17:25:00Z",
    "cancelled": false
   },
   {
@@ -289,7 +289,7 @@
    "city": "Atlanta",
    "gate": "22",
    "sched": "2026-12-25T19:20:00Z",
-   "est": "2026-12-25T19:20:00Z",
+   "est": "2026-12-25T19:54:00Z",
    "cancelled": false
   },
   {
@@ -561,7 +561,7 @@
    "city": "Detroit",
    "gate": "20",
    "sched": "2026-12-25T16:27:00Z",
-   "est": "2026-12-25T16:51:00Z",
+   "est": "2026-12-25T16:55:00Z",
    "cancelled": false
   },
   {
@@ -621,7 +621,7 @@
    "city": "Orlando",
    "gate": "7",
    "sched": "2026-12-25T18:04:00Z",
-   "est": "2026-12-25T17:59:00Z",
+   "est": "2026-12-25T18:02:00Z",
    "cancelled": false
   },
   {
