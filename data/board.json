@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T04:42:11Z",
+ "updated": "2026-12-25T04:55:28Z",
  "source": "buffaloairport.com",
  "dep": [
   {
@@ -29,7 +29,7 @@
    "city": "Tampa",
    "gate": "16",
    "sched": "2026-12-25T04:25:00Z",
-   "est": "2026-12-25T05:19:00Z",
+   "est": "2026-12-25T05:21:00Z",
    "cancelled": false
   },
   {
@@ -39,7 +39,7 @@
    "city": "Baltimore",
    "gate": "18",
    "sched": "2026-12-25T05:00:00Z",
-   "est": "2026-12-25T05:12:00Z",
+   "est": "2026-12-25T05:19:00Z",
    "cancelled": false
   },
   {
@@ -381,7 +381,7 @@
    "city": "Chicago-O'Hare",
    "gate": "10",
    "sched": "2026-12-25T01:47:00Z",
-   "est": "2026-12-25T04:51:00Z",
+   "est": "2026-12-25T04:44:00Z",
    "cancelled": false
   },
   {
@@ -401,7 +401,7 @@
    "city": "Orlando",
    "gate": "18",
    "sched": "2026-12-25T03:25:00Z",
-   "est": "2026-12-25T04:42:00Z",
+   "est": "2026-12-25T04:46:00Z",
    "cancelled": false
   },
   {
@@ -798,6 +798,6 @@
  "weather": {
   "temp": 34,
   "desc": "Light Snow",
-  "at": "2026-12-25T04:05:00Z"
+  "at": "2026-12-25T04:35:00Z"
  }
 }
