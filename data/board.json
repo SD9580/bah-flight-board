@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T10:28:50Z",
+ "updated": "2026-12-25T10:42:09Z",
  "source": "buffaloairport.com",
  "dep": [
   {
@@ -491,6 +491,16 @@
    "sched": "2026-12-25T22:10:00Z",
    "est": "2026-12-25T22:10:00Z",
    "cancelled": true
+  },
+  {
+   "type": "passenger",
+   "code": "UA",
+   "flight": "UA 4494",
+   "city": "Chicago-O'Hare",
+   "gate": "",
+   "sched": "2026-12-25T22:35:00Z",
+   "est": "2026-12-25T22:35:00Z",
+   "cancelled": false
   }
  ],
  "arr": [
@@ -813,6 +823,26 @@
    "sched": "2026-12-25T22:12:00Z",
    "est": "2026-12-25T22:12:00Z",
    "cancelled": false
+  },
+  {
+   "type": "passenger",
+   "code": "AA",
+   "flight": "AA 4743",
+   "city": "Boston",
+   "gate": "2",
+   "sched": "2026-12-25T22:38:00Z",
+   "est": "2026-12-25T22:38:00Z",
+   "cancelled": false
+  },
+  {
+   "type": "passenger",
+   "code": "WN",
+   "flight": "WN 2564",
+   "city": "Orlando",
+   "gate": "",
+   "sched": "2026-12-25T22:40:00Z",
+   "est": "2026-12-25T22:40:00Z",
+   "cancelled": true
   }
  ],
  "trains": [
@@ -835,9 +865,9 @@
    "live": true,
    "state": "enroute",
    "arr": "2026-12-25T13:53:00Z",
-   "miles": 181.08,
-   "mph": 29.7,
-   "posAt": "2026-12-25T10:25:39Z"
+   "miles": 180.12,
+   "mph": 0.0,
+   "posAt": "2026-12-25T10:40:39Z"
   },
   {
    "no": "64",
