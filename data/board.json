@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T08:55:28Z",
+ "updated": "2026-12-25T09:08:41Z",
  "source": "buffaloairport.com",
  "dep": [
   {
@@ -713,6 +713,26 @@
    "sched": "2026-12-25T20:15:00Z",
    "est": "2026-12-25T20:15:00Z",
    "cancelled": true
+  },
+  {
+   "type": "passenger",
+   "code": "WN",
+   "flight": "WN 1417",
+   "city": "Chicago-Midway",
+   "gate": "16",
+   "sched": "2026-12-25T21:00:00Z",
+   "est": "2026-12-25T21:00:00Z",
+   "cancelled": true
+  },
+  {
+   "type": "passenger",
+   "code": "UA",
+   "flight": "UA 4459",
+   "city": "Newark",
+   "gate": "",
+   "sched": "2026-12-25T21:04:00Z",
+   "est": "2026-12-25T21:04:00Z",
+   "cancelled": false
   }
  ],
  "trains": [
