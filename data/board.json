@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T03:35:48Z",
+ "updated": "2026-12-25T03:49:06Z",
  "source": "buffaloairport.com",
  "dep": [
   {
@@ -331,19 +331,19 @@
    "sched": "2026-12-25T15:20:00Z",
    "est": "2026-12-25T15:20:00Z",
    "cancelled": false
+  },
+  {
+   "type": "passenger",
+   "code": "UA",
+   "flight": "UA 5223",
+   "city": "Chicago-O'Hare",
+   "gate": "",
+   "sched": "2026-12-25T15:42:00Z",
+   "est": "2026-12-25T15:42:00Z",
+   "cancelled": false
   }
  ],
  "arr": [
-  {
-   "type": "passenger",
-   "code": "DL",
-   "flight": "DL 4642",
-   "city": "Detroit",
-   "gate": "23",
-   "sched": "2026-12-24T22:12:00Z",
-   "est": "2026-12-25T01:36:00Z",
-   "cancelled": false
-  },
   {
    "type": "passenger",
    "code": "DL",
@@ -352,26 +352,6 @@
    "gate": "20",
    "sched": "2026-12-25T00:13:00Z",
    "est": "2026-12-25T02:07:00Z",
-   "cancelled": false
-  },
-  {
-   "type": "passenger",
-   "code": "B6",
-   "flight": "B6 866",
-   "city": "Fort Lauderdale",
-   "gate": "11",
-   "sched": "2026-12-25T01:43:00Z",
-   "est": "2026-12-25T01:43:00Z",
-   "cancelled": true
-  },
-  {
-   "type": "passenger",
-   "code": "DL",
-   "flight": "DL 5071",
-   "city": "New York-JFK",
-   "gate": "25",
-   "sched": "2026-12-25T01:45:00Z",
-   "est": "2026-12-25T01:44:00Z",
    "cancelled": false
   },
   {
@@ -471,7 +451,7 @@
    "city": "Philadelphia",
    "gate": "6",
    "sched": "2026-12-25T03:57:00Z",
-   "est": "2026-12-25T03:49:00Z",
+   "est": "2026-12-25T03:46:00Z",
    "cancelled": false
   },
   {
@@ -481,7 +461,7 @@
    "city": "Newark",
    "gate": "12",
    "sched": "2026-12-25T04:09:00Z",
-   "est": "2026-12-25T04:24:00Z",
+   "est": "2026-12-25T04:19:00Z",
    "cancelled": false
   },
   {
@@ -603,6 +583,26 @@
    "sched": "2026-12-25T15:17:00Z",
    "est": "2026-12-25T15:17:00Z",
    "cancelled": false
+  },
+  {
+   "type": "passenger",
+   "code": "AA",
+   "flight": "AA 1203",
+   "city": "Charlotte",
+   "gate": "5",
+   "sched": "2026-12-25T15:40:00Z",
+   "est": "2026-12-25T15:40:00Z",
+   "cancelled": false
+  },
+  {
+   "type": "passenger",
+   "code": "WN",
+   "flight": "WN 1374",
+   "city": "Chicago-Midway",
+   "gate": "18",
+   "sched": "2026-12-25T15:40:00Z",
+   "est": "2026-12-25T15:40:00Z",
+   "cancelled": true
   }
  ],
  "trains": [
@@ -615,9 +615,9 @@
    "live": true,
    "state": "enroute",
    "arr": "2026-12-25T05:42:00Z",
-   "miles": 128.24,
-   "mph": 44.5,
-   "posAt": "2026-12-25T03:32:10Z"
+   "miles": 113.28,
+   "mph": 76.9,
+   "posAt": "2026-12-25T03:44:10Z"
   },
   {
    "no": "280",
@@ -644,9 +644,9 @@
    "live": true,
    "state": "enroute",
    "arr": "2026-12-25T13:53:00Z",
-   "miles": 460.11,
-   "mph": 1.0,
-   "posAt": "2026-12-25T03:31:42Z"
+   "miles": 460.39,
+   "mph": 19.2,
+   "posAt": "2026-12-25T03:44:14Z"
   },
   {
    "no": "64",
