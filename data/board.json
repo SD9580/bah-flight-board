@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T08:02:20Z",
+ "updated": "2026-12-25T08:15:36Z",
  "source": "buffaloairport.com",
  "dep": [
   {
@@ -10,16 +10,6 @@
    "gate": "",
    "sched": "2026-12-25T04:00:00Z",
    "est": "2026-12-25T16:15:00Z",
-   "cancelled": false
-  },
-  {
-   "type": "passenger",
-   "code": "WN",
-   "flight": "WN 8509",
-   "city": "Baltimore",
-   "gate": "18",
-   "sched": "2026-12-25T05:00:00Z",
-   "est": "2026-12-25T06:12:00Z",
    "cancelled": false
   },
   {
@@ -703,6 +693,16 @@
    "sched": "2026-12-25T20:00:00Z",
    "est": "2026-12-25T20:00:00Z",
    "cancelled": true
+  },
+  {
+   "type": "passenger",
+   "code": "WN",
+   "flight": "WN 498",
+   "city": "Nashville",
+   "gate": "18",
+   "sched": "2026-12-25T20:15:00Z",
+   "est": "2026-12-25T20:15:00Z",
+   "cancelled": true
   }
  ],
  "trains": [
@@ -733,7 +733,7 @@
    "arr": "2026-12-25T13:53:00Z",
    "miles": 261.22,
    "mph": 0.0,
-   "posAt": "2026-12-25T07:58:39Z"
+   "posAt": "2026-12-25T08:14:09Z"
   },
   {
    "no": "64",
