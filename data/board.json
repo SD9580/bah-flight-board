@@ -1,17 +1,7 @@
 {
- "updated": "2026-12-25T23:34:50Z",
+ "updated": "2026-12-25T23:48:08Z",
  "source": "buffaloairport.com",
  "dep": [
-  {
-   "type": "passenger",
-   "code": "B6",
-   "flight": "B6 2901",
-   "city": "New York-JFK",
-   "gate": "9",
-   "sched": "2026-12-25T17:05:00Z",
-   "est": "2026-12-25T21:35:00Z",
-   "cancelled": false
-  },
   {
    "type": "passenger",
    "code": "UA",
@@ -49,7 +39,7 @@
    "city": "Chicago-O'Hare",
    "gate": "12",
    "sched": "2026-12-25T22:35:00Z",
-   "est": "2026-12-25T23:15:00Z",
+   "est": "2026-12-26T00:30:00Z",
    "cancelled": false
   },
   {
@@ -247,23 +237,13 @@
    "code": "UA",
    "flight": "UA 4681",
    "city": "Chicago-O'Hare",
-   "gate": "",
+   "gate": "10",
    "sched": "2026-12-26T11:30:00Z",
    "est": "2026-12-26T11:30:00Z",
    "cancelled": false
   }
  ],
  "arr": [
-  {
-   "type": "passenger",
-   "code": "AA",
-   "flight": "AA 1203",
-   "city": "Charlotte",
-   "gate": "5",
-   "sched": "2026-12-25T15:40:00Z",
-   "est": "2026-12-25T21:39:00Z",
-   "cancelled": false
-  },
   {
    "type": "passenger",
    "code": "AA",
@@ -431,7 +411,7 @@
    "city": "Chicago-O'Hare",
    "gate": "10",
    "sched": "2026-12-26T01:47:00Z",
-   "est": "2026-12-26T01:40:00Z",
+   "est": "2026-12-26T01:29:00Z",
    "cancelled": false
   },
   {
@@ -441,7 +421,7 @@
    "city": "Denver",
    "gate": "15",
    "sched": "2026-12-26T01:50:00Z",
-   "est": "2026-12-26T01:29:00Z",
+   "est": "2026-12-26T01:30:00Z",
    "cancelled": false
   },
   {
@@ -481,7 +461,7 @@
    "city": "Orlando",
    "gate": "21",
    "sched": "2026-12-26T03:25:00Z",
-   "est": "2026-12-26T03:06:00Z",
+   "est": "2026-12-26T03:07:00Z",
    "cancelled": false
   },
   {
@@ -595,9 +575,9 @@
    "live": true,
    "state": "enroute",
    "arr": "2026-12-26T02:21:00Z",
-   "miles": 132.36,
-   "mph": 60.9,
-   "posAt": "2026-12-25T23:38:10Z"
+   "miles": 129.78,
+   "mph": 0.0,
+   "posAt": "2026-12-25T23:44:10Z"
   },
   {
    "no": "49",
@@ -749,9 +729,9 @@
  ],
  "weather": {
   "temp": 28,
-  "desc": "Light Snow",
-  "at": "2026-12-25T23:00:00Z",
-  "wind": "W 16 mph",
-  "feels": 17
+  "desc": "Cloudy",
+  "at": "2026-12-25T23:30:00Z",
+  "wind": "W 18 mph",
+  "feels": 16
  }
 }
