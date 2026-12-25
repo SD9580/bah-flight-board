@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T18:01:45Z",
+ "updated": "2026-12-25T18:15:08Z",
  "source": "buffaloairport.com",
  "dep": [
   {
@@ -39,7 +39,7 @@
    "city": "New York-LGA",
    "gate": "20",
    "sched": "2026-12-25T12:00:00Z",
-   "est": "2026-12-25T18:00:00Z",
+   "est": "2026-12-25T18:09:00Z",
    "cancelled": false
   },
   {
@@ -61,16 +61,6 @@
    "sched": "2026-12-25T14:16:00Z",
    "est": "2026-12-25T17:59:00Z",
    "cancelled": false
-  },
-  {
-   "type": "passenger",
-   "code": "AA",
-   "flight": "AA 4969",
-   "city": "Chicago-O'Hare",
-   "gate": "6",
-   "sched": "2026-12-25T16:10:00Z",
-   "est": "2026-12-25T16:10:00Z",
-   "cancelled": true
   },
   {
    "type": "passenger",
@@ -817,27 +807,17 @@
  ],
  "trains": [
   {
-   "no": "64",
-   "name": "Maple Leaf",
-   "to": "New York",
-   "sched": "2026-12-25T17:40:00Z",
-   "late": 16,
-   "live": true,
-   "state": "departed",
-   "arr": "2026-12-25T17:54:00Z"
-  },
-  {
    "no": "63",
    "name": "Maple Leaf",
    "to": "Toronto",
    "sched": "2026-12-25T20:19:00Z",
-   "late": 9,
+   "late": 8,
    "live": true,
    "state": "enroute",
-   "arr": "2026-12-25T20:26:00Z",
-   "miles": 144.6,
-   "mph": 78.6,
-   "posAt": "2026-12-25T17:59:10Z"
+   "arr": "2026-12-25T20:25:00Z",
+   "miles": 131.08,
+   "mph": 37.1,
+   "posAt": "2026-12-25T18:14:10Z"
   },
   {
    "no": "281",
@@ -850,7 +830,7 @@
    "arr": "2026-12-25T23:34:00Z",
    "miles": 253.45,
    "mph": 0.0,
-   "posAt": "2026-12-25T17:59:10Z"
+   "posAt": "2026-12-25T18:14:10Z"
   },
   {
    "no": "283",
@@ -992,10 +972,10 @@
   }
  ],
  "weather": {
-  "temp": 27,
-  "desc": "Light Snow",
-  "at": "2026-12-25T17:30:00Z",
-  "wind": "W 20 mph",
-  "feels": 13
+  "temp": 26,
+  "desc": "Snow",
+  "at": "2026-12-25T17:39:00Z",
+  "wind": "W 23 mph",
+  "feels": 11
  }
 }
