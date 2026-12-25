@@ -1,17 +1,7 @@
 {
- "updated": "2026-12-25T02:28:58Z",
+ "updated": "2026-12-25T02:42:17Z",
  "source": "buffaloairport.com",
  "dep": [
-  {
-   "type": "passenger",
-   "code": "UA",
-   "flight": "UA 4418",
-   "city": "Newark",
-   "gate": "12",
-   "sched": "2026-12-24T21:47:00Z",
-   "est": "2026-12-25T00:40:00Z",
-   "cancelled": false
-  },
   {
    "type": "passenger",
    "code": "DL",
@@ -99,7 +89,7 @@
    "city": "Tampa",
    "gate": "16",
    "sched": "2026-12-25T04:25:00Z",
-   "est": "2026-12-25T04:54:00Z",
+   "est": "2026-12-25T04:59:00Z",
    "cancelled": false
   },
   {
@@ -411,7 +401,7 @@
    "city": "Chicago-O'Hare",
    "gate": "10",
    "sched": "2026-12-25T01:47:00Z",
-   "est": "2026-12-25T04:22:00Z",
+   "est": "2026-12-25T04:21:00Z",
    "cancelled": false
   },
   {
@@ -441,7 +431,7 @@
    "city": "Baltimore",
    "gate": "18",
    "sched": "2026-12-25T03:00:00Z",
-   "est": "2026-12-25T02:45:00Z",
+   "est": "2026-12-25T02:47:00Z",
    "cancelled": false
   },
   {
@@ -481,7 +471,7 @@
    "city": "Detroit",
    "gate": "23",
    "sched": "2026-12-25T03:48:00Z",
-   "est": "2026-12-25T03:12:00Z",
+   "est": "2026-12-25T03:19:00Z",
    "cancelled": false
   },
   {
@@ -491,7 +481,7 @@
    "city": "Tampa",
    "gate": "16",
    "sched": "2026-12-25T03:50:00Z",
-   "est": "2026-12-25T04:24:00Z",
+   "est": "2026-12-25T04:29:00Z",
    "cancelled": false
   },
   {
@@ -531,7 +521,7 @@
    "city": "Miami",
    "gate": "3",
    "sched": "2026-12-25T04:49:00Z",
-   "est": "2026-12-25T04:05:00Z",
+   "est": "2026-12-25T04:10:00Z",
    "cancelled": false
   },
   {
@@ -756,8 +746,8 @@
   }
  ],
  "weather": {
-  "temp": 35,
+  "temp": 36,
   "desc": "Cloudy",
-  "at": "2026-12-25T01:54:00Z"
+  "at": "2026-12-25T02:20:00Z"
  }
 }
