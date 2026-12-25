@@ -585,9 +585,9 @@
    "live": true,
    "state": "enroute",
    "arr": "2026-12-25T03:10:00Z",
-   "miles": 57.14,
-   "mph": 41.2,
-   "posAt": "2026-12-25T02:14:10Z"
+   "miles": 50.63,
+   "mph": 74.9,
+   "posAt": "2026-12-25T02:20:11Z"
   },
   {
    "no": "49",
@@ -598,9 +598,9 @@
    "live": true,
    "state": "enroute",
    "arr": "2026-12-25T05:29:00Z",
-   "miles": 177.44,
-   "mph": 12.0,
-   "posAt": "2026-12-25T02:14:13Z"
+   "miles": 172.92,
+   "mph": 73.0,
+   "posAt": "2026-12-25T02:20:10Z"
   },
   {
    "no": "280",
@@ -649,6 +649,14 @@
    "name": "Empire Service",
    "to": "Niagara Falls",
    "sched": "2026-12-25T23:34:00Z",
+   "late": 0,
+   "live": false
+  },
+  {
+   "no": "283",
+   "name": "Empire Service",
+   "to": "Niagara Falls",
+   "sched": "2026-12-26T02:21:00Z",
    "late": 0,
    "live": false
   }
