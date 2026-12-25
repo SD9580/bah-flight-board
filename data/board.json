@@ -1,17 +1,7 @@
 {
- "updated": "2026-12-25T04:28:54Z",
+ "updated": "2026-12-25T04:42:11Z",
  "source": "buffaloairport.com",
  "dep": [
-  {
-   "type": "passenger",
-   "code": "WN",
-   "flight": "WN 8506",
-   "city": "Baltimore",
-   "gate": "18",
-   "sched": "2026-12-25T02:30:00Z",
-   "est": "2026-12-25T02:18:00Z",
-   "cancelled": false
-  },
   {
    "type": "passenger",
    "code": "WN",
@@ -39,7 +29,7 @@
    "city": "Tampa",
    "gate": "16",
    "sched": "2026-12-25T04:25:00Z",
-   "est": "2026-12-25T05:23:00Z",
+   "est": "2026-12-25T05:19:00Z",
    "cancelled": false
   },
   {
@@ -451,7 +441,7 @@
    "city": "Tampa",
    "gate": "16",
    "sched": "2026-12-25T03:50:00Z",
-   "est": "2026-12-25T04:53:00Z",
+   "est": "2026-12-25T04:49:00Z",
    "cancelled": false
   },
   {
@@ -471,7 +461,7 @@
    "city": "Newark",
    "gate": "12",
    "sched": "2026-12-25T04:09:00Z",
-   "est": "2026-12-25T04:29:00Z",
+   "est": "2026-12-25T04:27:00Z",
    "cancelled": false
   },
   {
@@ -501,7 +491,7 @@
    "city": "Atlanta",
    "gate": "22",
    "sched": "2026-12-25T04:55:00Z",
-   "est": "2026-12-25T04:19:00Z",
+   "est": "2026-12-25T04:18:00Z",
    "cancelled": false
   },
   {
@@ -633,6 +623,16 @@
    "sched": "2026-12-25T16:27:00Z",
    "est": "2026-12-25T16:27:00Z",
    "cancelled": false
+  },
+  {
+   "type": "passenger",
+   "code": "AA",
+   "flight": "AA 5661",
+   "city": "DC-Reagan",
+   "gate": "4",
+   "sched": "2026-12-25T16:42:00Z",
+   "est": "2026-12-25T16:42:00Z",
+   "cancelled": false
   }
  ],
  "trains": [
@@ -641,13 +641,13 @@
    "name": "Lake Shore Limited",
    "to": "Chicago",
    "sched": "2026-12-25T05:39:00Z",
-   "late": 5,
+   "late": 8,
    "live": true,
    "state": "enroute",
-   "arr": "2026-12-25T05:40:00Z",
-   "miles": 76.36,
-   "mph": 62.4,
-   "posAt": "2026-12-25T04:26:10Z"
+   "arr": "2026-12-25T05:43:00Z",
+   "miles": 61.4,
+   "mph": 66.8,
+   "posAt": "2026-12-25T04:41:10Z"
   },
   {
    "no": "280",
@@ -674,9 +674,9 @@
    "live": true,
    "state": "enroute",
    "arr": "2026-12-25T13:53:00Z",
-   "miles": 436.54,
-   "mph": 68.8,
-   "posAt": "2026-12-25T04:26:10Z"
+   "miles": 419.53,
+   "mph": 68.2,
+   "posAt": "2026-12-25T04:41:10Z"
   },
   {
    "no": "64",
