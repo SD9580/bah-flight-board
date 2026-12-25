@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T11:22:19Z",
+ "updated": "2026-12-25T11:35:34Z",
  "source": "buffaloairport.com",
  "dep": [
   {
@@ -99,7 +99,7 @@
    "city": "Chicago-O'Hare",
    "gate": "2",
    "sched": "2026-12-25T11:25:00Z",
-   "est": "2026-12-25T11:25:00Z",
+   "est": "2026-12-25T11:28:00Z",
    "cancelled": false
   },
   {
@@ -511,6 +511,26 @@
    "sched": "2026-12-25T22:52:00Z",
    "est": "2026-12-25T22:52:00Z",
    "cancelled": false
+  },
+  {
+   "type": "passenger",
+   "code": "WN",
+   "flight": "WN 854",
+   "city": "Tampa",
+   "gate": "",
+   "sched": "2026-12-25T23:30:00Z",
+   "est": "2026-12-25T23:30:00Z",
+   "cancelled": true
+  },
+  {
+   "type": "passenger",
+   "code": "F9",
+   "flight": "F9 1407",
+   "city": "Atlanta",
+   "gate": "3",
+   "sched": "2026-12-25T23:33:00Z",
+   "est": "2026-12-25T23:33:00Z",
+   "cancelled": true
   }
  ],
  "arr": [
@@ -905,9 +925,9 @@
    "live": true,
    "state": "enroute",
    "arr": "2026-12-25T13:53:00Z",
-   "miles": 147.83,
-   "mph": 78.9,
-   "posAt": "2026-12-25T11:20:09Z"
+   "miles": 132.55,
+   "mph": 77.6,
+   "posAt": "2026-12-25T11:32:09Z"
   },
   {
    "no": "64",
