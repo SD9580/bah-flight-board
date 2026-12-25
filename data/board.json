@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T21:35:14Z",
+ "updated": "2026-12-25T21:48:32Z",
  "source": "buffaloairport.com",
  "dep": [
   {
@@ -51,16 +51,6 @@
    "sched": "2026-12-25T18:10:00Z",
    "est": "2026-12-25T20:38:00Z",
    "cancelled": false
-  },
-  {
-   "type": "passenger",
-   "code": "WN",
-   "flight": "WN 818",
-   "city": "Denver",
-   "gate": "16",
-   "sched": "2026-12-25T19:45:00Z",
-   "est": "2026-12-25T19:45:00Z",
-   "cancelled": true
   },
   {
    "type": "passenger",
@@ -271,7 +261,7 @@
    "city": "Chicago-O'Hare",
    "gate": "12",
    "sched": "2026-12-25T21:52:00Z",
-   "est": "2026-12-25T21:35:00Z",
+   "est": "2026-12-25T21:38:00Z",
    "cancelled": false
   },
   {
@@ -451,7 +441,7 @@
    "city": "San Juan",
    "gate": "7",
    "sched": "2026-12-26T02:47:00Z",
-   "est": "2026-12-26T02:46:00Z",
+   "est": "2026-12-26T02:50:00Z",
    "cancelled": false
   },
   {
@@ -575,9 +565,9 @@
    "live": true,
    "state": "enroute",
    "arr": "2026-12-25T23:34:00Z",
-   "miles": 114.34,
-   "mph": 76.0,
-   "posAt": "2026-12-25T21:32:11Z"
+   "miles": 98.46,
+   "mph": 77.7,
+   "posAt": "2026-12-25T21:47:11Z"
   },
   {
    "no": "283",
@@ -588,9 +578,9 @@
    "live": true,
    "state": "enroute",
    "arr": "2026-12-26T02:21:00Z",
-   "miles": 243.19,
-   "mph": 87.2,
-   "posAt": "2026-12-25T21:32:11Z"
+   "miles": 234.11,
+   "mph": 56.7,
+   "posAt": "2026-12-25T21:47:10Z"
   },
   {
    "no": "49",
@@ -601,9 +591,9 @@
    "live": true,
    "state": "enroute",
    "arr": "2026-12-26T05:29:00Z",
-   "miles": 273.19,
-   "mph": 55.4,
-   "posAt": "2026-12-25T21:30:40Z"
+   "miles": 266.39,
+   "mph": 58.8,
+   "posAt": "2026-12-25T21:45:40Z"
   },
   {
    "no": "280",
@@ -734,9 +724,9 @@
  ],
  "weather": {
   "temp": 27,
-  "desc": "Heavy Snow",
-  "at": "2026-12-25T21:15:00Z",
-  "wind": "W 17 mph",
+  "desc": "Light Snow and Fog/Mist",
+  "at": "2026-12-25T21:30:00Z",
+  "wind": "W 16 mph",
   "feels": 14
  }
 }
