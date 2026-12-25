@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T13:08:33Z",
+ "updated": "2026-12-25T13:21:50Z",
  "source": "buffaloairport.com",
  "dep": [
   {
@@ -30,16 +30,6 @@
    "gate": "23",
    "sched": "2026-12-25T11:00:00Z",
    "est": "2026-12-25T17:30:00Z",
-   "cancelled": false
-  },
-  {
-   "type": "passenger",
-   "code": "DL",
-   "flight": "DL 2664",
-   "city": "Atlanta",
-   "gate": "22",
-   "sched": "2026-12-25T11:15:00Z",
-   "est": "2026-12-25T11:20:00Z",
    "cancelled": false
   },
   {
@@ -89,7 +79,7 @@
    "city": "New York-LGA",
    "gate": "20",
    "sched": "2026-12-25T12:00:00Z",
-   "est": "2026-12-25T13:07:00Z",
+   "est": "2026-12-25T13:17:00Z",
    "cancelled": false
   },
   {
@@ -249,7 +239,7 @@
    "city": "Chicago-O'Hare",
    "gate": "6",
    "sched": "2026-12-25T16:10:00Z",
-   "est": "2026-12-25T16:10:00Z",
+   "est": "2026-12-25T17:30:00Z",
    "cancelled": false
   },
   {
@@ -279,7 +269,7 @@
    "city": "Charlotte",
    "gate": "5",
    "sched": "2026-12-25T16:25:00Z",
-   "est": "2026-12-25T16:25:00Z",
+   "est": "2026-12-25T17:31:00Z",
    "cancelled": false
   },
   {
@@ -621,7 +611,7 @@
    "city": "Chicago-O'Hare",
    "gate": "6",
    "sched": "2026-12-25T15:17:00Z",
-   "est": "2026-12-25T15:08:00Z",
+   "est": "2026-12-25T17:10:00Z",
    "cancelled": false
   },
   {
@@ -631,7 +621,7 @@
    "city": "Charlotte",
    "gate": "5",
    "sched": "2026-12-25T15:40:00Z",
-   "est": "2026-12-25T15:55:00Z",
+   "est": "2026-12-25T17:06:00Z",
    "cancelled": false
   },
   {
