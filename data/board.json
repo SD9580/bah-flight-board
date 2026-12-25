@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T22:28:23Z",
+ "updated": "2026-12-25T22:41:40Z",
  "source": "buffaloairport.com",
  "dep": [
   {
@@ -40,16 +40,6 @@
    "gate": "9",
    "sched": "2026-12-25T17:05:00Z",
    "est": "2026-12-25T21:35:00Z",
-   "cancelled": false
-  },
-  {
-   "type": "passenger",
-   "code": "DL",
-   "flight": "DL 5296",
-   "city": "New York-JFK",
-   "gate": "25",
-   "sched": "2026-12-25T18:10:00Z",
-   "est": "2026-12-25T20:38:00Z",
    "cancelled": false
   },
   {
@@ -99,7 +89,7 @@
    "city": "Chicago-O'Hare",
    "gate": "12",
    "sched": "2026-12-25T22:35:00Z",
-   "est": "2026-12-25T22:35:00Z",
+   "est": "2026-12-25T23:15:00Z",
    "cancelled": false
   },
   {
@@ -157,7 +147,7 @@
    "code": "B6",
    "flight": "B6 501",
    "city": "New York-JFK",
-   "gate": "7",
+   "gate": "9",
    "sched": "2026-12-26T01:00:00Z",
    "est": "2026-12-26T01:00:00Z",
    "cancelled": false
@@ -190,6 +180,16 @@
    "gate": "21",
    "sched": "2026-12-26T10:10:00Z",
    "est": "2026-12-26T10:10:00Z",
+   "cancelled": false
+  },
+  {
+   "type": "passenger",
+   "code": "UA",
+   "flight": "UA 4171",
+   "city": "Newark",
+   "gate": "",
+   "sched": "2026-12-26T10:30:00Z",
+   "est": "2026-12-26T10:30:00Z",
    "cancelled": false
   }
  ],
@@ -339,7 +339,7 @@
    "code": "B6",
    "flight": "B6 1202",
    "city": "New York-JFK",
-   "gate": "7",
+   "gate": "9",
    "sched": "2026-12-25T23:58:00Z",
    "est": "2026-12-25T23:52:00Z",
    "cancelled": false
@@ -361,7 +361,7 @@
    "city": "Boston",
    "gate": "11",
    "sched": "2026-12-26T00:12:00Z",
-   "est": "2026-12-26T00:02:00Z",
+   "est": "2026-12-25T23:59:00Z",
    "cancelled": false
   },
   {
@@ -401,7 +401,7 @@
    "city": "Chicago-O'Hare",
    "gate": "10",
    "sched": "2026-12-26T01:47:00Z",
-   "est": "2026-12-26T01:47:00Z",
+   "est": "2026-12-26T01:40:00Z",
    "cancelled": false
   },
   {
@@ -551,13 +551,13 @@
    "name": "Empire Service",
    "to": "Niagara Falls",
    "sched": "2026-12-25T23:34:00Z",
-   "late": 2,
+   "late": 0,
    "live": true,
    "state": "enroute",
-   "arr": "2026-12-25T23:34:00Z",
-   "miles": 62.13,
-   "mph": 74.0,
-   "posAt": "2026-12-25T22:23:11Z"
+   "arr": "2026-12-25T23:30:00Z",
+   "miles": 53.09,
+   "mph": 78.6,
+   "posAt": "2026-12-25T22:38:10Z"
   },
   {
    "no": "283",
@@ -568,9 +568,9 @@
    "live": true,
    "state": "enroute",
    "arr": "2026-12-26T02:21:00Z",
-   "miles": 204.41,
-   "mph": 76.8,
-   "posAt": "2026-12-25T22:23:11Z"
+   "miles": 188.27,
+   "mph": 71.5,
+   "posAt": "2026-12-25T22:38:11Z"
   },
   {
    "no": "49",
@@ -581,9 +581,9 @@
    "live": true,
    "state": "enroute",
    "arr": "2026-12-26T05:29:00Z",
-   "miles": 256.24,
-   "mph": 68.3,
-   "posAt": "2026-12-25T22:20:40Z"
+   "miles": 252.53,
+   "mph": 66.0,
+   "posAt": "2026-12-25T22:35:40Z"
   },
   {
    "no": "280",
