@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T20:15:16Z",
+ "updated": "2026-12-25T20:28:36Z",
  "source": "buffaloairport.com",
  "dep": [
   {
@@ -9,7 +9,7 @@
    "city": "Newark",
    "gate": "12",
    "sched": "2026-12-25T10:30:00Z",
-   "est": "2026-12-25T20:14:00Z",
+   "est": "2026-12-25T20:45:00Z",
    "cancelled": false
   },
   {
@@ -19,7 +19,7 @@
    "city": "New York-LGA",
    "gate": "20",
    "sched": "2026-12-25T12:00:00Z",
-   "est": "2026-12-25T20:15:00Z",
+   "est": "2026-12-25T20:25:00Z",
    "cancelled": false
   },
   {
@@ -29,7 +29,7 @@
    "city": "Charlotte",
    "gate": "5",
    "sched": "2026-12-25T16:25:00Z",
-   "est": "2026-12-25T22:24:00Z",
+   "est": "2026-12-26T14:30:00Z",
    "cancelled": false
   },
   {
@@ -49,7 +49,7 @@
    "city": "New York-JFK",
    "gate": "25",
    "sched": "2026-12-25T18:10:00Z",
-   "est": "2026-12-25T20:15:00Z",
+   "est": "2026-12-25T20:30:00Z",
    "cancelled": false
   },
   {
@@ -341,7 +341,7 @@
    "city": "Chicago-O'Hare",
    "gate": "12",
    "sched": "2026-12-25T21:52:00Z",
-   "est": "2026-12-25T21:32:00Z",
+   "est": "2026-12-25T21:57:00Z",
    "cancelled": false
   },
   {
@@ -541,7 +541,7 @@
    "city": "Orlando",
    "gate": "21",
    "sched": "2026-12-26T03:25:00Z",
-   "est": "2026-12-26T03:25:00Z",
+   "est": "2026-12-26T03:32:00Z",
    "cancelled": false
   },
   {
@@ -641,13 +641,13 @@
    "name": "Maple Leaf",
    "to": "Toronto",
    "sched": "2026-12-25T20:19:00Z",
-   "late": 13,
+   "late": 10,
    "live": true,
    "state": "enroute",
-   "arr": "2026-12-25T20:32:00Z",
-   "miles": 7.91,
-   "mph": 48.0,
-   "posAt": "2026-12-25T20:23:10Z"
+   "arr": "2026-12-25T20:29:00Z",
+   "miles": 4.36,
+   "mph": 78.5,
+   "posAt": "2026-12-25T20:26:11Z"
   },
   {
    "no": "281",
@@ -658,9 +658,9 @@
    "live": true,
    "state": "enroute",
    "arr": "2026-12-25T23:34:00Z",
-   "miles": 171.42,
-   "mph": 75.2,
-   "posAt": "2026-12-25T20:23:11Z"
+   "miles": 168.33,
+   "mph": 69.8,
+   "posAt": "2026-12-25T20:26:10Z"
   },
   {
    "no": "283",
@@ -671,9 +671,9 @@
    "live": true,
    "state": "enroute",
    "arr": "2026-12-26T02:21:00Z",
-   "miles": 253.04,
-   "mph": 91.2,
-   "posAt": "2026-12-25T20:23:10Z"
+   "miles": 254.7,
+   "mph": 35.4,
+   "posAt": "2026-12-25T20:26:11Z"
   },
   {
    "no": "49",
@@ -814,7 +814,7 @@
  ],
  "weather": {
   "temp": 30,
-  "desc": "Light Snow",
+  "desc": "",
   "at": "2026-12-25T19:30:00Z"
  }
 }
