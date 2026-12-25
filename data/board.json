@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T12:41:59Z",
+ "updated": "2026-12-25T12:55:17Z",
  "source": "buffaloairport.com",
  "dep": [
   {
@@ -21,16 +21,6 @@
    "sched": "2026-12-25T10:30:00Z",
    "est": "2026-12-25T18:00:00Z",
    "cancelled": false
-  },
-  {
-   "type": "passenger",
-   "code": "WN",
-   "flight": "WN 1355",
-   "city": "Baltimore",
-   "gate": "15",
-   "sched": "2026-12-25T10:55:00Z",
-   "est": "2026-12-25T10:55:00Z",
-   "cancelled": true
   },
   {
    "type": "passenger",
@@ -531,6 +521,16 @@
    "sched": "2026-12-25T23:55:00Z",
    "est": "2026-12-25T23:55:00Z",
    "cancelled": true
+  },
+  {
+   "type": "passenger",
+   "code": "UA",
+   "flight": "UA 4270",
+   "city": "DC-Dulles",
+   "gate": "",
+   "sched": "2026-12-26T00:52:00Z",
+   "est": "2026-12-26T00:52:00Z",
+   "cancelled": false
   }
  ],
  "arr": [
@@ -591,7 +591,7 @@
    "city": "Chicago-O'Hare",
    "gate": "11",
    "sched": "2026-12-25T14:43:00Z",
-   "est": "2026-12-25T14:40:00Z",
+   "est": "2026-12-25T14:48:00Z",
    "cancelled": false
   },
   {
@@ -641,7 +641,7 @@
    "city": "Charlotte",
    "gate": "5",
    "sched": "2026-12-25T15:40:00Z",
-   "est": "2026-12-25T15:40:00Z",
+   "est": "2026-12-25T15:55:00Z",
    "cancelled": false
   },
   {
@@ -975,9 +975,9 @@
    "live": true,
    "state": "enroute",
    "arr": "2026-12-25T13:43:00Z",
-   "miles": 56.83,
-   "mph": 74.5,
-   "posAt": "2026-12-25T12:50:09Z"
+   "miles": 53.12,
+   "mph": 74.8,
+   "posAt": "2026-12-25T12:53:10Z"
   },
   {
    "no": "64",
@@ -998,9 +998,9 @@
    "live": true,
    "state": "enroute",
    "arr": "2026-12-25T20:19:00Z",
-   "miles": 281.25,
-   "mph": 76.8,
-   "posAt": "2026-12-25T12:50:10Z"
+   "miles": 280.07,
+   "mph": 41.1,
+   "posAt": "2026-12-25T12:53:10Z"
   },
   {
    "no": "281",
