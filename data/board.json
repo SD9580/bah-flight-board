@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T19:35:05Z",
+ "updated": "2026-12-25T19:48:25Z",
  "source": "buffaloairport.com",
  "dep": [
   {
@@ -19,7 +19,7 @@
    "city": "New York-LGA",
    "gate": "20",
    "sched": "2026-12-25T12:00:00Z",
-   "est": "2026-12-25T18:10:00Z",
+   "est": "2026-12-25T20:05:00Z",
    "cancelled": false
   },
   {
@@ -54,22 +54,12 @@
   },
   {
    "type": "passenger",
-   "code": "WN",
-   "flight": "WN 2381",
-   "city": "Baltimore",
-   "gate": "16",
-   "sched": "2026-12-25T17:45:00Z",
-   "est": "2026-12-25T17:45:00Z",
-   "cancelled": true
-  },
-  {
-   "type": "passenger",
    "code": "DL",
    "flight": "DL 5296",
    "city": "New York-JFK",
    "gate": "25",
    "sched": "2026-12-25T18:10:00Z",
-   "est": "2026-12-25T19:35:00Z",
+   "est": "2026-12-25T20:00:00Z",
    "cancelled": false
   },
   {
@@ -139,7 +129,7 @@
    "city": "DC-Dulles",
    "gate": "14",
    "sched": "2026-12-25T19:50:00Z",
-   "est": "2026-12-25T19:50:00Z",
+   "est": "2026-12-25T19:42:00Z",
    "cancelled": false
   },
   {
@@ -391,7 +381,7 @@
    "city": "Newark",
    "gate": "12",
    "sched": "2026-12-25T21:04:00Z",
-   "est": "2026-12-25T20:46:00Z",
+   "est": "2026-12-25T20:36:00Z",
    "cancelled": false
   },
   {
@@ -411,7 +401,7 @@
    "city": "Chicago-O'Hare",
    "gate": "4",
    "sched": "2026-12-25T21:32:00Z",
-   "est": "2026-12-25T21:02:00Z",
+   "est": "2026-12-25T21:27:00Z",
    "cancelled": false
   },
   {
@@ -641,7 +631,7 @@
    "city": "Dallas/Ft Worth",
    "gate": "6",
    "sched": "2026-12-26T03:47:00Z",
-   "est": "2026-12-26T03:47:00Z",
+   "est": "2026-12-26T13:56:00Z",
    "cancelled": false
   },
   {
