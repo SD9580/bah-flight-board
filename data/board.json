@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T06:15:23Z",
+ "updated": "2026-12-25T06:28:44Z",
  "source": "buffaloairport.com",
  "dep": [
   {
@@ -466,16 +466,6 @@
   },
   {
    "type": "passenger",
-   "code": "UA",
-   "flight": "UA 4186",
-   "city": "Newark",
-   "gate": "12",
-   "sched": "2026-12-25T04:09:00Z",
-   "est": "2026-12-25T04:27:00Z",
-   "cancelled": false
-  },
-  {
-   "type": "passenger",
    "code": "B6",
    "flight": "B6 1602",
    "city": "New York-JFK",
@@ -731,9 +721,9 @@
    "live": true,
    "state": "enroute",
    "arr": "2026-12-25T13:53:00Z",
-   "miles": 342.53,
-   "mph": 78.5,
-   "posAt": "2026-12-25T06:10:39Z"
+   "miles": 332.64,
+   "mph": 77.0,
+   "posAt": "2026-12-25T06:25:42Z"
   },
   {
    "no": "64",
