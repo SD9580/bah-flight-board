@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T08:42:11Z",
+ "updated": "2026-12-25T08:55:28Z",
  "source": "buffaloairport.com",
  "dep": [
   {
@@ -451,6 +451,16 @@
    "sched": "2026-12-25T19:50:00Z",
    "est": "2026-12-25T19:50:00Z",
    "cancelled": false
+  },
+  {
+   "type": "passenger",
+   "code": "WN",
+   "flight": "WN 498",
+   "city": "Baltimore",
+   "gate": "18",
+   "sched": "2026-12-25T20:55:00Z",
+   "est": "2026-12-25T20:55:00Z",
+   "cancelled": true
   }
  ],
  "arr": [
@@ -461,7 +471,7 @@
    "city": "Denver",
    "gate": "",
    "sched": "2026-12-25T03:45:00Z",
-   "est": "2026-12-25T15:45:00Z",
+   "est": "2026-12-25T15:24:00Z",
    "cancelled": false
   },
   {
@@ -711,9 +721,13 @@
    "name": "Empire Service",
    "to": "New York",
    "sched": "2026-12-25T09:45:00Z",
-   "late": 0,
+   "late": 2,
    "live": true,
-   "state": "enroute"
+   "state": "enroute",
+   "arr": "2026-12-25T09:45:00Z",
+   "miles": 21.64,
+   "mph": 10.1,
+   "posAt": "2026-12-25T08:52:40Z"
   },
   {
    "no": "284",
@@ -732,9 +746,9 @@
    "live": true,
    "state": "enroute",
    "arr": "2026-12-25T13:53:00Z",
-   "miles": 260.07,
-   "mph": 31.6,
-   "posAt": "2026-12-25T08:37:41Z"
+   "miles": 247.56,
+   "mph": 78.3,
+   "posAt": "2026-12-25T08:52:39Z"
   },
   {
    "no": "64",
@@ -863,7 +877,7 @@
  ],
  "weather": {
   "temp": 28,
-  "desc": "Light Snow and Fog/Mist",
-  "at": "2026-12-25T08:05:00Z"
+  "desc": "Snow and Freezing Fog",
+  "at": "2026-12-25T08:30:00Z"
  }
 }
