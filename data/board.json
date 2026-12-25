@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T21:08:40Z",
+ "updated": "2026-12-25T21:21:56Z",
  "source": "buffaloairport.com",
  "dep": [
   {
@@ -29,7 +29,7 @@
    "city": "Charlotte",
    "gate": "5",
    "sched": "2026-12-25T16:25:00Z",
-   "est": "2026-12-25T20:30:00Z",
+   "est": "2026-12-25T21:09:00Z",
    "cancelled": false
   },
   {
@@ -51,16 +51,6 @@
    "sched": "2026-12-25T18:10:00Z",
    "est": "2026-12-25T20:38:00Z",
    "cancelled": false
-  },
-  {
-   "type": "passenger",
-   "code": "DL",
-   "flight": "DL 1384",
-   "city": "Atlanta",
-   "gate": "22",
-   "sched": "2026-12-25T19:20:00Z",
-   "est": "2026-12-25T19:20:00Z",
-   "cancelled": true
   },
   {
    "type": "passenger",
@@ -97,7 +87,7 @@
    "code": "UA",
    "flight": "UA 4418",
    "city": "Newark",
-   "gate": "12",
+   "gate": "10",
    "sched": "2026-12-25T21:47:00Z",
    "est": "2026-12-25T21:47:00Z",
    "cancelled": false
@@ -217,16 +207,6 @@
   {
    "type": "passenger",
    "code": "UA",
-   "flight": "UA 4335",
-   "city": "DC-Dulles",
-   "gate": "14",
-   "sched": "2026-12-25T19:15:00Z",
-   "est": "2026-12-25T18:59:00Z",
-   "cancelled": false
-  },
-  {
-   "type": "passenger",
-   "code": "UA",
    "flight": "UA 3376",
    "city": "DC-Dulles",
    "gate": "",
@@ -259,7 +239,7 @@
    "code": "UA",
    "flight": "UA 4459",
    "city": "Newark",
-   "gate": "12",
+   "gate": "10",
    "sched": "2026-12-25T21:04:00Z",
    "est": "2026-12-25T20:39:00Z",
    "cancelled": false
@@ -595,9 +575,9 @@
    "live": true,
    "state": "enroute",
    "arr": "2026-12-25T23:34:00Z",
-   "miles": 132.49,
-   "mph": 59.4,
-   "posAt": "2026-12-25T21:05:11Z"
+   "miles": 129.77,
+   "mph": 0.2,
+   "posAt": "2026-12-25T21:17:11Z"
   },
   {
    "no": "283",
@@ -609,8 +589,8 @@
    "state": "enroute",
    "arr": "2026-12-26T02:21:00Z",
    "miles": 253.44,
-   "mph": 0.0,
-   "posAt": "2026-12-25T21:05:10Z"
+   "mph": 4.8,
+   "posAt": "2026-12-25T21:17:11Z"
   },
   {
    "no": "49",
@@ -621,9 +601,9 @@
    "live": true,
    "state": "enroute",
    "arr": "2026-12-26T05:29:00Z",
-   "miles": 283.06,
-   "mph": 56.1,
-   "posAt": "2026-12-25T21:02:10Z"
+   "miles": 277.49,
+   "mph": 71.8,
+   "posAt": "2026-12-25T21:15:40Z"
   },
   {
    "no": "280",
