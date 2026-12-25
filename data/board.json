@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T05:08:45Z",
+ "updated": "2026-12-25T05:22:06Z",
  "source": "buffaloairport.com",
  "dep": [
   {
@@ -19,8 +19,8 @@
    "city": "Chicago-O'Hare",
    "gate": "10",
    "sched": "2026-12-25T04:00:00Z",
-   "est": "2026-12-25T04:59:00Z",
-   "cancelled": false
+   "est": "2026-12-25T04:00:00Z",
+   "cancelled": true
   },
   {
    "type": "passenger",
@@ -391,6 +391,16 @@
    "sched": "2026-12-25T17:07:00Z",
    "est": "2026-12-25T17:07:00Z",
    "cancelled": false
+  },
+  {
+   "type": "passenger",
+   "code": "AA",
+   "flight": "AA 5661",
+   "city": "DC-Reagan",
+   "gate": "4",
+   "sched": "2026-12-25T17:19:00Z",
+   "est": "2026-12-25T17:19:00Z",
+   "cancelled": false
   }
  ],
  "arr": [
@@ -665,9 +675,9 @@
    "live": true,
    "state": "enroute",
    "arr": "2026-12-25T05:37:00Z",
-   "miles": 30.48,
-   "mph": 76.5,
-   "posAt": "2026-12-25T05:17:09Z"
+   "miles": 26.91,
+   "mph": 78.1,
+   "posAt": "2026-12-25T05:20:09Z"
   },
   {
    "no": "280",
@@ -694,9 +704,9 @@
    "live": true,
    "state": "enroute",
    "arr": "2026-12-25T13:53:00Z",
-   "miles": 385.38,
-   "mph": 53.5,
-   "posAt": "2026-12-25T05:17:09Z"
+   "miles": 383.77,
+   "mph": 47.0,
+   "posAt": "2026-12-25T05:20:09Z"
   },
   {
    "no": "64",
