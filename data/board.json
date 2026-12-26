@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T12:40:25Z",
+ "updated": "2026-12-26T12:53:42Z",
  "source": "buffaloairport.com",
  "dep": [
   {
@@ -10,16 +10,6 @@
    "gate": "6",
    "sched": "2026-12-26T10:00:00Z",
    "est": "2026-12-26T15:41:00Z",
-   "cancelled": false
-  },
-  {
-   "type": "passenger",
-   "code": "WN",
-   "flight": "WN 1355",
-   "city": "Baltimore",
-   "gate": "15",
-   "sched": "2026-12-26T10:45:00Z",
-   "est": "2026-12-26T10:46:00Z",
    "cancelled": false
   },
   {
@@ -329,7 +319,7 @@
    "city": "Fort Myers",
    "gate": "18",
    "sched": "2026-12-26T16:25:00Z",
-   "est": "2026-12-26T17:58:00Z",
+   "est": "2026-12-26T17:27:00Z",
    "cancelled": false
   },
   {
@@ -519,7 +509,7 @@
    "city": "Dallas",
    "gate": "18",
    "sched": "2026-12-26T21:30:00Z",
-   "est": "2026-12-26T21:30:00Z",
+   "est": "2026-12-26T21:42:00Z",
    "cancelled": false
   },
   {
@@ -651,6 +641,16 @@
    "sched": "2026-12-27T00:35:00Z",
    "est": "2026-12-27T00:35:00Z",
    "cancelled": false
+  },
+  {
+   "type": "passenger",
+   "code": "UA",
+   "flight": "UA 4270",
+   "city": "DC-Dulles",
+   "gate": "12",
+   "sched": "2026-12-27T00:52:00Z",
+   "est": "2026-12-27T00:52:00Z",
+   "cancelled": false
   }
  ],
  "arr": [
@@ -661,7 +661,7 @@
    "city": "Chicago-O'Hare",
    "gate": "4",
    "sched": "2026-12-25T21:32:00Z",
-   "est": "2026-12-26T13:32:00Z",
+   "est": "2026-12-26T13:42:00Z",
    "cancelled": false
   },
   {
@@ -691,7 +691,7 @@
    "city": "New York-LGA",
    "gate": "6",
    "sched": "2026-12-25T23:07:00Z",
-   "est": "2026-12-26T13:28:00Z",
+   "est": "2026-12-26T13:34:00Z",
    "cancelled": false
   },
   {
@@ -701,7 +701,7 @@
    "city": "Charlotte",
    "gate": "5",
    "sched": "2026-12-25T23:50:00Z",
-   "est": "2026-12-26T12:36:00Z",
+   "est": "2026-12-26T12:42:00Z",
    "cancelled": false
   },
   {
@@ -711,7 +711,7 @@
    "city": "New York-LGA",
    "gate": "23",
    "sched": "2026-12-26T00:13:00Z",
-   "est": "2026-12-26T12:35:00Z",
+   "est": "2026-12-26T12:37:00Z",
    "cancelled": false
   },
   {
@@ -751,7 +751,7 @@
    "city": "Baltimore",
    "gate": "18",
    "sched": "2026-12-26T12:55:00Z",
-   "est": "2026-12-26T12:46:00Z",
+   "est": "2026-12-26T12:44:00Z",
    "cancelled": false
   },
   {
@@ -791,7 +791,7 @@
    "city": "Chicago-O'Hare",
    "gate": "12",
    "sched": "2026-12-26T14:48:00Z",
-   "est": "2026-12-26T14:42:00Z",
+   "est": "2026-12-26T14:39:00Z",
    "cancelled": false
   },
   {
@@ -801,7 +801,7 @@
    "city": "New York-JFK",
    "gate": "8",
    "sched": "2026-12-26T14:59:00Z",
-   "est": "2026-12-26T14:50:00Z",
+   "est": "2026-12-26T15:02:00Z",
    "cancelled": false
   },
   {
@@ -831,7 +831,7 @@
    "city": "Orlando",
    "gate": "18",
    "sched": "2026-12-26T15:35:00Z",
-   "est": "2026-12-26T15:17:00Z",
+   "est": "2026-12-26T15:10:00Z",
    "cancelled": false
   },
   {
@@ -841,7 +841,7 @@
    "city": "Charlotte",
    "gate": "5",
    "sched": "2026-12-26T15:40:00Z",
-   "est": "2026-12-26T15:40:00Z",
+   "est": "2026-12-26T15:41:00Z",
    "cancelled": false
   },
   {
@@ -861,7 +861,7 @@
    "city": "Atlanta",
    "gate": "22",
    "sched": "2026-12-26T16:10:00Z",
-   "est": "2026-12-26T15:59:00Z",
+   "est": "2026-12-26T15:57:00Z",
    "cancelled": false
   },
   {
@@ -871,7 +871,7 @@
    "city": "Boston",
    "gate": "8",
    "sched": "2026-12-26T16:15:00Z",
-   "est": "2026-12-26T16:15:00Z",
+   "est": "2026-12-26T16:18:00Z",
    "cancelled": false
   },
   {
@@ -951,7 +951,7 @@
    "city": "Fort Myers",
    "gate": "16",
    "sched": "2026-12-26T18:00:00Z",
-   "est": "2026-12-26T17:45:00Z",
+   "est": "2026-12-26T17:47:00Z",
    "cancelled": false
   },
   {
@@ -971,7 +971,7 @@
    "city": "Orlando",
    "gate": "7",
    "sched": "2026-12-26T18:04:00Z",
-   "est": "2026-12-26T18:04:00Z",
+   "est": "2026-12-26T17:54:00Z",
    "cancelled": false
   },
   {
@@ -1041,7 +1041,7 @@
    "city": "Phoenix",
    "gate": "18",
    "sched": "2026-12-26T20:50:00Z",
-   "est": "2026-12-26T20:50:00Z",
+   "est": "2026-12-26T21:02:00Z",
    "cancelled": false
   },
   {
