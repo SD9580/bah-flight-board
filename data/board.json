@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T20:14:11Z",
+ "updated": "2026-12-26T20:27:27Z",
  "source": "buffaloairport.com",
  "dep": [
   {
@@ -99,7 +99,7 @@
    "city": "Sarasota",
    "gate": "16",
    "sched": "2026-12-26T21:00:00Z",
-   "est": "2026-12-26T22:15:00Z",
+   "est": "2026-12-26T22:45:00Z",
    "cancelled": false
   },
   {
@@ -139,7 +139,7 @@
    "city": "Baltimore",
    "gate": "18",
    "sched": "2026-12-26T22:40:00Z",
-   "est": "2026-12-26T23:26:00Z",
+   "est": "2026-12-26T23:31:00Z",
    "cancelled": false
   },
   {
@@ -296,32 +296,12 @@
  "arr": [
   {
    "type": "passenger",
-   "code": "AA",
-   "flight": "AA 4367",
-   "city": "Boston",
-   "gate": "5",
-   "sched": "2026-12-26T16:53:00Z",
-   "est": "2026-12-26T18:17:00Z",
-   "cancelled": false
-  },
-  {
-   "type": "passenger",
    "code": "WN",
    "flight": "WN 3207",
    "city": "Fort Myers",
    "gate": "16",
    "sched": "2026-12-26T18:00:00Z",
    "est": "2026-12-26T19:03:00Z",
-   "cancelled": false
-  },
-  {
-   "type": "passenger",
-   "code": "WN",
-   "flight": "WN 4608",
-   "city": "Dallas",
-   "gate": "18",
-   "sched": "2026-12-26T18:20:00Z",
-   "est": "2026-12-26T18:21:00Z",
    "cancelled": false
   },
   {
@@ -391,7 +371,7 @@
    "city": "Orlando",
    "gate": "15",
    "sched": "2026-12-26T21:20:00Z",
-   "est": "2026-12-26T21:08:00Z",
+   "est": "2026-12-26T21:07:00Z",
    "cancelled": false
   },
   {
@@ -411,7 +391,7 @@
    "city": "Fort Lauderdale",
    "gate": "18",
    "sched": "2026-12-26T22:05:00Z",
-   "est": "2026-12-26T22:51:00Z",
+   "est": "2026-12-26T22:56:00Z",
    "cancelled": false
   },
   {
@@ -421,7 +401,7 @@
    "city": "Detroit",
    "gate": "23",
    "sched": "2026-12-26T22:12:00Z",
-   "est": "2026-12-26T21:57:00Z",
+   "est": "2026-12-26T21:50:00Z",
    "cancelled": false
   },
   {
@@ -481,7 +461,7 @@
    "city": "Philadelphia",
    "gate": "4",
    "sched": "2026-12-26T23:17:00Z",
-   "est": "2026-12-26T23:17:00Z",
+   "est": "2026-12-26T23:03:00Z",
    "cancelled": false
   },
   {
@@ -541,7 +521,7 @@
    "city": "Boston",
    "gate": "7",
    "sched": "2026-12-27T00:12:00Z",
-   "est": "2026-12-27T00:19:00Z",
+   "est": "2026-12-27T00:14:00Z",
    "cancelled": false
   },
   {
@@ -571,7 +551,7 @@
    "city": "Fort Lauderdale",
    "gate": "8",
    "sched": "2026-12-27T01:43:00Z",
-   "est": "2026-12-27T02:53:00Z",
+   "est": "2026-12-27T02:26:00Z",
    "cancelled": false
   },
   {
@@ -971,7 +951,7 @@
  ],
  "weather": {
   "temp": 41,
-  "desc": "Partly Cloudy",
-  "at": "2026-12-26T19:30:00Z"
+  "desc": "Clear",
+  "at": "2026-12-26T20:00:00Z"
  }
 }
