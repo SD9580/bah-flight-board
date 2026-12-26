@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T22:41:00Z",
+ "updated": "2026-12-26T22:54:19Z",
  "source": "buffaloairport.com",
  "dep": [
   {
@@ -29,7 +29,7 @@
    "city": "Sarasota",
    "gate": "16",
    "sched": "2026-12-26T21:00:00Z",
-   "est": "2026-12-26T22:45:00Z",
+   "est": "2026-12-26T22:44:00Z",
    "cancelled": false
   },
   {
@@ -59,7 +59,7 @@
    "city": "Chicago-O'Hare",
    "gate": "12",
    "sched": "2026-12-26T22:35:00Z",
-   "est": "2026-12-27T00:50:00Z",
+   "est": "2026-12-27T01:01:00Z",
    "cancelled": false
   },
   {
@@ -69,7 +69,7 @@
    "city": "Baltimore",
    "gate": "18",
    "sched": "2026-12-26T22:40:00Z",
-   "est": "2026-12-27T00:04:00Z",
+   "est": "2026-12-27T00:08:00Z",
    "cancelled": false
   },
   {
@@ -79,7 +79,7 @@
    "city": "Detroit",
    "gate": "23",
    "sched": "2026-12-26T22:52:00Z",
-   "est": "2026-12-26T22:52:00Z",
+   "est": "2026-12-26T22:47:00Z",
    "cancelled": false
   },
   {
@@ -99,7 +99,7 @@
    "city": "Orlando",
    "gate": "18",
    "sched": "2026-12-26T23:10:00Z",
-   "est": "2026-12-27T01:48:00Z",
+   "est": "2026-12-27T01:55:00Z",
    "cancelled": false
   },
   {
@@ -291,7 +291,7 @@
    "city": "Chicago-O'Hare",
    "gate": "12",
    "sched": "2026-12-26T21:52:00Z",
-   "est": "2026-12-27T00:30:00Z",
+   "est": "2026-12-27T00:32:00Z",
    "cancelled": false
   },
   {
@@ -301,7 +301,7 @@
    "city": "Fort Lauderdale",
    "gate": "18",
    "sched": "2026-12-26T22:05:00Z",
-   "est": "2026-12-26T23:29:00Z",
+   "est": "2026-12-26T23:33:00Z",
    "cancelled": false
   },
   {
@@ -331,7 +331,7 @@
    "city": "Sarasota",
    "gate": "18",
    "sched": "2026-12-26T22:30:00Z",
-   "est": "2026-12-27T01:13:00Z",
+   "est": "2026-12-27T01:20:00Z",
    "cancelled": false
   },
   {
@@ -341,7 +341,7 @@
    "city": "New York-LGA",
    "gate": "5",
    "sched": "2026-12-26T22:53:00Z",
-   "est": "2026-12-26T22:46:00Z",
+   "est": "2026-12-26T22:47:00Z",
    "cancelled": false
   },
   {
@@ -381,7 +381,7 @@
    "city": "Charlotte",
    "gate": "5",
    "sched": "2026-12-26T23:43:00Z",
-   "est": "2026-12-27T00:04:00Z",
+   "est": "2026-12-26T23:57:00Z",
    "cancelled": false
   },
   {
@@ -391,7 +391,7 @@
    "city": "DC-Reagan",
    "gate": "4",
    "sched": "2026-12-26T23:57:00Z",
-   "est": "2026-12-26T23:41:00Z",
+   "est": "2026-12-26T23:32:00Z",
    "cancelled": false
   },
   {
@@ -421,7 +421,7 @@
    "city": "DC-Dulles",
    "gate": "10",
    "sched": "2026-12-27T00:05:00Z",
-   "est": "2026-12-26T23:41:00Z",
+   "est": "2026-12-26T23:56:00Z",
    "cancelled": false
   },
   {
@@ -431,7 +431,7 @@
    "city": "Boston",
    "gate": "7",
    "sched": "2026-12-27T00:12:00Z",
-   "est": "2026-12-26T23:59:00Z",
+   "est": "2026-12-26T23:52:00Z",
    "cancelled": false
   },
   {
@@ -441,7 +441,7 @@
    "city": "Chicago-O'Hare",
    "gate": "4",
    "sched": "2026-12-27T00:56:00Z",
-   "est": "2026-12-27T00:38:00Z",
+   "est": "2026-12-27T00:28:00Z",
    "cancelled": false
   },
   {
@@ -471,7 +471,7 @@
    "city": "Chicago-O'Hare",
    "gate": "10",
    "sched": "2026-12-27T01:47:00Z",
-   "est": "2026-12-27T01:47:00Z",
+   "est": "2026-12-27T01:41:00Z",
    "cancelled": false
   },
   {
@@ -481,7 +481,7 @@
    "city": "Chicago-Midway",
    "gate": "15",
    "sched": "2026-12-27T02:45:00Z",
-   "est": "2026-12-27T03:39:00Z",
+   "est": "2026-12-27T03:40:00Z",
    "cancelled": false
   },
   {
@@ -631,7 +631,7 @@
    "city": "Orlando",
    "gate": "9",
    "sched": "2026-12-27T04:56:00Z",
-   "est": "2026-12-27T04:56:00Z",
+   "est": "2026-12-27T05:12:00Z",
    "cancelled": false
   },
   {
@@ -661,7 +661,7 @@
    "city": "Baltimore",
    "gate": "19",
    "sched": "2026-12-27T05:15:00Z",
-   "est": "2026-12-27T05:47:00Z",
+   "est": "2026-12-27T05:48:00Z",
    "cancelled": false
   },
   {
@@ -695,9 +695,9 @@
    "live": true,
    "state": "enroute",
    "arr": "2026-12-26T23:44:00Z",
-   "miles": 80.1,
-   "mph": 70.5,
-   "posAt": "2026-12-26T22:38:11Z"
+   "miles": 66.92,
+   "mph": 63.8,
+   "posAt": "2026-12-26T22:50:11Z"
   },
   {
    "no": "283",
@@ -708,9 +708,9 @@
    "live": true,
    "state": "enroute",
    "arr": "2026-12-27T02:21:00Z",
-   "miles": 210.94,
-   "mph": 69.0,
-   "posAt": "2026-12-26T22:37:10Z"
+   "miles": 199.29,
+   "mph": 71.0,
+   "posAt": "2026-12-26T22:50:11Z"
   },
   {
    "no": "49",
@@ -721,9 +721,9 @@
    "live": true,
    "state": "enroute",
    "arr": "2026-12-27T05:29:00Z",
-   "miles": 251.3,
-   "mph": 91.5,
-   "posAt": "2026-12-26T22:35:40Z"
+   "miles": 254.36,
+   "mph": 39.9,
+   "posAt": "2026-12-26T22:44:40Z"
   },
   {
    "no": "280",
@@ -855,6 +855,6 @@
  "weather": {
   "temp": 41,
   "desc": "Cloudy",
-  "at": "2026-12-26T21:20:00Z"
+  "at": "2026-12-26T22:35:00Z"
  }
 }
