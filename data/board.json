@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T15:33:45Z",
+ "updated": "2026-12-26T15:47:01Z",
  "source": "buffaloairport.com",
  "dep": [
   {
@@ -10,16 +10,6 @@
    "gate": "2",
    "sched": "2026-12-26T10:00:00Z",
    "est": "2026-12-26T15:41:00Z",
-   "cancelled": false
-  },
-  {
-   "type": "passenger",
-   "code": "AA",
-   "flight": "AA 1659",
-   "city": "Charlotte",
-   "gate": "5",
-   "sched": "2026-12-26T11:01:00Z",
-   "est": "2026-12-26T13:39:00Z",
    "cancelled": false
   },
   {
@@ -74,16 +64,6 @@
   },
   {
    "type": "passenger",
-   "code": "WN",
-   "flight": "WN 827",
-   "city": "Baltimore",
-   "gate": "18",
-   "sched": "2026-12-26T13:35:00Z",
-   "est": "2026-12-26T13:36:00Z",
-   "cancelled": false
-  },
-  {
-   "type": "passenger",
    "code": "B6",
    "flight": "B6 216",
    "city": "Boston",
@@ -109,7 +89,7 @@
    "city": "Fort Lauderdale",
    "gate": "16",
    "sched": "2026-12-26T14:55:00Z",
-   "est": "2026-12-26T16:38:00Z",
+   "est": "2026-12-26T16:40:00Z",
    "cancelled": false
   },
   {
@@ -139,7 +119,7 @@
    "city": "Chicago-O'Hare",
    "gate": "12",
    "sched": "2026-12-26T15:42:00Z",
-   "est": "2026-12-26T15:42:00Z",
+   "est": "2026-12-26T15:38:00Z",
    "cancelled": false
   },
   {
@@ -149,7 +129,7 @@
    "city": "Boston",
    "gate": "8",
    "sched": "2026-12-26T15:50:00Z",
-   "est": "2026-12-26T16:17:00Z",
+   "est": "2026-12-26T16:24:00Z",
    "cancelled": false
   },
   {
@@ -299,7 +279,7 @@
    "city": "Nashville",
    "gate": "16",
    "sched": "2026-12-26T18:40:00Z",
-   "est": "2026-12-26T18:46:00Z",
+   "est": "2026-12-26T18:52:00Z",
    "cancelled": false
   },
   {
@@ -467,9 +447,9 @@
    "code": "WN",
    "flight": "WN 1568",
    "city": "Tampa",
-   "gate": "18",
+   "gate": "16",
    "sched": "2026-12-26T23:50:00Z",
-   "est": "2026-12-26T23:50:00Z",
+   "est": "2026-12-26T23:56:00Z",
    "cancelled": false
   },
   {
@@ -507,7 +487,7 @@
    "code": "WN",
    "flight": "WN 725",
    "city": "Chicago-Midway",
-   "gate": "16",
+   "gate": "18",
    "sched": "2026-12-27T00:35:00Z",
    "est": "2026-12-27T00:35:00Z",
    "cancelled": false
@@ -571,7 +551,7 @@
    "city": "Philadelphia",
    "gate": "6",
    "sched": "2026-12-25T22:08:00Z",
-   "est": "2026-12-26T16:16:00Z",
+   "est": "2026-12-26T16:15:00Z",
    "cancelled": false
   },
   {
@@ -581,17 +561,7 @@
    "city": "Boston",
    "gate": "4",
    "sched": "2026-12-25T22:38:00Z",
-   "est": "2026-12-26T17:05:00Z",
-   "cancelled": false
-  },
-  {
-   "type": "passenger",
-   "code": "AA",
-   "flight": "AA 4474",
-   "city": "New York-LGA",
-   "gate": "6",
-   "sched": "2026-12-25T23:07:00Z",
-   "est": "2026-12-26T13:38:00Z",
+   "est": "2026-12-26T17:21:00Z",
    "cancelled": false
   },
   {
@@ -631,7 +601,7 @@
    "city": "Tampa",
    "gate": "16",
    "sched": "2026-12-26T14:15:00Z",
-   "est": "2026-12-26T16:03:00Z",
+   "est": "2026-12-26T16:05:00Z",
    "cancelled": false
   },
   {
@@ -661,7 +631,7 @@
    "city": "New York-JFK",
    "gate": "8",
    "sched": "2026-12-26T14:59:00Z",
-   "est": "2026-12-26T15:27:00Z",
+   "est": "2026-12-26T15:34:00Z",
    "cancelled": false
   },
   {
@@ -711,7 +681,7 @@
    "city": "Philadelphia",
    "gate": "4",
    "sched": "2026-12-26T15:56:00Z",
-   "est": "2026-12-26T15:28:00Z",
+   "est": "2026-12-26T15:39:00Z",
    "cancelled": false
   },
   {
@@ -761,7 +731,7 @@
    "city": "DC-Reagan",
    "gate": "4",
    "sched": "2026-12-26T16:42:00Z",
-   "est": "2026-12-26T16:28:00Z",
+   "est": "2026-12-26T16:32:00Z",
    "cancelled": false
   },
   {
@@ -781,7 +751,7 @@
    "city": "Baltimore",
    "gate": "16",
    "sched": "2026-12-26T16:55:00Z",
-   "est": "2026-12-26T16:41:00Z",
+   "est": "2026-12-26T16:40:00Z",
    "cancelled": false
   },
   {
@@ -811,7 +781,7 @@
    "city": "Fort Myers",
    "gate": "16",
    "sched": "2026-12-26T18:00:00Z",
-   "est": "2026-12-26T18:06:00Z",
+   "est": "2026-12-26T18:12:00Z",
    "cancelled": false
   },
   {
@@ -989,9 +959,9 @@
    "code": "WN",
    "flight": "WN 1568",
    "city": "Denver",
-   "gate": "18",
+   "gate": "16",
    "sched": "2026-12-26T23:10:00Z",
-   "est": "2026-12-26T23:10:00Z",
+   "est": "2026-12-26T23:16:00Z",
    "cancelled": false
   },
   {
@@ -1039,7 +1009,7 @@
    "code": "WN",
    "flight": "WN 725",
    "city": "Baltimore",
-   "gate": "16",
+   "gate": "18",
    "sched": "2026-12-27T00:00:00Z",
    "est": "2026-12-27T00:00:00Z",
    "cancelled": false
@@ -1049,7 +1019,7 @@
    "code": "UA",
    "flight": "UA 4823",
    "city": "DC-Dulles",
-   "gate": "",
+   "gate": "12",
    "sched": "2026-12-27T00:05:00Z",
    "est": "2026-12-27T00:05:00Z",
    "cancelled": false
@@ -1111,7 +1081,7 @@
    "city": "Chicago-Midway",
    "gate": "",
    "sched": "2026-12-27T02:45:00Z",
-   "est": "2026-12-27T02:50:00Z",
+   "est": "2026-12-27T02:58:00Z",
    "cancelled": false
   },
   {
@@ -1143,6 +1113,36 @@
    "sched": "2026-12-27T03:33:00Z",
    "est": "2026-12-27T03:33:00Z",
    "cancelled": false
+  },
+  {
+   "type": "passenger",
+   "code": "AA",
+   "flight": "AA 4772",
+   "city": "New York-LGA",
+   "gate": "",
+   "sched": "2026-12-27T03:35:00Z",
+   "est": "2026-12-27T03:35:00Z",
+   "cancelled": false
+  },
+  {
+   "type": "passenger",
+   "code": "UA",
+   "flight": "UA 310",
+   "city": "Denver",
+   "gate": "",
+   "sched": "2026-12-27T03:45:00Z",
+   "est": "2026-12-27T03:45:00Z",
+   "cancelled": false
+  },
+  {
+   "type": "passenger",
+   "code": "AA",
+   "flight": "AA 2401",
+   "city": "Dallas/Ft Worth",
+   "gate": "6",
+   "sched": "2026-12-27T03:47:00Z",
+   "est": "2026-12-27T03:47:00Z",
+   "cancelled": false
   }
  ],
  "trains": [
@@ -1155,9 +1155,9 @@
    "live": true,
    "state": "enroute",
    "arr": "2026-12-26T17:36:00Z",
-   "miles": 24.31,
-   "mph": 33.9,
-   "posAt": "2026-12-26T15:26:39Z"
+   "miles": 22.06,
+   "mph": 3.8,
+   "posAt": "2026-12-26T15:42:42Z"
   },
   {
    "no": "63",
@@ -1168,9 +1168,9 @@
    "live": true,
    "state": "enroute",
    "arr": "2026-12-26T20:19:00Z",
-   "miles": 242.09,
-   "mph": 52.5,
-   "posAt": "2026-12-26T15:29:10Z"
+   "miles": 235.99,
+   "mph": 79.8,
+   "posAt": "2026-12-26T15:44:10Z"
   },
   {
    "no": "281",
@@ -1181,9 +1181,9 @@
    "live": true,
    "state": "enroute",
    "arr": "2026-12-26T23:34:00Z",
-   "miles": 285.48,
-   "mph": 1.4,
-   "posAt": "2026-12-26T15:27:10Z"
+   "miles": 283.58,
+   "mph": 57.0,
+   "posAt": "2026-12-26T15:44:09Z"
   },
   {
    "no": "283",
