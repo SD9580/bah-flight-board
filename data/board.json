@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T10:40:50Z",
+ "updated": "2026-12-26T10:54:09Z",
  "source": "buffaloairport.com",
  "dep": [
   {
@@ -39,7 +39,7 @@
    "city": "Baltimore",
    "gate": "15",
    "sched": "2026-12-26T10:45:00Z",
-   "est": "2026-12-26T10:45:00Z",
+   "est": "2026-12-26T10:46:00Z",
    "cancelled": false
   },
   {
@@ -250,6 +250,16 @@
    "gate": "8",
    "sched": "2026-12-26T14:00:00Z",
    "est": "2026-12-26T14:00:00Z",
+   "cancelled": false
+  },
+  {
+   "type": "passenger",
+   "code": "AA",
+   "flight": "AA 9604",
+   "city": "Charlotte",
+   "gate": "",
+   "sched": "2026-12-26T14:30:00Z",
+   "est": "2026-12-26T14:30:00Z",
    "cancelled": false
   },
   {
@@ -561,6 +571,16 @@
    "sched": "2026-12-26T22:40:00Z",
    "est": "2026-12-26T22:40:00Z",
    "cancelled": false
+  },
+  {
+   "type": "passenger",
+   "code": "DL",
+   "flight": "DL 4642",
+   "city": "Detroit",
+   "gate": "23",
+   "sched": "2026-12-26T22:52:00Z",
+   "est": "2026-12-26T22:52:00Z",
+   "cancelled": false
   }
  ],
  "arr": [
@@ -631,7 +651,7 @@
    "city": "Dallas/Ft Worth",
    "gate": "6",
    "sched": "2026-12-26T03:47:00Z",
-   "est": "2026-12-26T14:57:00Z",
+   "est": "2026-12-26T14:53:00Z",
    "cancelled": false
   },
   {
@@ -662,6 +682,16 @@
    "gate": "18",
    "sched": "2026-12-26T12:55:00Z",
    "est": "2026-12-26T12:39:00Z",
+   "cancelled": false
+  },
+  {
+   "type": "passenger",
+   "code": "AA",
+   "flight": "AA 9604",
+   "city": "Charlotte",
+   "gate": "",
+   "sched": "2026-12-26T13:49:00Z",
+   "est": "2026-12-26T13:49:00Z",
    "cancelled": false
   },
   {
@@ -899,7 +929,7 @@
    "code": "UA",
    "flight": "UA 4335",
    "city": "DC-Dulles",
-   "gate": "",
+   "gate": "10",
    "sched": "2026-12-26T19:15:00Z",
    "est": "2026-12-26T19:15:00Z",
    "cancelled": false
@@ -1003,6 +1033,26 @@
    "sched": "2026-12-26T22:30:00Z",
    "est": "2026-12-26T22:35:00Z",
    "cancelled": false
+  },
+  {
+   "type": "passenger",
+   "code": "AA",
+   "flight": "AA 4474",
+   "city": "New York-LGA",
+   "gate": "5",
+   "sched": "2026-12-26T22:53:00Z",
+   "est": "2026-12-26T22:53:00Z",
+   "cancelled": false
+  },
+  {
+   "type": "passenger",
+   "code": "DL",
+   "flight": "DL 2050",
+   "city": "Atlanta",
+   "gate": "25",
+   "sched": "2026-12-26T22:54:00Z",
+   "est": "2026-12-26T22:43:00Z",
+   "cancelled": false
   }
  ],
  "trains": [
@@ -1025,9 +1075,9 @@
    "live": true,
    "state": "enroute",
    "arr": "2026-12-26T13:53:00Z",
-   "miles": 180.24,
+   "miles": 180.11,
    "mph": 0.0,
-   "posAt": "2026-12-26T10:38:09Z"
+   "posAt": "2026-12-26T10:50:09Z"
   },
   {
    "no": "64",
