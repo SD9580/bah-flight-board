@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T09:07:48Z",
+ "updated": "2026-12-26T09:21:05Z",
  "source": "buffaloairport.com",
  "dep": [
   {
@@ -17,7 +17,7 @@
    "code": "AA",
    "flight": "AA 3733",
    "city": "Miami",
-   "gate": "3",
+   "gate": "2",
    "sched": "2026-12-26T10:00:00Z",
    "est": "2026-12-26T15:58:00Z",
    "cancelled": false
@@ -147,7 +147,7 @@
    "code": "AA",
    "flight": "AA 4788",
    "city": "Boston",
-   "gate": "",
+   "gate": "4",
    "sched": "2026-12-26T12:00:00Z",
    "est": "2026-12-26T17:30:00Z",
    "cancelled": false
@@ -157,7 +157,7 @@
    "code": "AA",
    "flight": "AA 5294",
    "city": "Philadelphia",
-   "gate": "2A",
+   "gate": "4",
    "sched": "2026-12-26T12:00:00Z",
    "est": "2026-12-26T16:16:00Z",
    "cancelled": false
@@ -277,7 +277,7 @@
    "code": "UA",
    "flight": "UA 4935",
    "city": "DC-Dulles",
-   "gate": "",
+   "gate": "10",
    "sched": "2026-12-26T15:20:00Z",
    "est": "2026-12-26T15:20:00Z",
    "cancelled": false
@@ -297,7 +297,7 @@
    "code": "UA",
    "flight": "UA 5223",
    "city": "Chicago-O'Hare",
-   "gate": "",
+   "gate": "12",
    "sched": "2026-12-26T15:42:00Z",
    "est": "2026-12-26T15:42:00Z",
    "cancelled": false
@@ -327,7 +327,7 @@
    "code": "AA",
    "flight": "AA 5868",
    "city": "Philadelphia",
-   "gate": "",
+   "gate": "4",
    "sched": "2026-12-26T16:24:00Z",
    "est": "2026-12-26T16:24:00Z",
    "cancelled": false
@@ -337,7 +337,7 @@
    "code": "AA",
    "flight": "AA 1203",
    "city": "Charlotte",
-   "gate": "",
+   "gate": "5",
    "sched": "2026-12-26T16:25:00Z",
    "est": "2026-12-26T16:25:00Z",
    "cancelled": false
@@ -377,7 +377,7 @@
    "code": "AA",
    "flight": "AA 5661",
    "city": "DC-Reagan",
-   "gate": "",
+   "gate": "4",
    "sched": "2026-12-26T17:12:00Z",
    "est": "2026-12-26T17:12:00Z",
    "cancelled": false
@@ -407,7 +407,7 @@
    "code": "AA",
    "flight": "AA 4367",
    "city": "Boston",
-   "gate": "",
+   "gate": "5",
    "sched": "2026-12-26T17:23:00Z",
    "est": "2026-12-26T17:23:00Z",
    "cancelled": false
@@ -417,7 +417,7 @@
    "code": "AA",
    "flight": "AA 4404",
    "city": "New York-LGA",
-   "gate": "",
+   "gate": "6",
    "sched": "2026-12-26T17:32:00Z",
    "est": "2026-12-26T17:32:00Z",
    "cancelled": false
@@ -447,7 +447,7 @@
    "code": "UA",
    "flight": "UA 4448",
    "city": "Chicago-O'Hare",
-   "gate": "",
+   "gate": "12",
    "sched": "2026-12-26T18:38:00Z",
    "est": "2026-12-26T18:38:00Z",
    "cancelled": false
@@ -497,7 +497,7 @@
    "code": "UA",
    "flight": "UA 4291",
    "city": "DC-Dulles",
-   "gate": "",
+   "gate": "10",
    "sched": "2026-12-26T19:50:00Z",
    "est": "2026-12-26T19:50:00Z",
    "cancelled": false
@@ -549,7 +549,7 @@
    "code": "AA",
    "flight": "AA 5317",
    "city": "Philadelphia",
-   "gate": "2A",
+   "gate": "4",
    "sched": "2026-12-25T22:08:00Z",
    "est": "2026-12-26T15:46:00Z",
    "cancelled": false
@@ -559,7 +559,7 @@
    "code": "AA",
    "flight": "AA 4743",
    "city": "Boston",
-   "gate": "2",
+   "gate": "4",
    "sched": "2026-12-25T22:38:00Z",
    "est": "2026-12-26T17:18:00Z",
    "cancelled": false
@@ -619,7 +619,7 @@
    "code": "AA",
    "flight": "AA 3765",
    "city": "Miami",
-   "gate": "3",
+   "gate": "2",
    "sched": "2026-12-26T04:49:00Z",
    "est": "2026-12-26T15:28:00Z",
    "cancelled": false
@@ -631,7 +631,7 @@
    "city": "Los Angeles",
    "gate": "8",
    "sched": "2026-12-26T12:25:00Z",
-   "est": "2026-12-26T13:01:00Z",
+   "est": "2026-12-26T12:55:00Z",
    "cancelled": false
   },
   {
@@ -641,7 +641,7 @@
    "city": "Baltimore",
    "gate": "18",
    "sched": "2026-12-26T12:55:00Z",
-   "est": "2026-12-26T12:55:00Z",
+   "est": "2026-12-26T12:39:00Z",
    "cancelled": false
   },
   {
@@ -659,7 +659,7 @@
    "code": "UA",
    "flight": "UA 4322",
    "city": "DC-Dulles",
-   "gate": "",
+   "gate": "10",
    "sched": "2026-12-26T14:45:00Z",
    "est": "2026-12-26T14:45:00Z",
    "cancelled": false
@@ -669,7 +669,7 @@
    "code": "UA",
    "flight": "UA 4633",
    "city": "Chicago-O'Hare",
-   "gate": "",
+   "gate": "12",
    "sched": "2026-12-26T14:48:00Z",
    "est": "2026-12-26T14:48:00Z",
    "cancelled": false
@@ -719,7 +719,7 @@
    "code": "AA",
    "flight": "AA 1203",
    "city": "Charlotte",
-   "gate": "",
+   "gate": "5",
    "sched": "2026-12-26T15:40:00Z",
    "est": "2026-12-26T15:40:00Z",
    "cancelled": false
@@ -729,7 +729,7 @@
    "code": "AA",
    "flight": "AA 5868",
    "city": "Philadelphia",
-   "gate": "",
+   "gate": "4",
    "sched": "2026-12-26T15:56:00Z",
    "est": "2026-12-26T15:56:00Z",
    "cancelled": false
@@ -779,7 +779,7 @@
    "code": "AA",
    "flight": "AA 5661",
    "city": "DC-Reagan",
-   "gate": "",
+   "gate": "4",
    "sched": "2026-12-26T16:42:00Z",
    "est": "2026-12-26T16:42:00Z",
    "cancelled": false
@@ -789,7 +789,7 @@
    "code": "AA",
    "flight": "AA 4367",
    "city": "Boston",
-   "gate": "6",
+   "gate": "5",
    "sched": "2026-12-26T16:53:00Z",
    "est": "2026-12-26T16:53:00Z",
    "cancelled": false
@@ -809,7 +809,7 @@
    "code": "AA",
    "flight": "AA 4395",
    "city": "New York-LGA",
-   "gate": "",
+   "gate": "6",
    "sched": "2026-12-26T17:02:00Z",
    "est": "2026-12-26T17:02:00Z",
    "cancelled": false
@@ -839,7 +839,7 @@
    "code": "UA",
    "flight": "UA 4542",
    "city": "Chicago-O'Hare",
-   "gate": "",
+   "gate": "12",
    "sched": "2026-12-26T18:03:00Z",
    "est": "2026-12-26T18:03:00Z",
    "cancelled": false
@@ -922,6 +922,16 @@
    "gate": "18",
    "sched": "2026-12-26T20:50:00Z",
    "est": "2026-12-26T20:50:00Z",
+   "cancelled": false
+  },
+  {
+   "type": "passenger",
+   "code": "WN",
+   "flight": "WN 606",
+   "city": "Orlando",
+   "gate": "16",
+   "sched": "2026-12-26T21:20:00Z",
+   "est": "2026-12-26T21:20:00Z",
    "cancelled": false
   }
  ],
