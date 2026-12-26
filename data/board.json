@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T14:53:49Z",
+ "updated": "2026-12-26T15:07:08Z",
  "source": "buffaloairport.com",
  "dep": [
   {
@@ -9,7 +9,7 @@
    "city": "Miami",
    "gate": "2",
    "sched": "2026-12-26T10:00:00Z",
-   "est": "2026-12-26T15:41:00Z",
+   "est": "2026-12-26T15:35:00Z",
    "cancelled": false
   },
   {
@@ -94,16 +94,6 @@
   },
   {
    "type": "passenger",
-   "code": "WN",
-   "flight": "WN 1626",
-   "city": "Chicago-Midway",
-   "gate": "16",
-   "sched": "2026-12-26T13:00:00Z",
-   "est": "2026-12-26T12:59:00Z",
-   "cancelled": false
-  },
-  {
-   "type": "passenger",
    "code": "UA",
    "flight": "UA 1727",
    "city": "Denver",
@@ -139,7 +129,7 @@
    "city": "Charlotte",
    "gate": "5",
    "sched": "2026-12-26T14:30:00Z",
-   "est": "2026-12-26T15:18:00Z",
+   "est": "2026-12-26T15:23:00Z",
    "cancelled": false
   },
   {
@@ -239,7 +229,7 @@
    "city": "New York-JFK",
    "gate": "8",
    "sched": "2026-12-26T17:05:00Z",
-   "est": "2026-12-26T17:05:00Z",
+   "est": "2026-12-26T17:09:00Z",
    "cancelled": false
   },
   {
@@ -289,7 +279,7 @@
    "city": "Boston",
    "gate": "5",
    "sched": "2026-12-26T17:23:00Z",
-   "est": "2026-12-26T17:23:00Z",
+   "est": "2026-12-26T18:00:00Z",
    "cancelled": false
   },
   {
@@ -319,7 +309,7 @@
    "city": "Tampa",
    "gate": "18",
    "sched": "2026-12-26T17:50:00Z",
-   "est": "2026-12-26T18:53:00Z",
+   "est": "2026-12-26T18:24:00Z",
    "cancelled": false
   },
   {
@@ -339,7 +329,7 @@
    "city": "Nashville",
    "gate": "16",
    "sched": "2026-12-26T18:40:00Z",
-   "est": "2026-12-26T18:50:00Z",
+   "est": "2026-12-26T18:54:00Z",
    "cancelled": false
   },
   {
@@ -369,7 +359,7 @@
    "city": "Orlando",
    "gate": "16",
    "sched": "2026-12-26T19:45:00Z",
-   "est": "2026-12-26T19:56:00Z",
+   "est": "2026-12-26T19:45:00Z",
    "cancelled": false
   },
   {
@@ -449,7 +439,7 @@
    "city": "Baltimore",
    "gate": "18",
    "sched": "2026-12-26T22:40:00Z",
-   "est": "2026-12-26T23:30:00Z",
+   "est": "2026-12-26T23:31:00Z",
    "cancelled": false
   },
   {
@@ -661,17 +651,7 @@
    "city": "Miami",
    "gate": "2",
    "sched": "2026-12-26T04:49:00Z",
-   "est": "2026-12-26T15:00:00Z",
-   "cancelled": false
-  },
-  {
-   "type": "passenger",
-   "code": "WN",
-   "flight": "WN 4749",
-   "city": "Baltimore",
-   "gate": "18",
-   "sched": "2026-12-26T12:55:00Z",
-   "est": "2026-12-26T12:44:00Z",
+   "est": "2026-12-26T15:06:00Z",
    "cancelled": false
   },
   {
@@ -711,7 +691,7 @@
    "city": "Chicago-O'Hare",
    "gate": "12",
    "sched": "2026-12-26T14:48:00Z",
-   "est": "2026-12-26T14:53:00Z",
+   "est": "2026-12-26T14:55:00Z",
    "cancelled": false
   },
   {
@@ -791,7 +771,7 @@
    "city": "Boston",
    "gate": "8",
    "sched": "2026-12-26T16:15:00Z",
-   "est": "2026-12-26T16:33:00Z",
+   "est": "2026-12-26T16:24:00Z",
    "cancelled": false
   },
   {
@@ -801,7 +781,7 @@
    "city": "Detroit",
    "gate": "25",
    "sched": "2026-12-26T16:27:00Z",
-   "est": "2026-12-26T16:04:00Z",
+   "est": "2026-12-26T15:59:00Z",
    "cancelled": false
   },
   {
@@ -831,7 +811,7 @@
    "city": "Boston",
    "gate": "5",
    "sched": "2026-12-26T16:53:00Z",
-   "est": "2026-12-26T16:53:00Z",
+   "est": "2026-12-26T17:48:00Z",
    "cancelled": false
   },
   {
@@ -851,7 +831,7 @@
    "city": "New York-LGA",
    "gate": "6",
    "sched": "2026-12-26T17:02:00Z",
-   "est": "2026-12-26T16:36:00Z",
+   "est": "2026-12-26T16:20:00Z",
    "cancelled": false
   },
   {
@@ -871,7 +851,7 @@
    "city": "Fort Myers",
    "gate": "16",
    "sched": "2026-12-26T18:00:00Z",
-   "est": "2026-12-26T18:10:00Z",
+   "est": "2026-12-26T18:14:00Z",
    "cancelled": false
   },
   {
@@ -901,7 +881,7 @@
    "city": "Dallas",
    "gate": "18",
    "sched": "2026-12-26T18:20:00Z",
-   "est": "2026-12-26T18:19:00Z",
+   "est": "2026-12-26T18:17:00Z",
    "cancelled": false
   },
   {
@@ -991,7 +971,7 @@
    "city": "Fort Lauderdale",
    "gate": "18",
    "sched": "2026-12-26T22:05:00Z",
-   "est": "2026-12-26T22:55:00Z",
+   "est": "2026-12-26T22:56:00Z",
    "cancelled": false
   },
   {
@@ -1195,9 +1175,9 @@
    "live": true,
    "state": "enroute",
    "arr": "2026-12-26T17:36:00Z",
-   "miles": 45.45,
-   "mph": 35.6,
-   "posAt": "2026-12-26T14:50:40Z"
+   "miles": 38.43,
+   "mph": 64.4,
+   "posAt": "2026-12-26T15:00:41Z"
   },
   {
    "no": "63",
@@ -1210,7 +1190,7 @@
    "arr": "2026-12-26T20:19:00Z",
    "miles": 253.45,
    "mph": 0.1,
-   "posAt": "2026-12-26T14:53:10Z"
+   "posAt": "2026-12-26T15:05:09Z"
   },
   {
    "no": "281",
