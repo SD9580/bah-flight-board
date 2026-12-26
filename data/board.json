@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T15:07:08Z",
+ "updated": "2026-12-26T15:20:27Z",
  "source": "buffaloairport.com",
  "dep": [
   {
@@ -64,16 +64,6 @@
   },
   {
    "type": "passenger",
-   "code": "DL",
-   "flight": "DL 5284",
-   "city": "New York-JFK",
-   "gate": "25",
-   "sched": "2026-12-26T12:00:00Z",
-   "est": "2026-12-26T13:19:00Z",
-   "cancelled": false
-  },
-  {
-   "type": "passenger",
    "code": "AA",
    "flight": "AA 2405",
    "city": "Dallas/Ft Worth",
@@ -90,16 +80,6 @@
    "gate": "6",
    "sched": "2026-12-26T12:31:00Z",
    "est": "2026-12-26T14:14:00Z",
-   "cancelled": false
-  },
-  {
-   "type": "passenger",
-   "code": "UA",
-   "flight": "UA 1727",
-   "city": "Denver",
-   "gate": "10",
-   "sched": "2026-12-26T13:15:00Z",
-   "est": "2026-12-26T13:13:00Z",
    "cancelled": false
   },
   {
@@ -149,7 +129,7 @@
    "city": "DC-Dulles",
    "gate": "10",
    "sched": "2026-12-26T15:20:00Z",
-   "est": "2026-12-26T15:20:00Z",
+   "est": "2026-12-26T15:15:00Z",
    "cancelled": false
   },
   {
@@ -731,7 +711,7 @@
    "city": "Orlando",
    "gate": "18",
    "sched": "2026-12-26T15:35:00Z",
-   "est": "2026-12-26T15:12:00Z",
+   "est": "2026-12-26T15:09:00Z",
    "cancelled": false
   },
   {
@@ -751,7 +731,7 @@
    "city": "Philadelphia",
    "gate": "4",
    "sched": "2026-12-26T15:56:00Z",
-   "est": "2026-12-26T15:26:00Z",
+   "est": "2026-12-26T15:30:00Z",
    "cancelled": false
   },
   {
@@ -781,7 +761,7 @@
    "city": "Detroit",
    "gate": "25",
    "sched": "2026-12-26T16:27:00Z",
-   "est": "2026-12-26T15:59:00Z",
+   "est": "2026-12-26T16:06:00Z",
    "cancelled": false
   },
   {
@@ -791,7 +771,7 @@
    "city": "New York-LGA",
    "gate": "23",
    "sched": "2026-12-26T16:33:00Z",
-   "est": "2026-12-26T16:11:00Z",
+   "est": "2026-12-26T16:03:00Z",
    "cancelled": false
   },
   {
@@ -801,7 +781,7 @@
    "city": "DC-Reagan",
    "gate": "4",
    "sched": "2026-12-26T16:42:00Z",
-   "est": "2026-12-26T16:41:00Z",
+   "est": "2026-12-26T16:39:00Z",
    "cancelled": false
   },
   {
@@ -811,7 +791,7 @@
    "city": "Boston",
    "gate": "5",
    "sched": "2026-12-26T16:53:00Z",
-   "est": "2026-12-26T17:48:00Z",
+   "est": "2026-12-26T18:06:00Z",
    "cancelled": false
   },
   {
@@ -871,7 +851,7 @@
    "city": "Orlando",
    "gate": "7",
    "sched": "2026-12-26T18:04:00Z",
-   "est": "2026-12-26T17:54:00Z",
+   "est": "2026-12-26T17:57:00Z",
    "cancelled": false
   },
   {
@@ -1163,6 +1143,16 @@
    "sched": "2026-12-27T02:47:00Z",
    "est": "2026-12-27T02:47:00Z",
    "cancelled": false
+  },
+  {
+   "type": "passenger",
+   "code": "AA",
+   "flight": "AA 4743",
+   "city": "Boston",
+   "gate": "",
+   "sched": "2026-12-27T03:13:00Z",
+   "est": "2026-12-27T03:13:00Z",
+   "cancelled": false
   }
  ],
  "trains": [
@@ -1175,9 +1165,9 @@
    "live": true,
    "state": "enroute",
    "arr": "2026-12-26T17:36:00Z",
-   "miles": 38.43,
-   "mph": 64.4,
-   "posAt": "2026-12-26T15:00:41Z"
+   "miles": 29.1,
+   "mph": 28.4,
+   "posAt": "2026-12-26T15:15:40Z"
   },
   {
    "no": "63",
@@ -1188,9 +1178,9 @@
    "live": true,
    "state": "enroute",
    "arr": "2026-12-26T20:19:00Z",
-   "miles": 253.45,
-   "mph": 0.1,
-   "posAt": "2026-12-26T15:05:09Z"
+   "miles": 253.06,
+   "mph": 25.2,
+   "posAt": "2026-12-26T15:17:09Z"
   },
   {
    "no": "281",
