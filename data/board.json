@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T10:00:58Z",
+ "updated": "2026-12-26T10:14:15Z",
  "source": "buffaloairport.com",
  "dep": [
   {
@@ -7,7 +7,7 @@
    "code": "AA",
    "flight": "AA 3733",
    "city": "Miami",
-   "gate": "2",
+   "gate": "6",
    "sched": "2026-12-26T10:00:00Z",
    "est": "2026-12-26T15:58:00Z",
    "cancelled": false
@@ -619,7 +619,7 @@
    "code": "AA",
    "flight": "AA 3765",
    "city": "Miami",
-   "gate": "2",
+   "gate": "6",
    "sched": "2026-12-26T04:49:00Z",
    "est": "2026-12-26T15:28:00Z",
    "cancelled": false
@@ -943,19 +943,29 @@
    "sched": "2026-12-26T21:52:00Z",
    "est": "2026-12-26T21:52:00Z",
    "cancelled": false
+  },
+  {
+   "type": "passenger",
+   "code": "WN",
+   "flight": "WN 3052",
+   "city": "Fort Lauderdale",
+   "gate": "15",
+   "sched": "2026-12-26T22:05:00Z",
+   "est": "2026-12-26T22:05:00Z",
+   "cancelled": false
+  },
+  {
+   "type": "passenger",
+   "code": "DL",
+   "flight": "DL 4642",
+   "city": "Detroit",
+   "gate": "23",
+   "sched": "2026-12-26T22:12:00Z",
+   "est": "2026-12-26T22:12:00Z",
+   "cancelled": false
   }
  ],
  "trains": [
-  {
-   "no": "280",
-   "name": "Empire Service",
-   "to": "New York",
-   "sched": "2026-12-26T09:45:00Z",
-   "late": 3,
-   "live": true,
-   "state": "departed",
-   "arr": "2026-12-26T09:45:00Z"
-  },
   {
    "no": "284",
    "name": "Empire Service",
@@ -975,9 +985,9 @@
    "live": true,
    "state": "enroute",
    "arr": "2026-12-26T13:53:00Z",
-   "miles": 203.88,
-   "mph": 2.7,
-   "posAt": "2026-12-26T09:59:09Z"
+   "miles": 198.92,
+   "mph": 57.5,
+   "posAt": "2026-12-26T10:11:09Z"
   },
   {
    "no": "64",
@@ -1133,10 +1143,8 @@
   }
  ],
  "weather": {
-  "temp": 34,
+  "temp": 32,
   "desc": "Clear",
-  "at": "2026-12-26T09:15:00Z",
-  "wind": "S 17 mph",
-  "feels": 23
+  "at": "2026-12-26T09:55:00Z"
  }
 }
