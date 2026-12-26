@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T04:28:00Z",
+ "updated": "2026-12-26T04:41:16Z",
  "source": "buffaloairport.com",
  "dep": [
   {
@@ -411,7 +411,7 @@
    "city": "San Juan",
    "gate": "7",
    "sched": "2026-12-26T02:47:00Z",
-   "est": "2026-12-26T04:20:00Z",
+   "est": "2026-12-26T04:40:00Z",
    "cancelled": false
   },
   {
@@ -479,10 +479,10 @@
    "code": "UA",
    "flight": "UA 4186",
    "city": "Newark",
-   "gate": "",
+   "gate": "12",
    "sched": "2026-12-26T04:09:00Z",
    "est": "2026-12-26T04:09:00Z",
-   "cancelled": false
+   "cancelled": true
   },
   {
    "type": "passenger",
@@ -672,6 +672,16 @@
    "gate": "20",
    "sched": "2026-12-26T16:27:00Z",
    "est": "2026-12-26T16:27:00Z",
+   "cancelled": false
+  },
+  {
+   "type": "passenger",
+   "code": "DL",
+   "flight": "DL 5694",
+   "city": "New York-LGA",
+   "gate": "23",
+   "sched": "2026-12-26T16:33:00Z",
+   "est": "2026-12-26T16:21:00Z",
    "cancelled": false
   }
  ],
