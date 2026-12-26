@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T11:07:26Z",
+ "updated": "2026-12-26T11:20:45Z",
  "source": "buffaloairport.com",
  "dep": [
   {
@@ -69,7 +69,7 @@
    "city": "Orlando",
    "gate": "9",
    "sched": "2026-12-26T11:00:00Z",
-   "est": "2026-12-26T11:00:00Z",
+   "est": "2026-12-26T10:59:00Z",
    "cancelled": false
   },
   {
@@ -79,7 +79,7 @@
    "city": "New York-JFK",
    "gate": "11",
    "sched": "2026-12-26T11:00:00Z",
-   "est": "2026-12-26T11:00:00Z",
+   "est": "2026-12-26T10:59:00Z",
    "cancelled": false
   },
   {
@@ -109,7 +109,7 @@
    "city": "Atlanta",
    "gate": "22",
    "sched": "2026-12-26T11:15:00Z",
-   "est": "2026-12-26T11:15:00Z",
+   "est": "2026-12-26T11:18:00Z",
    "cancelled": false
   },
   {
@@ -591,6 +591,16 @@
    "sched": "2026-12-26T22:59:00Z",
    "est": "2026-12-26T22:59:00Z",
    "cancelled": false
+  },
+  {
+   "type": "passenger",
+   "code": "WN",
+   "flight": "WN 2657",
+   "city": "Orlando",
+   "gate": "18",
+   "sched": "2026-12-26T23:10:00Z",
+   "est": "2026-12-26T23:10:00Z",
+   "cancelled": false
   }
  ],
  "arr": [
@@ -631,7 +641,7 @@
    "city": "New York-LGA",
    "gate": "6",
    "sched": "2026-12-25T23:07:00Z",
-   "est": "2026-12-26T13:09:00Z",
+   "est": "2026-12-26T13:13:00Z",
    "cancelled": false
   },
   {
@@ -641,7 +651,7 @@
    "city": "Charlotte",
    "gate": "5",
    "sched": "2026-12-25T23:50:00Z",
-   "est": "2026-12-26T12:49:00Z",
+   "est": "2026-12-26T12:47:00Z",
    "cancelled": false
   },
   {
@@ -741,7 +751,7 @@
    "city": "New York-JFK",
    "gate": "8",
    "sched": "2026-12-26T14:59:00Z",
-   "est": "2026-12-26T14:59:00Z",
+   "est": "2026-12-26T14:50:00Z",
    "cancelled": false
   },
   {
@@ -1063,6 +1073,26 @@
    "sched": "2026-12-26T22:54:00Z",
    "est": "2026-12-26T22:43:00Z",
    "cancelled": false
+  },
+  {
+   "type": "passenger",
+   "code": "WN",
+   "flight": "WN 1568",
+   "city": "Denver",
+   "gate": "16",
+   "sched": "2026-12-26T23:10:00Z",
+   "est": "2026-12-26T23:10:00Z",
+   "cancelled": false
+  },
+  {
+   "type": "passenger",
+   "code": "AA",
+   "flight": "AA 5853",
+   "city": "Philadelphia",
+   "gate": "4",
+   "sched": "2026-12-26T23:17:00Z",
+   "est": "2026-12-26T23:17:00Z",
+   "cancelled": false
   }
  ],
  "trains": [
@@ -1085,9 +1115,9 @@
    "live": true,
    "state": "enroute",
    "arr": "2026-12-26T13:53:00Z",
-   "miles": 167.37,
-   "mph": 79.3,
-   "posAt": "2026-12-26T11:05:09Z"
+   "miles": 148.12,
+   "mph": 77.5,
+   "posAt": "2026-12-26T11:20:09Z"
   },
   {
    "no": "64",
@@ -1244,7 +1274,7 @@
  ],
  "weather": {
   "temp": 32,
-  "desc": "Clear",
-  "at": "2026-12-26T09:55:00Z"
+  "desc": "Mostly Cloudy",
+  "at": "2026-12-26T10:54:00Z"
  }
 }
