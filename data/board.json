@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T11:20:45Z",
+ "updated": "2026-12-26T11:34:03Z",
  "source": "buffaloairport.com",
  "dep": [
   {
@@ -129,7 +129,7 @@
    "city": "Chicago-O'Hare",
    "gate": "14",
    "sched": "2026-12-26T11:30:00Z",
-   "est": "2026-12-26T11:30:00Z",
+   "est": "2026-12-26T11:28:00Z",
    "cancelled": false
   },
   {
@@ -257,7 +257,7 @@
    "code": "AA",
    "flight": "AA 9604",
    "city": "Charlotte",
-   "gate": "",
+   "gate": "5",
    "sched": "2026-12-26T14:30:00Z",
    "est": "2026-12-26T14:30:00Z",
    "cancelled": false
@@ -651,7 +651,7 @@
    "city": "Charlotte",
    "gate": "5",
    "sched": "2026-12-25T23:50:00Z",
-   "est": "2026-12-26T12:47:00Z",
+   "est": "2026-12-26T12:31:00Z",
    "cancelled": false
   },
   {
@@ -661,7 +661,7 @@
    "city": "New York-LGA",
    "gate": "20",
    "sched": "2026-12-26T00:13:00Z",
-   "est": "2026-12-26T12:49:00Z",
+   "est": "2026-12-26T12:38:00Z",
    "cancelled": false
   },
   {
@@ -701,7 +701,7 @@
    "city": "Baltimore",
    "gate": "18",
    "sched": "2026-12-26T12:55:00Z",
-   "est": "2026-12-26T12:39:00Z",
+   "est": "2026-12-26T12:35:00Z",
    "cancelled": false
   },
   {
@@ -709,7 +709,7 @@
    "code": "AA",
    "flight": "AA 9604",
    "city": "Charlotte",
-   "gate": "",
+   "gate": "5",
    "sched": "2026-12-26T13:49:00Z",
    "est": "2026-12-26T13:49:00Z",
    "cancelled": false
@@ -1115,9 +1115,9 @@
    "live": true,
    "state": "enroute",
    "arr": "2026-12-26T13:53:00Z",
-   "miles": 148.12,
-   "mph": 77.5,
-   "posAt": "2026-12-26T11:20:09Z"
+   "miles": 133.23,
+   "mph": 78.5,
+   "posAt": "2026-12-26T11:32:09Z"
   },
   {
    "no": "64",
