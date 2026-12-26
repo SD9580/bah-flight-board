@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T16:13:50Z",
+ "updated": "2026-12-26T16:27:07Z",
  "source": "buffaloairport.com",
  "dep": [
   {
@@ -15,21 +15,11 @@
   {
    "type": "passenger",
    "code": "AA",
-   "flight": "AA 4447",
-   "city": "Chicago-O'Hare",
-   "gate": "4",
-   "sched": "2026-12-26T11:25:00Z",
-   "est": "2026-12-26T14:19:00Z",
-   "cancelled": false
-  },
-  {
-   "type": "passenger",
-   "code": "AA",
    "flight": "AA 4788",
    "city": "Boston",
    "gate": "4",
    "sched": "2026-12-26T12:00:00Z",
-   "est": "2026-12-26T17:30:00Z",
+   "est": "2026-12-26T17:48:00Z",
    "cancelled": false
   },
   {
@@ -50,16 +40,6 @@
    "gate": "6",
    "sched": "2026-12-26T12:03:00Z",
    "est": "2026-12-26T15:48:00Z",
-   "cancelled": false
-  },
-  {
-   "type": "passenger",
-   "code": "AA",
-   "flight": "AA 4619",
-   "city": "New York-LGA",
-   "gate": "6",
-   "sched": "2026-12-26T12:31:00Z",
-   "est": "2026-12-26T14:14:00Z",
    "cancelled": false
   },
   {
@@ -139,7 +119,7 @@
    "city": "Philadelphia",
    "gate": "4",
    "sched": "2026-12-26T16:24:00Z",
-   "est": "2026-12-26T16:24:00Z",
+   "est": "2026-12-26T16:14:00Z",
    "cancelled": false
   },
   {
@@ -169,7 +149,7 @@
    "city": "New York-JFK",
    "gate": "8",
    "sched": "2026-12-26T17:05:00Z",
-   "est": "2026-12-26T17:09:00Z",
+   "est": "2026-12-26T17:08:00Z",
    "cancelled": false
   },
   {
@@ -269,7 +249,7 @@
    "city": "Nashville",
    "gate": "16",
    "sched": "2026-12-26T18:40:00Z",
-   "est": "2026-12-26T19:16:00Z",
+   "est": "2026-12-26T19:34:00Z",
    "cancelled": false
   },
   {
@@ -399,7 +379,7 @@
    "city": "New York-LGA",
    "gate": "23",
    "sched": "2026-12-26T22:59:00Z",
-   "est": "2026-12-26T22:59:00Z",
+   "est": "2026-12-26T23:40:00Z",
    "cancelled": false
   },
   {
@@ -541,7 +521,7 @@
    "city": "Boston",
    "gate": "4",
    "sched": "2026-12-25T22:38:00Z",
-   "est": "2026-12-26T17:28:00Z",
+   "est": "2026-12-26T17:27:00Z",
    "cancelled": false
   },
   {
@@ -711,7 +691,7 @@
    "city": "DC-Reagan",
    "gate": "4",
    "sched": "2026-12-26T16:42:00Z",
-   "est": "2026-12-26T16:34:00Z",
+   "est": "2026-12-26T16:35:00Z",
    "cancelled": false
   },
   {
@@ -731,7 +711,7 @@
    "city": "Baltimore",
    "gate": "16",
    "sched": "2026-12-26T16:55:00Z",
-   "est": "2026-12-26T16:39:00Z",
+   "est": "2026-12-26T16:41:00Z",
    "cancelled": false
   },
   {
@@ -741,7 +721,7 @@
    "city": "New York-LGA",
    "gate": "6",
    "sched": "2026-12-26T17:02:00Z",
-   "est": "2026-12-26T16:51:00Z",
+   "est": "2026-12-26T16:52:00Z",
    "cancelled": false
   },
   {
@@ -761,7 +741,7 @@
    "city": "Fort Myers",
    "gate": "16",
    "sched": "2026-12-26T18:00:00Z",
-   "est": "2026-12-26T18:36:00Z",
+   "est": "2026-12-26T18:54:00Z",
    "cancelled": false
   },
   {
@@ -901,7 +881,7 @@
    "city": "New York-LGA",
    "gate": "23",
    "sched": "2026-12-26T22:19:00Z",
-   "est": "2026-12-26T22:19:00Z",
+   "est": "2026-12-26T22:54:00Z",
    "cancelled": false
   },
   {
@@ -1153,6 +1133,16 @@
    "sched": "2026-12-27T04:10:00Z",
    "est": "2026-12-27T04:10:00Z",
    "cancelled": false
+  },
+  {
+   "type": "passenger",
+   "code": "WN",
+   "flight": "WN 4148",
+   "city": "Tampa",
+   "gate": "",
+   "sched": "2026-12-27T04:20:00Z",
+   "est": "2026-12-27T04:21:00Z",
+   "cancelled": false
   }
  ],
  "trains": [
@@ -1167,7 +1157,7 @@
    "arr": "2026-12-26T17:36:00Z",
    "miles": 21.72,
    "mph": 0.0,
-   "posAt": "2026-12-26T16:11:09Z"
+   "posAt": "2026-12-26T16:23:09Z"
   },
   {
    "no": "63",
@@ -1178,9 +1168,9 @@
    "live": true,
    "state": "enroute",
    "arr": "2026-12-26T20:19:00Z",
-   "miles": 216.32,
-   "mph": 75.7,
-   "posAt": "2026-12-26T16:11:10Z"
+   "miles": 206.71,
+   "mph": 72.1,
+   "posAt": "2026-12-26T16:23:10Z"
   },
   {
    "no": "281",
@@ -1191,9 +1181,9 @@
    "live": true,
    "state": "enroute",
    "arr": "2026-12-26T23:34:00Z",
-   "miles": 271.88,
-   "mph": 55.5,
-   "posAt": "2026-12-26T16:11:10Z"
+   "miles": 266.58,
+   "mph": 76.6,
+   "posAt": "2026-12-26T16:23:10Z"
   },
   {
    "no": "283",
@@ -1328,7 +1318,7 @@
  ],
  "weather": {
   "temp": 37,
-  "desc": "Mostly Cloudy",
-  "at": "2026-12-26T15:50:00Z"
+  "desc": "Partly Cloudy",
+  "at": "2026-12-26T16:00:00Z"
  }
 }
