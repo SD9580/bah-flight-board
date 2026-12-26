@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T11:34:03Z",
+ "updated": "2026-12-26T11:47:21Z",
  "source": "buffaloairport.com",
  "dep": [
   {
@@ -147,7 +147,7 @@
    "code": "AA",
    "flight": "AA 5294",
    "city": "Philadelphia",
-   "gate": "4",
+   "gate": "6",
    "sched": "2026-12-26T12:00:00Z",
    "est": "2026-12-26T16:51:00Z",
    "cancelled": false
@@ -259,7 +259,7 @@
    "city": "Charlotte",
    "gate": "5",
    "sched": "2026-12-26T14:30:00Z",
-   "est": "2026-12-26T14:30:00Z",
+   "est": "2026-12-26T14:43:00Z",
    "cancelled": false
   },
   {
@@ -269,7 +269,7 @@
    "city": "Fort Lauderdale",
    "gate": "16",
    "sched": "2026-12-26T14:55:00Z",
-   "est": "2026-12-26T16:40:00Z",
+   "est": "2026-12-26T16:25:00Z",
    "cancelled": false
   },
   {
@@ -567,7 +567,7 @@
    "code": "WN",
    "flight": "WN 3052",
    "city": "Baltimore",
-   "gate": "15",
+   "gate": "18",
    "sched": "2026-12-26T22:40:00Z",
    "est": "2026-12-26T22:40:00Z",
    "cancelled": false
@@ -597,9 +597,29 @@
    "code": "WN",
    "flight": "WN 2657",
    "city": "Orlando",
-   "gate": "18",
+   "gate": "16",
    "sched": "2026-12-26T23:10:00Z",
    "est": "2026-12-26T23:10:00Z",
+   "cancelled": false
+  },
+  {
+   "type": "passenger",
+   "code": "AA",
+   "flight": "AA 4496",
+   "city": "New York-LGA",
+   "gate": "5",
+   "sched": "2026-12-26T23:35:00Z",
+   "est": "2026-12-26T23:35:00Z",
+   "cancelled": false
+  },
+  {
+   "type": "passenger",
+   "code": "AA",
+   "flight": "AA 6058",
+   "city": "Philadelphia",
+   "gate": "4",
+   "sched": "2026-12-26T23:44:00Z",
+   "est": "2026-12-26T23:44:00Z",
    "cancelled": false
   }
  ],
@@ -619,7 +639,7 @@
    "code": "AA",
    "flight": "AA 5317",
    "city": "Philadelphia",
-   "gate": "4",
+   "gate": "6",
    "sched": "2026-12-25T22:08:00Z",
    "est": "2026-12-26T16:26:00Z",
    "cancelled": false
@@ -661,7 +681,7 @@
    "city": "New York-LGA",
    "gate": "20",
    "sched": "2026-12-26T00:13:00Z",
-   "est": "2026-12-26T12:38:00Z",
+   "est": "2026-12-26T12:33:00Z",
    "cancelled": false
   },
   {
@@ -701,7 +721,7 @@
    "city": "Baltimore",
    "gate": "18",
    "sched": "2026-12-26T12:55:00Z",
-   "est": "2026-12-26T12:35:00Z",
+   "est": "2026-12-26T12:40:00Z",
    "cancelled": false
   },
   {
@@ -711,7 +731,7 @@
    "city": "Charlotte",
    "gate": "5",
    "sched": "2026-12-26T13:49:00Z",
-   "est": "2026-12-26T13:49:00Z",
+   "est": "2026-12-26T14:12:00Z",
    "cancelled": false
   },
   {
@@ -721,7 +741,7 @@
    "city": "Tampa",
    "gate": "16",
    "sched": "2026-12-26T14:15:00Z",
-   "est": "2026-12-26T16:05:00Z",
+   "est": "2026-12-26T15:50:00Z",
    "cancelled": false
   },
   {
@@ -741,7 +761,7 @@
    "city": "Chicago-O'Hare",
    "gate": "12",
    "sched": "2026-12-26T14:48:00Z",
-   "est": "2026-12-26T14:48:00Z",
+   "est": "2026-12-26T14:42:00Z",
    "cancelled": false
   },
   {
@@ -1019,7 +1039,7 @@
    "code": "WN",
    "flight": "WN 3052",
    "city": "Fort Lauderdale",
-   "gate": "15",
+   "gate": "18",
    "sched": "2026-12-26T22:05:00Z",
    "est": "2026-12-26T22:05:00Z",
    "cancelled": false
@@ -1049,7 +1069,7 @@
    "code": "WN",
    "flight": "WN 281",
    "city": "Sarasota",
-   "gate": "18",
+   "gate": "16",
    "sched": "2026-12-26T22:30:00Z",
    "est": "2026-12-26T22:35:00Z",
    "cancelled": false
@@ -1079,7 +1099,7 @@
    "code": "WN",
    "flight": "WN 1568",
    "city": "Denver",
-   "gate": "16",
+   "gate": "18",
    "sched": "2026-12-26T23:10:00Z",
    "est": "2026-12-26T23:10:00Z",
    "cancelled": false
@@ -1092,6 +1112,16 @@
    "gate": "4",
    "sched": "2026-12-26T23:17:00Z",
    "est": "2026-12-26T23:17:00Z",
+   "cancelled": false
+  },
+  {
+   "type": "passenger",
+   "code": "AA",
+   "flight": "AA 799",
+   "city": "Charlotte",
+   "gate": "5",
+   "sched": "2026-12-26T23:43:00Z",
+   "est": "2026-12-26T23:43:00Z",
    "cancelled": false
   }
  ],
@@ -1115,9 +1145,9 @@
    "live": true,
    "state": "enroute",
    "arr": "2026-12-26T13:53:00Z",
-   "miles": 133.23,
-   "mph": 78.5,
-   "posAt": "2026-12-26T11:32:09Z"
+   "miles": 120.68,
+   "mph": 76.4,
+   "posAt": "2026-12-26T11:44:09Z"
   },
   {
    "no": "64",
