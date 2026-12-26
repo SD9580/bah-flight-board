@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T08:14:39Z",
+ "updated": "2026-12-26T08:27:58Z",
  "source": "buffaloairport.com",
  "dep": [
   {
@@ -501,6 +501,16 @@
    "sched": "2026-12-26T19:50:00Z",
    "est": "2026-12-26T19:50:00Z",
    "cancelled": false
+  },
+  {
+   "type": "passenger",
+   "code": "DL",
+   "flight": "DL 5666",
+   "city": "New York-JFK",
+   "gate": "23",
+   "sched": "2026-12-26T20:20:00Z",
+   "est": "2026-12-26T20:20:00Z",
+   "cancelled": false
   }
  ],
  "arr": [
@@ -873,6 +883,16 @@
    "sched": "2026-12-26T19:55:00Z",
    "est": "2026-12-26T20:05:00Z",
    "cancelled": false
+  },
+  {
+   "type": "passenger",
+   "code": "WN",
+   "flight": "WN 615",
+   "city": "Chicago-Midway",
+   "gate": "16",
+   "sched": "2026-12-26T20:20:00Z",
+   "est": "2026-12-26T20:20:00Z",
+   "cancelled": false
   }
  ],
  "trains": [
@@ -903,7 +923,7 @@
    "arr": "2026-12-26T13:53:00Z",
    "miles": 261.22,
    "mph": 0.0,
-   "posAt": "2026-12-26T08:11:09Z"
+   "posAt": "2026-12-26T08:26:09Z"
   },
   {
    "no": "64",
@@ -1033,8 +1053,6 @@
  "weather": {
   "temp": 34,
   "desc": "Clear",
-  "at": "2026-12-26T07:55:00Z",
-  "wind": "SW 17 mph",
-  "feels": 23
+  "at": "2026-12-26T08:05:00Z"
  }
 }
