@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T02:41:16Z",
+ "updated": "2026-12-26T02:54:39Z",
  "source": "buffaloairport.com",
  "dep": [
   {
@@ -346,16 +346,6 @@
   },
   {
    "type": "passenger",
-   "code": "UA",
-   "flight": "UA 4823",
-   "city": "DC-Dulles",
-   "gate": "10",
-   "sched": "2026-12-26T00:05:00Z",
-   "est": "2026-12-26T00:46:00Z",
-   "cancelled": false
-  },
-  {
-   "type": "passenger",
    "code": "DL",
    "flight": "DL 5397",
    "city": "New York-LGA",
@@ -471,7 +461,7 @@
    "city": "Detroit",
    "gate": "23",
    "sched": "2026-12-26T03:48:00Z",
-   "est": "2026-12-26T03:23:00Z",
+   "est": "2026-12-26T03:31:00Z",
    "cancelled": false
   },
   {
@@ -491,7 +481,7 @@
    "city": "Newark",
    "gate": "12",
    "sched": "2026-12-26T04:09:00Z",
-   "est": "2026-12-26T04:19:00Z",
+   "est": "2026-12-26T04:24:00Z",
    "cancelled": false
   },
   {
@@ -521,7 +511,7 @@
    "city": "Atlanta",
    "gate": "22",
    "sched": "2026-12-26T04:55:00Z",
-   "est": "2026-12-26T04:40:00Z",
+   "est": "2026-12-26T04:38:00Z",
    "cancelled": false
   },
   {
@@ -541,7 +531,7 @@
    "city": "Denver",
    "gate": "",
    "sched": "2026-12-26T05:07:00Z",
-   "est": "2026-12-26T05:04:00Z",
+   "est": "2026-12-26T05:07:00Z",
    "cancelled": false
   },
   {
@@ -573,19 +563,29 @@
    "sched": "2026-12-26T14:15:00Z",
    "est": "2026-12-26T14:15:00Z",
    "cancelled": false
+  },
+  {
+   "type": "passenger",
+   "code": "UA",
+   "flight": "UA 4322",
+   "city": "DC-Dulles",
+   "gate": "",
+   "sched": "2026-12-26T14:45:00Z",
+   "est": "2026-12-26T14:45:00Z",
+   "cancelled": false
+  },
+  {
+   "type": "passenger",
+   "code": "UA",
+   "flight": "UA 4633",
+   "city": "Chicago-O'Hare",
+   "gate": "",
+   "sched": "2026-12-26T14:48:00Z",
+   "est": "2026-12-26T14:48:00Z",
+   "cancelled": false
   }
  ],
  "trains": [
-  {
-   "no": "283",
-   "name": "Empire Service",
-   "to": "Niagara Falls",
-   "sched": "2026-12-26T02:21:00Z",
-   "late": 9,
-   "live": true,
-   "state": "departed",
-   "arr": "2026-12-26T02:19:00Z"
-  },
   {
    "no": "49",
    "name": "Lake Shore Limited",
@@ -595,9 +595,9 @@
    "live": true,
    "state": "enroute",
    "arr": "2026-12-26T05:29:00Z",
-   "miles": 130.66,
-   "mph": 43.2,
-   "posAt": "2026-12-26T02:38:10Z"
+   "miles": 129.73,
+   "mph": 0.0,
+   "posAt": "2026-12-26T02:53:10Z"
   },
   {
    "no": "280",
