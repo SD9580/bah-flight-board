@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T01:47:53Z",
+ "updated": "2026-12-26T02:01:11Z",
  "source": "buffaloairport.com",
  "dep": [
   {
@@ -11,16 +11,6 @@
    "sched": "2026-12-25T22:35:00Z",
    "est": "2026-12-26T02:10:00Z",
    "cancelled": false
-  },
-  {
-   "type": "passenger",
-   "code": "WN",
-   "flight": "WN 383",
-   "city": "Chicago-Midway",
-   "gate": "",
-   "sched": "2026-12-25T23:55:00Z",
-   "est": "2026-12-25T23:55:00Z",
-   "cancelled": true
   },
   {
    "type": "passenger",
@@ -291,6 +281,16 @@
    "sched": "2026-12-26T13:35:00Z",
    "est": "2026-12-26T13:35:00Z",
    "cancelled": false
+  },
+  {
+   "type": "passenger",
+   "code": "B6",
+   "flight": "B6 216",
+   "city": "Boston",
+   "gate": "8",
+   "sched": "2026-12-26T14:00:00Z",
+   "est": "2026-12-26T14:00:00Z",
+   "cancelled": false
   }
  ],
  "arr": [
@@ -346,16 +346,6 @@
   },
   {
    "type": "passenger",
-   "code": "B6",
-   "flight": "B6 1202",
-   "city": "New York-JFK",
-   "gate": "9",
-   "sched": "2026-12-25T23:58:00Z",
-   "est": "2026-12-25T23:57:00Z",
-   "cancelled": false
-  },
-  {
-   "type": "passenger",
    "code": "UA",
    "flight": "UA 4823",
    "city": "DC-Dulles",
@@ -391,7 +381,7 @@
    "city": "Fort Lauderdale",
    "gate": "11",
    "sched": "2026-12-26T01:43:00Z",
-   "est": "2026-12-26T01:42:00Z",
+   "est": "2026-12-26T01:49:00Z",
    "cancelled": false
   },
   {
@@ -431,7 +421,7 @@
    "city": "Chicago-Midway",
    "gate": "16",
    "sched": "2026-12-26T01:55:00Z",
-   "est": "2026-12-26T01:51:00Z",
+   "est": "2026-12-26T01:56:00Z",
    "cancelled": false
   },
   {
@@ -491,7 +481,7 @@
    "city": "Detroit",
    "gate": "23",
    "sched": "2026-12-26T03:48:00Z",
-   "est": "2026-12-26T03:38:00Z",
+   "est": "2026-12-26T03:33:00Z",
    "cancelled": false
   },
   {
