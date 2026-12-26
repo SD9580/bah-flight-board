@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T00:14:49Z",
+ "updated": "2026-12-26T00:28:08Z",
  "source": "buffaloairport.com",
  "dep": [
   {
@@ -239,7 +239,7 @@
    "city": "New York-JFK",
    "gate": "25",
    "sched": "2026-12-26T12:00:00Z",
-   "est": "2026-12-26T12:00:00Z",
+   "est": "2026-12-26T13:30:00Z",
    "cancelled": false
   },
   {
@@ -421,7 +421,7 @@
    "city": "New York-JFK",
    "gate": "25",
    "sched": "2026-12-26T01:45:00Z",
-   "est": "2026-12-26T01:10:00Z",
+   "est": "2026-12-26T01:28:00Z",
    "cancelled": false
   },
   {
@@ -451,7 +451,7 @@
    "city": "Chicago-Midway",
    "gate": "16",
    "sched": "2026-12-26T01:55:00Z",
-   "est": "2026-12-26T01:34:00Z",
+   "est": "2026-12-26T01:33:00Z",
    "cancelled": false
   },
   {
@@ -491,7 +491,7 @@
    "city": "Denver",
    "gate": "10",
    "sched": "2026-12-26T03:45:00Z",
-   "est": "2026-12-26T03:23:00Z",
+   "est": "2026-12-26T03:12:00Z",
    "cancelled": false
   },
   {
@@ -573,6 +573,16 @@
    "sched": "2026-12-26T04:56:00Z",
    "est": "2026-12-26T04:44:00Z",
    "cancelled": false
+  },
+  {
+   "type": "passenger",
+   "code": "B6",
+   "flight": "B6 492",
+   "city": "Los Angeles",
+   "gate": "8",
+   "sched": "2026-12-26T12:25:00Z",
+   "est": "2026-12-26T12:25:00Z",
+   "cancelled": false
   }
  ],
  "trains": [
@@ -585,9 +595,9 @@
    "live": true,
    "state": "enroute",
    "arr": "2026-12-26T02:21:00Z",
-   "miles": 118.34,
-   "mph": 77.5,
-   "posAt": "2026-12-26T00:11:11Z"
+   "miles": 101.79,
+   "mph": 36.1,
+   "posAt": "2026-12-26T00:26:11Z"
   },
   {
    "no": "49",
@@ -598,9 +608,9 @@
    "live": true,
    "state": "enroute",
    "arr": "2026-12-26T05:29:00Z",
-   "miles": 253.06,
-   "mph": 15.4,
-   "posAt": "2026-12-26T00:11:11Z"
+   "miles": 242.27,
+   "mph": 26.8,
+   "posAt": "2026-12-26T00:26:10Z"
   },
   {
    "no": "280",
