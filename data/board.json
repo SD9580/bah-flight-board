@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T04:41:16Z",
+ "updated": "2026-12-26T04:54:31Z",
  "source": "buffaloairport.com",
  "dep": [
   {
@@ -411,7 +411,7 @@
    "city": "San Juan",
    "gate": "7",
    "sched": "2026-12-26T02:47:00Z",
-   "est": "2026-12-26T04:40:00Z",
+   "est": "2026-12-26T04:43:00Z",
    "cancelled": false
   },
   {
@@ -511,7 +511,7 @@
    "city": "Atlanta",
    "gate": "22",
    "sched": "2026-12-26T04:55:00Z",
-   "est": "2026-12-26T04:37:00Z",
+   "est": "2026-12-26T04:52:00Z",
    "cancelled": false
   },
   {
@@ -521,7 +521,7 @@
    "city": "Orlando",
    "gate": "9",
    "sched": "2026-12-26T04:56:00Z",
-   "est": "2026-12-26T04:45:00Z",
+   "est": "2026-12-26T04:47:00Z",
    "cancelled": false
   },
   {
@@ -531,7 +531,7 @@
    "city": "Denver",
    "gate": "",
    "sched": "2026-12-26T05:07:00Z",
-   "est": "2026-12-26T05:58:00Z",
+   "est": "2026-12-26T05:59:00Z",
    "cancelled": false
   },
   {
@@ -682,6 +682,26 @@
    "gate": "23",
    "sched": "2026-12-26T16:33:00Z",
    "est": "2026-12-26T16:21:00Z",
+   "cancelled": false
+  },
+  {
+   "type": "passenger",
+   "code": "AA",
+   "flight": "AA 5661",
+   "city": "DC-Reagan",
+   "gate": "",
+   "sched": "2026-12-26T16:42:00Z",
+   "est": "2026-12-26T16:42:00Z",
+   "cancelled": false
+  },
+  {
+   "type": "passenger",
+   "code": "AA",
+   "flight": "AA 4367",
+   "city": "Boston",
+   "gate": "6",
+   "sched": "2026-12-26T16:53:00Z",
+   "est": "2026-12-26T16:53:00Z",
    "cancelled": false
   }
  ],
@@ -847,7 +867,7 @@
  ],
  "weather": {
   "temp": 36,
-  "desc": "Cloudy",
-  "at": "2026-12-26T03:30:00Z"
+  "desc": "",
+  "at": "2026-12-26T03:54:00Z"
  }
 }
