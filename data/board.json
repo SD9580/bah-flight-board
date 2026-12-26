@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T08:54:33Z",
+ "updated": "2026-12-26T09:07:48Z",
  "source": "buffaloairport.com",
  "dep": [
   {
@@ -127,7 +127,7 @@
    "code": "AA",
    "flight": "AA 4447",
    "city": "Chicago-O'Hare",
-   "gate": "",
+   "gate": "4",
    "sched": "2026-12-26T11:25:00Z",
    "est": "2026-12-26T13:46:00Z",
    "cancelled": false
@@ -217,7 +217,7 @@
    "code": "AA",
    "flight": "AA 4619",
    "city": "New York-LGA",
-   "gate": "",
+   "gate": "6",
    "sched": "2026-12-26T12:31:00Z",
    "est": "2026-12-26T14:00:00Z",
    "cancelled": false
@@ -521,6 +521,16 @@
    "sched": "2026-12-26T20:30:00Z",
    "est": "2026-12-26T20:40:00Z",
    "cancelled": false
+  },
+  {
+   "type": "passenger",
+   "code": "WN",
+   "flight": "WN 615",
+   "city": "Sarasota",
+   "gate": "16",
+   "sched": "2026-12-26T21:00:00Z",
+   "est": "2026-12-26T21:00:00Z",
+   "cancelled": false
   }
  ],
  "arr": [
@@ -559,7 +569,7 @@
    "code": "AA",
    "flight": "AA 4474",
    "city": "New York-LGA",
-   "gate": "1",
+   "gate": "6",
    "sched": "2026-12-25T23:07:00Z",
    "est": "2026-12-26T13:38:00Z",
    "cancelled": false
@@ -621,7 +631,7 @@
    "city": "Los Angeles",
    "gate": "8",
    "sched": "2026-12-26T12:25:00Z",
-   "est": "2026-12-26T12:49:00Z",
+   "est": "2026-12-26T13:01:00Z",
    "cancelled": false
   },
   {
