@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T16:40:37Z",
+ "updated": "2026-12-26T16:53:55Z",
  "source": "buffaloairport.com",
  "dep": [
   {
@@ -29,7 +29,7 @@
    "city": "Philadelphia",
    "gate": "2",
    "sched": "2026-12-26T12:00:00Z",
-   "est": "2026-12-26T16:43:00Z",
+   "est": "2026-12-26T17:03:00Z",
    "cancelled": false
   },
   {
@@ -59,7 +59,7 @@
    "city": "Fort Lauderdale",
    "gate": "16",
    "sched": "2026-12-26T14:55:00Z",
-   "est": "2026-12-26T16:44:00Z",
+   "est": "2026-12-26T16:52:00Z",
    "cancelled": false
   },
   {
@@ -99,7 +99,7 @@
    "city": "Boston",
    "gate": "8",
    "sched": "2026-12-26T15:50:00Z",
-   "est": "2026-12-26T16:24:00Z",
+   "est": "2026-12-26T16:23:00Z",
    "cancelled": false
   },
   {
@@ -249,7 +249,7 @@
    "city": "Nashville",
    "gate": "16",
    "sched": "2026-12-26T18:40:00Z",
-   "est": "2026-12-26T19:42:00Z",
+   "est": "2026-12-26T19:43:00Z",
    "cancelled": false
   },
   {
@@ -517,16 +517,6 @@
   {
    "type": "passenger",
    "code": "AA",
-   "flight": "AA 2401",
-   "city": "Dallas/Ft Worth",
-   "gate": "6",
-   "sched": "2026-12-26T03:47:00Z",
-   "est": "2026-12-26T14:41:00Z",
-   "cancelled": false
-  },
-  {
-   "type": "passenger",
-   "code": "AA",
    "flight": "AA 3765",
    "city": "Miami",
    "gate": "2",
@@ -542,16 +532,6 @@
    "gate": "16",
    "sched": "2026-12-26T14:15:00Z",
    "est": "2026-12-26T16:07:00Z",
-   "cancelled": false
-  },
-  {
-   "type": "passenger",
-   "code": "UA",
-   "flight": "UA 4322",
-   "city": "DC-Dulles",
-   "gate": "10",
-   "sched": "2026-12-26T14:45:00Z",
-   "est": "2026-12-26T14:30:00Z",
    "cancelled": false
   },
   {
@@ -671,7 +651,7 @@
    "city": "DC-Reagan",
    "gate": "4",
    "sched": "2026-12-26T16:42:00Z",
-   "est": "2026-12-26T16:35:00Z",
+   "est": "2026-12-26T16:40:00Z",
    "cancelled": false
   },
   {
@@ -681,7 +661,7 @@
    "city": "Boston",
    "gate": "5",
    "sched": "2026-12-26T16:53:00Z",
-   "est": "2026-12-26T17:50:00Z",
+   "est": "2026-12-26T17:54:00Z",
    "cancelled": false
   },
   {
@@ -691,7 +671,7 @@
    "city": "Baltimore",
    "gate": "16",
    "sched": "2026-12-26T16:55:00Z",
-   "est": "2026-12-26T16:40:00Z",
+   "est": "2026-12-26T16:52:00Z",
    "cancelled": false
   },
   {
@@ -711,7 +691,7 @@
    "city": "Nashville",
    "gate": "18",
    "sched": "2026-12-26T17:10:00Z",
-   "est": "2026-12-26T16:58:00Z",
+   "est": "2026-12-26T17:00:00Z",
    "cancelled": false
   },
   {
@@ -721,7 +701,7 @@
    "city": "Fort Myers",
    "gate": "16",
    "sched": "2026-12-26T18:00:00Z",
-   "est": "2026-12-26T19:02:00Z",
+   "est": "2026-12-26T19:03:00Z",
    "cancelled": false
   },
   {
@@ -731,7 +711,7 @@
    "city": "Chicago-O'Hare",
    "gate": "12",
    "sched": "2026-12-26T18:03:00Z",
-   "est": "2026-12-26T18:12:00Z",
+   "est": "2026-12-26T17:48:00Z",
    "cancelled": false
   },
   {
@@ -811,7 +791,7 @@
    "city": "Phoenix",
    "gate": "18",
    "sched": "2026-12-26T20:50:00Z",
-   "est": "2026-12-26T20:26:00Z",
+   "est": "2026-12-26T20:31:00Z",
    "cancelled": false
   },
   {
@@ -1123,6 +1103,26 @@
    "sched": "2026-12-27T04:20:00Z",
    "est": "2026-12-27T04:21:00Z",
    "cancelled": false
+  },
+  {
+   "type": "passenger",
+   "code": "B6",
+   "flight": "B6 1602",
+   "city": "New York-JFK",
+   "gate": "7",
+   "sched": "2026-12-27T04:47:00Z",
+   "est": "2026-12-27T04:47:00Z",
+   "cancelled": false
+  },
+  {
+   "type": "passenger",
+   "code": "AA",
+   "flight": "AA 3765",
+   "city": "Miami",
+   "gate": "2",
+   "sched": "2026-12-27T04:49:00Z",
+   "est": "2026-12-27T04:49:00Z",
+   "cancelled": false
   }
  ],
  "trains": [
@@ -1298,7 +1298,7 @@
  ],
  "weather": {
   "temp": 39,
-  "desc": "Mostly Clear",
-  "at": "2026-12-26T16:10:00Z"
+  "desc": "Clear",
+  "at": "2026-12-26T16:35:00Z"
  }
 }
