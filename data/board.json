@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T10:14:15Z",
+ "updated": "2026-12-26T10:27:33Z",
  "source": "buffaloairport.com",
  "dep": [
   {
@@ -19,7 +19,7 @@
    "city": "Denver",
    "gate": "21",
    "sched": "2026-12-26T10:10:00Z",
-   "est": "2026-12-26T10:10:00Z",
+   "est": "2026-12-26T10:21:00Z",
    "cancelled": false
   },
   {
@@ -601,7 +601,7 @@
    "city": "New York-LGA",
    "gate": "20",
    "sched": "2026-12-26T00:13:00Z",
-   "est": "2026-12-26T12:45:00Z",
+   "est": "2026-12-26T12:49:00Z",
    "cancelled": false
   },
   {
@@ -963,6 +963,16 @@
    "sched": "2026-12-26T22:12:00Z",
    "est": "2026-12-26T22:12:00Z",
    "cancelled": false
+  },
+  {
+   "type": "passenger",
+   "code": "DL",
+   "flight": "DL 5113",
+   "city": "New York-LGA",
+   "gate": "23",
+   "sched": "2026-12-26T22:19:00Z",
+   "est": "2026-12-26T22:19:00Z",
+   "cancelled": false
   }
  ],
  "trains": [
@@ -985,9 +995,9 @@
    "live": true,
    "state": "enroute",
    "arr": "2026-12-26T13:53:00Z",
-   "miles": 198.92,
-   "mph": 57.5,
-   "posAt": "2026-12-26T10:11:09Z"
+   "miles": 188.87,
+   "mph": 39.4,
+   "posAt": "2026-12-26T10:23:09Z"
   },
   {
    "no": "64",
