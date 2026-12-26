@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T06:01:43Z",
+ "updated": "2026-12-26T06:14:59Z",
  "source": "buffaloairport.com",
  "dep": [
   {
@@ -526,16 +526,6 @@
   },
   {
    "type": "passenger",
-   "code": "UA",
-   "flight": "UA 4186",
-   "city": "Newark",
-   "gate": "12",
-   "sched": "2026-12-26T04:09:00Z",
-   "est": "2026-12-26T04:09:00Z",
-   "cancelled": true
-  },
-  {
-   "type": "passenger",
    "code": "B6",
    "flight": "B6 1602",
    "city": "New York-JFK",
@@ -581,7 +571,7 @@
    "city": "Denver",
    "gate": "",
    "sched": "2026-12-26T05:07:00Z",
-   "est": "2026-12-26T06:02:00Z",
+   "est": "2026-12-26T06:01:00Z",
    "cancelled": false
   },
   {
@@ -793,6 +783,26 @@
    "sched": "2026-12-26T18:00:00Z",
    "est": "2026-12-26T18:00:00Z",
    "cancelled": false
+  },
+  {
+   "type": "passenger",
+   "code": "UA",
+   "flight": "UA 4542",
+   "city": "Chicago-O'Hare",
+   "gate": "",
+   "sched": "2026-12-26T18:03:00Z",
+   "est": "2026-12-26T18:03:00Z",
+   "cancelled": false
+  },
+  {
+   "type": "passenger",
+   "code": "B6",
+   "flight": "B6 1086",
+   "city": "Orlando",
+   "gate": "7",
+   "sched": "2026-12-26T18:04:00Z",
+   "est": "2026-12-26T18:04:00Z",
+   "cancelled": false
   }
  ],
  "trains": [
@@ -821,9 +831,9 @@
    "live": true,
    "state": "enroute",
    "arr": "2026-12-26T13:53:00Z",
-   "miles": 352.25,
-   "mph": 79.1,
-   "posAt": "2026-12-26T05:59:09Z"
+   "miles": 338.31,
+   "mph": 28.6,
+   "posAt": "2026-12-26T06:11:09Z"
   },
   {
    "no": "64",
