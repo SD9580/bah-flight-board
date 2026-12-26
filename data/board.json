@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T12:27:09Z",
+ "updated": "2026-12-26T12:40:25Z",
  "source": "buffaloairport.com",
  "dep": [
   {
@@ -10,16 +10,6 @@
    "gate": "6",
    "sched": "2026-12-26T10:00:00Z",
    "est": "2026-12-26T15:41:00Z",
-   "cancelled": false
-  },
-  {
-   "type": "passenger",
-   "code": "UA",
-   "flight": "UA 4171",
-   "city": "Newark",
-   "gate": "12",
-   "sched": "2026-12-26T10:30:00Z",
-   "est": "2026-12-26T10:28:00Z",
    "cancelled": false
   },
   {
@@ -109,7 +99,7 @@
    "city": "Chicago-O'Hare",
    "gate": "4",
    "sched": "2026-12-26T11:25:00Z",
-   "est": "2026-12-26T13:46:00Z",
+   "est": "2026-12-26T14:02:00Z",
    "cancelled": false
   },
   {
@@ -631,6 +621,36 @@
    "sched": "2026-12-26T23:59:00Z",
    "est": "2026-12-26T23:59:00Z",
    "cancelled": false
+  },
+  {
+   "type": "passenger",
+   "code": "AA",
+   "flight": "AA 5345",
+   "city": "DC-Reagan",
+   "gate": "6",
+   "sched": "2026-12-27T00:28:00Z",
+   "est": "2026-12-27T00:28:00Z",
+   "cancelled": false
+  },
+  {
+   "type": "passenger",
+   "code": "AA",
+   "flight": "AA 799",
+   "city": "Charlotte",
+   "gate": "5",
+   "sched": "2026-12-27T00:33:00Z",
+   "est": "2026-12-27T00:33:00Z",
+   "cancelled": false
+  },
+  {
+   "type": "passenger",
+   "code": "WN",
+   "flight": "WN 725",
+   "city": "Chicago-Midway",
+   "gate": "16",
+   "sched": "2026-12-27T00:35:00Z",
+   "est": "2026-12-27T00:35:00Z",
+   "cancelled": false
   }
  ],
  "arr": [
@@ -641,7 +661,7 @@
    "city": "Chicago-O'Hare",
    "gate": "4",
    "sched": "2026-12-25T21:32:00Z",
-   "est": "2026-12-26T13:28:00Z",
+   "est": "2026-12-26T13:32:00Z",
    "cancelled": false
   },
   {
@@ -671,7 +691,7 @@
    "city": "New York-LGA",
    "gate": "6",
    "sched": "2026-12-25T23:07:00Z",
-   "est": "2026-12-26T13:31:00Z",
+   "est": "2026-12-26T13:28:00Z",
    "cancelled": false
   },
   {
@@ -681,7 +701,7 @@
    "city": "Charlotte",
    "gate": "5",
    "sched": "2026-12-25T23:50:00Z",
-   "est": "2026-12-26T12:31:00Z",
+   "est": "2026-12-26T12:36:00Z",
    "cancelled": false
   },
   {
@@ -691,7 +711,7 @@
    "city": "New York-LGA",
    "gate": "23",
    "sched": "2026-12-26T00:13:00Z",
-   "est": "2026-12-26T12:33:00Z",
+   "est": "2026-12-26T12:35:00Z",
    "cancelled": false
   },
   {
@@ -731,7 +751,7 @@
    "city": "Baltimore",
    "gate": "18",
    "sched": "2026-12-26T12:55:00Z",
-   "est": "2026-12-26T12:50:00Z",
+   "est": "2026-12-26T12:46:00Z",
    "cancelled": false
   },
   {
@@ -931,7 +951,7 @@
    "city": "Fort Myers",
    "gate": "16",
    "sched": "2026-12-26T18:00:00Z",
-   "est": "2026-12-26T18:00:00Z",
+   "est": "2026-12-26T17:45:00Z",
    "cancelled": false
   },
   {
