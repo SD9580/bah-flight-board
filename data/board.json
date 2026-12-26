@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T14:00:40Z",
+ "updated": "2026-12-26T14:13:56Z",
  "source": "buffaloairport.com",
  "dep": [
   {
@@ -74,26 +74,6 @@
   },
   {
    "type": "passenger",
-   "code": "B6",
-   "flight": "B6 635",
-   "city": "San Juan",
-   "gate": "7",
-   "sched": "2026-12-26T12:00:00Z",
-   "est": "2026-12-26T12:03:00Z",
-   "cancelled": false
-  },
-  {
-   "type": "passenger",
-   "code": "WN",
-   "flight": "WN 852",
-   "city": "Tampa",
-   "gate": "18",
-   "sched": "2026-12-26T12:00:00Z",
-   "est": "2026-12-26T12:04:00Z",
-   "cancelled": false
-  },
-  {
-   "type": "passenger",
    "code": "AA",
    "flight": "AA 2405",
    "city": "Dallas/Ft Worth",
@@ -109,7 +89,7 @@
    "city": "New York-LGA",
    "gate": "6",
    "sched": "2026-12-26T12:31:00Z",
-   "est": "2026-12-26T14:00:00Z",
+   "est": "2026-12-26T14:10:00Z",
    "cancelled": false
   },
   {
@@ -149,7 +129,7 @@
    "city": "Boston",
    "gate": "8",
    "sched": "2026-12-26T14:00:00Z",
-   "est": "2026-12-26T14:00:00Z",
+   "est": "2026-12-26T13:56:00Z",
    "cancelled": false
   },
   {
@@ -339,7 +319,7 @@
    "city": "Tampa",
    "gate": "18",
    "sched": "2026-12-26T17:50:00Z",
-   "est": "2026-12-26T19:24:00Z",
+   "est": "2026-12-26T18:53:00Z",
    "cancelled": false
   },
   {
@@ -771,7 +751,7 @@
    "city": "Chicago-O'Hare",
    "gate": "4",
    "sched": "2026-12-26T15:05:00Z",
-   "est": "2026-12-26T14:34:00Z",
+   "est": "2026-12-26T14:32:00Z",
    "cancelled": false
   },
   {
@@ -801,7 +781,7 @@
    "city": "Charlotte",
    "gate": "5",
    "sched": "2026-12-26T15:40:00Z",
-   "est": "2026-12-26T15:35:00Z",
+   "est": "2026-12-26T15:23:00Z",
    "cancelled": false
   },
   {
@@ -841,7 +821,7 @@
    "city": "Detroit",
    "gate": "20",
    "sched": "2026-12-26T16:27:00Z",
-   "est": "2026-12-26T16:27:00Z",
+   "est": "2026-12-26T16:05:00Z",
    "cancelled": false
   },
   {
@@ -861,7 +841,7 @@
    "city": "DC-Reagan",
    "gate": "4",
    "sched": "2026-12-26T16:42:00Z",
-   "est": "2026-12-26T16:42:00Z",
+   "est": "2026-12-26T16:41:00Z",
    "cancelled": false
   },
   {
@@ -891,7 +871,7 @@
    "city": "New York-LGA",
    "gate": "6",
    "sched": "2026-12-26T17:02:00Z",
-   "est": "2026-12-26T17:08:00Z",
+   "est": "2026-12-26T16:16:00Z",
    "cancelled": false
   },
   {
@@ -1225,9 +1205,9 @@
    "live": true,
    "state": "enroute",
    "arr": "2026-12-26T17:36:00Z",
-   "miles": 63.44,
-   "mph": 0.0,
-   "posAt": "2026-12-26T14:08:10Z"
+   "miles": 63.93,
+   "mph": 31.4,
+   "posAt": "2026-12-26T14:11:10Z"
   },
   {
    "no": "63",
@@ -1238,9 +1218,9 @@
    "live": true,
    "state": "enroute",
    "arr": "2026-12-26T20:19:00Z",
-   "miles": 252.45,
-   "mph": 88.6,
-   "posAt": "2026-12-26T14:08:09Z"
+   "miles": 251.72,
+   "mph": 89.3,
+   "posAt": "2026-12-26T14:11:10Z"
   },
   {
    "no": "281",
