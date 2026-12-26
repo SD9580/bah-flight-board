@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T06:41:35Z",
+ "updated": "2026-12-26T06:54:49Z",
  "source": "buffaloairport.com",
  "dep": [
   {
@@ -526,16 +526,6 @@
   },
   {
    "type": "passenger",
-   "code": "B6",
-   "flight": "B6 634",
-   "city": "San Juan",
-   "gate": "7",
-   "sched": "2026-12-26T02:47:00Z",
-   "est": "2026-12-26T04:43:00Z",
-   "cancelled": false
-  },
-  {
-   "type": "passenger",
    "code": "AA",
    "flight": "AA 2401",
    "city": "Dallas/Ft Worth",
@@ -861,9 +851,9 @@
    "live": true,
    "state": "enroute",
    "arr": "2026-12-26T13:53:00Z",
-   "miles": 314.52,
-   "mph": 30.2,
-   "posAt": "2026-12-26T06:41:09Z"
+   "miles": 308.48,
+   "mph": 79.0,
+   "posAt": "2026-12-26T06:53:09Z"
   },
   {
    "no": "64",
