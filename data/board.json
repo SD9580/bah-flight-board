@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T03:47:53Z",
+ "updated": "2026-12-26T04:01:22Z",
  "source": "buffaloairport.com",
  "dep": [
   {
@@ -301,6 +301,26 @@
    "sched": "2026-12-26T15:42:00Z",
    "est": "2026-12-26T15:42:00Z",
    "cancelled": false
+  },
+  {
+   "type": "passenger",
+   "code": "B6",
+   "flight": "B6 716",
+   "city": "Boston",
+   "gate": "8",
+   "sched": "2026-12-26T15:50:00Z",
+   "est": "2026-12-26T15:50:00Z",
+   "cancelled": false
+  },
+  {
+   "type": "passenger",
+   "code": "B6",
+   "flight": "B6 2085",
+   "city": "Fort Lauderdale",
+   "gate": "7",
+   "sched": "2026-12-26T16:00:00Z",
+   "est": "2026-12-26T16:00:00Z",
+   "cancelled": false
   }
  ],
  "arr": [
@@ -367,41 +387,11 @@
   {
    "type": "passenger",
    "code": "B6",
-   "flight": "B6 866",
-   "city": "Fort Lauderdale",
-   "gate": "11",
-   "sched": "2026-12-26T01:43:00Z",
-   "est": "2026-12-26T01:49:00Z",
-   "cancelled": false
-  },
-  {
-   "type": "passenger",
-   "code": "WN",
-   "flight": "WN 988",
-   "city": "Denver",
-   "gate": "15",
-   "sched": "2026-12-26T01:50:00Z",
-   "est": "2026-12-26T01:36:00Z",
-   "cancelled": false
-  },
-  {
-   "type": "passenger",
-   "code": "WN",
-   "flight": "WN 2042",
-   "city": "Chicago-Midway",
-   "gate": "16",
-   "sched": "2026-12-26T01:55:00Z",
-   "est": "2026-12-26T01:56:00Z",
-   "cancelled": false
-  },
-  {
-   "type": "passenger",
-   "code": "B6",
    "flight": "B6 634",
    "city": "San Juan",
    "gate": "7",
    "sched": "2026-12-26T02:47:00Z",
-   "est": "2026-12-26T03:40:00Z",
+   "est": "2026-12-26T04:00:00Z",
    "cancelled": false
   },
   {
@@ -451,7 +441,7 @@
    "city": "Detroit",
    "gate": "23",
    "sched": "2026-12-26T03:48:00Z",
-   "est": "2026-12-26T03:39:00Z",
+   "est": "2026-12-26T03:54:00Z",
    "cancelled": false
   },
   {
@@ -471,7 +461,7 @@
    "city": "Newark",
    "gate": "12",
    "sched": "2026-12-26T04:09:00Z",
-   "est": "2026-12-26T04:49:00Z",
+   "est": "2026-12-26T05:04:00Z",
    "cancelled": false
   },
   {
@@ -479,9 +469,9 @@
    "code": "B6",
    "flight": "B6 1602",
    "city": "New York-JFK",
-   "gate": "8",
+   "gate": "",
    "sched": "2026-12-26T04:47:00Z",
-   "est": "2026-12-26T04:38:00Z",
+   "est": "2026-12-26T04:47:00Z",
    "cancelled": false
   },
   {
@@ -521,7 +511,7 @@
    "city": "Denver",
    "gate": "",
    "sched": "2026-12-26T05:07:00Z",
-   "est": "2026-12-26T06:05:00Z",
+   "est": "2026-12-26T05:59:00Z",
    "cancelled": false
   },
   {
@@ -623,6 +613,16 @@
    "sched": "2026-12-26T15:40:00Z",
    "est": "2026-12-26T15:40:00Z",
    "cancelled": false
+  },
+  {
+   "type": "passenger",
+   "code": "AA",
+   "flight": "AA 5868",
+   "city": "Philadelphia",
+   "gate": "",
+   "sched": "2026-12-26T15:56:00Z",
+   "est": "2026-12-26T15:56:00Z",
+   "cancelled": false
   }
  ],
  "trains": [
@@ -635,9 +635,9 @@
    "live": true,
    "state": "enroute",
    "arr": "2026-12-26T05:29:00Z",
-   "miles": 93.27,
-   "mph": 68.8,
-   "posAt": "2026-12-26T03:44:10Z"
+   "miles": 78.8,
+   "mph": 70.2,
+   "posAt": "2026-12-26T03:59:10Z"
   },
   {
    "no": "280",
@@ -664,9 +664,9 @@
    "live": true,
    "state": "enroute",
    "arr": "2026-12-26T13:53:00Z",
-   "miles": 461.16,
-   "mph": 34.8,
-   "posAt": "2026-12-26T03:44:10Z"
+   "miles": 455.31,
+   "mph": 48.4,
+   "posAt": "2026-12-26T03:59:10Z"
   },
   {
    "no": "64",
