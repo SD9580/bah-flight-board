@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T05:21:33Z",
+ "updated": "2026-12-26T05:34:53Z",
  "source": "buffaloairport.com",
  "dep": [
   {
@@ -391,6 +391,26 @@
    "sched": "2026-12-26T17:20:00Z",
    "est": "2026-12-26T17:20:00Z",
    "cancelled": false
+  },
+  {
+   "type": "passenger",
+   "code": "AA",
+   "flight": "AA 4367",
+   "city": "Boston",
+   "gate": "",
+   "sched": "2026-12-26T17:23:00Z",
+   "est": "2026-12-26T17:23:00Z",
+   "cancelled": false
+  },
+  {
+   "type": "passenger",
+   "code": "AA",
+   "flight": "AA 4404",
+   "city": "New York-LGA",
+   "gate": "",
+   "sched": "2026-12-26T17:32:00Z",
+   "est": "2026-12-26T17:32:00Z",
+   "cancelled": false
   }
  ],
  "arr": [
@@ -466,16 +486,6 @@
   },
   {
    "type": "passenger",
-   "code": "WN",
-   "flight": "WN 4611",
-   "city": "Orlando",
-   "gate": "21",
-   "sched": "2026-12-26T03:25:00Z",
-   "est": "2026-12-26T03:17:00Z",
-   "cancelled": false
-  },
-  {
-   "type": "passenger",
    "code": "UA",
    "flight": "UA 310",
    "city": "Denver",
@@ -531,7 +541,7 @@
    "city": "New York-JFK",
    "gate": "8",
    "sched": "2026-12-26T04:47:00Z",
-   "est": "2026-12-26T06:58:00Z",
+   "est": "2026-12-26T06:59:00Z",
    "cancelled": false
   },
   {
