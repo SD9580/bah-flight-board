@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T09:21:05Z",
+ "updated": "2026-12-26T09:34:23Z",
  "source": "buffaloairport.com",
  "dep": [
   {
@@ -531,6 +531,16 @@
    "sched": "2026-12-26T21:00:00Z",
    "est": "2026-12-26T21:00:00Z",
    "cancelled": false
+  },
+  {
+   "type": "passenger",
+   "code": "WN",
+   "flight": "WN 2422",
+   "city": "Dallas",
+   "gate": "18",
+   "sched": "2026-12-26T21:30:00Z",
+   "est": "2026-12-26T21:30:00Z",
+   "cancelled": false
   }
  ],
  "arr": [
@@ -606,16 +616,6 @@
   },
   {
    "type": "passenger",
-   "code": "B6",
-   "flight": "B6 1602",
-   "city": "New York-JFK",
-   "gate": "8",
-   "sched": "2026-12-26T04:47:00Z",
-   "est": "2026-12-26T07:29:00Z",
-   "cancelled": false
-  },
-  {
-   "type": "passenger",
    "code": "AA",
    "flight": "AA 3765",
    "city": "Miami",
@@ -631,7 +631,7 @@
    "city": "Los Angeles",
    "gate": "8",
    "sched": "2026-12-26T12:25:00Z",
-   "est": "2026-12-26T12:55:00Z",
+   "est": "2026-12-26T12:50:00Z",
    "cancelled": false
   },
   {
@@ -701,7 +701,7 @@
    "city": "Fort Lauderdale",
    "gate": "7",
    "sched": "2026-12-26T15:09:00Z",
-   "est": "2026-12-26T15:09:00Z",
+   "est": "2026-12-26T15:02:00Z",
    "cancelled": false
   },
   {
@@ -945,9 +945,9 @@
    "live": true,
    "state": "enroute",
    "arr": "2026-12-26T09:45:00Z",
-   "miles": 7.84,
-   "mph": 24.6,
-   "posAt": "2026-12-26T09:29:09Z"
+   "miles": 7.66,
+   "mph": 3.0,
+   "posAt": "2026-12-26T09:32:10Z"
   },
   {
    "no": "284",
@@ -968,9 +968,9 @@
    "live": true,
    "state": "enroute",
    "arr": "2026-12-26T13:53:00Z",
-   "miles": 227.49,
-   "mph": 54.6,
-   "posAt": "2026-12-26T09:29:09Z"
+   "miles": 225.03,
+   "mph": 77.7,
+   "posAt": "2026-12-26T09:32:09Z"
   },
   {
    "no": "64",
@@ -1120,6 +1120,8 @@
  "weather": {
   "temp": 34,
   "desc": "Clear",
-  "at": "2026-12-26T08:05:00Z"
+  "at": "2026-12-26T09:15:00Z",
+  "wind": "S 17 mph",
+  "feels": 23
  }
 }
