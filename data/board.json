@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T09:47:41Z",
+ "updated": "2026-12-26T10:00:58Z",
  "source": "buffaloairport.com",
  "dep": [
   {
@@ -89,7 +89,7 @@
    "city": "Charlotte",
    "gate": "5",
    "sched": "2026-12-26T11:01:00Z",
-   "est": "2026-12-26T13:20:00Z",
+   "est": "2026-12-26T13:37:00Z",
    "cancelled": false
   },
   {
@@ -531,6 +531,16 @@
    "sched": "2026-12-26T21:30:00Z",
    "est": "2026-12-26T21:30:00Z",
    "cancelled": false
+  },
+  {
+   "type": "passenger",
+   "code": "WN",
+   "flight": "WN 606",
+   "city": "Phoenix",
+   "gate": "16",
+   "sched": "2026-12-26T22:00:00Z",
+   "est": "2026-12-26T22:00:00Z",
+   "cancelled": false
   }
  ],
  "arr": [
@@ -581,7 +591,7 @@
    "city": "Charlotte",
    "gate": "5",
    "sched": "2026-12-25T23:50:00Z",
-   "est": "2026-12-26T12:50:00Z",
+   "est": "2026-12-26T12:52:00Z",
    "cancelled": false
   },
   {
@@ -701,7 +711,7 @@
    "city": "Orlando",
    "gate": "18",
    "sched": "2026-12-26T15:35:00Z",
-   "est": "2026-12-26T15:35:00Z",
+   "est": "2026-12-26T15:17:00Z",
    "cancelled": false
   },
   {
@@ -923,6 +933,16 @@
    "sched": "2026-12-26T21:20:00Z",
    "est": "2026-12-26T21:20:00Z",
    "cancelled": false
+  },
+  {
+   "type": "passenger",
+   "code": "UA",
+   "flight": "UA 4590",
+   "city": "Chicago-O'Hare",
+   "gate": "",
+   "sched": "2026-12-26T21:52:00Z",
+   "est": "2026-12-26T21:52:00Z",
+   "cancelled": false
   }
  ],
  "trains": [
@@ -955,9 +975,9 @@
    "live": true,
    "state": "enroute",
    "arr": "2026-12-26T13:53:00Z",
-   "miles": 208.41,
-   "mph": 76.6,
-   "posAt": "2026-12-26T09:50:09Z"
+   "miles": 203.88,
+   "mph": 2.7,
+   "posAt": "2026-12-26T09:59:09Z"
   },
   {
    "no": "64",
