@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T08:41:14Z",
+ "updated": "2026-12-26T08:54:33Z",
  "source": "buffaloairport.com",
  "dep": [
   {
@@ -621,7 +621,7 @@
    "city": "Los Angeles",
    "gate": "8",
    "sched": "2026-12-26T12:25:00Z",
-   "est": "2026-12-26T12:43:00Z",
+   "est": "2026-12-26T12:49:00Z",
    "cancelled": false
   },
   {
@@ -903,6 +903,16 @@
    "sched": "2026-12-26T20:20:00Z",
    "est": "2026-12-26T20:20:00Z",
    "cancelled": false
+  },
+  {
+   "type": "passenger",
+   "code": "WN",
+   "flight": "WN 2971",
+   "city": "Phoenix",
+   "gate": "18",
+   "sched": "2026-12-26T20:50:00Z",
+   "est": "2026-12-26T20:50:00Z",
+   "cancelled": false
   }
  ],
  "trains": [
@@ -932,9 +942,9 @@
    "live": true,
    "state": "enroute",
    "arr": "2026-12-26T13:53:00Z",
-   "miles": 260.18,
-   "mph": 29.4,
-   "posAt": "2026-12-26T08:37:44Z"
+   "miles": 249.47,
+   "mph": 16.6,
+   "posAt": "2026-12-26T08:52:41Z"
   },
   {
    "no": "64",
