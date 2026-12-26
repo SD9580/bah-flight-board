@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T14:27:15Z",
+ "updated": "2026-12-26T14:40:31Z",
  "source": "buffaloairport.com",
  "dep": [
   {
@@ -139,7 +139,7 @@
    "city": "Charlotte",
    "gate": "5",
    "sched": "2026-12-26T14:30:00Z",
-   "est": "2026-12-26T15:05:00Z",
+   "est": "2026-12-26T15:18:00Z",
    "cancelled": false
   },
   {
@@ -369,7 +369,7 @@
    "city": "Orlando",
    "gate": "16",
    "sched": "2026-12-26T19:45:00Z",
-   "est": "2026-12-26T20:33:00Z",
+   "est": "2026-12-26T19:56:00Z",
    "cancelled": false
   },
   {
@@ -591,6 +591,16 @@
    "sched": "2026-12-27T01:26:00Z",
    "est": "2026-12-27T01:26:00Z",
    "cancelled": false
+  },
+  {
+   "type": "passenger",
+   "code": "F9",
+   "flight": "F9 1351",
+   "city": "Orlando",
+   "gate": "3",
+   "sched": "2026-12-27T02:38:00Z",
+   "est": "2026-12-27T02:38:00Z",
+   "cancelled": false
   }
  ],
  "arr": [
@@ -646,22 +656,12 @@
   },
   {
    "type": "passenger",
-   "code": "DL",
-   "flight": "DL 5397",
-   "city": "New York-LGA",
-   "gate": "23",
-   "sched": "2026-12-26T00:13:00Z",
-   "est": "2026-12-26T12:37:00Z",
-   "cancelled": false
-  },
-  {
-   "type": "passenger",
    "code": "AA",
    "flight": "AA 2401",
    "city": "Dallas/Ft Worth",
    "gate": "6",
    "sched": "2026-12-26T03:47:00Z",
-   "est": "2026-12-26T14:40:00Z",
+   "est": "2026-12-26T14:42:00Z",
    "cancelled": false
   },
   {
@@ -671,7 +671,7 @@
    "city": "Miami",
    "gate": "2",
    "sched": "2026-12-26T04:49:00Z",
-   "est": "2026-12-26T14:58:00Z",
+   "est": "2026-12-26T15:00:00Z",
    "cancelled": false
   },
   {
@@ -701,7 +701,7 @@
    "city": "Charlotte",
    "gate": "5",
    "sched": "2026-12-26T13:49:00Z",
-   "est": "2026-12-26T14:37:00Z",
+   "est": "2026-12-26T14:38:00Z",
    "cancelled": false
   },
   {
@@ -721,7 +721,7 @@
    "city": "DC-Dulles",
    "gate": "10",
    "sched": "2026-12-26T14:45:00Z",
-   "est": "2026-12-26T14:33:00Z",
+   "est": "2026-12-26T14:30:00Z",
    "cancelled": false
   },
   {
@@ -751,7 +751,7 @@
    "city": "Chicago-O'Hare",
    "gate": "4",
    "sched": "2026-12-26T15:05:00Z",
-   "est": "2026-12-26T14:34:00Z",
+   "est": "2026-12-26T14:37:00Z",
    "cancelled": false
   },
   {
@@ -791,7 +791,7 @@
    "city": "Philadelphia",
    "gate": "4",
    "sched": "2026-12-26T15:56:00Z",
-   "est": "2026-12-26T15:29:00Z",
+   "est": "2026-12-26T15:18:00Z",
    "cancelled": false
   },
   {
@@ -811,7 +811,7 @@
    "city": "Boston",
    "gate": "8",
    "sched": "2026-12-26T16:15:00Z",
-   "est": "2026-12-26T16:27:00Z",
+   "est": "2026-12-26T16:32:00Z",
    "cancelled": false
   },
   {
@@ -821,7 +821,7 @@
    "city": "Detroit",
    "gate": "25",
    "sched": "2026-12-26T16:27:00Z",
-   "est": "2026-12-26T16:05:00Z",
+   "est": "2026-12-26T16:04:00Z",
    "cancelled": false
   },
   {
@@ -891,7 +891,7 @@
    "city": "Fort Myers",
    "gate": "16",
    "sched": "2026-12-26T18:00:00Z",
-   "est": "2026-12-26T17:47:00Z",
+   "est": "2026-12-26T17:58:00Z",
    "cancelled": false
   },
   {
@@ -1187,16 +1187,6 @@
  ],
  "trains": [
   {
-   "no": "48",
-   "name": "Lake Shore Limited",
-   "to": "New York",
-   "sched": "2026-12-26T14:05:00Z",
-   "late": 15,
-   "live": true,
-   "state": "departed",
-   "arr": "2026-12-26T14:00:00Z"
-  },
-  {
    "no": "64",
    "name": "Maple Leaf",
    "to": "New York",
@@ -1205,9 +1195,9 @@
    "live": true,
    "state": "enroute",
    "arr": "2026-12-26T17:36:00Z",
-   "miles": 62.18,
-   "mph": 9.8,
-   "posAt": "2026-12-26T14:20:40Z"
+   "miles": 53.63,
+   "mph": 33.7,
+   "posAt": "2026-12-26T14:37:40Z"
   },
   {
    "no": "63",
@@ -1218,9 +1208,9 @@
    "live": true,
    "state": "enroute",
    "arr": "2026-12-26T20:19:00Z",
-   "miles": 254.73,
-   "mph": 0.2,
-   "posAt": "2026-12-26T14:23:10Z"
+   "miles": 253.38,
+   "mph": 109.0,
+   "posAt": "2026-12-26T14:38:09Z"
   },
   {
    "no": "281",
