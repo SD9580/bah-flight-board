@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T19:34:15Z",
+ "updated": "2026-12-26T19:47:35Z",
  "source": "buffaloairport.com",
  "dep": [
   {
@@ -10,16 +10,6 @@
    "gate": "4",
    "sched": "2026-12-26T12:00:00Z",
    "est": "2026-12-26T17:54:00Z",
-   "cancelled": false
-  },
-  {
-   "type": "passenger",
-   "code": "B6",
-   "flight": "B6 2901",
-   "city": "New York-JFK",
-   "gate": "8",
-   "sched": "2026-12-26T17:05:00Z",
-   "est": "2026-12-26T17:43:00Z",
    "cancelled": false
   },
   {
@@ -99,7 +89,7 @@
    "city": "Orlando",
    "gate": "15",
    "sched": "2026-12-26T19:45:00Z",
-   "est": "2026-12-26T21:12:00Z",
+   "est": "2026-12-26T21:14:00Z",
    "cancelled": false
   },
   {
@@ -109,7 +99,7 @@
    "city": "DC-Dulles",
    "gate": "10",
    "sched": "2026-12-26T19:50:00Z",
-   "est": "2026-12-26T19:50:00Z",
+   "est": "2026-12-26T19:42:00Z",
    "cancelled": false
   },
   {
@@ -209,7 +199,7 @@
    "city": "Orlando",
    "gate": "16",
    "sched": "2026-12-26T23:10:00Z",
-   "est": "2026-12-27T00:56:00Z",
+   "est": "2026-12-27T00:54:00Z",
    "cancelled": false
   },
   {
@@ -239,7 +229,7 @@
    "city": "Tampa",
    "gate": "16",
    "sched": "2026-12-26T23:50:00Z",
-   "est": "2026-12-26T23:57:00Z",
+   "est": "2026-12-27T00:27:00Z",
    "cancelled": false
   },
   {
@@ -391,7 +381,7 @@
    "city": "Tampa",
    "gate": "15",
    "sched": "2026-12-26T19:05:00Z",
-   "est": "2026-12-26T20:32:00Z",
+   "est": "2026-12-26T20:34:00Z",
    "cancelled": false
   },
   {
@@ -421,7 +411,7 @@
    "city": "Baltimore",
    "gate": "18",
    "sched": "2026-12-26T19:55:00Z",
-   "est": "2026-12-26T19:41:00Z",
+   "est": "2026-12-26T19:39:00Z",
    "cancelled": false
   },
   {
@@ -501,7 +491,7 @@
    "city": "Sarasota",
    "gate": "16",
    "sched": "2026-12-26T22:30:00Z",
-   "est": "2026-12-27T00:21:00Z",
+   "est": "2026-12-27T00:19:00Z",
    "cancelled": false
   },
   {
@@ -531,7 +521,7 @@
    "city": "Denver",
    "gate": "16",
    "sched": "2026-12-26T23:10:00Z",
-   "est": "2026-12-26T23:17:00Z",
+   "est": "2026-12-26T23:23:00Z",
    "cancelled": false
   },
   {
@@ -601,7 +591,7 @@
    "city": "Boston",
    "gate": "7",
    "sched": "2026-12-27T00:12:00Z",
-   "est": "2026-12-27T00:12:00Z",
+   "est": "2026-12-27T00:19:00Z",
    "cancelled": false
   },
   {
@@ -749,9 +739,9 @@
    "code": "WN",
    "flight": "WN 4148",
    "city": "Tampa",
-   "gate": "19",
+   "gate": "16",
    "sched": "2026-12-27T04:20:00Z",
-   "est": "2026-12-27T04:21:00Z",
+   "est": "2026-12-27T04:39:00Z",
    "cancelled": false
   },
   {
@@ -829,9 +819,9 @@
    "code": "WN",
    "flight": "WN 4310",
    "city": "Baltimore",
-   "gate": "21",
+   "gate": "19",
    "sched": "2026-12-27T05:15:00Z",
-   "est": "2026-12-27T05:34:00Z",
+   "est": "2026-12-27T05:30:00Z",
    "cancelled": false
   },
   {
@@ -839,7 +829,7 @@
    "code": "WN",
    "flight": "WN 4469",
    "city": "Las Vegas",
-   "gate": "19",
+   "gate": "21",
    "sched": "2026-12-27T05:25:00Z",
    "est": "2026-12-27T05:25:00Z",
    "cancelled": false
@@ -1025,8 +1015,8 @@
   }
  ],
  "weather": {
-  "temp": 39,
+  "temp": 41,
   "desc": "Partly Cloudy",
-  "at": "2026-12-26T19:00:00Z"
+  "at": "2026-12-26T19:30:00Z"
  }
 }
