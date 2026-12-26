@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T14:13:56Z",
+ "updated": "2026-12-26T14:27:15Z",
  "source": "buffaloairport.com",
  "dep": [
   {
@@ -39,7 +39,7 @@
    "city": "Chicago-O'Hare",
    "gate": "4",
    "sched": "2026-12-26T11:25:00Z",
-   "est": "2026-12-26T14:15:00Z",
+   "est": "2026-12-26T14:19:00Z",
    "cancelled": false
   },
   {
@@ -89,7 +89,7 @@
    "city": "New York-LGA",
    "gate": "6",
    "sched": "2026-12-26T12:31:00Z",
-   "est": "2026-12-26T14:10:00Z",
+   "est": "2026-12-26T14:14:00Z",
    "cancelled": false
   },
   {
@@ -189,7 +189,7 @@
    "city": "Boston",
    "gate": "8",
    "sched": "2026-12-26T15:50:00Z",
-   "est": "2026-12-26T15:55:00Z",
+   "est": "2026-12-26T15:54:00Z",
    "cancelled": false
   },
   {
@@ -229,7 +229,7 @@
    "city": "Fort Myers",
    "gate": "18",
    "sched": "2026-12-26T16:25:00Z",
-   "est": "2026-12-26T16:58:00Z",
+   "est": "2026-12-26T16:36:00Z",
    "cancelled": false
   },
   {
@@ -247,7 +247,7 @@
    "code": "DL",
    "flight": "DL 4636",
    "city": "Detroit",
-   "gate": "20",
+   "gate": "25",
    "sched": "2026-12-26T17:07:00Z",
    "est": "2026-12-26T17:07:00Z",
    "cancelled": false
@@ -369,7 +369,7 @@
    "city": "Orlando",
    "gate": "16",
    "sched": "2026-12-26T19:45:00Z",
-   "est": "2026-12-26T20:55:00Z",
+   "est": "2026-12-26T20:33:00Z",
    "cancelled": false
   },
   {
@@ -621,7 +621,7 @@
    "city": "Boston",
    "gate": "4",
    "sched": "2026-12-25T22:38:00Z",
-   "est": "2026-12-26T17:18:00Z",
+   "est": "2026-12-26T17:05:00Z",
    "cancelled": false
   },
   {
@@ -741,7 +741,7 @@
    "city": "New York-JFK",
    "gate": "8",
    "sched": "2026-12-26T14:59:00Z",
-   "est": "2026-12-26T15:10:00Z",
+   "est": "2026-12-26T15:09:00Z",
    "cancelled": false
   },
   {
@@ -751,7 +751,7 @@
    "city": "Chicago-O'Hare",
    "gate": "4",
    "sched": "2026-12-26T15:05:00Z",
-   "est": "2026-12-26T14:32:00Z",
+   "est": "2026-12-26T14:34:00Z",
    "cancelled": false
   },
   {
@@ -771,7 +771,7 @@
    "city": "Orlando",
    "gate": "18",
    "sched": "2026-12-26T15:35:00Z",
-   "est": "2026-12-26T15:07:00Z",
+   "est": "2026-12-26T15:09:00Z",
    "cancelled": false
   },
   {
@@ -791,7 +791,7 @@
    "city": "Philadelphia",
    "gate": "4",
    "sched": "2026-12-26T15:56:00Z",
-   "est": "2026-12-26T15:35:00Z",
+   "est": "2026-12-26T15:29:00Z",
    "cancelled": false
   },
   {
@@ -801,7 +801,7 @@
    "city": "Atlanta",
    "gate": "22",
    "sched": "2026-12-26T16:10:00Z",
-   "est": "2026-12-26T15:52:00Z",
+   "est": "2026-12-26T15:47:00Z",
    "cancelled": false
   },
   {
@@ -811,7 +811,7 @@
    "city": "Boston",
    "gate": "8",
    "sched": "2026-12-26T16:15:00Z",
-   "est": "2026-12-26T16:18:00Z",
+   "est": "2026-12-26T16:27:00Z",
    "cancelled": false
   },
   {
@@ -819,7 +819,7 @@
    "code": "DL",
    "flight": "DL 4636",
    "city": "Detroit",
-   "gate": "20",
+   "gate": "25",
    "sched": "2026-12-26T16:27:00Z",
    "est": "2026-12-26T16:05:00Z",
    "cancelled": false
@@ -831,7 +831,7 @@
    "city": "New York-LGA",
    "gate": "23",
    "sched": "2026-12-26T16:33:00Z",
-   "est": "2026-12-26T16:21:00Z",
+   "est": "2026-12-26T16:11:00Z",
    "cancelled": false
   },
   {
@@ -861,7 +861,7 @@
    "city": "Baltimore",
    "gate": "16",
    "sched": "2026-12-26T16:55:00Z",
-   "est": "2026-12-26T16:55:00Z",
+   "est": "2026-12-26T16:41:00Z",
    "cancelled": false
   },
   {
@@ -891,7 +891,7 @@
    "city": "Fort Myers",
    "gate": "16",
    "sched": "2026-12-26T18:00:00Z",
-   "est": "2026-12-26T17:45:00Z",
+   "est": "2026-12-26T17:47:00Z",
    "cancelled": false
   },
   {
@@ -931,7 +931,7 @@
    "city": "Tampa",
    "gate": "16",
    "sched": "2026-12-26T19:05:00Z",
-   "est": "2026-12-26T19:05:00Z",
+   "est": "2026-12-26T18:52:00Z",
    "cancelled": false
   },
   {
@@ -981,7 +981,7 @@
    "city": "Phoenix",
    "gate": "18",
    "sched": "2026-12-26T20:50:00Z",
-   "est": "2026-12-26T20:50:00Z",
+   "est": "2026-12-26T20:26:00Z",
    "cancelled": false
   },
   {
@@ -1041,7 +1041,7 @@
    "city": "Sarasota",
    "gate": "16",
    "sched": "2026-12-26T22:30:00Z",
-   "est": "2026-12-26T22:39:00Z",
+   "est": "2026-12-26T22:30:00Z",
    "cancelled": false
   },
   {
@@ -1191,9 +1191,9 @@
    "name": "Lake Shore Limited",
    "to": "New York",
    "sched": "2026-12-26T14:05:00Z",
-   "late": 5,
+   "late": 15,
    "live": true,
-   "state": "station",
+   "state": "departed",
    "arr": "2026-12-26T14:00:00Z"
   },
   {
@@ -1205,9 +1205,9 @@
    "live": true,
    "state": "enroute",
    "arr": "2026-12-26T17:36:00Z",
-   "miles": 64.3,
-   "mph": 29.6,
-   "posAt": "2026-12-26T14:14:10Z"
+   "miles": 62.18,
+   "mph": 9.8,
+   "posAt": "2026-12-26T14:20:40Z"
   },
   {
    "no": "63",
@@ -1218,9 +1218,9 @@
    "live": true,
    "state": "enroute",
    "arr": "2026-12-26T20:19:00Z",
-   "miles": 251.19,
-   "mph": 80.8,
-   "posAt": "2026-12-26T14:14:10Z"
+   "miles": 254.73,
+   "mph": 0.2,
+   "posAt": "2026-12-26T14:23:10Z"
   },
   {
    "no": "281",
@@ -1364,8 +1364,8 @@
   }
  ],
  "weather": {
-  "temp": 32,
+  "temp": 34,
   "desc": "Mostly Clear",
-  "at": "2026-12-26T13:35:00Z"
+  "at": "2026-12-26T14:00:00Z"
  }
 }
