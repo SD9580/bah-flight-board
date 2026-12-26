@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T07:34:44Z",
+ "updated": "2026-12-26T07:48:01Z",
  "source": "buffaloairport.com",
  "dep": [
   {
@@ -9,7 +9,7 @@
    "city": "Atlanta",
    "gate": "",
    "sched": "2026-12-26T06:52:00Z",
-   "est": "2026-12-26T06:52:00Z",
+   "est": "2026-12-26T07:41:00Z",
    "cancelled": false
   },
   {
@@ -481,6 +481,16 @@
    "sched": "2026-12-26T19:00:00Z",
    "est": "2026-12-26T19:00:00Z",
    "cancelled": false
+  },
+  {
+   "type": "passenger",
+   "code": "WN",
+   "flight": "WN 620",
+   "city": "Orlando",
+   "gate": "16",
+   "sched": "2026-12-26T19:45:00Z",
+   "est": "2026-12-26T19:45:00Z",
+   "cancelled": false
   }
  ],
  "arr": [
@@ -591,7 +601,7 @@
    "city": "Los Angeles",
    "gate": "8",
    "sched": "2026-12-26T12:25:00Z",
-   "est": "2026-12-26T12:04:00Z",
+   "est": "2026-12-26T12:11:00Z",
    "cancelled": false
   },
   {
@@ -881,9 +891,9 @@
    "live": true,
    "state": "enroute",
    "arr": "2026-12-26T13:53:00Z",
-   "miles": 266.99,
-   "mph": 47.3,
-   "posAt": "2026-12-26T07:32:09Z"
+   "miles": 261.17,
+   "mph": 0.1,
+   "posAt": "2026-12-26T07:47:09Z"
   },
   {
    "no": "64",
