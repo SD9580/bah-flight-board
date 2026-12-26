@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T06:28:16Z",
+ "updated": "2026-12-26T06:41:35Z",
  "source": "buffaloairport.com",
  "dep": [
   {
@@ -441,6 +441,26 @@
    "sched": "2026-12-26T17:50:00Z",
    "est": "2026-12-26T17:50:00Z",
    "cancelled": false
+  },
+  {
+   "type": "passenger",
+   "code": "UA",
+   "flight": "UA 4448",
+   "city": "Chicago-O'Hare",
+   "gate": "",
+   "sched": "2026-12-26T18:38:00Z",
+   "est": "2026-12-26T18:38:00Z",
+   "cancelled": false
+  },
+  {
+   "type": "passenger",
+   "code": "WN",
+   "flight": "WN 2591",
+   "city": "Nashville",
+   "gate": "16",
+   "sched": "2026-12-26T18:40:00Z",
+   "est": "2026-12-26T18:40:00Z",
+   "cancelled": false
   }
  ],
  "arr": [
@@ -841,9 +861,9 @@
    "live": true,
    "state": "enroute",
    "arr": "2026-12-26T13:53:00Z",
-   "miles": 332.96,
-   "mph": 51.6,
-   "posAt": "2026-12-26T06:26:09Z"
+   "miles": 314.52,
+   "mph": 30.2,
+   "posAt": "2026-12-26T06:41:09Z"
   },
   {
    "no": "64",
@@ -972,9 +992,7 @@
  ],
  "weather": {
   "temp": 37,
-  "desc": "Mostly Cloudy",
-  "at": "2026-12-26T06:00:00Z",
-  "wind": "SW 18 mph",
-  "feels": 27
+  "desc": "Partly Cloudy",
+  "at": "2026-12-26T06:20:00Z"
  }
 }
