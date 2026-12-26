@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T06:14:59Z",
+ "updated": "2026-12-26T06:28:16Z",
  "source": "buffaloairport.com",
  "dep": [
   {
@@ -531,7 +531,7 @@
    "city": "New York-JFK",
    "gate": "8",
    "sched": "2026-12-26T04:47:00Z",
-   "est": "2026-12-26T06:59:00Z",
+   "est": "2026-12-26T07:29:00Z",
    "cancelled": false
   },
   {
@@ -803,6 +803,16 @@
    "sched": "2026-12-26T18:04:00Z",
    "est": "2026-12-26T18:04:00Z",
    "cancelled": false
+  },
+  {
+   "type": "passenger",
+   "code": "WN",
+   "flight": "WN 4608",
+   "city": "Dallas",
+   "gate": "18",
+   "sched": "2026-12-26T18:20:00Z",
+   "est": "2026-12-26T18:20:00Z",
+   "cancelled": false
   }
  ],
  "trains": [
@@ -831,9 +841,9 @@
    "live": true,
    "state": "enroute",
    "arr": "2026-12-26T13:53:00Z",
-   "miles": 338.31,
-   "mph": 28.6,
-   "posAt": "2026-12-26T06:11:09Z"
+   "miles": 332.96,
+   "mph": 51.6,
+   "posAt": "2026-12-26T06:26:09Z"
   },
   {
    "no": "64",
@@ -961,8 +971,10 @@
   }
  ],
  "weather": {
-  "temp": 36,
+  "temp": 37,
   "desc": "Mostly Cloudy",
-  "at": "2026-12-26T04:54:00Z"
+  "at": "2026-12-26T06:00:00Z",
+  "wind": "SW 18 mph",
+  "feels": 27
  }
 }
