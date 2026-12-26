@@ -1,7 +1,17 @@
 {
- "updated": "2026-12-26T05:34:53Z",
+ "updated": "2026-12-26T05:48:28Z",
  "source": "buffaloairport.com",
  "dep": [
+  {
+   "type": "passenger",
+   "code": "DL",
+   "flight": "DL 8853",
+   "city": "Atlanta",
+   "gate": "",
+   "sched": "2026-12-26T06:52:00Z",
+   "est": "2026-12-26T06:52:00Z",
+   "cancelled": false
+  },
   {
    "type": "passenger",
    "code": "AA",
@@ -411,6 +421,16 @@
    "sched": "2026-12-26T17:32:00Z",
    "est": "2026-12-26T17:32:00Z",
    "cancelled": false
+  },
+  {
+   "type": "passenger",
+   "code": "WN",
+   "flight": "WN 1323",
+   "city": "Baltimore",
+   "gate": "16",
+   "sched": "2026-12-26T17:35:00Z",
+   "est": "2026-12-26T17:35:00Z",
+   "cancelled": false
   }
  ],
  "arr": [
@@ -482,16 +502,6 @@
    "gate": "7",
    "sched": "2026-12-26T02:47:00Z",
    "est": "2026-12-26T04:43:00Z",
-   "cancelled": false
-  },
-  {
-   "type": "passenger",
-   "code": "UA",
-   "flight": "UA 310",
-   "city": "Denver",
-   "gate": "10",
-   "sched": "2026-12-26T03:45:00Z",
-   "est": "2026-12-26T03:14:00Z",
    "cancelled": false
   },
   {
@@ -581,7 +591,7 @@
    "city": "Denver",
    "gate": "",
    "sched": "2026-12-26T05:07:00Z",
-   "est": "2026-12-26T05:59:00Z",
+   "est": "2026-12-26T05:56:00Z",
    "cancelled": false
   },
   {
@@ -952,7 +962,7 @@
  ],
  "weather": {
   "temp": 36,
-  "desc": "Mostly Cloudy",
+  "desc": "",
   "at": "2026-12-26T04:54:00Z"
  }
 }
