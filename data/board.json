@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T02:27:57Z",
+ "updated": "2026-12-26T02:41:16Z",
  "source": "buffaloairport.com",
  "dep": [
   {
@@ -431,7 +431,7 @@
    "city": "Baltimore",
    "gate": "18",
    "sched": "2026-12-26T03:00:00Z",
-   "est": "2026-12-26T02:55:00Z",
+   "est": "2026-12-26T02:58:00Z",
    "cancelled": false
   },
   {
@@ -471,7 +471,7 @@
    "city": "Detroit",
    "gate": "23",
    "sched": "2026-12-26T03:48:00Z",
-   "est": "2026-12-26T03:33:00Z",
+   "est": "2026-12-26T03:23:00Z",
    "cancelled": false
   },
   {
@@ -491,7 +491,7 @@
    "city": "Newark",
    "gate": "12",
    "sched": "2026-12-26T04:09:00Z",
-   "est": "2026-12-26T04:09:00Z",
+   "est": "2026-12-26T04:19:00Z",
    "cancelled": false
   },
   {
@@ -531,7 +531,7 @@
    "city": "Orlando",
    "gate": "9",
    "sched": "2026-12-26T04:56:00Z",
-   "est": "2026-12-26T04:43:00Z",
+   "est": "2026-12-26T04:45:00Z",
    "cancelled": false
   },
   {
@@ -541,7 +541,7 @@
    "city": "Denver",
    "gate": "",
    "sched": "2026-12-26T05:07:00Z",
-   "est": "2026-12-26T04:59:00Z",
+   "est": "2026-12-26T05:04:00Z",
    "cancelled": false
   },
   {
@@ -581,9 +581,9 @@
    "name": "Empire Service",
    "to": "Niagara Falls",
    "sched": "2026-12-26T02:21:00Z",
-   "late": 0,
+   "late": 9,
    "live": true,
-   "state": "station",
+   "state": "departed",
    "arr": "2026-12-26T02:19:00Z"
   },
   {
@@ -595,9 +595,9 @@
    "live": true,
    "state": "enroute",
    "arr": "2026-12-26T05:29:00Z",
-   "miles": 140.8,
-   "mph": 76.4,
-   "posAt": "2026-12-26T02:26:10Z"
+   "miles": 130.66,
+   "mph": 43.2,
+   "posAt": "2026-12-26T02:38:10Z"
   },
   {
    "no": "280",
