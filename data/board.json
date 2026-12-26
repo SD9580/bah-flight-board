@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T18:40:46Z",
+ "updated": "2026-12-26T18:54:06Z",
  "source": "buffaloairport.com",
  "dep": [
   {
@@ -20,16 +20,6 @@
    "gate": "2",
    "sched": "2026-12-26T12:00:00Z",
    "est": "2026-12-26T17:08:00Z",
-   "cancelled": false
-  },
-  {
-   "type": "passenger",
-   "code": "WN",
-   "flight": "WN 785",
-   "city": "Fort Lauderdale",
-   "gate": "16",
-   "sched": "2026-12-26T14:55:00Z",
-   "est": "2026-12-26T16:52:00Z",
    "cancelled": false
   },
   {
@@ -89,7 +79,7 @@
    "city": "Boston",
    "gate": "5",
    "sched": "2026-12-26T17:23:00Z",
-   "est": "2026-12-26T18:47:00Z",
+   "est": "2026-12-26T18:45:00Z",
    "cancelled": false
   },
   {
@@ -139,7 +129,7 @@
    "city": "Nashville",
    "gate": "16",
    "sched": "2026-12-26T18:40:00Z",
-   "est": "2026-12-26T19:50:00Z",
+   "est": "2026-12-26T19:44:00Z",
    "cancelled": false
   },
   {
@@ -407,16 +397,6 @@
   {
    "type": "passenger",
    "code": "AA",
-   "flight": "AA 5661",
-   "city": "DC-Reagan",
-   "gate": "4",
-   "sched": "2026-12-26T16:42:00Z",
-   "est": "2026-12-26T16:40:00Z",
-   "cancelled": false
-  },
-  {
-   "type": "passenger",
-   "code": "AA",
    "flight": "AA 4367",
    "city": "Boston",
    "gate": "5",
@@ -461,7 +441,7 @@
    "city": "Fort Myers",
    "gate": "16",
    "sched": "2026-12-26T18:00:00Z",
-   "est": "2026-12-26T19:10:00Z",
+   "est": "2026-12-26T19:04:00Z",
    "cancelled": false
   },
   {
@@ -521,7 +501,7 @@
    "city": "New York-JFK",
    "gate": "23",
    "sched": "2026-12-26T19:18:00Z",
-   "est": "2026-12-26T18:55:00Z",
+   "est": "2026-12-26T18:58:00Z",
    "cancelled": false
   },
   {
@@ -531,7 +511,7 @@
    "city": "Baltimore",
    "gate": "18",
    "sched": "2026-12-26T19:55:00Z",
-   "est": "2026-12-26T19:46:00Z",
+   "est": "2026-12-26T19:42:00Z",
    "cancelled": false
   },
   {
@@ -541,7 +521,7 @@
    "city": "Chicago-Midway",
    "gate": "16",
    "sched": "2026-12-26T20:20:00Z",
-   "est": "2026-12-26T20:07:00Z",
+   "est": "2026-12-26T20:06:00Z",
    "cancelled": false
   },
   {
@@ -761,7 +741,7 @@
    "city": "Chicago-Midway",
    "gate": "15",
    "sched": "2026-12-27T02:45:00Z",
-   "est": "2026-12-27T02:53:00Z",
+   "est": "2026-12-27T03:03:00Z",
    "cancelled": false
   },
   {
@@ -771,7 +751,7 @@
    "city": "San Juan",
    "gate": "11",
    "sched": "2026-12-27T02:47:00Z",
-   "est": "2026-12-27T03:25:00Z",
+   "est": "2026-12-27T03:48:00Z",
    "cancelled": false
   },
   {
@@ -975,9 +955,9 @@
    "live": true,
    "state": "enroute",
    "arr": "2026-12-26T20:19:00Z",
-   "miles": 89.96,
-   "mph": 54.9,
-   "posAt": "2026-12-26T18:38:10Z"
+   "miles": 77.78,
+   "mph": 69.4,
+   "posAt": "2026-12-26T18:50:10Z"
   },
   {
    "no": "281",
@@ -988,9 +968,9 @@
    "live": true,
    "state": "enroute",
    "arr": "2026-12-26T23:34:00Z",
-   "miles": 253.45,
-   "mph": 0.0,
-   "posAt": "2026-12-26T18:35:40Z"
+   "miles": 253.44,
+   "mph": 0.1,
+   "posAt": "2026-12-26T18:50:10Z"
   },
   {
    "no": "283",
@@ -1001,9 +981,9 @@
    "live": true,
    "state": "enroute",
    "arr": "2026-12-27T02:21:00Z",
-   "miles": 284.97,
-   "mph": 26.1,
-   "posAt": "2026-12-26T18:38:10Z"
+   "miles": 283.63,
+   "mph": 50.2,
+   "posAt": "2026-12-26T18:50:10Z"
   },
   {
    "no": "49",
@@ -1136,7 +1116,7 @@
  ],
  "weather": {
   "temp": 39,
-  "desc": "Mostly Cloudy",
-  "at": "2026-12-26T17:45:00Z"
+  "desc": "Mostly Clear",
+  "at": "2026-12-26T18:35:00Z"
  }
 }
