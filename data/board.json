@@ -934,8 +934,10 @@
    "name": "Empire Service",
    "to": "New York",
    "sched": "2026-12-26T12:39:00Z",
-   "late": 0,
-   "live": false
+   "late": 2,
+   "live": true,
+   "state": "enroute",
+   "arr": "2026-12-26T12:39:00Z"
   },
   {
    "no": "48",
@@ -956,31 +958,39 @@
    "to": "New York",
    "sched": "2026-12-26T17:40:00Z",
    "late": 0,
-   "live": false
+   "live": true,
+   "state": "enroute",
+   "arr": "2026-12-26T17:36:00Z"
   },
   {
    "no": "63",
    "name": "Maple Leaf",
    "to": "Toronto",
    "sched": "2026-12-26T20:19:00Z",
-   "late": 0,
-   "live": false
+   "late": 2,
+   "live": true,
+   "state": "enroute",
+   "arr": "2026-12-26T20:19:00Z"
   },
   {
    "no": "281",
    "name": "Empire Service",
    "to": "Niagara Falls",
    "sched": "2026-12-26T23:34:00Z",
-   "late": 0,
-   "live": false
+   "late": 2,
+   "live": true,
+   "state": "enroute",
+   "arr": "2026-12-26T23:34:00Z"
   },
   {
    "no": "283",
    "name": "Empire Service",
    "to": "Niagara Falls",
    "sched": "2026-12-27T02:21:00Z",
-   "late": 0,
-   "live": false
+   "late": 2,
+   "live": true,
+   "state": "enroute",
+   "arr": "2026-12-27T02:21:00Z"
   },
   {
    "no": "49",
@@ -988,7 +998,19 @@
    "to": "Chicago",
    "sched": "2026-12-27T05:39:00Z",
    "late": 0,
-   "live": false
+   "live": true,
+   "state": "enroute",
+   "arr": "2026-12-27T05:29:00Z"
+  },
+  {
+   "no": "48",
+   "name": "Lake Shore Limited",
+   "to": "New York",
+   "sched": "2026-12-27T14:05:00Z",
+   "late": 0,
+   "live": true,
+   "state": "enroute",
+   "arr": "2026-12-27T13:53:00Z"
   }
  ],
  "trainSource": "Intercity Rail Map",
