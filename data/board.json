@@ -1,17 +1,7 @@
 {
- "updated": "2026-12-26T09:34:23Z",
+ "updated": "2026-12-26T09:47:41Z",
  "source": "buffaloairport.com",
  "dep": [
-  {
-   "type": "passenger",
-   "code": "DL",
-   "flight": "DL 8853",
-   "city": "Atlanta",
-   "gate": "",
-   "sched": "2026-12-26T06:52:00Z",
-   "est": "2026-12-26T07:41:00Z",
-   "cancelled": false
-  },
   {
    "type": "passenger",
    "code": "AA",
@@ -519,7 +509,7 @@
    "city": "Baltimore",
    "gate": "18",
    "sched": "2026-12-26T20:30:00Z",
-   "est": "2026-12-26T20:40:00Z",
+   "est": "2026-12-26T20:35:00Z",
    "cancelled": false
   },
   {
@@ -901,7 +891,7 @@
    "city": "Baltimore",
    "gate": "18",
    "sched": "2026-12-26T19:55:00Z",
-   "est": "2026-12-26T20:05:00Z",
+   "est": "2026-12-26T20:00:00Z",
    "cancelled": false
   },
   {
