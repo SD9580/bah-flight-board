@@ -921,9 +921,13 @@
    "name": "Empire Service",
    "to": "New York",
    "sched": "2026-12-26T09:45:00Z",
-   "late": 0,
+   "late": 2,
    "live": true,
-   "state": "enroute"
+   "state": "enroute",
+   "arr": "2026-12-26T09:45:00Z",
+   "miles": 21.61,
+   "mph": 11.2,
+   "posAt": "2026-12-26T08:53:43Z"
   },
   {
    "no": "284",
@@ -942,9 +946,9 @@
    "live": true,
    "state": "enroute",
    "arr": "2026-12-26T13:53:00Z",
-   "miles": 249.47,
-   "mph": 16.6,
-   "posAt": "2026-12-26T08:52:41Z"
+   "miles": 247.75,
+   "mph": 76.9,
+   "posAt": "2026-12-26T08:55:42Z"
   },
   {
    "no": "64",
