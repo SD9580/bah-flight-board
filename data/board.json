@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T07:21:22Z",
+ "updated": "2026-12-26T07:34:44Z",
  "source": "buffaloairport.com",
  "dep": [
   {
@@ -881,9 +881,9 @@
    "live": true,
    "state": "enroute",
    "arr": "2026-12-26T13:53:00Z",
-   "miles": 278.93,
-   "mph": 32.3,
-   "posAt": "2026-12-26T07:17:09Z"
+   "miles": 266.99,
+   "mph": 47.3,
+   "posAt": "2026-12-26T07:32:09Z"
   },
   {
    "no": "64",
@@ -1012,7 +1012,7 @@
  ],
  "weather": {
   "temp": 36,
-  "desc": "Partly Cloudy",
+  "desc": "",
   "at": "2026-12-26T06:54:00Z",
   "wind": "SW 18 mph",
   "feels": 26
