@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27T09:35:42Z",
+ "updated": "2026-12-27T09:49:03Z",
  "source": "buffaloairport.com",
  "dep": [
   {
@@ -229,7 +229,7 @@
    "city": "Denver",
    "gate": "16",
    "sched": "2026-12-27T13:35:00Z",
-   "est": "2026-12-27T13:38:00Z",
+   "est": "2026-12-27T13:35:00Z",
    "cancelled": false
   },
   {
@@ -551,6 +551,16 @@
    "sched": "2026-12-27T21:30:00Z",
    "est": "2026-12-27T21:30:00Z",
    "cancelled": false
+  },
+  {
+   "type": "passenger",
+   "code": "UA",
+   "flight": "UA 4418",
+   "city": "Newark",
+   "gate": "10",
+   "sched": "2026-12-27T21:47:00Z",
+   "est": "2026-12-27T21:47:00Z",
+   "cancelled": false
   }
  ],
  "arr": [
@@ -571,7 +581,7 @@
    "city": "Baltimore",
    "gate": "16",
    "sched": "2026-12-27T12:55:00Z",
-   "est": "2026-12-27T12:58:00Z",
+   "est": "2026-12-27T12:40:00Z",
    "cancelled": false
   },
   {
@@ -589,7 +599,7 @@
    "code": "UA",
    "flight": "UA 4633",
    "city": "Chicago-O'Hare",
-   "gate": "",
+   "gate": "10",
    "sched": "2026-12-27T14:43:00Z",
    "est": "2026-12-27T14:43:00Z",
    "cancelled": false
@@ -599,7 +609,7 @@
    "code": "UA",
    "flight": "UA 4322",
    "city": "DC-Dulles",
-   "gate": "",
+   "gate": "12",
    "sched": "2026-12-27T14:45:00Z",
    "est": "2026-12-27T14:45:00Z",
    "cancelled": false
@@ -769,7 +779,7 @@
    "code": "UA",
    "flight": "UA 6047",
    "city": "Chicago-O'Hare",
-   "gate": "",
+   "gate": "10",
    "sched": "2026-12-27T18:03:00Z",
    "est": "2026-12-27T18:03:00Z",
    "cancelled": false
@@ -799,7 +809,7 @@
    "code": "UA",
    "flight": "UA 4335",
    "city": "DC-Dulles",
-   "gate": "",
+   "gate": "12",
    "sched": "2026-12-27T19:15:00Z",
    "est": "2026-12-27T19:15:00Z",
    "cancelled": false
@@ -879,7 +889,7 @@
    "code": "UA",
    "flight": "UA 4459",
    "city": "Newark",
-   "gate": "",
+   "gate": "10",
    "sched": "2026-12-27T21:04:00Z",
    "est": "2026-12-27T21:04:00Z",
    "cancelled": false
@@ -891,9 +901,9 @@
    "name": "Empire Service",
    "to": "New York",
    "sched": "2026-12-27T09:45:00Z",
-   "late": 0,
+   "late": 1,
    "live": true,
-   "state": "station",
+   "state": "departed",
    "arr": "2026-12-27T09:43:00Z"
   },
   {
@@ -913,9 +923,9 @@
    "live": true,
    "state": "enroute",
    "arr": "2026-12-27T13:53:00Z",
-   "miles": 212.46,
-   "mph": 68.8,
-   "posAt": "2026-12-27T09:44:09Z"
+   "miles": 210.87,
+   "mph": 27.2,
+   "posAt": "2026-12-27T09:47:09Z"
   },
   {
    "no": "64",
