@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27T22:56:25Z",
+ "updated": "2026-12-27T22:59:14Z",
  "source": "buffaloairport.com",
  "dep": [
   {
@@ -109,7 +109,7 @@
    "city": "Tampa",
    "gate": "18",
    "sched": "2026-12-27T23:40:00Z",
-   "est": "2026-12-27T23:58:00Z",
+   "est": "2026-12-27T23:52:00Z",
    "cancelled": false
   },
   {
@@ -341,7 +341,7 @@
    "city": "Atlanta",
    "gate": "22",
    "sched": "2026-12-27T22:54:00Z",
-   "est": "2026-12-27T22:47:00Z",
+   "est": "2026-12-27T22:52:00Z",
    "cancelled": false
   },
   {
@@ -351,7 +351,7 @@
    "city": "Phoenix",
    "gate": "18",
    "sched": "2026-12-27T23:00:00Z",
-   "est": "2026-12-27T23:18:00Z",
+   "est": "2026-12-27T23:12:00Z",
    "cancelled": false
   },
   {
@@ -361,7 +361,7 @@
    "city": "Philadelphia",
    "gate": "4",
    "sched": "2026-12-27T23:34:00Z",
-   "est": "2026-12-27T23:08:00Z",
+   "est": "2026-12-27T23:12:00Z",
    "cancelled": false
   },
   {
@@ -531,7 +531,7 @@
    "city": "Tampa",
    "gate": "19",
    "sched": "2026-12-28T03:35:00Z",
-   "est": "2026-12-28T04:19:00Z",
+   "est": "2026-12-28T04:24:00Z",
    "cancelled": false
   },
   {
@@ -685,9 +685,9 @@
    "live": true,
    "state": "enroute",
    "arr": "2026-12-27T23:47:00Z",
-   "miles": 47.78,
-   "mph": 45.8,
-   "posAt": "2026-12-27T22:59:10Z"
+   "miles": 51.05,
+   "mph": 77.5,
+   "posAt": "2026-12-27T22:56:10Z"
   },
   {
    "no": "283",
@@ -698,9 +698,9 @@
    "live": true,
    "state": "enroute",
    "arr": "2026-12-28T02:21:00Z",
-   "miles": 181.74,
-   "mph": 77.2,
-   "posAt": "2026-12-27T22:59:10Z"
+   "miles": 184.9,
+   "mph": 77.8,
+   "posAt": "2026-12-27T22:56:10Z"
   },
   {
    "no": "49",
@@ -711,9 +711,9 @@
    "live": true,
    "state": "enroute",
    "arr": "2026-12-28T05:29:00Z",
-   "miles": 253.78,
-   "mph": 83.2,
-   "posAt": "2026-12-27T22:59:10Z"
+   "miles": 254.32,
+   "mph": 74.9,
+   "posAt": "2026-12-27T22:56:10Z"
   },
   {
    "no": "280",
@@ -842,6 +842,168 @@
    "tv": "On MSGB"
   }
  ],
+ "ticker": {
+  "scores": [
+   {
+    "away": "TEN",
+    "home": "LV",
+    "as": 0,
+    "hs": 16,
+    "state": "in",
+    "detail": "7:37 - 3rd",
+    "k": "2026-12-27T21:05Z"
+   },
+   {
+    "away": "SF",
+    "home": "KC",
+    "as": 6,
+    "hs": 6,
+    "state": "in",
+    "detail": "10:28 - 3rd",
+    "k": "2026-12-27T21:25Z"
+   },
+   {
+    "away": "TB",
+    "home": "ATL",
+    "as": 26,
+    "hs": 9,
+    "state": "post",
+    "detail": "Final",
+    "k": "2026-12-27T18:00Z"
+   },
+   {
+    "away": "LAC",
+    "home": "MIA",
+    "as": 22,
+    "hs": 20,
+    "state": "post",
+    "detail": "Final",
+    "k": "2026-12-27T18:00Z"
+   },
+   {
+    "away": "ARI",
+    "home": "NO",
+    "as": 16,
+    "hs": 41,
+    "state": "post",
+    "detail": "Final",
+    "k": "2026-12-27T18:00Z"
+   },
+   {
+    "away": "NE",
+    "home": "NYJ",
+    "as": 0,
+    "hs": 34,
+    "state": "post",
+    "detail": "Final",
+    "k": "2026-12-27T18:00Z"
+   },
+   {
+    "away": "CAR",
+    "home": "PIT",
+    "as": 16,
+    "hs": 6,
+    "state": "post",
+    "detail": "Final",
+    "k": "2026-12-27T18:00Z"
+   },
+   {
+    "away": "CLE",
+    "home": "BAL",
+    "as": 20,
+    "hs": 23,
+    "state": "post",
+    "detail": "Final/OT",
+    "k": "2026-12-27T18:00Z"
+   },
+   {
+    "away": "JAX",
+    "home": "DAL",
+    "as": 0,
+    "hs": 0,
+    "state": "pre",
+    "detail": "12/27 - 8:20 PM EST",
+    "k": "2026-12-28T01:20Z"
+   },
+   {
+    "away": "HOU",
+    "home": "PHI",
+    "as": 17,
+    "hs": 13,
+    "state": "post",
+    "detail": "Final",
+    "k": "2026-12-25T01:15Z"
+   },
+   {
+    "away": "GB",
+    "home": "CHI",
+    "as": 19,
+    "hs": 21,
+    "state": "post",
+    "detail": "Final",
+    "k": "2026-12-25T18:00Z"
+   },
+   {
+    "away": "BUF",
+    "home": "DEN",
+    "as": 24,
+    "hs": 20,
+    "state": "post",
+    "detail": "Final",
+    "k": "2026-12-25T21:30Z"
+   },
+   {
+    "away": "LAR",
+    "home": "SEA",
+    "as": 13,
+    "hs": 20,
+    "state": "post",
+    "detail": "Final",
+    "k": "2026-12-26T01:15Z"
+   },
+   {
+    "away": "CIN",
+    "home": "IND",
+    "as": 41,
+    "hs": 23,
+    "state": "post",
+    "detail": "Final",
+    "k": "2026-12-26T21:30Z"
+   },
+   {
+    "away": "WSH",
+    "home": "MIN",
+    "as": 17,
+    "hs": 10,
+    "state": "post",
+    "detail": "Final",
+    "k": "2026-12-27T01:00Z"
+   },
+   {
+    "away": "NYG",
+    "home": "DET",
+    "as": 0,
+    "hs": 0,
+    "state": "pre",
+    "detail": "12/28 - 8:15 PM EST",
+    "k": "2026-12-29T01:15Z"
+   }
+  ],
+  "news": [
+   "Trump says he won't sign AI chips export control bill but it can become law without him",
+   "At least 6 killed as boat capsizes off Ecuador's coast amid floods linked to El Ni\u00f1o",
+   "Trump targets Somali remittances in new national security move",
+   "Eisenkot vows a 'firm hand' after violent anti-government protests, and other Middle East news",
+   "The number of confirmed Ebola cases in Congo tops 14,000, government says",
+   "Powerful nor'easter poised to strike 14-state region to start year's final week",
+   "2026 in environment and climate",
+   "As tensions between the U.S. and Cuba escalate, group of Caribbean nations offers to mediate",
+   "Russian attacks kill 12 in Ukraine as European nations report drone crashes and incursions",
+   "At least 21 killed in stampede ahead of French rapper Tiakola's concert in Cameroon"
+  ],
+  "alerts": [],
+  "newsSource": "PBS NewsHour"
+ },
  "weather": {
   "temp": 39,
   "desc": "Cloudy",
