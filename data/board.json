@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27T14:30:11Z",
+ "updated": "2026-12-27T14:43:31Z",
  "source": "buffaloairport.com",
  "dep": [
   {
@@ -299,7 +299,7 @@
    "city": "Baltimore",
    "gate": "16",
    "sched": "2026-12-27T20:05:00Z",
-   "est": "2026-12-27T20:15:00Z",
+   "est": "2026-12-27T20:21:00Z",
    "cancelled": false
   },
   {
@@ -571,7 +571,7 @@
    "city": "DC-Dulles",
    "gate": "12",
    "sched": "2026-12-27T14:45:00Z",
-   "est": "2026-12-27T14:38:00Z",
+   "est": "2026-12-27T14:39:00Z",
    "cancelled": false
   },
   {
@@ -591,7 +591,7 @@
    "city": "Chicago-Midway",
    "gate": "16",
    "sched": "2026-12-27T15:05:00Z",
-   "est": "2026-12-27T14:53:00Z",
+   "est": "2026-12-27T14:54:00Z",
    "cancelled": false
   },
   {
@@ -611,7 +611,7 @@
    "city": "Chicago-O'Hare",
    "gate": "6",
    "sched": "2026-12-27T15:24:00Z",
-   "est": "2026-12-27T15:17:00Z",
+   "est": "2026-12-27T15:18:00Z",
    "cancelled": false
   },
   {
@@ -621,7 +621,7 @@
    "city": "Orlando",
    "gate": "18",
    "sched": "2026-12-27T15:55:00Z",
-   "est": "2026-12-27T15:23:00Z",
+   "est": "2026-12-27T15:27:00Z",
    "cancelled": false
   },
   {
@@ -661,7 +661,7 @@
    "city": "Charlotte",
    "gate": "5",
    "sched": "2026-12-27T16:19:00Z",
-   "est": "2026-12-27T16:17:00Z",
+   "est": "2026-12-27T16:12:00Z",
    "cancelled": false
   },
   {
@@ -671,7 +671,7 @@
    "city": "New York-LGA",
    "gate": "6",
    "sched": "2026-12-27T16:26:00Z",
-   "est": "2026-12-27T15:38:00Z",
+   "est": "2026-12-27T15:29:00Z",
    "cancelled": false
   },
   {
@@ -691,7 +691,7 @@
    "city": "New York-LGA",
    "gate": "23",
    "sched": "2026-12-27T16:33:00Z",
-   "est": "2026-12-27T16:50:00Z",
+   "est": "2026-12-27T16:35:00Z",
    "cancelled": false
   },
   {
@@ -721,7 +721,7 @@
    "city": "Fort Myers",
    "gate": "18",
    "sched": "2026-12-27T16:55:00Z",
-   "est": "2026-12-27T16:28:00Z",
+   "est": "2026-12-27T16:31:00Z",
    "cancelled": false
   },
   {
@@ -751,7 +751,7 @@
    "city": "Orlando",
    "gate": "7",
    "sched": "2026-12-27T18:04:00Z",
-   "est": "2026-12-27T17:53:00Z",
+   "est": "2026-12-27T18:00:00Z",
    "cancelled": false
   },
   {
@@ -791,7 +791,7 @@
    "city": "Dallas",
    "gate": "16",
    "sched": "2026-12-27T19:25:00Z",
-   "est": "2026-12-27T19:35:00Z",
+   "est": "2026-12-27T19:41:00Z",
    "cancelled": false
   },
   {
@@ -1053,6 +1053,16 @@
    "sched": "2026-12-28T01:47:00Z",
    "est": "2026-12-28T01:47:00Z",
    "cancelled": false
+  },
+  {
+   "type": "passenger",
+   "code": "WN",
+   "flight": "WN 4340",
+   "city": "Chicago-Midway",
+   "gate": "",
+   "sched": "2026-12-28T02:35:00Z",
+   "est": "2026-12-28T02:35:00Z",
+   "cancelled": false
   }
  ],
  "trains": [
@@ -1065,9 +1075,9 @@
    "live": true,
    "state": "enroute",
    "arr": "2026-12-27T17:36:00Z",
-   "miles": 55.67,
-   "mph": 43.8,
-   "posAt": "2026-12-27T14:26:10Z"
+   "miles": 45.19,
+   "mph": 28.9,
+   "posAt": "2026-12-27T14:41:09Z"
   },
   {
    "no": "63",
@@ -1078,9 +1088,9 @@
    "live": true,
    "state": "enroute",
    "arr": "2026-12-27T20:19:00Z",
-   "miles": 254.7,
-   "mph": 35.8,
-   "posAt": "2026-12-27T14:26:10Z"
+   "miles": 253.35,
+   "mph": 108.8,
+   "posAt": "2026-12-27T14:41:09Z"
   },
   {
    "no": "281",
@@ -1224,10 +1234,10 @@
   }
  ],
  "weather": {
-  "temp": 35,
-  "desc": "Cloudy",
-  "at": "2026-12-27T13:54:00Z",
-  "wind": "E 7 mph",
-  "feels": 29
+  "temp": 36,
+  "desc": "Light Rain",
+  "at": "2026-12-27T14:30:00Z",
+  "wind": "SE 5 mph",
+  "feels": 32
  }
 }
