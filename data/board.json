@@ -1,17 +1,7 @@
 {
- "updated": "2026-12-27T17:09:49Z",
+ "updated": "2026-12-27T17:23:08Z",
  "source": "buffaloairport.com",
  "dep": [
-  {
-   "type": "passenger",
-   "code": "UA",
-   "flight": "UA 4935",
-   "city": "DC-Dulles",
-   "gate": "12",
-   "sched": "2026-12-27T15:20:00Z",
-   "est": "2026-12-27T15:15:00Z",
-   "cancelled": false
-  },
   {
    "type": "passenger",
    "code": "UA",
@@ -149,7 +139,7 @@
    "city": "Atlanta",
    "gate": "22",
    "sched": "2026-12-27T17:20:00Z",
-   "est": "2026-12-27T17:20:00Z",
+   "est": "2026-12-27T17:18:00Z",
    "cancelled": false
   },
   {
@@ -159,7 +149,7 @@
    "city": "Orlando",
    "gate": "16",
    "sched": "2026-12-27T17:20:00Z",
-   "est": "2026-12-27T17:20:00Z",
+   "est": "2026-12-27T17:14:00Z",
    "cancelled": false
   },
   {
@@ -169,7 +159,7 @@
    "city": "Boston",
    "gate": "5",
    "sched": "2026-12-27T17:30:00Z",
-   "est": "2026-12-27T17:30:00Z",
+   "est": "2026-12-27T17:36:00Z",
    "cancelled": false
   },
   {
@@ -249,7 +239,7 @@
    "city": "Baltimore",
    "gate": "16",
    "sched": "2026-12-27T20:05:00Z",
-   "est": "2026-12-27T20:12:00Z",
+   "est": "2026-12-27T20:13:00Z",
    "cancelled": false
   },
   {
@@ -389,7 +379,7 @@
    "city": "Tampa",
    "gate": "18",
    "sched": "2026-12-27T23:40:00Z",
-   "est": "2026-12-27T23:59:00Z",
+   "est": "2026-12-28T00:06:00Z",
    "cancelled": false
   },
   {
@@ -484,16 +474,6 @@
   }
  ],
  "arr": [
-  {
-   "type": "passenger",
-   "code": "B6",
-   "flight": "B6 2902",
-   "city": "New York-JFK",
-   "gate": "8",
-   "sched": "2026-12-27T14:59:00Z",
-   "est": "2026-12-27T15:10:00Z",
-   "cancelled": false
-  },
   {
    "type": "passenger",
    "code": "AA",
@@ -671,7 +651,7 @@
    "city": "New York-JFK",
    "gate": "23",
    "sched": "2026-12-27T19:18:00Z",
-   "est": "2026-12-27T19:17:00Z",
+   "est": "2026-12-27T18:58:00Z",
    "cancelled": false
   },
   {
@@ -681,7 +661,7 @@
    "city": "Dallas",
    "gate": "16",
    "sched": "2026-12-27T19:25:00Z",
-   "est": "2026-12-27T19:32:00Z",
+   "est": "2026-12-27T19:33:00Z",
    "cancelled": false
   },
   {
@@ -761,7 +741,7 @@
    "city": "Orlando",
    "gate": "15",
    "sched": "2026-12-27T21:55:00Z",
-   "est": "2026-12-27T21:36:00Z",
+   "est": "2026-12-27T21:40:00Z",
    "cancelled": false
   },
   {
@@ -831,7 +811,7 @@
    "city": "Phoenix",
    "gate": "18",
    "sched": "2026-12-27T23:00:00Z",
-   "est": "2026-12-27T23:19:00Z",
+   "est": "2026-12-27T23:26:00Z",
    "cancelled": false
   },
   {
@@ -951,7 +931,7 @@
    "city": "Chicago-Midway",
    "gate": "",
    "sched": "2026-12-28T02:35:00Z",
-   "est": "2026-12-28T02:38:00Z",
+   "est": "2026-12-28T02:55:00Z",
    "cancelled": false
   },
   {
@@ -971,7 +951,7 @@
    "city": "Las Vegas",
    "gate": "",
    "sched": "2026-12-28T03:00:00Z",
-   "est": "2026-12-28T03:00:00Z",
+   "est": "2026-12-28T03:01:00Z",
    "cancelled": false
   },
   {
@@ -1001,7 +981,7 @@
    "city": "Tampa",
    "gate": "",
    "sched": "2026-12-28T03:35:00Z",
-   "est": "2026-12-28T04:08:00Z",
+   "est": "2026-12-28T04:11:00Z",
    "cancelled": false
   },
   {
@@ -1111,7 +1091,7 @@
    "city": "Orlando",
    "gate": "",
    "sched": "2026-12-28T04:55:00Z",
-   "est": "2026-12-28T04:55:00Z",
+   "est": "2026-12-28T05:25:00Z",
    "cancelled": false
   },
   {
