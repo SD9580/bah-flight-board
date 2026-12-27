@@ -881,13 +881,13 @@
    "name": "Empire Service",
    "to": "New York",
    "sched": "2026-12-27T09:45:00Z",
-   "late": 10,
+   "late": 0,
    "live": true,
    "state": "enroute",
-   "arr": "2026-12-27T09:53:00Z",
-   "miles": 7.66,
-   "mph": 0.0,
-   "posAt": "2026-12-27T09:29:09Z"
+   "arr": "2026-12-27T09:45:00Z",
+   "miles": 7.38,
+   "mph": 33.6,
+   "posAt": "2026-12-27T09:32:09Z"
   },
   {
    "no": "284",
@@ -906,9 +906,9 @@
    "live": true,
    "state": "enroute",
    "arr": "2026-12-27T13:53:00Z",
-   "miles": 225.54,
-   "mph": 78.4,
-   "posAt": "2026-12-27T09:29:09Z"
+   "miles": 223.62,
+   "mph": 73.9,
+   "posAt": "2026-12-27T09:32:09Z"
   },
   {
    "no": "64",
