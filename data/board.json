@@ -1,27 +1,7 @@
 {
- "updated": "2026-12-27T17:36:25Z",
+ "updated": "2026-12-27T17:49:40Z",
  "source": "buffaloairport.com",
  "dep": [
-  {
-   "type": "passenger",
-   "code": "UA",
-   "flight": "UA 5223",
-   "city": "Chicago-O'Hare",
-   "gate": "10",
-   "sched": "2026-12-27T15:42:00Z",
-   "est": "2026-12-27T15:33:00Z",
-   "cancelled": false
-  },
-  {
-   "type": "passenger",
-   "code": "WN",
-   "flight": "WN 1051",
-   "city": "Phoenix",
-   "gate": "16",
-   "sched": "2026-12-27T15:45:00Z",
-   "est": "2026-12-27T15:44:00Z",
-   "cancelled": false
-  },
   {
    "type": "passenger",
    "code": "B6",
@@ -159,7 +139,7 @@
    "city": "Boston",
    "gate": "5",
    "sched": "2026-12-27T17:30:00Z",
-   "est": "2026-12-27T17:36:00Z",
+   "est": "2026-12-27T17:37:00Z",
    "cancelled": false
   },
   {
@@ -169,7 +149,7 @@
    "city": "Tampa",
    "gate": "18",
    "sched": "2026-12-27T17:40:00Z",
-   "est": "2026-12-27T17:40:00Z",
+   "est": "2026-12-27T17:42:00Z",
    "cancelled": false
   },
   {
@@ -239,7 +219,7 @@
    "city": "Baltimore",
    "gate": "16",
    "sched": "2026-12-27T20:05:00Z",
-   "est": "2026-12-27T20:13:00Z",
+   "est": "2026-12-27T20:14:00Z",
    "cancelled": false
   },
   {
@@ -369,7 +349,7 @@
    "city": "Orlando",
    "gate": "16",
    "sched": "2026-12-27T23:30:00Z",
-   "est": "2026-12-27T23:52:00Z",
+   "est": "2026-12-27T23:56:00Z",
    "cancelled": false
   },
   {
@@ -379,7 +359,7 @@
    "city": "Tampa",
    "gate": "18",
    "sched": "2026-12-27T23:40:00Z",
-   "est": "2026-12-28T00:05:00Z",
+   "est": "2026-12-27T23:40:00Z",
    "cancelled": false
   },
   {
@@ -621,7 +601,7 @@
    "city": "Baltimore",
    "gate": "18",
    "sched": "2026-12-27T18:55:00Z",
-   "est": "2026-12-27T18:45:00Z",
+   "est": "2026-12-27T18:40:00Z",
    "cancelled": false
   },
   {
@@ -641,7 +621,7 @@
    "city": "New York-JFK",
    "gate": "23",
    "sched": "2026-12-27T19:18:00Z",
-   "est": "2026-12-27T18:58:00Z",
+   "est": "2026-12-27T18:57:00Z",
    "cancelled": false
   },
   {
@@ -651,7 +631,7 @@
    "city": "Dallas",
    "gate": "16",
    "sched": "2026-12-27T19:25:00Z",
-   "est": "2026-12-27T19:33:00Z",
+   "est": "2026-12-27T19:34:00Z",
    "cancelled": false
   },
   {
@@ -781,7 +761,7 @@
    "city": "Denver",
    "gate": "16",
    "sched": "2026-12-27T22:45:00Z",
-   "est": "2026-12-27T23:12:00Z",
+   "est": "2026-12-27T23:16:00Z",
    "cancelled": false
   },
   {
@@ -801,7 +781,7 @@
    "city": "Phoenix",
    "gate": "18",
    "sched": "2026-12-27T23:00:00Z",
-   "est": "2026-12-27T23:25:00Z",
+   "est": "2026-12-27T22:58:00Z",
    "cancelled": false
   },
   {
@@ -941,7 +921,7 @@
    "city": "Las Vegas",
    "gate": "",
    "sched": "2026-12-28T03:00:00Z",
-   "est": "2026-12-28T03:01:00Z",
+   "est": "2026-12-28T03:02:00Z",
    "cancelled": false
   },
   {
@@ -1135,9 +1115,9 @@
    "live": true,
    "state": "enroute",
    "arr": "2026-12-27T20:24:00Z",
-   "miles": 162.3,
-   "mph": 76.0,
-   "posAt": "2026-12-27T17:44:10Z"
+   "miles": 159.65,
+   "mph": 74.7,
+   "posAt": "2026-12-27T17:47:10Z"
   },
   {
    "no": "281",
@@ -1148,9 +1128,9 @@
    "live": true,
    "state": "enroute",
    "arr": "2026-12-27T23:34:00Z",
-   "miles": 253.35,
-   "mph": 73.6,
-   "posAt": "2026-12-27T17:44:11Z"
+   "miles": 253.43,
+   "mph": 17.9,
+   "posAt": "2026-12-27T17:47:10Z"
   },
   {
    "no": "283",
@@ -1292,9 +1272,10 @@
   }
  ],
  "weather": {
-  "temp": 37,
+  "temp": 41,
   "desc": "Cloudy",
-  "at": "2026-12-27T16:05:00Z",
-  "wind": "E 3 mph"
+  "at": "2026-12-27T17:30:00Z",
+  "wind": "E 5 mph",
+  "feels": 38
  }
 }
