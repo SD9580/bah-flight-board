@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27T07:48:37Z",
+ "updated": "2026-12-27T08:01:58Z",
  "source": "buffaloairport.com",
  "dep": [
   {
@@ -471,6 +471,16 @@
    "sched": "2026-12-27T19:30:00Z",
    "est": "2026-12-27T19:30:00Z",
    "cancelled": false
+  },
+  {
+   "type": "passenger",
+   "code": "UA",
+   "flight": "UA 4291",
+   "city": "DC-Dulles",
+   "gate": "",
+   "sched": "2026-12-27T19:50:00Z",
+   "est": "2026-12-27T19:50:00Z",
+   "cancelled": false
   }
  ],
  "arr": [
@@ -501,7 +511,7 @@
    "city": "Los Angeles",
    "gate": "7",
    "sched": "2026-12-27T12:25:00Z",
-   "est": "2026-12-27T12:07:00Z",
+   "est": "2026-12-27T12:06:00Z",
    "cancelled": false
   },
   {
@@ -773,6 +783,26 @@
    "sched": "2026-12-27T19:39:00Z",
    "est": "2026-12-27T19:39:00Z",
    "cancelled": false
+  },
+  {
+   "type": "passenger",
+   "code": "WN",
+   "flight": "WN 498",
+   "city": "Nashville",
+   "gate": "18",
+   "sched": "2026-12-27T19:50:00Z",
+   "est": "2026-12-27T20:15:00Z",
+   "cancelled": false
+  },
+  {
+   "type": "passenger",
+   "code": "AA",
+   "flight": "AA 3962",
+   "city": "Charlotte",
+   "gate": "",
+   "sched": "2026-12-27T19:57:00Z",
+   "est": "2026-12-27T19:57:00Z",
+   "cancelled": false
   }
  ],
  "trains": [
@@ -801,9 +831,9 @@
    "live": true,
    "state": "enroute",
    "arr": "2026-12-27T13:53:00Z",
-   "miles": 273.74,
-   "mph": 77.8,
-   "posAt": "2026-12-27T07:47:09Z"
+   "miles": 262.52,
+   "mph": 29.7,
+   "posAt": "2026-12-27T07:59:09Z"
   },
   {
    "no": "64",
@@ -933,8 +963,8 @@
  "weather": {
   "temp": 36,
   "desc": "Clear",
-  "at": "2026-12-27T07:20:00Z",
-  "wind": "S 5 mph",
-  "feels": 32
+  "at": "2026-12-27T07:40:00Z",
+  "wind": "S 7 mph",
+  "feels": 30
  }
 }
