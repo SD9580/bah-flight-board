@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27T06:42:14Z",
+ "updated": "2026-12-27T06:55:31Z",
  "source": "buffaloairport.com",
  "dep": [
   {
@@ -451,39 +451,19 @@
    "sched": "2026-12-27T18:38:00Z",
    "est": "2026-12-27T18:38:00Z",
    "cancelled": false
-  }
- ],
- "arr": [
+  },
   {
    "type": "passenger",
    "code": "B6",
-   "flight": "B6 1602",
-   "city": "New York-JFK",
-   "gate": "9",
-   "sched": "2026-12-27T04:47:00Z",
-   "est": "2026-12-27T04:39:00Z",
+   "flight": "B6 1085",
+   "city": "Orlando",
+   "gate": "7",
+   "sched": "2026-12-27T18:55:00Z",
+   "est": "2026-12-27T18:55:00Z",
    "cancelled": false
-  },
-  {
-   "type": "passenger",
-   "code": "AA",
-   "flight": "AA 3765",
-   "city": "Miami",
-   "gate": "3",
-   "sched": "2026-12-27T04:49:00Z",
-   "est": "2026-12-27T04:55:00Z",
-   "cancelled": false
-  },
-  {
-   "type": "passenger",
-   "code": "DL",
-   "flight": "DL 2334",
-   "city": "Atlanta",
-   "gate": "22",
-   "sched": "2026-12-27T04:55:00Z",
-   "est": "2026-12-27T04:40:00Z",
-   "cancelled": false
-  },
+  }
+ ],
+ "arr": [
   {
    "type": "passenger",
    "code": "AA",
@@ -783,6 +763,16 @@
    "sched": "2026-12-27T18:04:00Z",
    "est": "2026-12-27T18:04:00Z",
    "cancelled": false
+  },
+  {
+   "type": "passenger",
+   "code": "WN",
+   "flight": "WN 216",
+   "city": "Baltimore",
+   "gate": "18",
+   "sched": "2026-12-27T18:55:00Z",
+   "est": "2026-12-27T18:55:00Z",
+   "cancelled": false
   }
  ],
  "trains": [
@@ -811,9 +801,9 @@
    "live": true,
    "state": "enroute",
    "arr": "2026-12-27T13:53:00Z",
-   "miles": 338.51,
-   "mph": 15.4,
-   "posAt": "2026-12-27T06:41:09Z"
+   "miles": 333.6,
+   "mph": 72.2,
+   "posAt": "2026-12-27T06:53:09Z"
   },
   {
    "no": "64",
@@ -943,7 +933,7 @@
  "weather": {
   "temp": 34,
   "desc": "Clear",
-  "at": "2026-12-27T05:20:00Z",
+  "at": "2026-12-27T06:30:00Z",
   "wind": "S 7 mph",
   "feels": 28
  }
