@@ -198,11 +198,20 @@ def train_near(now):
 
 
 def trains_only(now):
-    """Quick pass between full refreshes: re-pull trains only while one is near Depew. Prints 'changed' if it wrote."""
-    if not train_near(now):
+    """Quick pass between full refreshes: re-pull trains while one is near Depew and NFL scores while a game is on.
+    Prints 'changed' if it wrote."""
+    near, live = train_near(now), game_live(now)
+    if not (near or live):
         return
     board = json.load(open("data/board.json"))
-    board["trains"], board["trainSource"] = best_trains(now)
+    if near:
+        board["trains"], board["trainSource"] = best_trains(now)
+    if live:
+        try:
+            board.setdefault("ticker", {})["scores"] = scores()
+        except Exception:
+            if not near:
+                return
     json.dump(board, open("data/board.json", "w"), indent=1)
     print("changed")
 
@@ -227,6 +236,80 @@ def weather(now):
     if feels is not None and abs(f(feels) - w["temp"]) >= 3:
         w["feels"] = f(feels)
     return w
+
+
+# ---------- Ticker: live NFL scores (ESPN), national headlines (PBS NewsHour), weather alerts (NWS) ----------
+SCORES_URL = "https://site.api.espn.com/apis/site/v2/sports/football/nfl/scoreboard"
+NEWS_URL, NEWS_SOURCE = "https://www.pbs.org/newshour/feeds/rss/headlines", "PBS NewsHour"
+ALERTS_URL = "https://api.weather.gov/alerts/active?point=42.9405,-78.7322"   # the airport
+
+
+def scores():
+    """This week's NFL games: [{away, home, as, hs, state ('pre', 'in' or 'post'), detail, k (kickoff)}]."""
+    out = []
+    for e in get_json(SCORES_URL).get("events", []):
+        c = e["competitions"][0]
+        side = {x["homeAway"]: x for x in c["competitors"]}
+        st = c["status"]["type"]
+        out.append({"away": side["away"]["team"]["abbreviation"], "home": side["home"]["team"]["abbreviation"],
+                    "as": int(side["away"].get("score") or 0), "hs": int(side["home"].get("score") or 0),
+                    "state": st.get("state", "pre"), "detail": st.get("shortDetail", ""), "k": e["date"]})
+    return out
+
+
+def headlines():
+    req = urllib.request.Request(NEWS_URL, headers={"User-Agent": "bah-flight-board (Buffalo Airport Hotel lobby display)"})
+    with urllib.request.urlopen(req, timeout=45) as r:
+        page = r.read().decode("utf-8", "replace")
+    out = []
+    for item in re.findall(r"<item>(.*?)</item>", page, re.S):
+        m = re.search(r"<title>(.*?)</title>", item, re.S)
+        title = re.sub(r"\s+", " ", html.unescape(re.sub(r"<!\[CDATA\[|\]\]>", "", m.group(1)))).strip() if m else ""
+        if 20 <= len(title) <= 140 and not re.match(r"(?i)(watch|live|listen|full transcript)\b", title) and title not in out:
+            out.append(title)
+    if not out:
+        raise ValueError("no headlines in the feed")
+    return out[:10]
+
+
+def alerts():
+    """Active National Weather Service alerts covering the airport, most severe first."""
+    rank = {"Extreme": 0, "Severe": 1, "Moderate": 2, "Minor": 3}
+    feats = [f["properties"] for f in get_json(ALERTS_URL).get("features", [])]
+    feats.sort(key=lambda a: rank.get(a.get("severity"), 4))
+    out = []
+    for a in feats:
+        text = a.get("event", "")
+        end = a.get("ends") or a.get("expires")
+        if end:
+            local = dt.datetime.fromisoformat(end).astimezone(ET)
+            text += f" until {local:%a} {local.hour % 12 or 12}:{local:%M} {'AM' if local.hour < 12 else 'PM'}"
+        if text and text not in out:
+            out.append(text)
+    return out[:3]
+
+
+def ticker(now, prev=None):
+    """Each part keeps its previous value if its feed fails, so one bad feed never empties the ticker."""
+    t = dict(prev or {})
+    for key, pull in (("scores", scores), ("news", headlines), ("alerts", alerts)):
+        try:
+            t[key] = pull()
+        except Exception as e:
+            print(f"Ticker {key} failed, keeping the previous list:", e)
+    t["newsSource"] = NEWS_SOURCE
+    return t
+
+
+def game_live(now):
+    """True while an NFL game is in progress or kicks off within 10 minutes."""
+    try:
+        games = (json.load(open("data/board.json")).get("ticker") or {}).get("scores") or []
+    except Exception:
+        return False
+    soon = lambda g: g["state"] == "pre" and dt.timedelta(0) <= dt.datetime.fromisoformat(g["k"].replace("Z", "+00:00")) - now <= dt.timedelta(minutes=10)
+    late = lambda g: g["state"] == "pre" and dt.timedelta(0) < now - dt.datetime.fromisoformat(g["k"].replace("Z", "+00:00")) <= dt.timedelta(hours=5)
+    return any(g["state"] == "in" or soon(g) or late(g) for g in games)
 
 
 # ---------- Bills home games, from ESPN's public schedule ----------
@@ -394,6 +477,11 @@ def main():
             board["sabres"] = json.load(open("data/board.json")).get("sabres")
         except Exception:
             pass
+    try:
+        previous = json.load(open("data/board.json")).get("ticker")
+    except Exception:
+        previous = None
+    board["ticker"] = ticker(now, previous)
     try:
         board["weather"] = weather(now)
     except Exception as e:

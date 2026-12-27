@@ -103,7 +103,7 @@ small{font-size:.5em;font-weight:600;margin-left:.18em;letter-spacing:.02em}
 </main>
 
 <style>
-.strip{flex:1;min-height:0;display:grid;grid-template-columns:1fr 1fr;gap:20px;padding:16px 28px 0}
+.strip{flex:1;min-height:0;display:grid;grid-template-columns:1fr 1fr;gap:20px;padding:12px 28px 0}
 .stitle{height:42px;display:flex;align-items:center;gap:12px;padding:0 18px;background:#221a1b;border-bottom:2px solid var(--gold)}
 .stitle svg{width:26px;height:26px;fill:none;stroke:var(--muted);stroke-width:2;flex:none}
 .stitle h2{font-size:27px;font-weight:700;letter-spacing:.1em;text-transform:uppercase}
@@ -112,7 +112,7 @@ small{font-size:.5em;font-weight:600;margin-left:.18em;letter-spacing:.02em}
 .stitle .team-logo.ok{display:block}
 .stitle .rail-logo.ok{display:block}
 .stitle em{margin-left:auto;font-family:var(--body);font-style:normal;font-size:16px;font-weight:500;color:var(--muted)}
-.trow{display:grid;grid-template-columns:126px minmax(0,1fr) 205px 108px 170px;column-gap:14px;align-items:center;height:55px;padding:0 18px;border-top:1px solid var(--line)}
+.trow{display:grid;grid-template-columns:126px minmax(0,1fr) 205px 108px 170px;column-gap:14px;align-items:center;height:50px;padding:0 18px;border-top:1px solid var(--line)}
 .trow:nth-child(odd){background:var(--row-alt)}
 .trow .tt{font-size:34px;font-weight:700}
 .trow .tn{font-size:28px;font-weight:600;white-space:nowrap;overflow:hidden}
@@ -122,7 +122,7 @@ small{font-size:.5em;font-weight:600;margin-left:.18em;letter-spacing:.02em}
 .trow .st{font-size:28px}
 .trow .td{font-size:28px;font-weight:700;color:#d9d2c6;text-align:right;white-space:nowrap;font-variant-numeric:tabular-nums}
 .trow .td i{font-style:normal;font-size:.62em;font-weight:600;color:var(--muted);margin-left:4px}
-.game{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr) minmax(0,.95fr);height:166px}
+.game{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr) minmax(0,.95fr);height:151px}
 .game>div{padding:12px 20px 0;border-left:1px solid var(--line)}
 .game>div:first-child{border-left:0}
 .lab{font-family:var(--body);font-size:15px;font-weight:600;letter-spacing:.12em;text-transform:uppercase;color:var(--muted)}
@@ -150,10 +150,26 @@ small{font-size:.5em;font-weight:600;margin-left:.18em;letter-spacing:.02em}
 </section>
 
 <style>
-.foot{height:36px;flex:none;display:flex;align-items:center;gap:16px;padding:0 30px;font-family:var(--body);font-size:16px;font-weight:500;color:var(--muted)}
-.foot .tag{margin-left:auto;border:1px solid var(--warn);color:var(--warn);border-radius:3px;padding:1px 9px;font-weight:600;letter-spacing:.08em;font-size:14px}
+.foot{height:48px;flex:none;display:flex;align-items:center;gap:16px;padding:0 28px 0 0;margin-top:10px;background:var(--panel);border-top:1px solid var(--line);font-size:25px;font-weight:600;color:var(--text)}
+.foot .tag{flex:none;border:1px solid var(--warn);color:var(--warn);border-radius:3px;padding:1px 9px;font-family:var(--body);font-weight:600;letter-spacing:.08em;font-size:14px}
+.foot .tag:empty{display:none}
+.tk{flex:1;min-width:0;overflow:hidden;height:100%;display:flex;align-items:center;-webkit-mask-image:linear-gradient(90deg,transparent,#000 40px,#000 calc(100% - 40px),transparent);mask-image:linear-gradient(90deg,transparent,#000 40px,#000 calc(100% - 40px),transparent)}
+.tkrun{display:flex;flex:none;white-space:nowrap;will-change:transform}
+.tkrun.go{animation:tick linear infinite}
+.tkrun > div{display:flex;align-items:center;flex:none}
+@keyframes tick{to{transform:translateX(-50%)}}
+.tkl{font-family:var(--body);font-size:14px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--board);background:var(--muted);border-radius:3px;padding:3px 9px;margin:0 22px 0 46px}
+.tkl.warn{background:var(--warn)}
+.tki{margin-right:40px}
+.tki em{font-style:normal;font-weight:500;color:var(--muted);margin-left:9px;font-size:.84em}
+.tki u{text-decoration:none;color:var(--muted);font-weight:500}
+.tki .w{font-weight:700}
+.tki .l{font-weight:500;color:#d9d2c6}
+.tki .dot{display:inline-block;width:9px;height:9px;border-radius:50%;background:var(--ok);margin-right:9px;vertical-align:middle;animation:pulse 1.6s infinite}
+.tki.news{font-weight:500}
+.tki.info{font-family:var(--body);font-size:17px;font-weight:500;color:var(--muted)}
 </style>
-<footer class="foot"><span>Flight and train times are shown as a courtesy. Please confirm with your airline or Amtrak.</span><span id="src"></span><span class="tag" id="tag">SAMPLE DATA, DESIGN PREVIEW</span></footer>
+<footer class="foot"><div class="tk"><div class="tkrun" id="tkrun"></div></div><span id="src" hidden></span><span class="tag" id="tag">SAMPLE DATA, DESIGN PREVIEW</span></footer>
 </div>
 
 <script>
@@ -401,6 +417,45 @@ scale(); addEventListener('resize', scale);
 tick(); setInterval(tick, 1000);
 refresh(false); setInterval(() => refresh(true), PAGE_SECONDS*1000);
 load().then(() => { refresh(false); drawWeather(); }); setInterval(() => load().then(drawWeather), 60000);
+
+// ---------- Ticker along the bottom: weather alerts, NFL scores, national headlines, then the board's own notes ----------
+const TICKER_SPEED = 85;          // pixels per second on the 1920-wide layout
+function tickerHtml(now){
+  const k = LIVE && LIVE.ticker, esc = s => String(s).replace(/[&<>]/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;'}[c])), out = [];
+  if (k && k.alerts && k.alerts.length) out.push('<span class="tkl warn">Weather alert</span>' + k.alerts.map(a => `<span class="tki">${esc(a)}</span>`).join(''));
+  if (k && k.scores && k.scores.length) {
+    const order = {in:0, pre:1, post:2}, day = new Intl.DateTimeFormat('en-US', {timeZone:TZ, weekday:'short'}), ymd = new Intl.DateTimeFormat('en-CA', {timeZone:TZ});
+    const games = k.scores.slice().sort((a, b) => order[a.state] - order[b.state] || new Date(a.k) - new Date(b.k));
+    out.push('<span class="tkl">NFL</span>' + games.map(g => {
+      if (g.state === 'pre') { const t = +new Date(g.k); return `<span class="tki">${g.away} <u>at</u> ${g.home}<em>${ymd.format(t) === ymd.format(now) ? '' : day.format(t) + ' '}${pf.format(t)}</em></span>`; }
+      const cls = (mine, other) => g.state === 'post' ? (mine > other ? 'w' : 'l') : 'w';
+      const when = g.state === 'post' ? g.detail : g.detail.replace(/^(\d+:\d+) - (.+)$/, '$2 $1');
+      return `<span class="tki">${g.state === 'in' ? '<i class="dot"></i>' : ''}<span class="${cls(g.as, g.hs)}">${g.away} ${g.as}</span> <u>\u00B7</u> <span class="${cls(g.hs, g.as)}">${g.home} ${g.hs}</span><em>${esc(when)}</em></span>`;
+    }).join(''));
+  }
+  if (k && k.news && k.news.length) out.push(`<span class="tkl">Headlines \u00B7 ${esc(k.newsSource || '')}</span>` + k.news.map(h => `<span class="tki news">${esc(h)}</span>`).join(''));
+  const credits = document.getElementById('src').textContent + (k && k.scores ? ' Scores: ESPN.' : '') + (k && k.alerts ? ' Weather: National Weather Service.' : '');
+  out.push(`<span class="tkl">About this board</span><span class="tki info">Flight and train times are shown as a courtesy. Please confirm with your airline or Amtrak. ${esc(credits)}</span>`);
+  return out.join('');
+}
+(function(){
+  const run = document.getElementById('tkrun'); let shown = null, waiting = null;
+  function put(html){
+    shown = html; waiting = null;
+    run.innerHTML = `<div>${html}</div>`;
+    const still = matchMedia('(prefers-reduced-motion: reduce)').matches || run.firstChild.scrollWidth <= run.parentElement.clientWidth - 60;
+    run.classList.toggle('go', !still);
+    if (!still) { run.style.animationDuration = (run.firstChild.scrollWidth / TICKER_SPEED) + 's'; run.insertAdjacentHTML('beforeend', `<div>${html}</div>`); }
+  }
+  // New scores and headlines are swapped in when the ticker finishes a pass, so the scroll never jumps mid-line.
+  run.addEventListener('animationiteration', () => { if (waiting !== null) put(waiting); });
+  function update(){
+    const html = tickerHtml(Date.now());
+    if (html === shown) { waiting = null; return; }
+    if (shown === null || !run.classList.contains('go')) put(html); else waiting = html;
+  }
+  update(); setInterval(update, 5000);
+})();
 
 // ---------- Pick up design changes on their own: reload when the published page differs from the one running ----------
 (function(){
