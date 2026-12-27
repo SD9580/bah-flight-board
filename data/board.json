@@ -833,7 +833,7 @@
    "sched": "2026-12-27T05:39:00Z",
    "late": 0,
    "live": true,
-   "state": "station",
+   "state": "departed",
    "arr": "2026-12-27T05:20:00Z"
   },
   {
@@ -861,9 +861,9 @@
    "live": true,
    "state": "enroute",
    "arr": "2026-12-27T13:53:00Z",
-   "miles": 388.71,
-   "mph": 43.6,
-   "posAt": "2026-12-27T05:38:09Z"
+   "miles": 385.58,
+   "mph": 70.8,
+   "posAt": "2026-12-27T05:41:09Z"
   },
   {
    "no": "64",
