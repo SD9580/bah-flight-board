@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27T06:02:14Z",
+ "updated": "2026-12-27T06:15:33Z",
  "source": "buffaloairport.com",
  "dep": [
   {
@@ -447,42 +447,12 @@
   {
    "type": "passenger",
    "code": "AA",
-   "flight": "AA 4743",
-   "city": "Boston",
-   "gate": "1",
-   "sched": "2026-12-27T03:13:00Z",
-   "est": "2026-12-27T04:09:00Z",
-   "cancelled": false
-  },
-  {
-   "type": "passenger",
-   "code": "AA",
    "flight": "AA 2401",
    "city": "Dallas/Ft Worth",
    "gate": "6",
    "sched": "2026-12-27T03:47:00Z",
    "est": "2026-12-27T04:26:00Z",
    "cancelled": false
-  },
-  {
-   "type": "passenger",
-   "code": "UA",
-   "flight": "UA 4186",
-   "city": "Newark",
-   "gate": "12",
-   "sched": "2026-12-27T04:09:00Z",
-   "est": "2026-12-27T03:47:00Z",
-   "cancelled": false
-  },
-  {
-   "type": "passenger",
-   "code": "DL",
-   "flight": "DL 5264",
-   "city": "New York-JFK",
-   "gate": "25",
-   "sched": "2026-12-27T04:10:00Z",
-   "est": "2026-12-27T04:10:00Z",
-   "cancelled": true
   },
   {
    "type": "passenger",
@@ -571,7 +541,7 @@
    "city": "Baltimore",
    "gate": "19",
    "sched": "2026-12-27T05:15:00Z",
-   "est": "2026-12-27T06:20:00Z",
+   "est": "2026-12-27T06:18:00Z",
    "cancelled": false
   },
   {
@@ -803,6 +773,26 @@
    "sched": "2026-12-27T17:00:00Z",
    "est": "2026-12-27T17:00:00Z",
    "cancelled": false
+  },
+  {
+   "type": "passenger",
+   "code": "UA",
+   "flight": "UA 6047",
+   "city": "Chicago-O'Hare",
+   "gate": "",
+   "sched": "2026-12-27T18:03:00Z",
+   "est": "2026-12-27T18:03:00Z",
+   "cancelled": false
+  },
+  {
+   "type": "passenger",
+   "code": "B6",
+   "flight": "B6 1086",
+   "city": "Orlando",
+   "gate": "7",
+   "sched": "2026-12-27T18:04:00Z",
+   "est": "2026-12-27T18:04:00Z",
+   "cancelled": false
   }
  ],
  "trains": [
@@ -831,9 +821,9 @@
    "live": true,
    "state": "enroute",
    "arr": "2026-12-27T13:53:00Z",
-   "miles": 376.75,
+   "miles": 367.87,
    "mph": 77.9,
-   "posAt": "2026-12-27T05:59:09Z"
+   "posAt": "2026-12-27T06:11:09Z"
   },
   {
    "no": "64",
