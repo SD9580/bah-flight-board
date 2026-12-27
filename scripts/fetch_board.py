@@ -327,21 +327,31 @@ def game_live(now):
 
 
 # ---------- Bills home games, from ESPN's public schedule ----------
-def games(now, sport="football/nfl", label="Kickoff"):
-    """Upcoming Buffalo home games from ESPN's schedule for one team (Bills by default)."""
+_schedules = {}
+
+
+def games(now, sport="football/nfl", label="Kickoff", at_home=True):
+    """Upcoming Buffalo games from ESPN's schedule for one team (Bills by default): home games, or away games."""
     out = []
     seasons = (now.year, now.year - 1) if sport == "football/nfl" else (None,)   # NFL seasons are named for the fall they start
     for season in seasons:
         url = f"https://site.api.espn.com/apis/site/v2/sports/{sport}/teams/buf/schedule" + (f"?season={season}" if season else "")
-        for e in get_json(url).get("events", []):
+        if url not in _schedules:
+            _schedules[url] = get_json(url)
+        for e in _schedules[url].get("events", []):
             c = e["competitions"][0]
             home = next(x for x in c["competitors"] if x["homeAway"] == "home")["team"]
             away = next(x for x in c["competitors"] if x["homeAway"] == "away")["team"]
             when = dt.datetime.fromisoformat(e["date"].replace("Z", "+00:00"))
-            if home.get("abbreviation") != "BUF" or when < now - dt.timedelta(hours=5):
+            if (home.get("abbreviation") == "BUF") != at_home or when < now - dt.timedelta(hours=5):
                 continue
             tv = ", ".join([b.get("media", {}).get("shortName", "") for b in c.get("broadcasts", []) if b.get("media")][:3])
-            g = {"opp": away.get("shortDisplayName") or away.get("displayName", ""), "date": e["date"]}
+            other = away if at_home else home
+            g = {"opp": other.get("shortDisplayName") or other.get("displayName", ""), "date": e["date"]}
+            if not at_home:
+                v = c.get("venue") or {}
+                place = ", ".join(x for x in (v.get("fullName"), (v.get("address") or {}).get("city")) if x)
+                g.update(away=True, venue=place)
             if c.get("timeValid"):
                 g.update(k=when.strftime("%Y-%m-%dT%H:%M:%SZ"), tv=("On " + tv) if tv else "")
             else:   # opponent is set, start time is not
@@ -352,7 +362,7 @@ def games(now, sport="football/nfl", label="Kickoff"):
             out.append(g)
         if out:
             break
-    return sorted(out, key=lambda g: g["date"])[:12]
+    return sorted(out, key=lambda g: g["date"])[:12 if at_home else 3]
 
 # ---------- Flights as the airport itself lists them on buffaloairport.com (its FlightView widget) ----------
 LISTING_URL = ("https://tracker.flightview.com/FVAccess3/tools/fids/fidsDefault.asp"
@@ -495,6 +505,11 @@ def main():
         previous = json.load(open("data/board.json")).get("ticker")
     except Exception:
         previous = None
+    for key, args in (("billsAway", ("football/nfl", "Kickoff")), ("sabresAway", ("hockey/nhl", "Puck drop"))):
+        try:
+            board[key] = games(now, *args, at_home=False)
+        except Exception as e:
+            print(f"{key} schedule failed:", e)
     board["ticker"] = ticker(now, previous)
     try:
         board["sabresScores"] = sabres_scores()
