@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27T11:36:12Z",
+ "updated": "2026-12-27T11:49:35Z",
  "source": "buffaloairport.com",
  "dep": [
   {
@@ -631,6 +631,16 @@
    "sched": "2026-12-27T23:30:00Z",
    "est": "2026-12-27T23:30:00Z",
    "cancelled": false
+  },
+  {
+   "type": "passenger",
+   "code": "WN",
+   "flight": "WN 854",
+   "city": "Tampa",
+   "gate": "18",
+   "sched": "2026-12-27T23:40:00Z",
+   "est": "2026-12-27T23:45:00Z",
+   "cancelled": false
   }
  ],
  "arr": [
@@ -731,7 +741,7 @@
    "city": "Orlando",
    "gate": "18",
    "sched": "2026-12-27T15:55:00Z",
-   "est": "2026-12-27T15:55:00Z",
+   "est": "2026-12-27T15:33:00Z",
    "cancelled": false
   },
   {
@@ -1031,7 +1041,7 @@
    "city": "Denver",
    "gate": "16",
    "sched": "2026-12-27T22:45:00Z",
-   "est": "2026-12-27T22:45:00Z",
+   "est": "2026-12-27T22:47:00Z",
    "cancelled": false
   },
   {
@@ -1085,9 +1095,9 @@
    "live": true,
    "state": "enroute",
    "arr": "2026-12-27T13:53:00Z",
-   "miles": 130.28,
-   "mph": 79.0,
-   "posAt": "2026-12-27T11:35:09Z"
+   "miles": 118.74,
+   "mph": 79.2,
+   "posAt": "2026-12-27T11:46:39Z"
   },
   {
    "no": "64",
@@ -1244,9 +1254,9 @@
  ],
  "weather": {
   "temp": 36,
-  "desc": "Cloudy",
-  "at": "2026-12-27T10:54:00Z",
-  "wind": "SE 5 mph",
-  "feels": 32
+  "desc": "Clear",
+  "at": "2026-12-27T11:20:00Z",
+  "wind": "S 6 mph",
+  "feels": 31
  }
 }
