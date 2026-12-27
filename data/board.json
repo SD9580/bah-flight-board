@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27T08:01:58Z",
+ "updated": "2026-12-27T08:15:21Z",
  "source": "buffaloairport.com",
  "dep": [
   {
@@ -481,6 +481,26 @@
    "sched": "2026-12-27T19:50:00Z",
    "est": "2026-12-27T19:50:00Z",
    "cancelled": false
+  },
+  {
+   "type": "passenger",
+   "code": "AA",
+   "flight": "AA 5866",
+   "city": "Philadelphia",
+   "gate": "",
+   "sched": "2026-12-27T20:04:00Z",
+   "est": "2026-12-27T20:04:00Z",
+   "cancelled": false
+  },
+  {
+   "type": "passenger",
+   "code": "WN",
+   "flight": "WN 2381",
+   "city": "Baltimore",
+   "gate": "16",
+   "sched": "2026-12-27T20:05:00Z",
+   "est": "2026-12-27T20:05:00Z",
+   "cancelled": false
   }
  ],
  "arr": [
@@ -511,7 +531,7 @@
    "city": "Los Angeles",
    "gate": "7",
    "sched": "2026-12-27T12:25:00Z",
-   "est": "2026-12-27T12:06:00Z",
+   "est": "2026-12-27T12:11:00Z",
    "cancelled": false
   },
   {
@@ -831,9 +851,9 @@
    "live": true,
    "state": "enroute",
    "arr": "2026-12-27T13:53:00Z",
-   "miles": 262.52,
-   "mph": 29.7,
-   "posAt": "2026-12-27T07:59:09Z"
+   "miles": 261.22,
+   "mph": 0.0,
+   "posAt": "2026-12-27T08:14:09Z"
   },
   {
    "no": "64",
@@ -963,8 +983,8 @@
  "weather": {
   "temp": 36,
   "desc": "Clear",
-  "at": "2026-12-27T07:40:00Z",
-  "wind": "S 7 mph",
-  "feels": 30
+  "at": "2026-12-27T07:55:00Z",
+  "wind": "S 6 mph",
+  "feels": 31
  }
 }
