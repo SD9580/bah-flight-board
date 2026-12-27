@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27T08:28:36Z",
+ "updated": "2026-12-27T08:41:58Z",
  "source": "buffaloairport.com",
  "dep": [
   {
@@ -561,7 +561,7 @@
    "city": "Tampa",
    "gate": "18",
    "sched": "2026-12-27T13:40:00Z",
-   "est": "2026-12-27T13:40:00Z",
+   "est": "2026-12-27T13:24:00Z",
    "cancelled": false
   },
   {
@@ -833,6 +833,16 @@
    "sched": "2026-12-27T19:57:00Z",
    "est": "2026-12-27T19:57:00Z",
    "cancelled": false
+  },
+  {
+   "type": "passenger",
+   "code": "WN",
+   "flight": "WN 4517",
+   "city": "Chicago-Midway",
+   "gate": "16",
+   "sched": "2026-12-27T20:35:00Z",
+   "est": "2026-12-27T20:35:00Z",
+   "cancelled": false
   }
  ],
  "trains": [
@@ -861,9 +871,9 @@
    "live": true,
    "state": "enroute",
    "arr": "2026-12-27T13:53:00Z",
-   "miles": 261.22,
-   "mph": 0.0,
-   "posAt": "2026-12-27T08:26:09Z"
+   "miles": 259.99,
+   "mph": 35.7,
+   "posAt": "2026-12-27T08:38:09Z"
   },
   {
    "no": "64",
@@ -993,7 +1003,7 @@
  "weather": {
   "temp": 36,
   "desc": "Clear",
-  "at": "2026-12-27T08:05:00Z",
+  "at": "2026-12-27T08:15:00Z",
   "wind": "S 5 mph",
   "feels": 32
  }
