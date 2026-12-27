@@ -207,11 +207,16 @@ def trains_only(now):
     if near:
         board["trains"], board["trainSource"] = best_trains(now)
     if live:
-        try:
-            board.setdefault("ticker", {})["scores"] = scores()
-        except Exception:
-            if not near:
-                return
+        ok = False
+        for put in (lambda: board.setdefault("ticker", {}).__setitem__("scores", scores()),
+                    lambda: board.__setitem__("sabresScores", sabres_scores())):
+            try:
+                put()
+                ok = True
+            except Exception:
+                pass
+        if not (ok or near):
+            return
     json.dump(board, open("data/board.json", "w"), indent=1)
     print("changed")
 
@@ -244,10 +249,13 @@ NEWS_URL, NEWS_SOURCE = "https://www.pbs.org/newshour/feeds/rss/headlines", "PBS
 ALERTS_URL = "https://api.weather.gov/alerts/active?point=42.9405,-78.7322"   # the airport
 
 
-def scores():
-    """This week's NFL games: [{away, home, as, hs, state ('pre', 'in' or 'post'), detail, k (kickoff)}]."""
+NHL_SCORES_URL = "https://site.api.espn.com/apis/site/v2/sports/hockey/nhl/scoreboard"
+
+
+def scores(url=SCORES_URL):
+    """Games on a scoreboard (NFL by default): [{away, home, as, hs, state ('pre', 'in' or 'post'), detail, k (start)}]."""
     out = []
-    for e in get_json(SCORES_URL).get("events", []):
+    for e in get_json(url).get("events", []):
         c = e["competitions"][0]
         side = {x["homeAway"]: x for x in c["competitors"]}
         st = c["status"]["type"]
@@ -301,10 +309,16 @@ def ticker(now, prev=None):
     return t
 
 
+def sabres_scores():
+    """Today's Sabres game from the NHL scoreboard, for the live score on the game day card."""
+    return [g for g in scores(NHL_SCORES_URL) if "BUF" in (g["away"], g["home"])]
+
+
 def game_live(now):
-    """True while an NFL game is in progress or kicks off within 10 minutes."""
+    """True while an NFL game or the Sabres game is in progress or starts within 10 minutes."""
     try:
-        games = (json.load(open("data/board.json")).get("ticker") or {}).get("scores") or []
+        board = json.load(open("data/board.json"))
+        games = ((board.get("ticker") or {}).get("scores") or []) + (board.get("sabresScores") or [])
     except Exception:
         return False
     soon = lambda g: g["state"] == "pre" and dt.timedelta(0) <= dt.datetime.fromisoformat(g["k"].replace("Z", "+00:00")) - now <= dt.timedelta(minutes=10)
@@ -482,6 +496,10 @@ def main():
     except Exception:
         previous = None
     board["ticker"] = ticker(now, previous)
+    try:
+        board["sabresScores"] = sabres_scores()
+    except Exception as e:
+        print("Sabres score failed:", e)
     try:
         board["weather"] = weather(now)
     except Exception as e:

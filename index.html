@@ -128,6 +128,9 @@ small{font-size:.5em;font-weight:600;margin-left:.18em;letter-spacing:.02em}
 .lab{font-family:var(--body);font-size:15px;font-weight:600;letter-spacing:.12em;text-transform:uppercase;color:var(--muted)}
 
 .big{font-size:60px;font-weight:700;line-height:1.08;white-space:nowrap}
+.big i.tm{margin:0 .22em 0 0}
+.big i.tm.sep{margin-left:.55em}
+.livedot{display:inline-block;width:9px;height:9px;border-radius:50%;background:var(--ok);margin-right:8px;animation:pulse 1.6s infinite}
 .big i{font-style:normal;font-size:.48em;font-weight:600;color:var(--muted);margin:0 .32em 0 .06em}
 .match{font-size:50px;font-weight:700;line-height:1.2;white-space:nowrap}
 .match span{color:var(--muted);font-weight:500;font-size:.7em;margin:0 .15em}
@@ -142,7 +145,7 @@ small{font-size:.5em;font-weight:600;margin-left:.18em;letter-spacing:.02em}
   <div class="panel">
     <div class="stitle"><svg viewBox="0 0 24 24"><ellipse cx="12" cy="12" rx="10" ry="6" transform="rotate(-35 12 12)"/><path d="M9 15l6-6M10.5 11.5l2 2M12.5 9.5l2 2"/></svg><img class="team-logo" id="teamLogo" src="logos/BILLS.svg" alt="" onload="this.classList.add('ok');this.previousElementSibling.style.display='none'" onerror="this.classList.remove('ok')"><h2 id="teamTitle">Bills Game Day</h2><em id="teamVenue">Highmark Stadium, Orchard Park</em></div>
     <div class="game">
-      <div><div class="lab">Next home game</div><div class="match" id="match"></div><div class="sub" id="when"></div></div>
+      <div><div class="lab" id="gameLab">Next home game</div><div class="match" id="match"></div><div class="sub" id="when"></div></div>
       <div><div class="lab" id="countLab">Kickoff in</div><div class="big" id="count"></div><div class="sub" id="tv"></div></div>
       <div><div class="lab">Drive from hotel</div><div class="big" id="drive"></div><div class="sub" id="leave"></div></div>
     </div>
@@ -365,6 +368,12 @@ function nextGame(team, now){
   const list = team.key === 'games' ? ((LIVE && LIVE.games) || GAMES) : ((LIVE && LIVE.sabres) || []);
   return list.find(x => !x.k || now < +new Date(x.k) + 4*3600e3);
 }
+// The live or just-finished score for the game on the card, once it has started (null before that).
+function liveScore(team, g){
+  if (!LIVE || !g || !g.k) return null;
+  const list = team.key === 'games' ? ((LIVE.ticker || {}).scores || []) : (LIVE.sabresScores || []);
+  return list.find(s => s.state !== 'pre' && (s.home === 'BUF' || s.away === 'BUF') && Math.abs(new Date(s.k) - new Date(g.k)) < 2*3600e3) || null;
+}
 function drawGame(now){
   const live = TEAMS.filter(t => nextGame(t, now)), pool = live.length ? live : [TEAMS[0]];
   const team = pool[Math.floor(now / (GAME_CARD_SECONDS*1000)) % pool.length];
@@ -375,6 +384,7 @@ function drawGame(now){
   document.getElementById('teamTitle').textContent = team.name + ' Game Day';
   document.getElementById('teamVenue').textContent = team.venue;
   document.getElementById('countLab').textContent = team.lab;
+  document.getElementById('gameLab').textContent = 'Next home game';
   const m = document.getElementById('match'), text = g.opp ? `${team.name} <span>vs</span> ${g.opp}` : 'Season complete';
   if (m.dataset.text !== text) {            // long matchups (Sabres vs Golden Knights) shrink to stay inside their column
     m.dataset.text = text; m.innerHTML = text; m.style.fontSize = '';
@@ -385,6 +395,16 @@ function drawGame(now){
   document.getElementById('drive').innerHTML = drive + '<i>min</i>';
   if (!k){ document.getElementById('when').textContent = g.when || 'Date to be announced'; document.getElementById('count').textContent = 'TBA'; document.getElementById('leave').textContent = 'Live traffic on game day'; return; }
   document.getElementById('when').textContent = new Intl.DateTimeFormat('en-US',{timeZone:TZ,weekday:'long',month:'long',day:'numeric'}).format(k) + ' at ' + pf.format(k);
+  const sc = liveScore(team, g);
+  if (sc) {                                  // game under way or just over: the countdown gives way to the score
+    const on = sc.state === 'in', period = sc.detail.replace(/^(\d+:\d+) - (.+)$/, '$2 \u00B7 $1');
+    document.getElementById('countLab').innerHTML = on ? '<i class="livedot"></i>Live score' : 'Final score';
+    document.getElementById('count').innerHTML = `<i class="tm">${sc.away}</i>${sc.as}<i class="tm sep">${sc.home}</i>${sc.hs}`;
+    document.getElementById('tv').textContent = on ? period : (sc.detail === 'Final' ? '' : sc.detail);
+    document.getElementById('gameLab').textContent = on ? 'Playing now' : "Today's game";
+    document.getElementById('leave').innerHTML = `<b>${(LIVE && LIVE.traffic) || 'Light traffic'}</b><br>${on ? 'Game in progress' : 'Game over'}`;
+    return;
+  }
   const s = Math.floor((k - now) / 1000);
   document.getElementById('count').innerHTML = s <= 0 ? 'Game on' :
     (s >= 86400 ? Math.floor(s/86400) + '<i>d</i>' : '') + String(Math.floor(s%86400/3600)).padStart(2,'0') + '<i>h</i>' + String(Math.floor(s%3600/60)).padStart(2,'0') + '<i>m</i>' +
