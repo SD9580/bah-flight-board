@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27T06:15:33Z",
+ "updated": "2026-12-27T06:28:56Z",
  "source": "buffaloairport.com",
  "dep": [
   {
@@ -446,26 +446,6 @@
   },
   {
    "type": "passenger",
-   "code": "AA",
-   "flight": "AA 2401",
-   "city": "Dallas/Ft Worth",
-   "gate": "6",
-   "sched": "2026-12-27T03:47:00Z",
-   "est": "2026-12-27T04:26:00Z",
-   "cancelled": false
-  },
-  {
-   "type": "passenger",
-   "code": "WN",
-   "flight": "WN 4148",
-   "city": "Tampa",
-   "gate": "16",
-   "sched": "2026-12-27T04:20:00Z",
-   "est": "2026-12-27T04:07:00Z",
-   "cancelled": false
-  },
-  {
-   "type": "passenger",
    "code": "B6",
    "flight": "B6 1602",
    "city": "New York-JFK",
@@ -541,7 +521,7 @@
    "city": "Baltimore",
    "gate": "19",
    "sched": "2026-12-27T05:15:00Z",
-   "est": "2026-12-27T06:18:00Z",
+   "est": "2026-12-27T06:17:00Z",
    "cancelled": false
   },
   {
@@ -561,7 +541,7 @@
    "city": "Orlando",
    "gate": "18",
    "sched": "2026-12-27T05:55:00Z",
-   "est": "2026-12-27T06:21:00Z",
+   "est": "2026-12-27T06:18:00Z",
    "cancelled": false
   },
   {
@@ -821,9 +801,9 @@
    "live": true,
    "state": "enroute",
    "arr": "2026-12-27T13:53:00Z",
-   "miles": 367.87,
-   "mph": 77.9,
-   "posAt": "2026-12-27T06:11:09Z"
+   "miles": 351.5,
+   "mph": 78.4,
+   "posAt": "2026-12-27T06:26:09Z"
   },
   {
    "no": "64",
