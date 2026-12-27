@@ -1,37 +1,7 @@
 {
- "updated": "2026-12-27T22:03:08Z",
+ "updated": "2026-12-27T22:16:30Z",
  "source": "buffaloairport.com",
  "dep": [
-  {
-   "type": "passenger",
-   "code": "UA",
-   "flight": "UA 4291",
-   "city": "DC-Dulles",
-   "gate": "12",
-   "sched": "2026-12-27T19:50:00Z",
-   "est": "2026-12-27T20:15:00Z",
-   "cancelled": false
-  },
-  {
-   "type": "passenger",
-   "code": "AA",
-   "flight": "AA 5866",
-   "city": "Philadelphia",
-   "gate": "4",
-   "sched": "2026-12-27T20:04:00Z",
-   "est": "2026-12-27T19:51:00Z",
-   "cancelled": false
-  },
-  {
-   "type": "passenger",
-   "code": "WN",
-   "flight": "WN 2381",
-   "city": "Baltimore",
-   "gate": "16",
-   "sched": "2026-12-27T20:05:00Z",
-   "est": "2026-12-27T20:14:00Z",
-   "cancelled": false
-  },
   {
    "type": "passenger",
    "code": "DL",
@@ -149,7 +119,7 @@
    "city": "Orlando",
    "gate": "3",
    "sched": "2026-12-27T23:20:00Z",
-   "est": "2026-12-27T23:20:00Z",
+   "est": "2026-12-28T00:48:00Z",
    "cancelled": false
   },
   {
@@ -271,6 +241,16 @@
    "sched": "2026-12-28T10:00:00Z",
    "est": "2026-12-28T10:00:00Z",
    "cancelled": false
+  },
+  {
+   "type": "passenger",
+   "code": "WN",
+   "flight": "WN 852",
+   "city": "Tampa",
+   "gate": "15",
+   "sched": "2026-12-28T10:05:00Z",
+   "est": "2026-12-28T10:05:00Z",
+   "cancelled": false
   }
  ],
  "arr": [
@@ -311,7 +291,7 @@
    "city": "Chicago-O'Hare",
    "gate": "12",
    "sched": "2026-12-27T21:54:00Z",
-   "est": "2026-12-27T22:08:00Z",
+   "est": "2026-12-27T22:07:00Z",
    "cancelled": false
   },
   {
@@ -321,7 +301,7 @@
    "city": "Orlando",
    "gate": "15",
    "sched": "2026-12-27T21:55:00Z",
-   "est": "2026-12-27T23:00:00Z",
+   "est": "2026-12-27T23:01:00Z",
    "cancelled": false
   },
   {
@@ -361,7 +341,7 @@
    "city": "New York-LGA",
    "gate": "5",
    "sched": "2026-12-27T22:37:00Z",
-   "est": "2026-12-27T22:28:00Z",
+   "est": "2026-12-27T22:30:00Z",
    "cancelled": false
   },
   {
@@ -401,7 +381,7 @@
    "city": "Philadelphia",
    "gate": "4",
    "sched": "2026-12-27T23:34:00Z",
-   "est": "2026-12-27T23:06:00Z",
+   "est": "2026-12-27T22:57:00Z",
    "cancelled": false
   },
   {
@@ -411,7 +391,7 @@
    "city": "Charlotte",
    "gate": "5",
    "sched": "2026-12-27T23:50:00Z",
-   "est": "2026-12-28T00:34:00Z",
+   "est": "2026-12-28T00:35:00Z",
    "cancelled": false
   },
   {
@@ -451,7 +431,7 @@
    "city": "Chicago-O'Hare",
    "gate": "6",
    "sched": "2026-12-28T00:12:00Z",
-   "est": "2026-12-27T23:59:00Z",
+   "est": "2026-12-27T23:49:00Z",
    "cancelled": false
   },
   {
@@ -491,7 +471,7 @@
    "city": "Fort Myers",
    "gate": "8",
    "sched": "2026-12-28T01:22:00Z",
-   "est": "2026-12-28T01:48:00Z",
+   "est": "2026-12-28T01:58:00Z",
    "cancelled": false
   },
   {
@@ -541,7 +521,7 @@
    "city": "Las Vegas",
    "gate": "18",
    "sched": "2026-12-28T03:00:00Z",
-   "est": "2026-12-28T02:51:00Z",
+   "est": "2026-12-28T02:54:00Z",
    "cancelled": false
   },
   {
@@ -571,7 +551,7 @@
    "city": "Tampa",
    "gate": "19",
    "sched": "2026-12-28T03:35:00Z",
-   "est": "2026-12-28T04:20:00Z",
+   "est": "2026-12-28T04:19:00Z",
    "cancelled": false
   },
   {
@@ -725,9 +705,9 @@
    "live": true,
    "state": "enroute",
    "arr": "2026-12-27T23:34:00Z",
-   "miles": 98.52,
-   "mph": 76.9,
-   "posAt": "2026-12-27T21:59:10Z"
+   "miles": 85.84,
+   "mph": 63.0,
+   "posAt": "2026-12-27T22:14:11Z"
   },
   {
    "no": "283",
@@ -738,9 +718,9 @@
    "live": true,
    "state": "enroute",
    "arr": "2026-12-28T02:21:00Z",
-   "miles": 234.61,
-   "mph": 42.7,
-   "posAt": "2026-12-27T21:58:40Z"
+   "miles": 224.23,
+   "mph": 50.0,
+   "posAt": "2026-12-27T22:14:11Z"
   },
   {
    "no": "49",
@@ -751,9 +731,9 @@
    "live": true,
    "state": "enroute",
    "arr": "2026-12-28T05:29:00Z",
-   "miles": 260.0,
-   "mph": 80.3,
-   "posAt": "2026-12-27T21:59:10Z"
+   "miles": 257.89,
+   "mph": 29.2,
+   "posAt": "2026-12-27T22:14:11Z"
   },
   {
    "no": "280",
@@ -884,9 +864,9 @@
  ],
  "weather": {
   "temp": 39,
-  "desc": "Clear",
-  "at": "2026-12-27T21:40:00Z",
-  "wind": "N 10 mph",
-  "feels": 32
+  "desc": "Haze",
+  "at": "2026-12-27T21:55:00Z",
+  "wind": "NE 7 mph",
+  "feels": 34
  }
 }
