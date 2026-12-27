@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27T09:08:45Z",
+ "updated": "2026-12-27T09:22:21Z",
  "source": "buffaloairport.com",
  "dep": [
   {
@@ -229,7 +229,7 @@
    "city": "Denver",
    "gate": "16",
    "sched": "2026-12-27T13:35:00Z",
-   "est": "2026-12-27T13:35:00Z",
+   "est": "2026-12-27T13:38:00Z",
    "cancelled": false
   },
   {
@@ -409,7 +409,7 @@
    "city": "Orlando",
    "gate": "16",
    "sched": "2026-12-27T17:20:00Z",
-   "est": "2026-12-27T17:20:00Z",
+   "est": "2026-12-27T17:25:00Z",
    "cancelled": false
   },
   {
@@ -499,7 +499,7 @@
    "city": "Baltimore",
    "gate": "16",
    "sched": "2026-12-27T20:05:00Z",
-   "est": "2026-12-27T20:05:00Z",
+   "est": "2026-12-27T20:10:00Z",
    "cancelled": false
   },
   {
@@ -531,6 +531,16 @@
    "sched": "2026-12-27T20:27:00Z",
    "est": "2026-12-27T20:27:00Z",
    "cancelled": false
+  },
+  {
+   "type": "passenger",
+   "code": "WN",
+   "flight": "WN 1472",
+   "city": "Dallas",
+   "gate": "16",
+   "sched": "2026-12-27T21:10:00Z",
+   "est": "2026-12-27T21:10:00Z",
+   "cancelled": false
   }
  ],
  "arr": [
@@ -551,7 +561,7 @@
    "city": "Baltimore",
    "gate": "16",
    "sched": "2026-12-27T12:55:00Z",
-   "est": "2026-12-27T12:55:00Z",
+   "est": "2026-12-27T12:58:00Z",
    "cancelled": false
   },
   {
@@ -711,7 +721,7 @@
    "city": "Baltimore",
    "gate": "16",
    "sched": "2026-12-27T16:40:00Z",
-   "est": "2026-12-27T16:40:00Z",
+   "est": "2026-12-27T16:45:00Z",
    "cancelled": false
   },
   {
@@ -801,7 +811,7 @@
    "city": "Dallas",
    "gate": "16",
    "sched": "2026-12-27T19:25:00Z",
-   "est": "2026-12-27T19:25:00Z",
+   "est": "2026-12-27T19:30:00Z",
    "cancelled": false
   },
   {
