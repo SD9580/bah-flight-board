@@ -1,17 +1,7 @@
 {
- "updated": "2026-12-27T14:03:34Z",
+ "updated": "2026-12-27T14:16:54Z",
  "source": "buffaloairport.com",
  "dep": [
-  {
-   "type": "passenger",
-   "code": "AA",
-   "flight": "AA 2405",
-   "city": "Dallas/Ft Worth",
-   "gate": "6",
-   "sched": "2026-12-27T12:06:00Z",
-   "est": "2026-12-27T11:59:00Z",
-   "cancelled": false
-  },
   {
    "type": "passenger",
    "code": "WN",
@@ -319,7 +309,7 @@
    "city": "Baltimore",
    "gate": "16",
    "sched": "2026-12-27T20:05:00Z",
-   "est": "2026-12-27T20:05:00Z",
+   "est": "2026-12-27T20:12:00Z",
    "cancelled": false
   },
   {
@@ -339,7 +329,7 @@
    "city": "Las Vegas",
    "gate": "18",
    "sched": "2026-12-27T20:25:00Z",
-   "est": "2026-12-27T20:50:00Z",
+   "est": "2026-12-27T20:42:00Z",
    "cancelled": false
   },
   {
@@ -459,7 +449,7 @@
    "city": "Tampa",
    "gate": "18",
    "sched": "2026-12-27T23:40:00Z",
-   "est": "2026-12-27T23:45:00Z",
+   "est": "2026-12-27T23:58:00Z",
    "cancelled": false
   },
   {
@@ -497,7 +487,7 @@
    "code": "AA",
    "flight": "AA 6308",
    "city": "Chicago-O'Hare",
-   "gate": "5",
+   "gate": "6",
    "sched": "2026-12-28T00:43:00Z",
    "est": "2026-12-28T00:43:00Z",
    "cancelled": false
@@ -611,7 +601,7 @@
    "city": "New York-JFK",
    "gate": "8",
    "sched": "2026-12-27T14:59:00Z",
-   "est": "2026-12-27T15:19:00Z",
+   "est": "2026-12-27T15:14:00Z",
    "cancelled": false
   },
   {
@@ -641,7 +631,7 @@
    "city": "Chicago-O'Hare",
    "gate": "6",
    "sched": "2026-12-27T15:24:00Z",
-   "est": "2026-12-27T15:05:00Z",
+   "est": "2026-12-27T15:19:00Z",
    "cancelled": false
   },
   {
@@ -671,7 +661,7 @@
    "city": "Atlanta",
    "gate": "22",
    "sched": "2026-12-27T16:10:00Z",
-   "est": "2026-12-27T15:48:00Z",
+   "est": "2026-12-27T15:49:00Z",
    "cancelled": false
   },
   {
@@ -751,7 +741,7 @@
    "city": "Fort Myers",
    "gate": "18",
    "sched": "2026-12-27T16:55:00Z",
-   "est": "2026-12-27T16:28:00Z",
+   "est": "2026-12-27T16:30:00Z",
    "cancelled": false
   },
   {
@@ -821,7 +811,7 @@
    "city": "Dallas",
    "gate": "16",
    "sched": "2026-12-27T19:25:00Z",
-   "est": "2026-12-27T19:25:00Z",
+   "est": "2026-12-27T19:32:00Z",
    "cancelled": false
   },
   {
@@ -841,7 +831,7 @@
    "city": "Nashville",
    "gate": "18",
    "sched": "2026-12-27T19:50:00Z",
-   "est": "2026-12-27T20:15:00Z",
+   "est": "2026-12-27T20:07:00Z",
    "cancelled": false
   },
   {
@@ -971,7 +961,7 @@
    "city": "Phoenix",
    "gate": "18",
    "sched": "2026-12-27T23:00:00Z",
-   "est": "2026-12-27T23:05:00Z",
+   "est": "2026-12-27T23:18:00Z",
    "cancelled": false
   },
   {
@@ -1029,7 +1019,7 @@
    "code": "AA",
    "flight": "AA 6308",
    "city": "Chicago-O'Hare",
-   "gate": "5",
+   "gate": "6",
    "sched": "2026-12-28T00:12:00Z",
    "est": "2026-12-28T00:12:00Z",
    "cancelled": false
@@ -1091,7 +1081,7 @@
    "name": "Lake Shore Limited",
    "to": "New York",
    "sched": "2026-12-27T14:05:00Z",
-   "late": 5,
+   "late": 7,
    "live": true,
    "state": "departed",
    "arr": "2026-12-27T13:46:00Z"
@@ -1105,9 +1095,9 @@
    "live": true,
    "state": "enroute",
    "arr": "2026-12-27T17:36:00Z",
-   "miles": 62.58,
-   "mph": 14.4,
-   "posAt": "2026-12-27T14:11:10Z"
+   "miles": 62.01,
+   "mph": 5.4,
+   "posAt": "2026-12-27T14:14:10Z"
   },
   {
    "no": "63",
@@ -1118,9 +1108,9 @@
    "live": true,
    "state": "enroute",
    "arr": "2026-12-27T20:19:00Z",
-   "miles": 252.49,
-   "mph": 78.3,
-   "posAt": "2026-12-27T14:11:10Z"
+   "miles": 251.89,
+   "mph": 90.2,
+   "posAt": "2026-12-27T14:14:10Z"
   },
   {
    "no": "281",
