@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27T23:36:19Z",
+ "updated": "2026-12-27T23:49:43Z",
  "source": "buffaloairport.com",
  "dep": [
   {
@@ -10,16 +10,6 @@
    "gate": "18",
    "sched": "2026-12-27T21:30:00Z",
    "est": "2026-12-27T22:00:00Z",
-   "cancelled": false
-  },
-  {
-   "type": "passenger",
-   "code": "UA",
-   "flight": "UA 4418",
-   "city": "Newark",
-   "gate": "10",
-   "sched": "2026-12-27T21:47:00Z",
-   "est": "2026-12-27T21:40:00Z",
    "cancelled": false
   },
   {
@@ -89,7 +79,7 @@
    "city": "Orlando",
    "gate": "16",
    "sched": "2026-12-27T23:30:00Z",
-   "est": "2026-12-27T23:43:00Z",
+   "est": "2026-12-27T23:48:00Z",
    "cancelled": false
   },
   {
@@ -129,7 +119,7 @@
    "city": "Chicago-Midway",
    "gate": "15",
    "sched": "2026-12-28T00:25:00Z",
-   "est": "2026-12-28T01:14:00Z",
+   "est": "2026-12-28T01:23:00Z",
    "cancelled": false
   },
   {
@@ -461,7 +451,7 @@
    "city": "Baltimore",
    "gate": "15",
    "sched": "2026-12-27T23:50:00Z",
-   "est": "2026-12-28T00:39:00Z",
+   "est": "2026-12-28T00:48:00Z",
    "cancelled": false
   },
   {
@@ -491,7 +481,7 @@
    "city": "Chicago-O'Hare",
    "gate": "6",
    "sched": "2026-12-28T00:12:00Z",
-   "est": "2026-12-27T23:53:00Z",
+   "est": "2026-12-27T23:50:00Z",
    "cancelled": false
   },
   {
@@ -511,7 +501,7 @@
    "city": "Baltimore",
    "gate": "",
    "sched": "2026-12-28T00:21:00Z",
-   "est": "2026-12-28T00:12:00Z",
+   "est": "2026-12-28T00:21:00Z",
    "cancelled": false
   },
   {
@@ -721,7 +711,7 @@
    "city": "Orlando",
    "gate": "15",
    "sched": "2026-12-28T04:55:00Z",
-   "est": "2026-12-28T05:34:00Z",
+   "est": "2026-12-28T04:55:00Z",
    "cancelled": false
   },
   {
@@ -971,7 +961,7 @@
     "as": 10,
     "hs": 16,
     "state": "in",
-    "detail": "4:31 - 4th",
+    "detail": "3:44 - 4th",
     "k": "2026-12-27T21:05Z"
    },
    {
@@ -980,7 +970,7 @@
     "as": 9,
     "hs": 13,
     "state": "in",
-    "detail": "5:33 - 4th",
+    "detail": "4:54 - 4th",
     "k": "2026-12-27T21:25Z"
    },
    {
@@ -1128,9 +1118,9 @@
  "sabresScores": [],
  "weather": {
   "temp": 39,
-  "desc": "",
-  "at": "2026-12-27T22:54:00Z",
-  "wind": "NE 10 mph",
-  "feels": 32
+  "desc": "Partly Cloudy",
+  "at": "2026-12-27T23:20:00Z",
+  "wind": "NE 9 mph",
+  "feels": 33
  }
 }
