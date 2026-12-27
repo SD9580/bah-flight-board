@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27T08:15:21Z",
+ "updated": "2026-12-27T08:28:36Z",
  "source": "buffaloairport.com",
  "dep": [
   {
@@ -501,29 +501,39 @@
    "sched": "2026-12-27T20:05:00Z",
    "est": "2026-12-27T20:05:00Z",
    "cancelled": false
+  },
+  {
+   "type": "passenger",
+   "code": "DL",
+   "flight": "DL 5666",
+   "city": "New York-JFK",
+   "gate": "23",
+   "sched": "2026-12-27T20:20:00Z",
+   "est": "2026-12-27T20:20:00Z",
+   "cancelled": false
+  },
+  {
+   "type": "passenger",
+   "code": "WN",
+   "flight": "WN 498",
+   "city": "Las Vegas",
+   "gate": "18",
+   "sched": "2026-12-27T20:25:00Z",
+   "est": "2026-12-27T20:50:00Z",
+   "cancelled": false
+  },
+  {
+   "type": "passenger",
+   "code": "AA",
+   "flight": "AA 3962",
+   "city": "Charlotte",
+   "gate": "",
+   "sched": "2026-12-27T20:27:00Z",
+   "est": "2026-12-27T20:27:00Z",
+   "cancelled": false
   }
  ],
  "arr": [
-  {
-   "type": "passenger",
-   "code": "WN",
-   "flight": "WN 4310",
-   "city": "Baltimore",
-   "gate": "19",
-   "sched": "2026-12-27T05:15:00Z",
-   "est": "2026-12-27T06:17:00Z",
-   "cancelled": false
-  },
-  {
-   "type": "passenger",
-   "code": "WN",
-   "flight": "WN 4611",
-   "city": "Orlando",
-   "gate": "18",
-   "sched": "2026-12-27T05:55:00Z",
-   "est": "2026-12-27T06:18:00Z",
-   "cancelled": false
-  },
   {
    "type": "passenger",
    "code": "B6",
@@ -853,7 +863,7 @@
    "arr": "2026-12-27T13:53:00Z",
    "miles": 261.22,
    "mph": 0.0,
-   "posAt": "2026-12-27T08:14:09Z"
+   "posAt": "2026-12-27T08:26:09Z"
   },
   {
    "no": "64",
@@ -983,8 +993,8 @@
  "weather": {
   "temp": 36,
   "desc": "Clear",
-  "at": "2026-12-27T07:55:00Z",
-  "wind": "S 6 mph",
-  "feels": 31
+  "at": "2026-12-27T08:05:00Z",
+  "wind": "S 5 mph",
+  "feels": 32
  }
 }
