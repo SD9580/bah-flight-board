@@ -420,14 +420,15 @@ load().then(() => { refresh(false); drawWeather(); }); setInterval(() => load().
 
 // ---------- Ticker along the bottom: weather alerts, NFL scores, national headlines, then the board's own notes ----------
 const TICKER_SPEED = 85;          // pixels per second on the 1920-wide layout
+const SCORE_HOURS = 24;           // show games in progress and finals from this many hours back; nothing older, nothing upcoming
 function tickerHtml(now){
   const k = LIVE && LIVE.ticker, esc = s => String(s).replace(/[&<>]/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;'}[c])), out = [];
   if (k && k.alerts && k.alerts.length) out.push('<span class="tkl warn">Weather alert</span>' + k.alerts.map(a => `<span class="tki">${esc(a)}</span>`).join(''));
-  if (k && k.scores && k.scores.length) {
-    const order = {in:0, pre:1, post:2}, day = new Intl.DateTimeFormat('en-US', {timeZone:TZ, weekday:'short'}), ymd = new Intl.DateTimeFormat('en-CA', {timeZone:TZ});
-    const games = k.scores.slice().sort((a, b) => order[a.state] - order[b.state] || new Date(a.k) - new Date(b.k));
+  // A game runs about three and a half hours, so a final counts as recent if it kicked off within SCORE_HOURS + 3.5 hours.
+  const games = ((k && k.scores) || []).filter(g => g.state === 'in' || (g.state === 'post' && now - new Date(g.k) <= (SCORE_HOURS + 3.5) * 3600e3))
+    .sort((a, b) => (a.state === 'in' ? 0 : 1) - (b.state === 'in' ? 0 : 1) || new Date(b.k) - new Date(a.k));
+  if (games.length) {
     out.push('<span class="tkl">NFL</span>' + games.map(g => {
-      if (g.state === 'pre') { const t = +new Date(g.k); return `<span class="tki">${g.away} <u>at</u> ${g.home}<em>${ymd.format(t) === ymd.format(now) ? '' : day.format(t) + ' '}${pf.format(t)}</em></span>`; }
       const cls = (mine, other) => g.state === 'post' ? (mine > other ? 'w' : 'l') : 'w';
       const when = g.state === 'post' ? g.detail : g.detail.replace(/^(\d+:\d+) - (.+)$/, '$2 $1');
       return `<span class="tki">${g.state === 'in' ? '<i class="dot"></i>' : ''}<span class="${cls(g.as, g.hs)}">${g.away} ${g.as}</span> <u>\u00B7</u> <span class="${cls(g.hs, g.as)}">${g.home} ${g.hs}</span><em>${esc(when)}</em></span>`;
