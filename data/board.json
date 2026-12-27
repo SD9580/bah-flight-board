@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27T08:55:17Z",
+ "updated": "2026-12-27T09:08:45Z",
  "source": "buffaloairport.com",
  "dep": [
   {
@@ -257,7 +257,7 @@
    "code": "UA",
    "flight": "UA 4935",
    "city": "DC-Dulles",
-   "gate": "",
+   "gate": "12",
    "sched": "2026-12-27T15:20:00Z",
    "est": "2026-12-27T15:20:00Z",
    "cancelled": false
@@ -267,7 +267,7 @@
    "code": "UA",
    "flight": "UA 5223",
    "city": "Chicago-O'Hare",
-   "gate": "",
+   "gate": "10",
    "sched": "2026-12-27T15:42:00Z",
    "est": "2026-12-27T15:42:00Z",
    "cancelled": false
@@ -447,7 +447,7 @@
    "code": "UA",
    "flight": "UA 4735",
    "city": "Chicago-O'Hare",
-   "gate": "",
+   "gate": "10",
    "sched": "2026-12-27T18:38:00Z",
    "est": "2026-12-27T18:38:00Z",
    "cancelled": false
@@ -477,7 +477,7 @@
    "code": "UA",
    "flight": "UA 4291",
    "city": "DC-Dulles",
-   "gate": "",
+   "gate": "12",
    "sched": "2026-12-27T19:50:00Z",
    "est": "2026-12-27T19:50:00Z",
    "cancelled": false
@@ -853,6 +853,16 @@
    "sched": "2026-12-27T20:55:00Z",
    "est": "2026-12-27T20:55:00Z",
    "cancelled": false
+  },
+  {
+   "type": "passenger",
+   "code": "UA",
+   "flight": "UA 4459",
+   "city": "Newark",
+   "gate": "",
+   "sched": "2026-12-27T21:04:00Z",
+   "est": "2026-12-27T21:04:00Z",
+   "cancelled": false
   }
  ],
  "trains": [
@@ -861,8 +871,13 @@
    "name": "Empire Service",
    "to": "New York",
    "sched": "2026-12-27T09:45:00Z",
-   "late": 0,
-   "live": false
+   "late": 11,
+   "live": true,
+   "state": "enroute",
+   "arr": "2026-12-27T09:54:00Z",
+   "miles": 7.71,
+   "mph": 0.0,
+   "posAt": "2026-12-27T09:05:53Z"
   },
   {
    "no": "284",
@@ -881,9 +896,9 @@
    "live": true,
    "state": "enroute",
    "arr": "2026-12-27T13:53:00Z",
-   "miles": 247.23,
-   "mph": 78.7,
-   "posAt": "2026-12-27T08:53:09Z"
+   "miles": 232.14,
+   "mph": 75.2,
+   "posAt": "2026-12-27T09:08:09Z"
   },
   {
    "no": "64",
@@ -1011,10 +1026,9 @@
   }
  ],
  "weather": {
-  "temp": 36,
-  "desc": "Clear",
-  "at": "2026-12-27T08:35:00Z",
-  "wind": "S 3 mph",
-  "feels": 33
+  "temp": 37,
+  "desc": "",
+  "at": "2026-12-27T08:50:00Z",
+  "wind": "S 3 mph"
  }
 }
