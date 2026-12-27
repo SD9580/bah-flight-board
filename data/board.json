@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27T19:23:10Z",
+ "updated": "2026-12-27T19:36:33Z",
  "source": "buffaloairport.com",
  "dep": [
   {
@@ -10,16 +10,6 @@
    "gate": "8",
    "sched": "2026-12-27T17:05:00Z",
    "est": "2026-12-27T17:37:00Z",
-   "cancelled": false
-  },
-  {
-   "type": "passenger",
-   "code": "AA",
-   "flight": "AA 5661",
-   "city": "DC-Reagan",
-   "gate": "4",
-   "sched": "2026-12-27T17:19:00Z",
-   "est": "2026-12-27T17:33:00Z",
    "cancelled": false
   },
   {
@@ -89,7 +79,7 @@
    "city": "DC-Dulles",
    "gate": "12",
    "sched": "2026-12-27T19:50:00Z",
-   "est": "2026-12-27T20:25:00Z",
+   "est": "2026-12-27T20:09:00Z",
    "cancelled": false
   },
   {
@@ -109,7 +99,7 @@
    "city": "Baltimore",
    "gate": "16",
    "sched": "2026-12-27T20:05:00Z",
-   "est": "2026-12-27T20:16:00Z",
+   "est": "2026-12-27T20:12:00Z",
    "cancelled": false
   },
   {
@@ -401,7 +391,7 @@
    "city": "Dallas",
    "gate": "16",
    "sched": "2026-12-27T19:25:00Z",
-   "est": "2026-12-27T19:36:00Z",
+   "est": "2026-12-27T19:29:00Z",
    "cancelled": false
   },
   {
@@ -471,7 +461,7 @@
    "city": "Chicago-O'Hare",
    "gate": "12",
    "sched": "2026-12-27T21:54:00Z",
-   "est": "2026-12-27T21:54:00Z",
+   "est": "2026-12-27T21:52:00Z",
    "cancelled": false
   },
   {
@@ -501,7 +491,7 @@
    "city": "New York-LGA",
    "gate": "23",
    "sched": "2026-12-27T22:19:00Z",
-   "est": "2026-12-27T22:19:00Z",
+   "est": "2026-12-27T22:00:00Z",
    "cancelled": false
   },
   {
@@ -691,7 +681,7 @@
    "city": "Las Vegas",
    "gate": "18",
    "sched": "2026-12-28T03:00:00Z",
-   "est": "2026-12-28T03:07:00Z",
+   "est": "2026-12-28T03:10:00Z",
    "cancelled": false
   },
   {
@@ -1037,8 +1027,8 @@
  "weather": {
   "temp": 43,
   "desc": "",
-  "at": "2026-12-27T18:55:00Z",
-  "wind": "N 5 mph",
-  "feels": 40
+  "at": "2026-12-27T19:05:00Z",
+  "wind": "N 7 mph",
+  "feels": 39
  }
 }
