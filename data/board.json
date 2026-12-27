@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27T23:25:09Z",
+ "updated": "2026-12-27T23:36:19Z",
  "source": "buffaloairport.com",
  "dep": [
   {
@@ -79,7 +79,7 @@
    "city": "Orlando",
    "gate": "3",
    "sched": "2026-12-27T23:20:00Z",
-   "est": "2026-12-28T00:48:00Z",
+   "est": "2026-12-28T00:43:00Z",
    "cancelled": false
   },
   {
@@ -331,6 +331,16 @@
    "sched": "2026-12-28T11:25:00Z",
    "est": "2026-12-28T11:25:00Z",
    "cancelled": false
+  },
+  {
+   "type": "passenger",
+   "code": "UA",
+   "flight": "UA 4681",
+   "city": "Chicago-O'Hare",
+   "gate": "10",
+   "sched": "2026-12-28T11:30:00Z",
+   "est": "2026-12-28T11:30:00Z",
+   "cancelled": false
   }
  ],
  "arr": [
@@ -481,7 +491,7 @@
    "city": "Chicago-O'Hare",
    "gate": "6",
    "sched": "2026-12-28T00:12:00Z",
-   "est": "2026-12-27T23:51:00Z",
+   "est": "2026-12-27T23:53:00Z",
    "cancelled": false
   },
   {
@@ -521,7 +531,7 @@
    "city": "Fort Myers",
    "gate": "8",
    "sched": "2026-12-28T01:22:00Z",
-   "est": "2026-12-28T02:02:00Z",
+   "est": "2026-12-28T02:28:00Z",
    "cancelled": false
   },
   {
@@ -571,7 +581,7 @@
    "city": "Las Vegas",
    "gate": "18",
    "sched": "2026-12-28T03:00:00Z",
-   "est": "2026-12-28T02:59:00Z",
+   "est": "2026-12-28T03:04:00Z",
    "cancelled": false
   },
   {
@@ -601,7 +611,7 @@
    "city": "Tampa",
    "gate": "19",
    "sched": "2026-12-28T03:35:00Z",
-   "est": "2026-12-28T04:33:00Z",
+   "est": "2026-12-28T04:28:00Z",
    "cancelled": false
   },
   {
@@ -711,7 +721,7 @@
    "city": "Orlando",
    "gate": "15",
    "sched": "2026-12-28T04:55:00Z",
-   "est": "2026-12-28T05:28:00Z",
+   "est": "2026-12-28T05:34:00Z",
    "cancelled": false
   },
   {
@@ -755,9 +765,9 @@
    "live": true,
    "state": "enroute",
    "arr": "2026-12-27T23:44:00Z",
-   "miles": 18.46,
-   "mph": 78.2,
-   "posAt": "2026-12-27T23:23:10Z"
+   "miles": 6.85,
+   "mph": 78.3,
+   "posAt": "2026-12-27T23:32:11Z"
   },
   {
    "no": "283",
@@ -768,9 +778,9 @@
    "live": true,
    "state": "enroute",
    "arr": "2026-12-28T02:21:00Z",
-   "miles": 169.2,
-   "mph": 76.1,
-   "posAt": "2026-12-27T23:23:10Z"
+   "miles": 164.95,
+   "mph": 43.8,
+   "posAt": "2026-12-27T23:32:11Z"
   },
   {
    "no": "49",
@@ -783,7 +793,7 @@
    "arr": "2026-12-28T05:29:00Z",
    "miles": 253.45,
    "mph": 0.0,
-   "posAt": "2026-12-27T23:23:10Z"
+   "posAt": "2026-12-27T23:29:10Z"
   },
   {
    "no": "280",
@@ -824,6 +834,14 @@
    "name": "Maple Leaf",
    "to": "Toronto",
    "sched": "2026-12-28T20:19:00Z",
+   "late": 0,
+   "live": false
+  },
+  {
+   "no": "281",
+   "name": "Empire Service",
+   "to": "Niagara Falls",
+   "sched": "2026-12-28T23:34:00Z",
    "late": 0,
    "live": false
   }
@@ -956,7 +974,7 @@
     "as": 3,
     "hs": 16,
     "state": "in",
-    "detail": "13:40 - 4th",
+    "detail": "9:16 - 4th",
     "k": "2026-12-27T21:05Z"
    },
    {
@@ -965,7 +983,7 @@
     "as": 6,
     "hs": 13,
     "state": "in",
-    "detail": "0:19 - 3rd",
+    "detail": "11:29 - 4th",
     "k": "2026-12-27T21:25Z"
    },
    {
@@ -1096,10 +1114,10 @@
    }
   ],
   "news": [
-   "Trump says he won't sign AI chips export control bill but it can become law without him",
+   "Trump says he won't sign AI chips export control bill but it will become law without him",
    "At least 6 killed as boat capsizes off Ecuador's coast amid floods linked to El Ni\u00f1o",
    "Trump targets Somali remittances in new national security move",
-   "Eisenkot vows a 'firm hand' after violent anti-government protests, and other Middle East news",
+   "Israel's Eisenkot vows a 'firm hand' after violent protests, and other Middle East news",
    "The number of confirmed Ebola cases in Congo tops 14,000, government says",
    "Powerful nor'easter poised to strike 14-state region to start year's final week",
    "2026 in environment and climate",
@@ -1113,8 +1131,8 @@
  "sabresScores": [],
  "weather": {
   "temp": 39,
-  "desc": "Cloudy",
-  "at": "2026-12-27T22:30:00Z",
+  "desc": "",
+  "at": "2026-12-27T22:54:00Z",
   "wind": "NE 10 mph",
   "feels": 32
  }
