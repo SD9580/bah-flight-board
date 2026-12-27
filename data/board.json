@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27T23:23:02Z",
+ "updated": "2026-12-27T23:25:09Z",
  "source": "buffaloairport.com",
  "dep": [
   {
@@ -194,6 +194,16 @@
   },
   {
    "type": "passenger",
+   "code": "WN",
+   "flight": "WN 9005",
+   "city": "Chicago-Midway",
+   "gate": "",
+   "sched": "2026-12-28T01:14:00Z",
+   "est": "2026-12-28T01:14:00Z",
+   "cancelled": false
+  },
+  {
+   "type": "passenger",
    "code": "AA",
    "flight": "AA 3733",
    "city": "Miami",
@@ -310,6 +320,16 @@
    "gate": "22",
    "sched": "2026-12-28T11:15:00Z",
    "est": "2026-12-28T11:15:00Z",
+   "cancelled": false
+  },
+  {
+   "type": "passenger",
+   "code": "AA",
+   "flight": "AA 4447",
+   "city": "Chicago-O'Hare",
+   "gate": "4",
+   "sched": "2026-12-28T11:25:00Z",
+   "est": "2026-12-28T11:25:00Z",
    "cancelled": false
   }
  ],
@@ -681,7 +701,7 @@
    "city": "Atlanta",
    "gate": "22",
    "sched": "2026-12-28T04:55:00Z",
-   "est": "2026-12-28T04:45:00Z",
+   "est": "2026-12-28T04:57:00Z",
    "cancelled": false
   },
   {
@@ -892,6 +912,42 @@
    "tv": "On MSGB"
   }
  ],
+ "billsAway": [
+  {
+   "opp": "Dolphins",
+   "date": "2027-01-03T18:00Z",
+   "away": true,
+   "venue": "Hard Rock Stadium, Miami Gardens",
+   "k": "2027-01-03T18:00:00Z",
+   "tv": "On CBS"
+  }
+ ],
+ "sabresAway": [
+  {
+   "opp": "Panthers",
+   "date": "2026-12-31T00:00Z",
+   "away": true,
+   "venue": "Amerant Bank Arena, Sunrise",
+   "k": "2026-12-31T00:00:00Z",
+   "tv": "On ESPN+, MSGB, Scripps Sports"
+  },
+  {
+   "opp": "Lightning",
+   "date": "2027-01-03T00:00Z",
+   "away": true,
+   "venue": "Benchmark International Arena, Tampa",
+   "k": "2027-01-03T00:00:00Z",
+   "tv": "On MSGB, The Spot - MTN"
+  },
+  {
+   "opp": "Bruins",
+   "date": "2027-01-06T00:30Z",
+   "away": true,
+   "venue": "TD Garden, Boston",
+   "k": "2027-01-06T00:30:00Z",
+   "tv": "On TNT, truTV"
+  }
+ ],
  "ticker": {
   "scores": [
    {
@@ -900,7 +956,7 @@
     "as": 3,
     "hs": 16,
     "state": "in",
-    "detail": "14:07 - 4th",
+    "detail": "13:40 - 4th",
     "k": "2026-12-27T21:05Z"
    },
    {
