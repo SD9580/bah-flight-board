@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27T07:22:05Z",
+ "updated": "2026-12-27T07:35:21Z",
  "source": "buffaloairport.com",
  "dep": [
   {
@@ -461,19 +461,19 @@
    "sched": "2026-12-27T18:55:00Z",
    "est": "2026-12-27T18:55:00Z",
    "cancelled": false
+  },
+  {
+   "type": "passenger",
+   "code": "WN",
+   "flight": "WN 216",
+   "city": "Chicago-Midway",
+   "gate": "18",
+   "sched": "2026-12-27T19:30:00Z",
+   "est": "2026-12-27T19:30:00Z",
+   "cancelled": false
   }
  ],
  "arr": [
-  {
-   "type": "passenger",
-   "code": "AA",
-   "flight": "AA 2429",
-   "city": "Charlotte",
-   "gate": "5",
-   "sched": "2026-12-27T05:14:00Z",
-   "est": "2026-12-27T05:26:00Z",
-   "cancelled": false
-  },
   {
    "type": "passenger",
    "code": "WN",
@@ -482,16 +482,6 @@
    "gate": "19",
    "sched": "2026-12-27T05:15:00Z",
    "est": "2026-12-27T06:17:00Z",
-   "cancelled": false
-  },
-  {
-   "type": "passenger",
-   "code": "WN",
-   "flight": "WN 4469",
-   "city": "Las Vegas",
-   "gate": "21",
-   "sched": "2026-12-27T05:25:00Z",
-   "est": "2026-12-27T05:10:00Z",
    "cancelled": false
   },
   {
@@ -763,6 +753,16 @@
    "sched": "2026-12-27T19:18:00Z",
    "est": "2026-12-27T19:17:00Z",
    "cancelled": false
+  },
+  {
+   "type": "passenger",
+   "code": "WN",
+   "flight": "WN 2381",
+   "city": "Dallas",
+   "gate": "16",
+   "sched": "2026-12-27T19:25:00Z",
+   "est": "2026-12-27T19:25:00Z",
+   "cancelled": false
   }
  ],
  "trains": [
@@ -791,9 +791,9 @@
    "live": true,
    "state": "enroute",
    "arr": "2026-12-27T13:53:00Z",
-   "miles": 310.8,
+   "miles": 297.33,
    "mph": 77.5,
-   "posAt": "2026-12-27T07:17:09Z"
+   "posAt": "2026-12-27T07:27:39Z"
   },
   {
    "no": "64",
