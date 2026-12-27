@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27T10:42:33Z",
+ "updated": "2026-12-27T10:56:08Z",
  "source": "buffaloairport.com",
  "dep": [
   {
@@ -29,7 +29,7 @@
    "city": "Newark",
    "gate": "12",
    "sched": "2026-12-27T10:30:00Z",
-   "est": "2026-12-27T10:51:00Z",
+   "est": "2026-12-27T10:50:00Z",
    "cancelled": false
   },
   {
@@ -581,6 +581,16 @@
    "sched": "2026-12-27T22:40:00Z",
    "est": "2026-12-27T22:40:00Z",
    "cancelled": false
+  },
+  {
+   "type": "passenger",
+   "code": "DL",
+   "flight": "DL 4642",
+   "city": "Detroit",
+   "gate": "25",
+   "sched": "2026-12-27T22:52:00Z",
+   "est": "2026-12-27T22:52:00Z",
+   "cancelled": false
   }
  ],
  "arr": [
@@ -973,6 +983,26 @@
    "sched": "2026-12-27T22:37:00Z",
    "est": "2026-12-27T22:37:00Z",
    "cancelled": false
+  },
+  {
+   "type": "passenger",
+   "code": "WN",
+   "flight": "WN 988",
+   "city": "Denver",
+   "gate": "16",
+   "sched": "2026-12-27T22:45:00Z",
+   "est": "2026-12-27T22:45:00Z",
+   "cancelled": false
+  },
+  {
+   "type": "passenger",
+   "code": "DL",
+   "flight": "DL 2050",
+   "city": "Atlanta",
+   "gate": "25",
+   "sched": "2026-12-27T22:54:00Z",
+   "est": "2026-12-27T22:43:00Z",
+   "cancelled": false
   }
  ],
  "trains": [
@@ -995,9 +1025,9 @@
    "live": true,
    "state": "enroute",
    "arr": "2026-12-27T13:53:00Z",
-   "miles": 180.12,
-   "mph": 0.0,
-   "posAt": "2026-12-27T10:38:09Z"
+   "miles": 178.62,
+   "mph": 62.7,
+   "posAt": "2026-12-27T10:53:09Z"
   },
   {
    "no": "64",
