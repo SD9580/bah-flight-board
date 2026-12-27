@@ -1,17 +1,7 @@
 {
- "updated": "2026-12-27T23:09:44Z",
+ "updated": "2026-12-27T23:23:02Z",
  "source": "buffaloairport.com",
  "dep": [
-  {
-   "type": "passenger",
-   "code": "WN",
-   "flight": "WN 1472",
-   "city": "Dallas",
-   "gate": "16",
-   "sched": "2026-12-27T21:10:00Z",
-   "est": "2026-12-27T21:12:00Z",
-   "cancelled": false
-  },
   {
    "type": "passenger",
    "code": "WN",
@@ -109,7 +99,7 @@
    "city": "Tampa",
    "gate": "18",
    "sched": "2026-12-27T23:40:00Z",
-   "est": "2026-12-27T23:52:00Z",
+   "est": "2026-12-27T23:54:00Z",
    "cancelled": false
   },
   {
@@ -301,19 +291,29 @@
    "sched": "2026-12-28T11:05:00Z",
    "est": "2026-12-28T11:05:00Z",
    "cancelled": false
+  },
+  {
+   "type": "passenger",
+   "code": "AA",
+   "flight": "AA 4619",
+   "city": "New York-LGA",
+   "gate": "2",
+   "sched": "2026-12-28T11:12:00Z",
+   "est": "2026-12-28T11:12:00Z",
+   "cancelled": false
+  },
+  {
+   "type": "passenger",
+   "code": "DL",
+   "flight": "DL 2664",
+   "city": "Atlanta",
+   "gate": "22",
+   "sched": "2026-12-28T11:15:00Z",
+   "est": "2026-12-28T11:15:00Z",
+   "cancelled": false
   }
  ],
  "arr": [
-  {
-   "type": "passenger",
-   "code": "WN",
-   "flight": "WN 1158",
-   "city": "Tampa",
-   "gate": "18",
-   "sched": "2026-12-27T20:55:00Z",
-   "est": "2026-12-27T21:14:00Z",
-   "cancelled": false
-  },
   {
    "type": "passenger",
    "code": "UA",
@@ -401,7 +401,7 @@
    "city": "Phoenix",
    "gate": "18",
    "sched": "2026-12-27T23:00:00Z",
-   "est": "2026-12-27T23:12:00Z",
+   "est": "2026-12-27T23:11:00Z",
    "cancelled": false
   },
   {
@@ -411,7 +411,7 @@
    "city": "Philadelphia",
    "gate": "4",
    "sched": "2026-12-27T23:34:00Z",
-   "est": "2026-12-27T23:11:00Z",
+   "est": "2026-12-27T23:10:00Z",
    "cancelled": false
   },
   {
@@ -421,7 +421,7 @@
    "city": "Charlotte",
    "gate": "5",
    "sched": "2026-12-27T23:50:00Z",
-   "est": "2026-12-28T00:33:00Z",
+   "est": "2026-12-28T00:30:00Z",
    "cancelled": false
   },
   {
@@ -491,7 +491,7 @@
    "city": "DC-Reagan",
    "gate": "4",
    "sched": "2026-12-28T00:22:00Z",
-   "est": "2026-12-28T00:01:00Z",
+   "est": "2026-12-27T23:59:00Z",
    "cancelled": false
   },
   {
@@ -531,7 +531,7 @@
    "city": "Chicago-Midway",
    "gate": "16",
    "sched": "2026-12-28T02:35:00Z",
-   "est": "2026-12-28T02:51:00Z",
+   "est": "2026-12-28T02:38:00Z",
    "cancelled": false
   },
   {
@@ -551,7 +551,7 @@
    "city": "Las Vegas",
    "gate": "18",
    "sched": "2026-12-28T03:00:00Z",
-   "est": "2026-12-28T03:00:00Z",
+   "est": "2026-12-28T02:59:00Z",
    "cancelled": false
   },
   {
@@ -581,7 +581,7 @@
    "city": "Tampa",
    "gate": "19",
    "sched": "2026-12-28T03:35:00Z",
-   "est": "2026-12-28T04:35:00Z",
+   "est": "2026-12-28T04:33:00Z",
    "cancelled": false
   },
   {
@@ -711,7 +711,7 @@
    "city": "Orlando",
    "gate": "9",
    "sched": "2026-12-28T04:56:00Z",
-   "est": "2026-12-28T04:56:00Z",
+   "est": "2026-12-28T04:40:00Z",
    "cancelled": false
   },
   {
@@ -735,9 +735,9 @@
    "live": true,
    "state": "enroute",
    "arr": "2026-12-27T23:44:00Z",
-   "miles": 26.22,
-   "mph": 77.2,
-   "posAt": "2026-12-27T23:17:10Z"
+   "miles": 22.33,
+   "mph": 77.5,
+   "posAt": "2026-12-27T23:20:10Z"
   },
   {
    "no": "283",
@@ -748,9 +748,9 @@
    "live": true,
    "state": "enroute",
    "arr": "2026-12-28T02:21:00Z",
-   "miles": 174.21,
-   "mph": 72.2,
-   "posAt": "2026-12-27T23:17:10Z"
+   "miles": 172.12,
+   "mph": 78.2,
+   "posAt": "2026-12-27T23:20:10Z"
   },
   {
    "no": "49",
@@ -763,7 +763,7 @@
    "arr": "2026-12-28T05:29:00Z",
    "miles": 253.45,
    "mph": 0.0,
-   "posAt": "2026-12-27T23:17:10Z"
+   "posAt": "2026-12-27T23:20:10Z"
   },
   {
    "no": "280",
@@ -909,7 +909,7 @@
     "as": 6,
     "hs": 13,
     "state": "in",
-    "detail": "2:08 - 3rd",
+    "detail": "1:11 - 3rd",
     "k": "2026-12-27T21:25Z"
    },
    {
@@ -1054,12 +1054,12 @@
   "alerts": [],
   "newsSource": "PBS NewsHour"
  },
+ "sabresScores": [],
  "weather": {
   "temp": 39,
   "desc": "Cloudy",
   "at": "2026-12-27T22:30:00Z",
   "wind": "NE 10 mph",
   "feels": 32
- },
- "sabresScores": []
+ }
 }
