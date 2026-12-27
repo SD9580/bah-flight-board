@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27T06:28:56Z",
+ "updated": "2026-12-27T06:42:14Z",
  "source": "buffaloairport.com",
  "dep": [
   {
@@ -431,19 +431,29 @@
    "sched": "2026-12-27T17:40:00Z",
    "est": "2026-12-27T17:40:00Z",
    "cancelled": false
-  }
- ],
- "arr": [
+  },
   {
    "type": "passenger",
    "code": "B6",
-   "flight": "B6 634",
-   "city": "San Juan",
+   "flight": "B6 2049",
+   "city": "Fort Myers",
    "gate": "11",
-   "sched": "2026-12-27T02:47:00Z",
-   "est": "2026-12-27T04:41:00Z",
+   "sched": "2026-12-27T18:30:00Z",
+   "est": "2026-12-27T18:30:00Z",
    "cancelled": false
   },
+  {
+   "type": "passenger",
+   "code": "UA",
+   "flight": "UA 4735",
+   "city": "Chicago-O'Hare",
+   "gate": "",
+   "sched": "2026-12-27T18:38:00Z",
+   "est": "2026-12-27T18:38:00Z",
+   "cancelled": false
+  }
+ ],
+ "arr": [
   {
    "type": "passenger",
    "code": "B6",
@@ -801,9 +811,9 @@
    "live": true,
    "state": "enroute",
    "arr": "2026-12-27T13:53:00Z",
-   "miles": 351.5,
-   "mph": 78.4,
-   "posAt": "2026-12-27T06:26:09Z"
+   "miles": 338.51,
+   "mph": 15.4,
+   "posAt": "2026-12-27T06:41:09Z"
   },
   {
    "no": "64",
