@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27T07:08:47Z",
+ "updated": "2026-12-27T07:22:05Z",
  "source": "buffaloairport.com",
  "dep": [
   {
@@ -743,6 +743,26 @@
    "sched": "2026-12-27T18:55:00Z",
    "est": "2026-12-27T18:55:00Z",
    "cancelled": false
+  },
+  {
+   "type": "passenger",
+   "code": "UA",
+   "flight": "UA 4335",
+   "city": "DC-Dulles",
+   "gate": "",
+   "sched": "2026-12-27T19:15:00Z",
+   "est": "2026-12-27T19:15:00Z",
+   "cancelled": false
+  },
+  {
+   "type": "passenger",
+   "code": "DL",
+   "flight": "DL 5666",
+   "city": "New York-JFK",
+   "gate": "23",
+   "sched": "2026-12-27T19:18:00Z",
+   "est": "2026-12-27T19:17:00Z",
+   "cancelled": false
   }
  ],
  "trains": [
@@ -771,9 +791,9 @@
    "live": true,
    "state": "enroute",
    "arr": "2026-12-27T13:53:00Z",
-   "miles": 320.07,
-   "mph": 78.7,
-   "posAt": "2026-12-27T07:05:09Z"
+   "miles": 310.8,
+   "mph": 77.5,
+   "posAt": "2026-12-27T07:17:09Z"
   },
   {
    "no": "64",
