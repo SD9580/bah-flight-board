@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28T15:51:11Z",
+ "updated": "2026-12-28T16:04:42Z",
  "source": "buffaloairport.com",
  "dep": [
   {
@@ -20,16 +20,6 @@
    "gate": "20",
    "sched": "2026-12-28T11:00:00Z",
    "est": "2026-12-28T14:41:00Z",
-   "cancelled": false
-  },
-  {
-   "type": "passenger",
-   "code": "B6",
-   "flight": "B6 216",
-   "city": "Boston",
-   "gate": "7",
-   "sched": "2026-12-28T14:00:00Z",
-   "est": "2026-12-28T13:52:00Z",
    "cancelled": false
   },
   {
@@ -279,7 +269,7 @@
    "city": "Baltimore",
    "gate": "16",
    "sched": "2026-12-28T20:05:00Z",
-   "est": "2026-12-28T20:16:00Z",
+   "est": "2026-12-28T20:15:00Z",
    "cancelled": false
   },
   {
@@ -339,7 +329,7 @@
    "city": "Nashville",
    "gate": "18",
    "sched": "2026-12-28T21:30:00Z",
-   "est": "2026-12-28T21:32:00Z",
+   "est": "2026-12-28T21:30:00Z",
    "cancelled": false
   },
   {
@@ -526,16 +516,6 @@
  "arr": [
   {
    "type": "passenger",
-   "code": "F9",
-   "flight": "F9 1244",
-   "city": "Tampa",
-   "gate": "3",
-   "sched": "2026-12-28T13:52:00Z",
-   "est": "2026-12-28T13:46:00Z",
-   "cancelled": false
-  },
-  {
-   "type": "passenger",
    "code": "UA",
    "flight": "UA 4633",
    "city": "Chicago-O'Hare",
@@ -641,7 +621,7 @@
    "city": "Boston",
    "gate": "8",
    "sched": "2026-12-28T16:15:00Z",
-   "est": "2026-12-28T15:57:00Z",
+   "est": "2026-12-28T15:55:00Z",
    "cancelled": false
   },
   {
@@ -651,7 +631,7 @@
    "city": "New York-LGA",
    "gate": "6",
    "sched": "2026-12-28T16:26:00Z",
-   "est": "2026-12-28T15:50:00Z",
+   "est": "2026-12-28T16:00:00Z",
    "cancelled": false
   },
   {
@@ -661,7 +641,7 @@
    "city": "Detroit",
    "gate": "25",
    "sched": "2026-12-28T16:27:00Z",
-   "est": "2026-12-28T16:02:00Z",
+   "est": "2026-12-28T16:10:00Z",
    "cancelled": false
   },
   {
@@ -671,7 +651,7 @@
    "city": "New York-LGA",
    "gate": "23",
    "sched": "2026-12-28T16:33:00Z",
-   "est": "2026-12-28T15:54:00Z",
+   "est": "2026-12-28T15:52:00Z",
    "cancelled": false
   },
   {
@@ -771,7 +751,7 @@
    "city": "Dallas",
    "gate": "16",
    "sched": "2026-12-28T19:25:00Z",
-   "est": "2026-12-28T19:36:00Z",
+   "est": "2026-12-28T19:35:00Z",
    "cancelled": false
   },
   {
@@ -821,7 +801,7 @@
    "city": "Tampa",
    "gate": "18",
    "sched": "2026-12-28T20:55:00Z",
-   "est": "2026-12-28T20:57:00Z",
+   "est": "2026-12-28T20:43:00Z",
    "cancelled": false
   },
   {
@@ -861,7 +841,7 @@
    "city": "Detroit",
    "gate": "25",
    "sched": "2026-12-28T22:12:00Z",
-   "est": "2026-12-28T21:57:00Z",
+   "est": "2026-12-28T22:12:00Z",
    "cancelled": false
   },
   {
@@ -1135,9 +1115,9 @@
    "live": true,
    "state": "enroute",
    "arr": "2026-12-28T17:36:00Z",
-   "miles": 21.99,
+   "miles": 21.72,
    "mph": 0.0,
-   "posAt": "2026-12-28T15:36:10Z"
+   "posAt": "2026-12-28T16:02:10Z"
   },
   {
    "no": "63",
@@ -1148,9 +1128,9 @@
    "live": true,
    "state": "enroute",
    "arr": "2026-12-28T20:19:00Z",
-   "miles": 235.39,
-   "mph": 46.7,
-   "posAt": "2026-12-28T15:47:10Z"
+   "miles": 226.71,
+   "mph": 38.7,
+   "posAt": "2026-12-28T16:02:11Z"
   },
   {
    "no": "281",
@@ -1161,9 +1141,9 @@
    "live": true,
    "state": "enroute",
    "arr": "2026-12-28T23:34:00Z",
-   "miles": 280.96,
-   "mph": 75.5,
-   "posAt": "2026-12-28T15:47:11Z"
+   "miles": 275.38,
+   "mph": 0.0,
+   "posAt": "2026-12-28T16:02:10Z"
   },
   {
    "no": "283",
@@ -1480,6 +1460,7 @@
    }
   ],
   "news": [
+   "Here's why experts say the U.S. attack on Cuba violates international law",
    "Revelers flood Miami's Little Havana neighborhood to celebrate U.S. strikes on Cuba",
    "A timeline of U.S.-Cuba tensions from revolution to Trump's energy blockade",
    "Trump says U.S. has launched strikes on Cuba after months of rising tensions",
@@ -1488,8 +1469,7 @@
    "Trump targets Somali remittances in new national security move",
    "Israel's Eisenkot vows a 'firm hand' after violent protests, and other Middle East news",
    "The number of confirmed Ebola cases in Congo tops 14,000, government says",
-   "Powerful nor'easter poised to strike 14-state region to start year's final week",
-   "2026 in environment and climate"
+   "Powerful nor'easter poised to strike 14-state region to start year's final week"
   ],
   "alerts": [],
   "newsSource": "PBS NewsHour"
@@ -1498,8 +1478,6 @@
  "weather": {
   "temp": 37,
   "desc": "Cloudy",
-  "at": "2026-12-28T15:35:00Z",
-  "wind": "N 13 mph",
-  "feels": 29
+  "at": "2026-12-28T15:40:00Z"
  }
 }
