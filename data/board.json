@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28T02:03:23Z",
+ "updated": "2026-12-28T02:16:43Z",
  "source": "buffaloairport.com",
  "dep": [
   {
@@ -170,7 +170,7 @@
    "gate": "7",
    "sched": "2026-12-28T11:00:00Z",
    "est": "2026-12-28T11:00:00Z",
-   "cancelled": false
+   "cancelled": true
   },
   {
    "type": "passenger",
@@ -346,16 +346,6 @@
  "arr": [
   {
    "type": "passenger",
-   "code": "F9",
-   "flight": "F9 1692",
-   "city": "Orlando",
-   "gate": "3",
-   "sched": "2026-12-27T22:25:00Z",
-   "est": "2026-12-28T00:04:00Z",
-   "cancelled": false
-  },
-  {
-   "type": "passenger",
    "code": "AA",
    "flight": "AA 799",
    "city": "Charlotte",
@@ -372,36 +362,6 @@
    "gate": "15",
    "sched": "2026-12-27T23:50:00Z",
    "est": "2026-12-28T00:47:00Z",
-   "cancelled": false
-  },
-  {
-   "type": "passenger",
-   "code": "UA",
-   "flight": "UA 4823",
-   "city": "DC-Dulles",
-   "gate": "12",
-   "sched": "2026-12-28T00:05:00Z",
-   "est": "2026-12-27T23:46:00Z",
-   "cancelled": false
-  },
-  {
-   "type": "passenger",
-   "code": "AA",
-   "flight": "AA 6308",
-   "city": "Chicago-O'Hare",
-   "gate": "6",
-   "sched": "2026-12-28T00:12:00Z",
-   "est": "2026-12-27T23:58:00Z",
-   "cancelled": false
-  },
-  {
-   "type": "passenger",
-   "code": "B6",
-   "flight": "B6 415",
-   "city": "Boston",
-   "gate": "7",
-   "sched": "2026-12-28T00:12:00Z",
-   "est": "2026-12-27T23:54:00Z",
    "cancelled": false
   },
   {
@@ -441,7 +401,7 @@
    "city": "Fort Lauderdale",
    "gate": "11",
    "sched": "2026-12-28T01:43:00Z",
-   "est": "2026-12-28T01:57:00Z",
+   "est": "2026-12-28T02:07:00Z",
    "cancelled": false
   },
   {
@@ -461,7 +421,7 @@
    "city": "Chicago-Midway",
    "gate": "16",
    "sched": "2026-12-28T02:35:00Z",
-   "est": "2026-12-28T02:59:00Z",
+   "est": "2026-12-28T03:02:00Z",
    "cancelled": false
   },
   {
@@ -471,7 +431,7 @@
    "city": "Boston",
    "gate": "1",
    "sched": "2026-12-28T02:58:00Z",
-   "est": "2026-12-28T02:39:00Z",
+   "est": "2026-12-28T02:40:00Z",
    "cancelled": false
   },
   {
@@ -501,7 +461,7 @@
    "city": "New York-LGA",
    "gate": "20",
    "sched": "2026-12-28T03:33:00Z",
-   "est": "2026-12-28T02:54:00Z",
+   "est": "2026-12-28T02:53:00Z",
    "cancelled": false
   },
   {
@@ -511,7 +471,7 @@
    "city": "Tampa",
    "gate": "19",
    "sched": "2026-12-28T03:35:00Z",
-   "est": "2026-12-28T04:11:00Z",
+   "est": "2026-12-28T04:17:00Z",
    "cancelled": false
   },
   {
@@ -551,7 +511,7 @@
    "city": "Charlotte",
    "gate": "5",
    "sched": "2026-12-28T04:06:00Z",
-   "est": "2026-12-28T04:25:00Z",
+   "est": "2026-12-28T04:48:00Z",
    "cancelled": false
   },
   {
@@ -571,7 +531,7 @@
    "city": "New York-JFK",
    "gate": "25",
    "sched": "2026-12-28T04:10:00Z",
-   "est": "2026-12-28T03:46:00Z",
+   "est": "2026-12-28T03:28:00Z",
    "cancelled": false
   },
   {
@@ -621,7 +581,7 @@
    "city": "Orlando",
    "gate": "15",
    "sched": "2026-12-28T04:55:00Z",
-   "est": "2026-12-28T04:40:00Z",
+   "est": "2026-12-28T04:37:00Z",
    "cancelled": false
   },
   {
@@ -641,7 +601,7 @@
    "city": "Orlando",
    "gate": "9",
    "sched": "2026-12-28T04:56:00Z",
-   "est": "2026-12-28T04:40:00Z",
+   "est": "2026-12-28T05:57:00Z",
    "cancelled": false
   },
   {
@@ -901,7 +861,7 @@
     "as": 14,
     "hs": 3,
     "state": "in",
-    "detail": "14:48 - 2nd",
+    "detail": "14:08 - 2nd",
     "k": "2026-12-28T01:20Z"
    },
    {
@@ -1059,7 +1019,7 @@
  "weather": {
   "temp": 36,
   "desc": "Clear",
-  "at": "2026-12-28T01:30:00Z",
+  "at": "2026-12-28T01:50:00Z",
   "wind": "NE 9 mph",
   "feels": 29
  }
