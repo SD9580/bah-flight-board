@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28T10:30:42Z",
+ "updated": "2026-12-28T10:44:04Z",
  "source": "buffaloairport.com",
  "dep": [
   {
@@ -571,6 +571,26 @@
    "sched": "2026-12-28T21:47:00Z",
    "est": "2026-12-28T21:47:00Z",
    "cancelled": false
+  },
+  {
+   "type": "passenger",
+   "code": "UA",
+   "flight": "UA 4683",
+   "city": "Chicago-O'Hare",
+   "gate": "12",
+   "sched": "2026-12-28T22:35:00Z",
+   "est": "2026-12-28T22:35:00Z",
+   "cancelled": false
+  },
+  {
+   "type": "passenger",
+   "code": "WN",
+   "flight": "WN 1481",
+   "city": "Baltimore",
+   "gate": "15",
+   "sched": "2026-12-28T22:40:00Z",
+   "est": "2026-12-28T22:40:00Z",
+   "cancelled": false
   }
  ],
  "arr": [
@@ -661,7 +681,7 @@
    "city": "Fort Lauderdale",
    "gate": "7",
    "sched": "2026-12-28T15:09:00Z",
-   "est": "2026-12-28T15:09:00Z",
+   "est": "2026-12-28T15:07:00Z",
    "cancelled": false
   },
   {
@@ -963,6 +983,16 @@
    "sched": "2026-12-28T22:19:00Z",
    "est": "2026-12-28T22:04:00Z",
    "cancelled": false
+  },
+  {
+   "type": "passenger",
+   "code": "AA",
+   "flight": "AA 4474",
+   "city": "New York-LGA",
+   "gate": "",
+   "sched": "2026-12-28T22:37:00Z",
+   "est": "2026-12-28T22:37:00Z",
+   "cancelled": false
   }
  ],
  "trains": [
@@ -983,9 +1013,9 @@
    "live": true,
    "state": "enroute",
    "arr": "2026-12-28T13:53:00Z",
-   "miles": 181.37,
-   "mph": 27.6,
-   "posAt": "2026-12-28T10:29:09Z"
+   "miles": 180.13,
+   "mph": 0.1,
+   "posAt": "2026-12-28T10:41:09Z"
   },
   {
    "no": "64",
