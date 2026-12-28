@@ -1,17 +1,7 @@
 {
- "updated": "2026-12-28T12:03:50Z",
+ "updated": "2026-12-28T12:17:11Z",
  "source": "buffaloairport.com",
  "dep": [
-  {
-   "type": "passenger",
-   "code": "WN",
-   "flight": "WN 852",
-   "city": "Tampa",
-   "gate": "21",
-   "sched": "2026-12-28T10:05:00Z",
-   "est": "2026-12-28T10:07:00Z",
-   "cancelled": false
-  },
   {
    "type": "passenger",
    "code": "UA",
@@ -671,7 +661,7 @@
    "city": "Los Angeles",
    "gate": "7",
    "sched": "2026-12-28T12:25:00Z",
-   "est": "2026-12-28T12:02:00Z",
+   "est": "2026-12-28T12:08:00Z",
    "cancelled": false
   },
   {
@@ -681,7 +671,7 @@
    "city": "Baltimore",
    "gate": "16",
    "sched": "2026-12-28T12:55:00Z",
-   "est": "2026-12-28T12:32:00Z",
+   "est": "2026-12-28T12:37:00Z",
    "cancelled": false
   },
   {
@@ -751,7 +741,7 @@
    "city": "Fort Lauderdale",
    "gate": "7",
    "sched": "2026-12-28T15:09:00Z",
-   "est": "2026-12-28T15:07:00Z",
+   "est": "2026-12-28T15:06:00Z",
    "cancelled": false
   },
   {
@@ -781,7 +771,7 @@
    "city": "Orlando",
    "gate": "19",
    "sched": "2026-12-28T15:55:00Z",
-   "est": "2026-12-28T16:23:00Z",
+   "est": "2026-12-28T15:59:00Z",
    "cancelled": false
   },
   {
@@ -811,7 +801,7 @@
    "city": "Boston",
    "gate": "8",
    "sched": "2026-12-28T16:15:00Z",
-   "est": "2026-12-28T16:15:00Z",
+   "est": "2026-12-28T16:11:00Z",
    "cancelled": false
   },
   {
@@ -1133,6 +1123,36 @@
    "sched": "2026-12-28T23:58:00Z",
    "est": "2026-12-28T23:58:00Z",
    "cancelled": false
+  },
+  {
+   "type": "passenger",
+   "code": "UA",
+   "flight": "UA 4823",
+   "city": "DC-Dulles",
+   "gate": "12",
+   "sched": "2026-12-29T00:05:00Z",
+   "est": "2026-12-29T00:05:00Z",
+   "cancelled": false
+  },
+  {
+   "type": "passenger",
+   "code": "AA",
+   "flight": "AA 6308",
+   "city": "Chicago-O'Hare",
+   "gate": "",
+   "sched": "2026-12-29T00:12:00Z",
+   "est": "2026-12-29T00:12:00Z",
+   "cancelled": false
+  },
+  {
+   "type": "passenger",
+   "code": "B6",
+   "flight": "B6 415",
+   "city": "Boston",
+   "gate": "7",
+   "sched": "2026-12-29T00:12:00Z",
+   "est": "2026-12-29T00:12:00Z",
+   "cancelled": true
   }
  ],
  "trains": [
@@ -1145,9 +1165,9 @@
    "live": true,
    "state": "enroute",
    "arr": "2026-12-28T12:39:00Z",
-   "miles": 10.52,
-   "mph": 40.0,
-   "posAt": "2026-12-28T12:11:19Z"
+   "miles": 9.39,
+   "mph": 47.6,
+   "posAt": "2026-12-28T12:14:10Z"
   },
   {
    "no": "48",
@@ -1158,9 +1178,9 @@
    "live": true,
    "state": "enroute",
    "arr": "2026-12-28T13:53:00Z",
-   "miles": 88.88,
-   "mph": 58.3,
-   "posAt": "2026-12-28T12:11:19Z"
+   "miles": 87.83,
+   "mph": 0.1,
+   "posAt": "2026-12-28T12:14:10Z"
   },
   {
    "no": "64",
