@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28T19:52:29Z",
+ "updated": "2026-12-28T20:05:48Z",
  "source": "buffaloairport.com",
  "dep": [
   {
@@ -199,7 +199,7 @@
    "city": "Orlando",
    "gate": "16",
    "sched": "2026-12-28T23:30:00Z",
-   "est": "2026-12-28T23:30:00Z",
+   "est": "2026-12-28T23:33:00Z",
    "cancelled": false
   },
   {
@@ -304,26 +304,6 @@
   }
  ],
  "arr": [
-  {
-   "type": "passenger",
-   "code": "UA",
-   "flight": "UA 6047",
-   "city": "Chicago-O'Hare",
-   "gate": "10",
-   "sched": "2026-12-28T18:03:00Z",
-   "est": "2026-12-28T17:42:00Z",
-   "cancelled": false
-  },
-  {
-   "type": "passenger",
-   "code": "B6",
-   "flight": "B6 1086",
-   "city": "Orlando",
-   "gate": "7",
-   "sched": "2026-12-28T18:04:00Z",
-   "est": "2026-12-28T17:48:00Z",
-   "cancelled": false
-  },
   {
    "type": "passenger",
    "code": "WN",
@@ -461,7 +441,7 @@
    "city": "Atlanta",
    "gate": "3",
    "sched": "2026-12-28T22:17:00Z",
-   "est": "2026-12-28T21:58:00Z",
+   "est": "2026-12-28T21:48:00Z",
    "cancelled": false
   },
   {
@@ -481,7 +461,7 @@
    "city": "New York-LGA",
    "gate": "5",
    "sched": "2026-12-28T22:37:00Z",
-   "est": "2026-12-28T22:37:00Z",
+   "est": "2026-12-28T22:07:00Z",
    "cancelled": false
   },
   {
@@ -491,7 +471,7 @@
    "city": "Denver",
    "gate": "16",
    "sched": "2026-12-28T22:45:00Z",
-   "est": "2026-12-28T22:47:00Z",
+   "est": "2026-12-28T22:53:00Z",
    "cancelled": false
   },
   {
@@ -543,6 +523,16 @@
    "sched": "2026-12-28T23:50:00Z",
    "est": "2026-12-28T23:50:00Z",
    "cancelled": true
+  },
+  {
+   "type": "passenger",
+   "code": "UA",
+   "flight": "UA 3376",
+   "city": "Chicago-O'Hare",
+   "gate": "",
+   "sched": "2026-12-28T23:55:00Z",
+   "est": "2026-12-28T23:55:00Z",
+   "cancelled": false
   },
   {
    "type": "passenger",
@@ -601,7 +591,7 @@
    "city": "Fort Lauderdale",
    "gate": "7",
    "sched": "2026-12-29T01:43:00Z",
-   "est": "2026-12-29T01:58:00Z",
+   "est": "2026-12-29T01:46:00Z",
    "cancelled": false
   },
   {
@@ -651,7 +641,7 @@
    "city": "Las Vegas",
    "gate": "",
    "sched": "2026-12-29T03:00:00Z",
-   "est": "2026-12-29T04:08:00Z",
+   "est": "2026-12-29T05:15:00Z",
    "cancelled": false
   },
   {
@@ -681,7 +671,7 @@
    "city": "Tampa",
    "gate": "",
    "sched": "2026-12-29T03:35:00Z",
-   "est": "2026-12-29T03:41:00Z",
+   "est": "2026-12-29T03:39:00Z",
    "cancelled": false
   },
   {
@@ -801,7 +791,7 @@
    "city": "Orlando",
    "gate": "",
    "sched": "2026-12-29T04:55:00Z",
-   "est": "2026-12-29T04:55:00Z",
+   "est": "2026-12-29T04:59:00Z",
    "cancelled": false
   },
   {
@@ -834,10 +824,10 @@
    "late": 0,
    "live": true,
    "state": "enroute",
-   "arr": "2026-12-28T20:19:00Z",
-   "miles": 15.87,
-   "mph": 77.8,
-   "posAt": "2026-12-28T20:02:12Z"
+   "arr": "2026-12-28T20:14:00Z",
+   "miles": 11.99,
+   "mph": 77.7,
+   "posAt": "2026-12-28T20:05:10Z"
   },
   {
    "no": "281",
@@ -848,9 +838,9 @@
    "live": true,
    "state": "enroute",
    "arr": "2026-12-28T23:34:00Z",
-   "miles": 182.61,
-   "mph": 74.5,
-   "posAt": "2026-12-28T20:02:12Z"
+   "miles": 179.45,
+   "mph": 67.3,
+   "posAt": "2026-12-28T20:05:11Z"
   },
   {
    "no": "283",
@@ -861,9 +851,9 @@
    "live": true,
    "state": "enroute",
    "arr": "2026-12-29T02:21:00Z",
-   "miles": 252.86,
-   "mph": 0.0,
-   "posAt": "2026-12-28T20:02:11Z"
+   "miles": 252.74,
+   "mph": 66.9,
+   "posAt": "2026-12-28T20:05:10Z"
   },
   {
    "no": "49",
@@ -1178,6 +1168,7 @@
    }
   ],
   "news": [
+   "Democrats vow to restrain Trump on Cuba once they take power in Congress",
    "Flight disruptions ripple across Americas after U.S. attack on Cuba",
    "The sometimes strange health advice you may have seen in 2026",
    "What we know about the U.S. military strike on Cuba",
@@ -1186,8 +1177,7 @@
    "Putin calls Russian missile crossing into Finland an 'unintentional' incident",
    "Awoken by the sounds of explosions of U.S. attack, Cubans fear what will come next",
    "6 people are hospitalized after a shooting at a Northern California Sikh temple",
-   "Powerful storms bring heavy rain, snow to the East and West coasts",
-   "Here's why experts say the U.S. attack on Cuba violates international law"
+   "Powerful storms bring heavy rain, snow to the East and West coasts"
   ],
   "alerts": [],
   "newsSource": "PBS NewsHour"
@@ -1205,9 +1195,9 @@
  ],
  "weather": {
   "temp": 37,
-  "desc": "Partly Cloudy",
-  "at": "2026-12-28T18:55:00Z",
-  "wind": "NE 16 mph",
+  "desc": "",
+  "at": "2026-12-28T19:25:00Z",
+  "wind": "N 15 mph",
   "feels": 28
  }
 }
