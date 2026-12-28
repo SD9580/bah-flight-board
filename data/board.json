@@ -960,8 +960,8 @@
     "home": "LV",
     "as": 10,
     "hs": 16,
-    "state": "in",
-    "detail": "1:20 - 4th",
+    "state": "post",
+    "detail": "Final",
     "k": "2026-12-27T21:05Z"
    },
    {
@@ -970,7 +970,7 @@
     "as": 9,
     "hs": 20,
     "state": "in",
-    "detail": "3:40 - 4th",
+    "detail": "3:32 - 4th",
     "k": "2026-12-27T21:25Z"
    },
    {
