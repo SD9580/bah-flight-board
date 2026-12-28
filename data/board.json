@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28T23:25:59Z",
+ "updated": "2026-12-28T23:39:17Z",
  "source": "buffaloairport.com",
  "dep": [
   {
@@ -10,16 +10,6 @@
    "gate": "4",
    "sched": "2026-12-28T20:20:00Z",
    "est": "2026-12-28T22:36:00Z",
-   "cancelled": false
-  },
-  {
-   "type": "passenger",
-   "code": "WN",
-   "flight": "WN 1472",
-   "city": "Dallas",
-   "gate": "16",
-   "sched": "2026-12-28T21:10:00Z",
-   "est": "2026-12-28T21:27:00Z",
    "cancelled": false
   },
   {
@@ -341,6 +331,16 @@
    "sched": "2026-12-29T11:25:00Z",
    "est": "2026-12-29T11:25:00Z",
    "cancelled": false
+  },
+  {
+   "type": "passenger",
+   "code": "UA",
+   "flight": "UA 4681",
+   "city": "Chicago-O'Hare",
+   "gate": "10",
+   "sched": "2026-12-29T11:30:00Z",
+   "est": "2026-12-29T11:30:00Z",
+   "cancelled": false
   }
  ],
  "arr": [
@@ -351,7 +351,7 @@
    "city": "Newark",
    "gate": "10",
    "sched": "2026-12-28T21:04:00Z",
-   "est": "2026-12-29T00:59:00Z",
+   "est": "2026-12-29T00:45:00Z",
    "cancelled": false
   },
   {
@@ -461,7 +461,7 @@
    "city": "Charlotte",
    "gate": "5",
    "sched": "2026-12-28T23:50:00Z",
-   "est": "2026-12-28T23:39:00Z",
+   "est": "2026-12-28T23:33:00Z",
    "cancelled": false
   },
   {
@@ -481,8 +481,8 @@
    "city": "Chicago-O'Hare",
    "gate": "",
    "sched": "2026-12-28T23:55:00Z",
-   "est": "2026-12-29T01:40:00Z",
-   "cancelled": false
+   "est": "2026-12-28T23:55:00Z",
+   "cancelled": true
   },
   {
    "type": "passenger",
@@ -501,7 +501,7 @@
    "city": "DC-Dulles",
    "gate": "12",
    "sched": "2026-12-29T00:05:00Z",
-   "est": "2026-12-29T00:30:00Z",
+   "est": "2026-12-29T01:20:00Z",
    "cancelled": false
   },
   {
@@ -511,7 +511,7 @@
    "city": "Chicago-O'Hare",
    "gate": "4",
    "sched": "2026-12-29T00:12:00Z",
-   "est": "2026-12-28T23:49:00Z",
+   "est": "2026-12-28T23:53:00Z",
    "cancelled": false
   },
   {
@@ -531,7 +531,7 @@
    "city": "DC-Reagan",
    "gate": "6",
    "sched": "2026-12-29T00:22:00Z",
-   "est": "2026-12-29T00:00:00Z",
+   "est": "2026-12-29T00:03:00Z",
    "cancelled": false
   },
   {
@@ -621,7 +621,7 @@
    "city": "Tampa",
    "gate": "16",
    "sched": "2026-12-29T03:35:00Z",
-   "est": "2026-12-29T03:53:00Z",
+   "est": "2026-12-29T03:30:00Z",
    "cancelled": false
   },
   {
@@ -637,21 +637,21 @@
   {
    "type": "passenger",
    "code": "AA",
-   "flight": "AA 2401",
-   "city": "Dallas/Ft Worth",
-   "gate": "6",
-   "sched": "2026-12-29T03:47:00Z",
-   "est": "2026-12-29T04:31:00Z",
-   "cancelled": false
-  },
-  {
-   "type": "passenger",
-   "code": "AA",
    "flight": "AA 5298",
    "city": "Philadelphia",
    "gate": "2A",
    "sched": "2026-12-29T03:47:00Z",
    "est": "2026-12-29T03:47:00Z",
+   "cancelled": false
+  },
+  {
+   "type": "passenger",
+   "code": "AA",
+   "flight": "AA 2401",
+   "city": "Dallas/Ft Worth",
+   "gate": "6",
+   "sched": "2026-12-29T03:47:00Z",
+   "est": "2026-12-29T04:31:00Z",
    "cancelled": false
   },
   {
@@ -771,13 +771,13 @@
    "name": "Empire Service",
    "to": "Niagara Falls",
    "sched": "2026-12-28T23:34:00Z",
-   "late": 10,
+   "late": 7,
    "live": true,
    "state": "enroute",
-   "arr": "2026-12-28T23:44:00Z",
-   "miles": 5.5,
-   "mph": 78.1,
-   "posAt": "2026-12-28T23:35:12Z"
+   "arr": "2026-12-28T23:41:00Z",
+   "miles": 1.95,
+   "mph": 43.9,
+   "posAt": "2026-12-28T23:38:11Z"
   },
   {
    "no": "283",
@@ -788,9 +788,9 @@
    "live": true,
    "state": "enroute",
    "arr": "2026-12-29T02:26:00Z",
-   "miles": 165.25,
-   "mph": 40.8,
-   "posAt": "2026-12-28T23:35:12Z"
+   "miles": 164.27,
+   "mph": 61.1,
+   "posAt": "2026-12-28T23:36:11Z"
   },
   {
    "no": "49",
@@ -803,7 +803,7 @@
    "arr": "2026-12-29T05:29:00Z",
    "miles": 253.45,
    "mph": 0.1,
-   "posAt": "2026-12-28T23:35:10Z"
+   "posAt": "2026-12-28T23:38:10Z"
   },
   {
    "no": "280",
