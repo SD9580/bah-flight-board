@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28T22:06:06Z",
+ "updated": "2026-12-28T22:19:27Z",
  "source": "buffaloairport.com",
  "dep": [
   {
@@ -29,7 +29,7 @@
    "city": "Philadelphia",
    "gate": "4",
    "sched": "2026-12-28T20:20:00Z",
-   "est": "2026-12-28T22:02:00Z",
+   "est": "2026-12-28T22:12:00Z",
    "cancelled": false
   },
   {
@@ -286,16 +286,6 @@
  "arr": [
   {
    "type": "passenger",
-   "code": "UA",
-   "flight": "UA 4335",
-   "city": "DC-Dulles",
-   "gate": "12",
-   "sched": "2026-12-28T19:15:00Z",
-   "est": "2026-12-28T20:19:00Z",
-   "cancelled": false
-  },
-  {
-   "type": "passenger",
    "code": "AA",
    "flight": "AA 5866",
    "city": "Philadelphia",
@@ -381,7 +371,7 @@
    "city": "New York-LGA",
    "gate": "20",
    "sched": "2026-12-28T22:19:00Z",
-   "est": "2026-12-28T22:09:00Z",
+   "est": "2026-12-28T22:12:00Z",
    "cancelled": false
   },
   {
@@ -441,7 +431,7 @@
    "city": "Charlotte",
    "gate": "5",
    "sched": "2026-12-28T23:50:00Z",
-   "est": "2026-12-28T23:48:00Z",
+   "est": "2026-12-28T23:44:00Z",
    "cancelled": false
   },
   {
@@ -491,7 +481,7 @@
    "city": "Chicago-O'Hare",
    "gate": "4",
    "sched": "2026-12-29T00:12:00Z",
-   "est": "2026-12-29T00:02:00Z",
+   "est": "2026-12-28T23:57:00Z",
    "cancelled": false
   },
   {
@@ -601,7 +591,7 @@
    "city": "Tampa",
    "gate": "16",
    "sched": "2026-12-29T03:35:00Z",
-   "est": "2026-12-29T03:41:00Z",
+   "est": "2026-12-29T03:53:00Z",
    "cancelled": false
   },
   {
@@ -679,7 +669,7 @@
    "code": "B6",
    "flight": "B6 1602",
    "city": "New York-JFK",
-   "gate": "",
+   "gate": "8",
    "sched": "2026-12-29T04:47:00Z",
    "est": "2026-12-29T04:47:00Z",
    "cancelled": false
@@ -755,9 +745,9 @@
    "live": true,
    "state": "enroute",
    "arr": "2026-12-28T23:38:00Z",
-   "miles": 101.89,
-   "mph": 30.8,
-   "posAt": "2026-12-28T22:02:11Z"
+   "miles": 87.05,
+   "mph": 70.8,
+   "posAt": "2026-12-28T22:17:14Z"
   },
   {
    "no": "283",
@@ -768,9 +758,9 @@
    "live": true,
    "state": "enroute",
    "arr": "2026-12-29T02:21:00Z",
-   "miles": 234.4,
-   "mph": 44.9,
-   "posAt": "2026-12-28T22:02:10Z"
+   "miles": 225.79,
+   "mph": 52.5,
+   "posAt": "2026-12-28T22:17:14Z"
   },
   {
    "no": "49",
@@ -781,9 +771,9 @@
    "live": true,
    "state": "enroute",
    "arr": "2026-12-29T05:29:00Z",
-   "miles": 259.36,
-   "mph": 79.7,
-   "posAt": "2026-12-28T22:02:10Z"
+   "miles": 257.53,
+   "mph": 43.1,
+   "posAt": "2026-12-28T22:17:14Z"
   },
   {
    "no": "280",
@@ -1096,6 +1086,7 @@
    }
   ],
   "news": [
+   "Palestinian death toll from Israel-Hamas war has reached 75,000, Gaza's Health Ministry says",
    "A solar eclipse, a giant asteroid and rover moon landings: 2027 promises another big year in space",
    "Radomir Saicic wins Serbia's presidential election, early official tally confirms",
    "Democrats vow to restrain Trump on Cuba once they take power in Congress",
@@ -1104,8 +1095,7 @@
    "What we know about the U.S. military strike on Cuba",
    "AI guardrails and pet-custody disputes top list of new laws taking effect in states",
    "Russian strikes on Ukraine kill 4 and bring new blackouts ahead of 2nd planned ceasefire",
-   "Putin calls Russian missile crossing into Finland an 'unintentional' incident",
-   "Awoken by the sounds of explosions of U.S. attack, Cubans fear what will come next"
+   "Putin calls Russian missile crossing into Finland an 'unintentional' incident"
   ],
   "alerts": [],
   "newsSource": "PBS NewsHour"
@@ -1123,8 +1113,8 @@
  ],
  "weather": {
   "temp": 37,
-  "desc": "Cloudy",
-  "at": "2026-12-28T21:40:00Z",
+  "desc": "Mostly Cloudy",
+  "at": "2026-12-28T22:00:00Z",
   "wind": "N 11 mph",
   "feels": 30
  }
