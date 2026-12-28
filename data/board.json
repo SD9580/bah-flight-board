@@ -926,6 +926,15 @@
  "ticker": {
   "scores": [
    {
+    "away": "JAX",
+    "home": "DAL",
+    "as": 7,
+    "hs": 0,
+    "state": "in",
+    "detail": "10:24 - 1st",
+    "k": "2026-12-28T01:20Z"
+   },
+   {
     "away": "TB",
     "home": "ATL",
     "as": 26,
@@ -996,15 +1005,6 @@
     "state": "post",
     "detail": "Final",
     "k": "2026-12-27T21:25Z"
-   },
-   {
-    "away": "JAX",
-    "home": "DAL",
-    "as": 7,
-    "hs": 0,
-    "state": "in",
-    "detail": "11:59 - 1st",
-    "k": "2026-12-28T01:20Z"
    },
    {
     "away": "HOU",
