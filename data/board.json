@@ -661,13 +661,13 @@
    "name": "Empire Service",
    "to": "Niagara Falls",
    "sched": "2026-12-28T02:21:00Z",
-   "late": 24,
+   "late": 21,
    "live": true,
    "state": "enroute",
-   "arr": "2026-12-28T02:45:00Z",
-   "miles": 18.31,
-   "mph": 79.5,
-   "posAt": "2026-12-28T02:23:10Z"
+   "arr": "2026-12-28T02:42:00Z",
+   "miles": 14.37,
+   "mph": 78.8,
+   "posAt": "2026-12-28T02:26:10Z"
   },
   {
    "no": "49",
@@ -678,9 +678,9 @@
    "live": true,
    "state": "enroute",
    "arr": "2026-12-28T05:29:00Z",
-   "miles": 158.21,
-   "mph": 73.7,
-   "posAt": "2026-12-28T02:23:10Z"
+   "miles": 154.58,
+   "mph": 76.8,
+   "posAt": "2026-12-28T02:26:10Z"
   },
   {
    "no": "280",
@@ -867,9 +867,9 @@
     "away": "JAX",
     "home": "DAL",
     "as": 14,
-    "hs": 3,
+    "hs": 10,
     "state": "in",
-    "detail": "7:00 - 2nd",
+    "detail": "6:50 - 2nd",
     "k": "2026-12-28T01:20Z"
    },
    {
