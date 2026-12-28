@@ -1,17 +1,7 @@
 {
- "updated": "2026-12-28T20:32:24Z",
+ "updated": "2026-12-28T20:45:45Z",
  "source": "buffaloairport.com",
  "dep": [
-  {
-   "type": "passenger",
-   "code": "UA",
-   "flight": "UA 4735",
-   "city": "Chicago-O'Hare",
-   "gate": "10",
-   "sched": "2026-12-28T18:38:00Z",
-   "est": "2026-12-28T18:34:00Z",
-   "cancelled": false
-  },
   {
    "type": "passenger",
    "code": "B6",
@@ -39,7 +29,7 @@
    "city": "DC-Dulles",
    "gate": "10",
    "sched": "2026-12-28T19:50:00Z",
-   "est": "2026-12-28T20:40:00Z",
+   "est": "2026-12-28T20:48:00Z",
    "cancelled": false
   },
   {
@@ -79,7 +69,7 @@
    "city": "Las Vegas",
    "gate": "18",
    "sched": "2026-12-28T20:25:00Z",
-   "est": "2026-12-28T20:30:00Z",
+   "est": "2026-12-28T20:40:00Z",
    "cancelled": false
   },
   {
@@ -99,7 +89,7 @@
    "city": "Dallas",
    "gate": "16",
    "sched": "2026-12-28T21:10:00Z",
-   "est": "2026-12-28T21:10:00Z",
+   "est": "2026-12-28T21:15:00Z",
    "cancelled": false
   },
   {
@@ -371,7 +361,7 @@
    "city": "Chicago-Midway",
    "gate": "16",
    "sched": "2026-12-28T20:35:00Z",
-   "est": "2026-12-28T20:30:00Z",
+   "est": "2026-12-28T20:38:00Z",
    "cancelled": false
   },
   {
@@ -401,7 +391,7 @@
    "city": "Chicago-O'Hare",
    "gate": "12",
    "sched": "2026-12-28T21:54:00Z",
-   "est": "2026-12-28T22:03:00Z",
+   "est": "2026-12-28T22:18:00Z",
    "cancelled": false
   },
   {
@@ -471,7 +461,7 @@
    "city": "Atlanta",
    "gate": "25",
    "sched": "2026-12-28T22:54:00Z",
-   "est": "2026-12-28T22:44:00Z",
+   "est": "2026-12-28T22:43:00Z",
    "cancelled": false
   },
   {
@@ -491,7 +481,7 @@
    "city": "Philadelphia",
    "gate": "4",
    "sched": "2026-12-28T23:26:00Z",
-   "est": "2026-12-28T23:26:00Z",
+   "est": "2026-12-28T23:11:00Z",
    "cancelled": false
   },
   {
@@ -781,7 +771,7 @@
    "city": "Orlando",
    "gate": "",
    "sched": "2026-12-29T04:55:00Z",
-   "est": "2026-12-29T05:01:00Z",
+   "est": "2026-12-29T05:04:00Z",
    "cancelled": false
   },
   {
@@ -807,16 +797,6 @@
  ],
  "trains": [
   {
-   "no": "63",
-   "name": "Maple Leaf",
-   "to": "Toronto",
-   "sched": "2026-12-28T20:19:00Z",
-   "late": 3,
-   "live": true,
-   "state": "departed",
-   "arr": "2026-12-28T20:14:00Z"
-  },
-  {
    "no": "281",
    "name": "Empire Service",
    "to": "Niagara Falls",
@@ -825,9 +805,9 @@
    "live": true,
    "state": "enroute",
    "arr": "2026-12-28T23:34:00Z",
-   "miles": 164.97,
-   "mph": 39.6,
-   "posAt": "2026-12-28T20:29:10Z"
+   "miles": 154.76,
+   "mph": 79.0,
+   "posAt": "2026-12-28T20:41:10Z"
   },
   {
    "no": "283",
@@ -838,9 +818,9 @@
    "live": true,
    "state": "enroute",
    "arr": "2026-12-29T02:21:00Z",
-   "miles": 255.53,
-   "mph": 74.6,
-   "posAt": "2026-12-28T20:29:10Z"
+   "miles": 253.53,
+   "mph": 97.3,
+   "posAt": "2026-12-28T20:41:11Z"
   },
   {
    "no": "49",
@@ -850,7 +830,10 @@
    "late": 0,
    "live": true,
    "state": "enroute",
-   "arr": "2026-12-29T05:29:00Z"
+   "arr": "2026-12-29T05:29:00Z",
+   "miles": 287.86,
+   "mph": 27.5,
+   "posAt": "2026-12-28T20:41:10Z"
   },
   {
    "no": "280",
@@ -1163,6 +1146,7 @@
    }
   ],
   "news": [
+   "Radomir Saicic wins Serbia's presidential election, early official tally confirms",
    "Democrats vow to restrain Trump on Cuba once they take power in Congress",
    "Flight disruptions ripple across Americas after U.S. attack on Cuba",
    "The sometimes strange health advice you may have seen in 2026",
@@ -1171,8 +1155,7 @@
    "Russian strikes on Ukraine kill 4 and bring new blackouts ahead of 2nd planned ceasefire",
    "Putin calls Russian missile crossing into Finland an 'unintentional' incident",
    "Awoken by the sounds of explosions of U.S. attack, Cubans fear what will come next",
-   "6 people are hospitalized after a shooting at a Northern California Sikh temple",
-   "Powerful storms bring heavy rain, snow to the East and West coasts"
+   "6 people are hospitalized after a shooting at a Northern California Sikh temple"
   ],
   "alerts": [],
   "newsSource": "PBS NewsHour"
