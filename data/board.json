@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28T15:11:15Z",
+ "updated": "2026-12-28T15:24:35Z",
  "source": "buffaloairport.com",
  "dep": [
   {
@@ -20,16 +20,6 @@
    "gate": "20",
    "sched": "2026-12-28T11:00:00Z",
    "est": "2026-12-28T14:41:00Z",
-   "cancelled": false
-  },
-  {
-   "type": "passenger",
-   "code": "UA",
-   "flight": "UA 1727",
-   "city": "Denver",
-   "gate": "12",
-   "sched": "2026-12-28T13:15:00Z",
-   "est": "2026-12-28T13:23:00Z",
    "cancelled": false
   },
   {
@@ -79,7 +69,7 @@
    "city": "DC-Dulles",
    "gate": "12",
    "sched": "2026-12-28T15:20:00Z",
-   "est": "2026-12-28T16:20:00Z",
+   "est": "2026-12-28T16:45:00Z",
    "cancelled": false
   },
   {
@@ -299,7 +289,7 @@
    "city": "Baltimore",
    "gate": "16",
    "sched": "2026-12-28T20:05:00Z",
-   "est": "2026-12-28T20:35:00Z",
+   "est": "2026-12-28T20:16:00Z",
    "cancelled": false
   },
   {
@@ -621,7 +611,7 @@
    "city": "Chicago-O'Hare",
    "gate": "6",
    "sched": "2026-12-28T15:17:00Z",
-   "est": "2026-12-28T15:34:00Z",
+   "est": "2026-12-28T15:36:00Z",
    "cancelled": false
   },
   {
@@ -641,7 +631,7 @@
    "city": "Orlando",
    "gate": "19",
    "sched": "2026-12-28T15:55:00Z",
-   "est": "2026-12-28T16:03:00Z",
+   "est": "2026-12-28T16:08:00Z",
    "cancelled": false
   },
   {
@@ -681,7 +671,7 @@
    "city": "New York-LGA",
    "gate": "6",
    "sched": "2026-12-28T16:26:00Z",
-   "est": "2026-12-28T15:58:00Z",
+   "est": "2026-12-28T15:57:00Z",
    "cancelled": false
   },
   {
@@ -691,7 +681,7 @@
    "city": "Detroit",
    "gate": "25",
    "sched": "2026-12-28T16:27:00Z",
-   "est": "2026-12-28T16:07:00Z",
+   "est": "2026-12-28T16:02:00Z",
    "cancelled": false
   },
   {
@@ -701,7 +691,7 @@
    "city": "New York-LGA",
    "gate": "23",
    "sched": "2026-12-28T16:33:00Z",
-   "est": "2026-12-28T15:53:00Z",
+   "est": "2026-12-28T15:56:00Z",
    "cancelled": false
   },
   {
@@ -721,7 +711,7 @@
    "city": "DC-Reagan",
    "gate": "4",
    "sched": "2026-12-28T16:42:00Z",
-   "est": "2026-12-28T17:00:00Z",
+   "est": "2026-12-28T17:08:00Z",
    "cancelled": false
   },
   {
@@ -801,7 +791,7 @@
    "city": "Dallas",
    "gate": "16",
    "sched": "2026-12-28T19:25:00Z",
-   "est": "2026-12-28T19:55:00Z",
+   "est": "2026-12-28T19:36:00Z",
    "cancelled": false
   },
   {
@@ -1115,9 +1105,9 @@
    "live": true,
    "state": "enroute",
    "arr": "2026-12-28T17:36:00Z",
-   "miles": 31.5,
-   "mph": 0.0,
-   "posAt": "2026-12-28T15:08:10Z"
+   "miles": 27.29,
+   "mph": 62.8,
+   "posAt": "2026-12-28T15:19:40Z"
   },
   {
    "no": "63",
@@ -1128,9 +1118,9 @@
    "live": true,
    "state": "enroute",
    "arr": "2026-12-28T20:19:00Z",
-   "miles": 253.45,
-   "mph": 0.1,
-   "posAt": "2026-12-28T15:08:10Z"
+   "miles": 253.06,
+   "mph": 23.4,
+   "posAt": "2026-12-28T15:20:11Z"
   },
   {
    "no": "281",
@@ -1457,6 +1447,7 @@
    }
   ],
   "news": [
+   "Revelers flood Miami's Little Havana neighborhood to celebrate U.S. strikes on Cuba",
    "A timeline of U.S.-Cuba tensions from revolution to Trump's energy blockade",
    "Trump says U.S. has launched strikes on Cuba after months of rising tensions",
    "Trump says he won't sign AI chips export control bill but it will become law without him",
@@ -1465,16 +1456,17 @@
    "Israel's Eisenkot vows a 'firm hand' after violent protests, and other Middle East news",
    "The number of confirmed Ebola cases in Congo tops 14,000, government says",
    "Powerful nor'easter poised to strike 14-state region to start year's final week",
-   "2026 in environment and climate",
-   "As tensions between the U.S. and Cuba escalate, group of Caribbean nations offers to mediate"
+   "2026 in environment and climate"
   ],
   "alerts": [],
   "newsSource": "PBS NewsHour"
  },
  "sabresScores": [],
  "weather": {
-  "temp": 37,
+  "temp": 36,
   "desc": "Cloudy",
-  "at": "2026-12-28T14:10:00Z"
+  "at": "2026-12-28T14:55:00Z",
+  "wind": "NE 14 mph",
+  "feels": 27
  }
 }
