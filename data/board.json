@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28T07:10:17Z",
+ "updated": "2026-12-28T07:23:38Z",
  "source": "buffaloairport.com",
  "dep": [
   {
@@ -763,6 +763,26 @@
    "sched": "2026-12-28T18:55:00Z",
    "est": "2026-12-28T18:55:00Z",
    "cancelled": false
+  },
+  {
+   "type": "passenger",
+   "code": "UA",
+   "flight": "UA 4335",
+   "city": "DC-Dulles",
+   "gate": "12",
+   "sched": "2026-12-28T19:15:00Z",
+   "est": "2026-12-28T19:15:00Z",
+   "cancelled": false
+  },
+  {
+   "type": "passenger",
+   "code": "DL",
+   "flight": "DL 5666",
+   "city": "New York-JFK",
+   "gate": "23",
+   "sched": "2026-12-28T19:18:00Z",
+   "est": "2026-12-28T19:17:00Z",
+   "cancelled": false
   }
  ],
  "trains": [
@@ -791,9 +811,9 @@
    "live": true,
    "state": "enroute",
    "arr": "2026-12-28T13:53:00Z",
-   "miles": 291.15,
-   "mph": 76.6,
-   "posAt": "2026-12-28T07:08:09Z"
+   "miles": 280.15,
+   "mph": 27.8,
+   "posAt": "2026-12-28T07:20:09Z"
   },
   {
    "no": "64",
@@ -1120,9 +1140,9 @@
  },
  "sabresScores": [],
  "weather": {
-  "temp": 36,
+  "temp": 35,
   "desc": "Cloudy",
-  "at": "2026-12-28T06:30:00Z",
+  "at": "2026-12-28T06:54:00Z",
   "wind": "NE 8 mph",
   "feels": 29
  }
