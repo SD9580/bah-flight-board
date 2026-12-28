@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28T06:43:33Z",
+ "updated": "2026-12-28T06:56:55Z",
  "source": "buffaloairport.com",
  "dep": [
   {
@@ -461,6 +461,16 @@
    "sched": "2026-12-28T18:38:00Z",
    "est": "2026-12-28T18:38:00Z",
    "cancelled": false
+  },
+  {
+   "type": "passenger",
+   "code": "B6",
+   "flight": "B6 1085",
+   "city": "Orlando",
+   "gate": "7",
+   "sched": "2026-12-28T18:55:00Z",
+   "est": "2026-12-28T18:55:00Z",
+   "cancelled": false
   }
  ],
  "arr": [
@@ -472,16 +482,6 @@
    "gate": "6",
    "sched": "2026-12-28T03:47:00Z",
    "est": "2026-12-28T05:36:00Z",
-   "cancelled": false
-  },
-  {
-   "type": "passenger",
-   "code": "B6",
-   "flight": "B6 1602",
-   "city": "New York-JFK",
-   "gate": "9",
-   "sched": "2026-12-28T04:47:00Z",
-   "est": "2026-12-28T04:54:00Z",
    "cancelled": false
   },
   {
@@ -512,26 +512,6 @@
    "gate": "22",
    "sched": "2026-12-28T04:55:00Z",
    "est": "2026-12-28T05:32:00Z",
-   "cancelled": false
-  },
-  {
-   "type": "passenger",
-   "code": "WN",
-   "flight": "WN 4611",
-   "city": "Orlando",
-   "gate": "15",
-   "sched": "2026-12-28T04:55:00Z",
-   "est": "2026-12-28T04:45:00Z",
-   "cancelled": false
-  },
-  {
-   "type": "passenger",
-   "code": "AA",
-   "flight": "AA 4408",
-   "city": "Chicago-O'Hare",
-   "gate": "4",
-   "sched": "2026-12-28T04:56:00Z",
-   "est": "2026-12-28T04:32:00Z",
    "cancelled": false
   },
   {
@@ -793,6 +773,16 @@
    "sched": "2026-12-28T18:04:00Z",
    "est": "2026-12-28T18:04:00Z",
    "cancelled": false
+  },
+  {
+   "type": "passenger",
+   "code": "WN",
+   "flight": "WN 216",
+   "city": "Baltimore",
+   "gate": "18",
+   "sched": "2026-12-28T18:55:00Z",
+   "est": "2026-12-28T18:55:00Z",
+   "cancelled": false
   }
  ],
  "trains": [
@@ -821,9 +811,9 @@
    "live": true,
    "state": "enroute",
    "arr": "2026-12-28T13:53:00Z",
-   "miles": 315.13,
-   "mph": 62.5,
-   "posAt": "2026-12-28T06:41:09Z"
+   "miles": 310.11,
+   "mph": 78.7,
+   "posAt": "2026-12-28T06:53:09Z"
   },
   {
    "no": "64",
@@ -1152,8 +1142,8 @@
  "weather": {
   "temp": 36,
   "desc": "Cloudy",
-  "at": "2026-12-28T06:20:00Z",
-  "wind": "E 7 mph",
-  "feels": 30
+  "at": "2026-12-28T06:30:00Z",
+  "wind": "NE 8 mph",
+  "feels": 29
  }
 }
