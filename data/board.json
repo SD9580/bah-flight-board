@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28T17:11:39Z",
+ "updated": "2026-12-28T17:25:00Z",
  "source": "buffaloairport.com",
  "dep": [
   {
@@ -219,7 +219,7 @@
    "city": "DC-Dulles",
    "gate": "10",
    "sched": "2026-12-28T19:50:00Z",
-   "est": "2026-12-28T19:50:00Z",
+   "est": "2026-12-28T20:40:00Z",
    "cancelled": false
   },
   {
@@ -229,7 +229,7 @@
    "city": "Baltimore",
    "gate": "16",
    "sched": "2026-12-28T20:05:00Z",
-   "est": "2026-12-28T20:19:00Z",
+   "est": "2026-12-28T20:21:00Z",
    "cancelled": false
   },
   {
@@ -681,7 +681,7 @@
    "city": "Dallas",
    "gate": "16",
    "sched": "2026-12-28T19:25:00Z",
-   "est": "2026-12-28T19:39:00Z",
+   "est": "2026-12-28T19:41:00Z",
    "cancelled": false
   },
   {
@@ -731,7 +731,7 @@
    "city": "Tampa",
    "gate": "18",
    "sched": "2026-12-28T20:55:00Z",
-   "est": "2026-12-28T20:41:00Z",
+   "est": "2026-12-28T20:42:00Z",
    "cancelled": false
   },
   {
@@ -831,7 +831,7 @@
    "city": "Phoenix",
    "gate": "18",
    "sched": "2026-12-28T23:00:00Z",
-   "est": "2026-12-28T22:49:00Z",
+   "est": "2026-12-28T22:48:00Z",
    "cancelled": false
   },
   {
@@ -1155,9 +1155,9 @@
    "live": true,
    "state": "enroute",
    "arr": "2026-12-28T17:41:00Z",
-   "miles": 9.15,
-   "mph": 53.2,
-   "posAt": "2026-12-28T17:20:10Z"
+   "miles": 8.79,
+   "mph": 58.5,
+   "posAt": "2026-12-28T17:23:10Z"
   },
   {
    "no": "63",
@@ -1168,9 +1168,9 @@
    "live": true,
    "state": "enroute",
    "arr": "2026-12-28T20:19:00Z",
-   "miles": 161.06,
-   "mph": 72.7,
-   "posAt": "2026-12-28T17:20:11Z"
+   "miles": 158.41,
+   "mph": 75.0,
+   "posAt": "2026-12-28T17:23:10Z"
   },
   {
    "no": "281",
@@ -1181,9 +1181,9 @@
    "live": true,
    "state": "enroute",
    "arr": "2026-12-28T23:34:00Z",
-   "miles": 251.44,
-   "mph": 80.8,
-   "posAt": "2026-12-28T17:20:10Z"
+   "miles": 252.72,
+   "mph": 87.8,
+   "posAt": "2026-12-28T17:23:10Z"
   },
   {
    "no": "283",
@@ -1500,6 +1500,7 @@
    }
   ],
   "news": [
+   "6 people are hospitalized after a shooting at a Northern California Sikh temple",
    "Powerful storms bring heavy rain, snow to the East and West coasts",
    "Here's why experts say the U.S. attack on Cuba violates international law",
    "Revelers flood Miami's Little Havana neighborhood to celebrate U.S. strikes on Cuba",
@@ -1508,8 +1509,7 @@
    "Trump says he won't sign AI chips export control bill but it will become law without him",
    "At least 6 killed as boat capsizes off Ecuador's coast amid floods linked to El Ni\u00f1o",
    "Trump targets Somali remittances in new national security move",
-   "Israel's Eisenkot vows a 'firm hand' after violent protests, and other Middle East news",
-   "The number of confirmed Ebola cases in Congo tops 14,000, government says"
+   "Israel's Eisenkot vows a 'firm hand' after violent protests, and other Middle East news"
   ],
   "alerts": [],
   "newsSource": "PBS NewsHour"
