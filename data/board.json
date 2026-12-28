@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28T07:50:12Z",
+ "updated": "2026-12-28T08:03:43Z",
  "source": "buffaloairport.com",
  "dep": [
   {
@@ -511,7 +511,7 @@
    "city": "Los Angeles",
    "gate": "7",
    "sched": "2026-12-28T12:25:00Z",
-   "est": "2026-12-28T12:21:00Z",
+   "est": "2026-12-28T12:02:00Z",
    "cancelled": false
   },
   {
@@ -793,6 +793,26 @@
    "sched": "2026-12-28T19:50:00Z",
    "est": "2026-12-28T19:50:00Z",
    "cancelled": false
+  },
+  {
+   "type": "passenger",
+   "code": "AA",
+   "flight": "AA 5866",
+   "city": "Philadelphia",
+   "gate": "",
+   "sched": "2026-12-28T19:55:00Z",
+   "est": "2026-12-28T19:55:00Z",
+   "cancelled": false
+  },
+  {
+   "type": "passenger",
+   "code": "AA",
+   "flight": "AA 3962",
+   "city": "Charlotte",
+   "gate": "",
+   "sched": "2026-12-28T19:57:00Z",
+   "est": "2026-12-28T19:57:00Z",
+   "cancelled": false
   }
  ],
  "trains": [
@@ -821,9 +841,9 @@
    "live": true,
    "state": "enroute",
    "arr": "2026-12-28T13:53:00Z",
-   "miles": 265.27,
-   "mph": 0.0,
-   "posAt": "2026-12-28T07:47:09Z"
+   "miles": 261.66,
+   "mph": 10.9,
+   "posAt": "2026-12-28T08:02:09Z"
   },
   {
    "no": "64",
@@ -1152,7 +1172,7 @@
  "weather": {
   "temp": 36,
   "desc": "Cloudy",
-  "at": "2026-12-28T07:10:00Z",
+  "at": "2026-12-28T07:45:00Z",
   "wind": "NE 8 mph",
   "feels": 29
  }
