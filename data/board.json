@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28T05:50:21Z",
+ "updated": "2026-12-28T06:03:38Z",
  "source": "buffaloairport.com",
  "dep": [
   {
@@ -709,7 +709,7 @@
    "code": "WN",
    "flight": "WN 1323",
    "city": "Orlando",
-   "gate": "18",
+   "gate": "19",
    "sched": "2026-12-28T15:55:00Z",
    "est": "2026-12-28T15:55:00Z",
    "cancelled": false
@@ -813,19 +813,19 @@
    "sched": "2026-12-28T17:00:00Z",
    "est": "2026-12-28T17:00:00Z",
    "cancelled": true
+  },
+  {
+   "type": "passenger",
+   "code": "UA",
+   "flight": "UA 6047",
+   "city": "Chicago-O'Hare",
+   "gate": "10",
+   "sched": "2026-12-28T18:03:00Z",
+   "est": "2026-12-28T18:03:00Z",
+   "cancelled": false
   }
  ],
  "trains": [
-  {
-   "no": "49",
-   "name": "Lake Shore Limited",
-   "to": "Chicago",
-   "sched": "2026-12-28T05:39:00Z",
-   "late": 0,
-   "live": true,
-   "state": "departed",
-   "arr": "2026-12-28T05:21:00Z"
-  },
   {
    "no": "280",
    "name": "Empire Service",
@@ -851,9 +851,9 @@
    "live": true,
    "state": "enroute",
    "arr": "2026-12-28T13:53:00Z",
-   "miles": 367.18,
-   "mph": 78.2,
-   "posAt": "2026-12-28T05:47:09Z"
+   "miles": 352.0,
+   "mph": 77.6,
+   "posAt": "2026-12-28T06:02:09Z"
   },
   {
    "no": "64",
