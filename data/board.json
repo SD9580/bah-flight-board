@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28T19:39:07Z",
+ "updated": "2026-12-28T19:52:29Z",
  "source": "buffaloairport.com",
  "dep": [
   {
@@ -10,16 +10,6 @@
    "gate": "22",
    "sched": "2026-12-28T17:20:00Z",
    "est": "2026-12-28T18:20:00Z",
-   "cancelled": false
-  },
-  {
-   "type": "passenger",
-   "code": "WN",
-   "flight": "WN 1081",
-   "city": "Tampa",
-   "gate": "18",
-   "sched": "2026-12-28T17:40:00Z",
-   "est": "2026-12-28T17:49:00Z",
    "cancelled": false
   },
   {
@@ -69,7 +59,7 @@
    "city": "Baltimore",
    "gate": "16",
    "sched": "2026-12-28T20:05:00Z",
-   "est": "2026-12-28T20:29:00Z",
+   "est": "2026-12-28T20:23:00Z",
    "cancelled": false
   },
   {
@@ -79,7 +69,7 @@
    "city": "Philadelphia",
    "gate": "4",
    "sched": "2026-12-28T20:20:00Z",
-   "est": "2026-12-28T20:37:00Z",
+   "est": "2026-12-28T21:32:00Z",
    "cancelled": false
   },
   {
@@ -371,7 +361,7 @@
    "city": "Dallas",
    "gate": "16",
    "sched": "2026-12-28T19:25:00Z",
-   "est": "2026-12-28T19:49:00Z",
+   "est": "2026-12-28T19:42:00Z",
    "cancelled": false
   },
   {
@@ -381,7 +371,7 @@
    "city": "Nashville",
    "gate": "18",
    "sched": "2026-12-28T19:50:00Z",
-   "est": "2026-12-28T19:49:00Z",
+   "est": "2026-12-28T19:48:00Z",
    "cancelled": false
   },
   {
@@ -391,7 +381,7 @@
    "city": "Philadelphia",
    "gate": "4",
    "sched": "2026-12-28T19:55:00Z",
-   "est": "2026-12-28T21:19:00Z",
+   "est": "2026-12-28T21:00:00Z",
    "cancelled": false
   },
   {
@@ -401,7 +391,7 @@
    "city": "Charlotte",
    "gate": "5",
    "sched": "2026-12-28T19:57:00Z",
-   "est": "2026-12-28T19:39:00Z",
+   "est": "2026-12-28T19:48:00Z",
    "cancelled": false
   },
   {
@@ -431,7 +421,7 @@
    "city": "Newark",
    "gate": "10",
    "sched": "2026-12-28T21:04:00Z",
-   "est": "2026-12-28T21:29:00Z",
+   "est": "2026-12-28T23:34:00Z",
    "cancelled": false
   },
   {
@@ -451,7 +441,7 @@
    "city": "Orlando",
    "gate": "15",
    "sched": "2026-12-28T21:55:00Z",
-   "est": "2026-12-28T21:54:00Z",
+   "est": "2026-12-28T21:57:00Z",
    "cancelled": false
   },
   {
@@ -461,7 +451,7 @@
    "city": "Detroit",
    "gate": "23",
    "sched": "2026-12-28T22:12:00Z",
-   "est": "2026-12-28T22:12:00Z",
+   "est": "2026-12-28T22:02:00Z",
    "cancelled": false
   },
   {
@@ -611,7 +601,7 @@
    "city": "Fort Lauderdale",
    "gate": "7",
    "sched": "2026-12-29T01:43:00Z",
-   "est": "2026-12-29T01:32:00Z",
+   "est": "2026-12-29T01:58:00Z",
    "cancelled": false
   },
   {
@@ -631,7 +621,7 @@
    "city": "Chicago-Midway",
    "gate": "",
    "sched": "2026-12-29T02:35:00Z",
-   "est": "2026-12-29T02:56:00Z",
+   "est": "2026-12-29T02:58:00Z",
    "cancelled": false
   },
   {
@@ -661,7 +651,7 @@
    "city": "Las Vegas",
    "gate": "",
    "sched": "2026-12-29T03:00:00Z",
-   "est": "2026-12-29T04:07:00Z",
+   "est": "2026-12-29T04:08:00Z",
    "cancelled": false
   },
   {
@@ -691,7 +681,7 @@
    "city": "Tampa",
    "gate": "",
    "sched": "2026-12-29T03:35:00Z",
-   "est": "2026-12-29T03:46:00Z",
+   "est": "2026-12-29T03:41:00Z",
    "cancelled": false
   },
   {
@@ -845,9 +835,9 @@
    "live": true,
    "state": "enroute",
    "arr": "2026-12-28T20:19:00Z",
-   "miles": 34.24,
+   "miles": 30.94,
    "mph": 77.8,
-   "posAt": "2026-12-28T19:47:10Z"
+   "posAt": "2026-12-28T19:50:10Z"
   },
   {
    "no": "281",
@@ -858,9 +848,9 @@
    "live": true,
    "state": "enroute",
    "arr": "2026-12-28T23:34:00Z",
-   "miles": 196.38,
-   "mph": 58.6,
-   "posAt": "2026-12-28T19:47:11Z"
+   "miles": 195.06,
+   "mph": 54.3,
+   "posAt": "2026-12-28T19:49:10Z"
   },
   {
    "no": "283",
@@ -871,9 +861,9 @@
    "live": true,
    "state": "enroute",
    "arr": "2026-12-29T02:21:00Z",
-   "miles": 258.31,
-   "mph": 3.4,
-   "posAt": "2026-12-28T19:46:43Z"
+   "miles": 257.63,
+   "mph": 44.6,
+   "posAt": "2026-12-28T19:50:11Z"
   },
   {
    "no": "49",
@@ -1188,6 +1178,7 @@
    }
   ],
   "news": [
+   "Flight disruptions ripple across Americas after U.S. attack on Cuba",
    "The sometimes strange health advice you may have seen in 2026",
    "What we know about the U.S. military strike on Cuba",
    "AI guardrails and pet-custody disputes top list of new laws taking effect in states",
@@ -1196,8 +1187,7 @@
    "Awoken by the sounds of explosions of U.S. attack, Cubans fear what will come next",
    "6 people are hospitalized after a shooting at a Northern California Sikh temple",
    "Powerful storms bring heavy rain, snow to the East and West coasts",
-   "Here's why experts say the U.S. attack on Cuba violates international law",
-   "Revelers flood Miami's Little Havana neighborhood to celebrate U.S. strikes on Cuba"
+   "Here's why experts say the U.S. attack on Cuba violates international law"
   ],
   "alerts": [],
   "newsSource": "PBS NewsHour"
