@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28T23:39:17Z",
+ "updated": "2026-12-28T23:52:35Z",
  "source": "buffaloairport.com",
  "dep": [
   {
@@ -99,7 +99,7 @@
    "city": "Orlando",
    "gate": "16",
    "sched": "2026-12-28T23:30:00Z",
-   "est": "2026-12-28T23:36:00Z",
+   "est": "2026-12-28T23:48:00Z",
    "cancelled": false
   },
   {
@@ -109,7 +109,7 @@
    "city": "Tampa",
    "gate": "18",
    "sched": "2026-12-28T23:40:00Z",
-   "est": "2026-12-28T23:40:00Z",
+   "est": "2026-12-28T23:50:00Z",
    "cancelled": false
   },
   {
@@ -179,7 +179,7 @@
    "city": "DC-Dulles",
    "gate": "12",
    "sched": "2026-12-29T00:52:00Z",
-   "est": "2026-12-29T00:52:00Z",
+   "est": "2026-12-29T01:25:00Z",
    "cancelled": false
   },
   {
@@ -351,7 +351,7 @@
    "city": "Newark",
    "gate": "10",
    "sched": "2026-12-28T21:04:00Z",
-   "est": "2026-12-29T00:45:00Z",
+   "est": "2026-12-29T00:27:00Z",
    "cancelled": false
   },
   {
@@ -451,7 +451,7 @@
    "city": "Philadelphia",
    "gate": "4",
    "sched": "2026-12-28T23:26:00Z",
-   "est": "2026-12-29T00:42:00Z",
+   "est": "2026-12-29T00:43:00Z",
    "cancelled": false
   },
   {
@@ -491,7 +491,7 @@
    "city": "New York-JFK",
    "gate": "8",
    "sched": "2026-12-28T23:58:00Z",
-   "est": "2026-12-28T23:39:00Z",
+   "est": "2026-12-28T23:40:00Z",
    "cancelled": false
   },
   {
@@ -511,7 +511,7 @@
    "city": "Chicago-O'Hare",
    "gate": "4",
    "sched": "2026-12-29T00:12:00Z",
-   "est": "2026-12-28T23:53:00Z",
+   "est": "2026-12-28T23:48:00Z",
    "cancelled": false
   },
   {
@@ -531,7 +531,7 @@
    "city": "DC-Reagan",
    "gate": "6",
    "sched": "2026-12-29T00:22:00Z",
-   "est": "2026-12-29T00:03:00Z",
+   "est": "2026-12-29T00:02:00Z",
    "cancelled": false
   },
   {
@@ -541,7 +541,7 @@
    "city": "Fort Lauderdale",
    "gate": "7",
    "sched": "2026-12-29T01:43:00Z",
-   "est": "2026-12-29T02:04:00Z",
+   "est": "2026-12-29T02:14:00Z",
    "cancelled": false
   },
   {
@@ -621,7 +621,7 @@
    "city": "Tampa",
    "gate": "16",
    "sched": "2026-12-29T03:35:00Z",
-   "est": "2026-12-29T03:30:00Z",
+   "est": "2026-12-29T03:34:00Z",
    "cancelled": false
   },
   {
@@ -741,7 +741,7 @@
    "city": "Orlando",
    "gate": "19",
    "sched": "2026-12-29T04:55:00Z",
-   "est": "2026-12-29T04:40:00Z",
+   "est": "2026-12-29T04:46:00Z",
    "cancelled": false
   },
   {
@@ -1121,6 +1121,7 @@
    }
   ],
   "news": [
+   "Two years after Assad's fall, the push to rebuild Syria and bring people home",
    "What to know about how new U.S. chip export controls may affect China and the world",
    "Palestinian death toll from Israel-Hamas war has reached 75,000, Gaza's Health Ministry says",
    "A solar eclipse, a giant asteroid and rover moon landings: 2027 promises another big year in space",
@@ -1129,8 +1130,7 @@
    "Flight disruptions ripple across Americas after U.S. attack on Cuba",
    "The sometimes strange health advice you may have seen in 2026",
    "What we know about the U.S. military strike on Cuba",
-   "AI guardrails and pet-custody disputes top list of new laws taking effect in states",
-   "Russian strikes on Ukraine kill 4 and bring new blackouts ahead of 2nd planned ceasefire"
+   "AI guardrails and pet-custody disputes top list of new laws taking effect in states"
   ],
   "alerts": [],
   "newsSource": "PBS NewsHour"
