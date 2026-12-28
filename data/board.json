@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28T10:03:51Z",
+ "updated": "2026-12-28T10:17:08Z",
  "source": "buffaloairport.com",
  "dep": [
   {
@@ -19,7 +19,7 @@
    "city": "Tampa",
    "gate": "21",
    "sched": "2026-12-28T10:05:00Z",
-   "est": "2026-12-28T10:05:00Z",
+   "est": "2026-12-28T10:07:00Z",
    "cancelled": false
   },
   {
@@ -933,6 +933,26 @@
    "sched": "2026-12-28T21:55:00Z",
    "est": "2026-12-28T21:55:00Z",
    "cancelled": false
+  },
+  {
+   "type": "passenger",
+   "code": "DL",
+   "flight": "DL 4642",
+   "city": "Detroit",
+   "gate": "25",
+   "sched": "2026-12-28T22:12:00Z",
+   "est": "2026-12-28T21:57:00Z",
+   "cancelled": false
+  },
+  {
+   "type": "passenger",
+   "code": "F9",
+   "flight": "F9 1408",
+   "city": "Atlanta",
+   "gate": "3",
+   "sched": "2026-12-28T22:17:00Z",
+   "est": "2026-12-28T22:17:00Z",
+   "cancelled": false
   }
  ],
  "trains": [
@@ -953,9 +973,9 @@
    "live": true,
    "state": "enroute",
    "arr": "2026-12-28T13:53:00Z",
-   "miles": 203.1,
-   "mph": 48.8,
-   "posAt": "2026-12-28T10:02:09Z"
+   "miles": 196.03,
+   "mph": 77.0,
+   "posAt": "2026-12-28T10:14:09Z"
   },
   {
    "no": "64",
