@@ -851,9 +851,9 @@
    "live": true,
    "state": "enroute",
    "arr": "2026-12-28T13:53:00Z",
-   "miles": 376.81,
-   "mph": 77.1,
-   "posAt": "2026-12-28T05:35:09Z"
+   "miles": 374.52,
+   "mph": 76.7,
+   "posAt": "2026-12-28T05:38:09Z"
   },
   {
    "no": "64",
@@ -884,6 +884,14 @@
    "name": "Empire Service",
    "to": "Niagara Falls",
    "sched": "2026-12-29T02:21:00Z",
+   "late": 0,
+   "live": false
+  },
+  {
+   "no": "49",
+   "name": "Lake Shore Limited",
+   "to": "Chicago",
+   "sched": "2026-12-29T05:39:00Z",
    "late": 0,
    "live": false
   }
