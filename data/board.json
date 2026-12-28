@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28T17:25:00Z",
+ "updated": "2026-12-28T17:38:21Z",
  "source": "buffaloairport.com",
  "dep": [
   {
@@ -229,7 +229,7 @@
    "city": "Baltimore",
    "gate": "16",
    "sched": "2026-12-28T20:05:00Z",
-   "est": "2026-12-28T20:21:00Z",
+   "est": "2026-12-28T20:22:00Z",
    "cancelled": false
   },
   {
@@ -486,26 +486,6 @@
   },
   {
    "type": "passenger",
-   "code": "WN",
-   "flight": "WN 1051",
-   "city": "Chicago-Midway",
-   "gate": "16",
-   "sched": "2026-12-28T15:05:00Z",
-   "est": "2026-12-28T15:28:00Z",
-   "cancelled": false
-  },
-  {
-   "type": "passenger",
-   "code": "AA",
-   "flight": "AA 4969",
-   "city": "Chicago-O'Hare",
-   "gate": "6",
-   "sched": "2026-12-28T15:17:00Z",
-   "est": "2026-12-28T15:31:00Z",
-   "cancelled": false
-  },
-  {
-   "type": "passenger",
    "code": "AA",
    "flight": "AA 1203",
    "city": "Charlotte",
@@ -671,7 +651,7 @@
    "city": "New York-JFK",
    "gate": "23",
    "sched": "2026-12-28T19:18:00Z",
-   "est": "2026-12-28T19:17:00Z",
+   "est": "2026-12-28T18:51:00Z",
    "cancelled": false
   },
   {
@@ -681,7 +661,7 @@
    "city": "Dallas",
    "gate": "16",
    "sched": "2026-12-28T19:25:00Z",
-   "est": "2026-12-28T19:41:00Z",
+   "est": "2026-12-28T19:42:00Z",
    "cancelled": false
   },
   {
@@ -701,7 +681,7 @@
    "city": "Philadelphia",
    "gate": "4",
    "sched": "2026-12-28T19:55:00Z",
-   "est": "2026-12-28T19:55:00Z",
+   "est": "2026-12-28T19:39:00Z",
    "cancelled": false
   },
   {
@@ -1017,8 +997,8 @@
   {
    "type": "passenger",
    "code": "AA",
-   "flight": "AA 5298",
-   "city": "Philadelphia",
+   "flight": "AA 2401",
+   "city": "Dallas/Ft Worth",
    "gate": "",
    "sched": "2026-12-29T03:47:00Z",
    "est": "2026-12-29T03:47:00Z",
@@ -1027,8 +1007,8 @@
   {
    "type": "passenger",
    "code": "AA",
-   "flight": "AA 2401",
-   "city": "Dallas/Ft Worth",
+   "flight": "AA 5298",
+   "city": "Philadelphia",
    "gate": "",
    "sched": "2026-12-29T03:47:00Z",
    "est": "2026-12-29T03:47:00Z",
@@ -1500,6 +1480,7 @@
    }
   ],
   "news": [
+   "Awoken by the sounds of explosions of U.S. attack, Cubans fear what will come next",
    "6 people are hospitalized after a shooting at a Northern California Sikh temple",
    "Powerful storms bring heavy rain, snow to the East and West coasts",
    "Here's why experts say the U.S. attack on Cuba violates international law",
@@ -1508,8 +1489,7 @@
    "Trump says U.S. has launched strikes on Cuba after months of rising tensions",
    "Trump says he won't sign AI chips export control bill but it will become law without him",
    "At least 6 killed as boat capsizes off Ecuador's coast amid floods linked to El Ni\u00f1o",
-   "Trump targets Somali remittances in new national security move",
-   "Israel's Eisenkot vows a 'firm hand' after violent protests, and other Middle East news"
+   "Trump targets Somali remittances in new national security move"
   ],
   "alerts": [],
   "newsSource": "PBS NewsHour"
@@ -1528,6 +1508,6 @@
  "weather": {
   "temp": 37,
   "desc": "Cloudy",
-  "at": "2026-12-28T16:00:00Z"
+  "at": "2026-12-28T17:05:00Z"
  }
 }
