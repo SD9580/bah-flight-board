@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28T16:04:42Z",
+ "updated": "2026-12-28T16:18:04Z",
  "source": "buffaloairport.com",
  "dep": [
   {
@@ -89,7 +89,7 @@
    "city": "Fort Lauderdale",
    "gate": "7",
    "sched": "2026-12-28T16:00:00Z",
-   "est": "2026-12-28T16:00:00Z",
+   "est": "2026-12-28T16:10:00Z",
    "cancelled": false
   },
   {
@@ -99,7 +99,7 @@
    "city": "Chicago-O'Hare",
    "gate": "6",
    "sched": "2026-12-28T16:10:00Z",
-   "est": "2026-12-28T16:10:00Z",
+   "est": "2026-12-28T16:07:00Z",
    "cancelled": false
   },
   {
@@ -179,7 +179,7 @@
    "city": "DC-Reagan",
    "gate": "4",
    "sched": "2026-12-28T17:19:00Z",
-   "est": "2026-12-28T17:19:00Z",
+   "est": "2026-12-28T17:30:00Z",
    "cancelled": false
   },
   {
@@ -269,7 +269,7 @@
    "city": "Baltimore",
    "gate": "16",
    "sched": "2026-12-28T20:05:00Z",
-   "est": "2026-12-28T20:15:00Z",
+   "est": "2026-12-28T20:13:00Z",
    "cancelled": false
   },
   {
@@ -531,7 +531,7 @@
    "city": "DC-Dulles",
    "gate": "12",
    "sched": "2026-12-28T14:45:00Z",
-   "est": "2026-12-28T16:19:00Z",
+   "est": "2026-12-28T16:22:00Z",
    "cancelled": false
   },
   {
@@ -591,7 +591,7 @@
    "city": "Orlando",
    "gate": "19",
    "sched": "2026-12-28T15:55:00Z",
-   "est": "2026-12-28T16:10:00Z",
+   "est": "2026-12-28T16:08:00Z",
    "cancelled": false
   },
   {
@@ -641,7 +641,7 @@
    "city": "Detroit",
    "gate": "25",
    "sched": "2026-12-28T16:27:00Z",
-   "est": "2026-12-28T16:10:00Z",
+   "est": "2026-12-28T16:03:00Z",
    "cancelled": false
   },
   {
@@ -661,7 +661,7 @@
    "city": "Baltimore",
    "gate": "16",
    "sched": "2026-12-28T16:40:00Z",
-   "est": "2026-12-28T16:27:00Z",
+   "est": "2026-12-28T16:33:00Z",
    "cancelled": false
   },
   {
@@ -671,7 +671,7 @@
    "city": "DC-Reagan",
    "gate": "4",
    "sched": "2026-12-28T16:42:00Z",
-   "est": "2026-12-28T17:11:00Z",
+   "est": "2026-12-28T17:10:00Z",
    "cancelled": false
   },
   {
@@ -681,7 +681,7 @@
    "city": "Fort Myers",
    "gate": "18",
    "sched": "2026-12-28T16:55:00Z",
-   "est": "2026-12-28T16:23:00Z",
+   "est": "2026-12-28T16:24:00Z",
    "cancelled": false
   },
   {
@@ -701,7 +701,7 @@
    "city": "Chicago-O'Hare",
    "gate": "10",
    "sched": "2026-12-28T18:03:00Z",
-   "est": "2026-12-28T18:03:00Z",
+   "est": "2026-12-28T17:50:00Z",
    "cancelled": false
   },
   {
@@ -751,7 +751,7 @@
    "city": "Dallas",
    "gate": "16",
    "sched": "2026-12-28T19:25:00Z",
-   "est": "2026-12-28T19:35:00Z",
+   "est": "2026-12-28T19:33:00Z",
    "cancelled": false
   },
   {
@@ -901,7 +901,7 @@
    "city": "Phoenix",
    "gate": "18",
    "sched": "2026-12-28T23:00:00Z",
-   "est": "2026-12-28T23:00:00Z",
+   "est": "2026-12-28T22:40:00Z",
    "cancelled": false
   },
   {
@@ -1103,6 +1103,36 @@
    "sched": "2026-12-29T03:47:00Z",
    "est": "2026-12-29T03:47:00Z",
    "cancelled": false
+  },
+  {
+   "type": "passenger",
+   "code": "AA",
+   "flight": "AA 2429",
+   "city": "Charlotte",
+   "gate": "",
+   "sched": "2026-12-29T04:06:00Z",
+   "est": "2026-12-29T04:06:00Z",
+   "cancelled": false
+  },
+  {
+   "type": "passenger",
+   "code": "UA",
+   "flight": "UA 4186",
+   "city": "Newark",
+   "gate": "14",
+   "sched": "2026-12-29T04:09:00Z",
+   "est": "2026-12-29T04:09:00Z",
+   "cancelled": false
+  },
+  {
+   "type": "passenger",
+   "code": "DL",
+   "flight": "DL 5264",
+   "city": "New York-JFK",
+   "gate": "25",
+   "sched": "2026-12-29T04:10:00Z",
+   "est": "2026-12-29T04:10:00Z",
+   "cancelled": false
   }
  ],
  "trains": [
@@ -1117,7 +1147,7 @@
    "arr": "2026-12-28T17:36:00Z",
    "miles": 21.72,
    "mph": 0.0,
-   "posAt": "2026-12-28T16:02:10Z"
+   "posAt": "2026-12-28T16:17:10Z"
   },
   {
    "no": "63",
@@ -1128,9 +1158,9 @@
    "live": true,
    "state": "enroute",
    "arr": "2026-12-28T20:19:00Z",
-   "miles": 226.71,
-   "mph": 38.7,
-   "posAt": "2026-12-28T16:02:11Z"
+   "miles": 213.79,
+   "mph": 66.9,
+   "posAt": "2026-12-28T16:17:11Z"
   },
   {
    "no": "281",
@@ -1141,9 +1171,9 @@
    "live": true,
    "state": "enroute",
    "arr": "2026-12-28T23:34:00Z",
-   "miles": 275.38,
-   "mph": 0.0,
-   "posAt": "2026-12-28T16:02:10Z"
+   "miles": 269.09,
+   "mph": 60.0,
+   "posAt": "2026-12-28T16:17:10Z"
   },
   {
    "no": "283",
@@ -1460,6 +1490,7 @@
    }
   ],
   "news": [
+   "Powerful storms bring heavy rain, snow to the East and West coasts",
    "Here's why experts say the U.S. attack on Cuba violates international law",
    "Revelers flood Miami's Little Havana neighborhood to celebrate U.S. strikes on Cuba",
    "A timeline of U.S.-Cuba tensions from revolution to Trump's energy blockade",
@@ -1468,13 +1499,22 @@
    "At least 6 killed as boat capsizes off Ecuador's coast amid floods linked to El Ni\u00f1o",
    "Trump targets Somali remittances in new national security move",
    "Israel's Eisenkot vows a 'firm hand' after violent protests, and other Middle East news",
-   "The number of confirmed Ebola cases in Congo tops 14,000, government says",
-   "Powerful nor'easter poised to strike 14-state region to start year's final week"
+   "The number of confirmed Ebola cases in Congo tops 14,000, government says"
   ],
   "alerts": [],
   "newsSource": "PBS NewsHour"
  },
- "sabresScores": [],
+ "sabresScores": [
+  {
+   "away": "DET",
+   "home": "BUF",
+   "as": 0,
+   "hs": 0,
+   "state": "pre",
+   "detail": "12/28 - 7:00 PM EST",
+   "k": "2026-12-29T00:00Z"
+  }
+ ],
  "weather": {
   "temp": 37,
   "desc": "Cloudy",
