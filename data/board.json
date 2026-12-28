@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28T08:43:39Z",
+ "updated": "2026-12-28T08:56:54Z",
  "source": "buffaloairport.com",
  "dep": [
   {
@@ -863,6 +863,16 @@
    "sched": "2026-12-28T20:35:00Z",
    "est": "2026-12-28T20:35:00Z",
    "cancelled": false
+  },
+  {
+   "type": "passenger",
+   "code": "WN",
+   "flight": "WN 1158",
+   "city": "Tampa",
+   "gate": "18",
+   "sched": "2026-12-28T20:55:00Z",
+   "est": "2026-12-28T20:55:00Z",
+   "cancelled": false
   }
  ],
  "trains": [
@@ -1209,6 +1219,7 @@
    }
   ],
   "news": [
+   "Trump says U.S. has launched strikes on Cuba after months of rising tensions",
    "Trump says he won't sign AI chips export control bill but it will become law without him",
    "At least 6 killed as boat capsizes off Ecuador's coast amid floods linked to El Ni\u00f1o",
    "Trump targets Somali remittances in new national security move",
@@ -1217,18 +1228,17 @@
    "Powerful nor'easter poised to strike 14-state region to start year's final week",
    "2026 in environment and climate",
    "As tensions between the U.S. and Cuba escalate, group of Caribbean nations offers to mediate",
-   "Russian attacks kill 12 in Ukraine as European nations report drone crashes and incursions",
-   "At least 21 killed in stampede ahead of French rapper Tiakola's concert in Cameroon"
+   "Russian attacks kill 12 in Ukraine as European nations report drone crashes and incursions"
   ],
   "alerts": [],
   "newsSource": "PBS NewsHour"
  },
  "sabresScores": [],
  "weather": {
-  "temp": 35,
-  "desc": "",
-  "at": "2026-12-28T07:54:00Z",
-  "wind": "NE 8 mph",
+  "temp": 36,
+  "desc": "Mostly Cloudy",
+  "at": "2026-12-28T08:35:00Z",
+  "wind": "NE 9 mph",
   "feels": 29
  }
 }
