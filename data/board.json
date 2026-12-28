@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28T13:10:33Z",
+ "updated": "2026-12-28T13:23:54Z",
  "source": "buffaloairport.com",
  "dep": [
   {
@@ -20,26 +20,6 @@
    "gate": "20",
    "sched": "2026-12-28T11:00:00Z",
    "est": "2026-12-28T14:50:00Z",
-   "cancelled": false
-  },
-  {
-   "type": "passenger",
-   "code": "AA",
-   "flight": "AA 4619",
-   "city": "New York-LGA",
-   "gate": "2",
-   "sched": "2026-12-28T11:12:00Z",
-   "est": "2026-12-28T11:05:00Z",
-   "cancelled": false
-  },
-  {
-   "type": "passenger",
-   "code": "DL",
-   "flight": "DL 2664",
-   "city": "Atlanta",
-   "gate": "22",
-   "sched": "2026-12-28T11:15:00Z",
-   "est": "2026-12-28T11:07:00Z",
    "cancelled": false
   },
   {
@@ -260,7 +240,7 @@
    "gate": "4",
    "sched": "2026-12-28T16:24:00Z",
    "est": "2026-12-28T16:24:00Z",
-   "cancelled": false
+   "cancelled": true
   },
   {
    "type": "passenger",
@@ -691,7 +671,7 @@
    "city": "Tampa",
    "gate": "18",
    "sched": "2026-12-28T13:40:00Z",
-   "est": "2026-12-28T13:21:00Z",
+   "est": "2026-12-28T13:24:00Z",
    "cancelled": false
   },
   {
@@ -711,7 +691,7 @@
    "city": "Chicago-O'Hare",
    "gate": "10",
    "sched": "2026-12-28T14:43:00Z",
-   "est": "2026-12-28T14:19:00Z",
+   "est": "2026-12-28T14:23:00Z",
    "cancelled": false
   },
   {
@@ -761,7 +741,7 @@
    "city": "Chicago-O'Hare",
    "gate": "6",
    "sched": "2026-12-28T15:17:00Z",
-   "est": "2026-12-28T15:12:00Z",
+   "est": "2026-12-28T15:09:00Z",
    "cancelled": false
   },
   {
@@ -792,7 +772,7 @@
    "gate": "4",
    "sched": "2026-12-28T15:56:00Z",
    "est": "2026-12-28T15:56:00Z",
-   "cancelled": false
+   "cancelled": true
   },
   {
    "type": "passenger",
@@ -831,7 +811,7 @@
    "city": "Detroit",
    "gate": "25",
    "sched": "2026-12-28T16:27:00Z",
-   "est": "2026-12-28T16:27:00Z",
+   "est": "2026-12-28T16:11:00Z",
    "cancelled": false
   },
   {
@@ -1555,6 +1535,8 @@
  "weather": {
   "temp": 37,
   "desc": "Cloudy",
-  "at": "2026-12-28T12:25:00Z"
+  "at": "2026-12-28T13:00:00Z",
+  "wind": "NE 10 mph",
+  "feels": 30
  }
 }
