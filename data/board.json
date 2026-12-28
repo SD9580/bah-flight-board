@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28T11:23:59Z",
+ "updated": "2026-12-28T11:37:17Z",
  "source": "buffaloairport.com",
  "dep": [
   {
@@ -129,7 +129,7 @@
    "city": "Chicago-O'Hare",
    "gate": "4",
    "sched": "2026-12-28T11:25:00Z",
-   "est": "2026-12-28T11:25:00Z",
+   "est": "2026-12-28T11:24:00Z",
    "cancelled": false
   },
   {
@@ -631,6 +631,16 @@
    "sched": "2026-12-28T23:07:00Z",
    "est": "2026-12-28T23:07:00Z",
    "cancelled": false
+  },
+  {
+   "type": "passenger",
+   "code": "WN",
+   "flight": "WN 988",
+   "city": "Orlando",
+   "gate": "16",
+   "sched": "2026-12-28T23:30:00Z",
+   "est": "2026-12-28T23:30:00Z",
+   "cancelled": false
   }
  ],
  "arr": [
@@ -681,7 +691,7 @@
    "city": "Chicago-O'Hare",
    "gate": "10",
    "sched": "2026-12-28T14:43:00Z",
-   "est": "2026-12-28T14:43:00Z",
+   "est": "2026-12-28T14:46:00Z",
    "cancelled": false
   },
   {
@@ -751,7 +761,7 @@
    "city": "Orlando",
    "gate": "19",
    "sched": "2026-12-28T15:55:00Z",
-   "est": "2026-12-28T19:45:00Z",
+   "est": "2026-12-28T16:23:00Z",
    "cancelled": false
   },
   {
@@ -1063,6 +1073,16 @@
    "sched": "2026-12-28T23:00:00Z",
    "est": "2026-12-28T23:05:00Z",
    "cancelled": false
+  },
+  {
+   "type": "passenger",
+   "code": "AA",
+   "flight": "AA 5853",
+   "city": "Philadelphia",
+   "gate": "",
+   "sched": "2026-12-28T23:26:00Z",
+   "est": "2026-12-28T23:26:00Z",
+   "cancelled": false
   }
  ],
  "trains": [
@@ -1085,9 +1105,9 @@
    "live": true,
    "state": "enroute",
    "arr": "2026-12-28T13:53:00Z",
-   "miles": 148.51,
-   "mph": 77.9,
-   "posAt": "2026-12-28T11:20:09Z"
+   "miles": 129.54,
+   "mph": 77.3,
+   "posAt": "2026-12-28T11:35:09Z"
   },
   {
    "no": "64",
@@ -1422,10 +1442,10 @@
  },
  "sabresScores": [],
  "weather": {
-  "temp": 36,
+  "temp": 37,
   "desc": "Cloudy",
-  "at": "2026-12-28T11:00:00Z",
-  "wind": "N 9 mph",
-  "feels": 29
+  "at": "2026-12-28T11:10:00Z",
+  "wind": "N 10 mph",
+  "feels": 30
  }
 }
