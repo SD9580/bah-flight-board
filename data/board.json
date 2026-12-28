@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28T09:50:35Z",
+ "updated": "2026-12-28T10:03:51Z",
  "source": "buffaloairport.com",
  "dep": [
   {
@@ -9,7 +9,7 @@
    "city": "Miami",
    "gate": "3",
    "sched": "2026-12-28T10:00:00Z",
-   "est": "2026-12-28T10:00:00Z",
+   "est": "2026-12-28T09:57:00Z",
    "cancelled": false
   },
   {
@@ -913,19 +913,29 @@
    "sched": "2026-12-28T21:04:00Z",
    "est": "2026-12-28T21:04:00Z",
    "cancelled": false
+  },
+  {
+   "type": "passenger",
+   "code": "UA",
+   "flight": "UA 5380",
+   "city": "Chicago-O'Hare",
+   "gate": "12",
+   "sched": "2026-12-28T21:54:00Z",
+   "est": "2026-12-28T21:54:00Z",
+   "cancelled": false
+  },
+  {
+   "type": "passenger",
+   "code": "WN",
+   "flight": "WN 1481",
+   "city": "Orlando",
+   "gate": "15",
+   "sched": "2026-12-28T21:55:00Z",
+   "est": "2026-12-28T21:55:00Z",
+   "cancelled": false
   }
  ],
  "trains": [
-  {
-   "no": "280",
-   "name": "Empire Service",
-   "to": "New York",
-   "sched": "2026-12-28T09:45:00Z",
-   "late": 1,
-   "live": true,
-   "state": "departed",
-   "arr": "2026-12-28T09:41:00Z"
-  },
   {
    "no": "284",
    "name": "Empire Service",
@@ -943,9 +953,9 @@
    "live": true,
    "state": "enroute",
    "arr": "2026-12-28T13:53:00Z",
-   "miles": 207.22,
-   "mph": 76.0,
-   "posAt": "2026-12-28T09:50:09Z"
+   "miles": 203.1,
+   "mph": 48.8,
+   "posAt": "2026-12-28T10:02:09Z"
   },
   {
    "no": "64",
@@ -1264,6 +1274,7 @@
    }
   ],
   "news": [
+   "A timeline of U.S.-Cuba tensions from revolution to Trump's energy blockade",
    "Trump says U.S. has launched strikes on Cuba after months of rising tensions",
    "Trump says he won't sign AI chips export control bill but it will become law without him",
    "At least 6 killed as boat capsizes off Ecuador's coast amid floods linked to El Ni\u00f1o",
@@ -1272,8 +1283,7 @@
    "The number of confirmed Ebola cases in Congo tops 14,000, government says",
    "Powerful nor'easter poised to strike 14-state region to start year's final week",
    "2026 in environment and climate",
-   "As tensions between the U.S. and Cuba escalate, group of Caribbean nations offers to mediate",
-   "Russian attacks kill 12 in Ukraine as European nations report drone crashes and incursions"
+   "As tensions between the U.S. and Cuba escalate, group of Caribbean nations offers to mediate"
   ],
   "alerts": [],
   "newsSource": "PBS NewsHour"
