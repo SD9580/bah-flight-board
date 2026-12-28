@@ -986,15 +986,6 @@
  "ticker": {
   "scores": [
    {
-    "away": "TEN",
-    "home": "LV",
-    "as": 10,
-    "hs": 16,
-    "state": "post",
-    "detail": "Final",
-    "k": "2026-12-27T21:05Z"
-   },
-   {
     "away": "SF",
     "home": "KC",
     "as": 9,
@@ -1056,6 +1047,15 @@
     "state": "post",
     "detail": "Final/OT",
     "k": "2026-12-27T18:00Z"
+   },
+   {
+    "away": "TEN",
+    "home": "LV",
+    "as": 10,
+    "hs": 16,
+    "state": "post",
+    "detail": "Final",
+    "k": "2026-12-27T21:05Z"
    },
    {
     "away": "JAX",
