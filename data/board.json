@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28T07:36:53Z",
+ "updated": "2026-12-28T07:50:12Z",
  "source": "buffaloairport.com",
  "dep": [
   {
@@ -481,6 +481,16 @@
    "sched": "2026-12-28T19:30:00Z",
    "est": "2026-12-28T19:30:00Z",
    "cancelled": false
+  },
+  {
+   "type": "passenger",
+   "code": "UA",
+   "flight": "UA 4291",
+   "city": "DC-Dulles",
+   "gate": "10",
+   "sched": "2026-12-28T19:50:00Z",
+   "est": "2026-12-28T19:50:00Z",
+   "cancelled": false
   }
  ],
  "arr": [
@@ -501,7 +511,7 @@
    "city": "Los Angeles",
    "gate": "7",
    "sched": "2026-12-28T12:25:00Z",
-   "est": "2026-12-28T12:26:00Z",
+   "est": "2026-12-28T12:21:00Z",
    "cancelled": false
   },
   {
@@ -773,6 +783,16 @@
    "sched": "2026-12-28T19:25:00Z",
    "est": "2026-12-28T19:30:00Z",
    "cancelled": false
+  },
+  {
+   "type": "passenger",
+   "code": "WN",
+   "flight": "WN 498",
+   "city": "Nashville",
+   "gate": "18",
+   "sched": "2026-12-28T19:50:00Z",
+   "est": "2026-12-28T19:50:00Z",
+   "cancelled": false
   }
  ],
  "trains": [
@@ -801,9 +821,9 @@
    "live": true,
    "state": "enroute",
    "arr": "2026-12-28T13:53:00Z",
-   "miles": 275.08,
-   "mph": 76.5,
-   "posAt": "2026-12-28T07:32:09Z"
+   "miles": 265.27,
+   "mph": 0.0,
+   "posAt": "2026-12-28T07:47:09Z"
   },
   {
    "no": "64",
