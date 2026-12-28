@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28T06:03:38Z",
+ "updated": "2026-12-28T06:16:56Z",
  "source": "buffaloairport.com",
  "dep": [
   {
@@ -456,16 +456,6 @@
  "arr": [
   {
    "type": "passenger",
-   "code": "WN",
-   "flight": "WN 4229",
-   "city": "Tampa",
-   "gate": "19",
-   "sched": "2026-12-28T03:35:00Z",
-   "est": "2026-12-28T04:16:00Z",
-   "cancelled": false
-  },
-  {
-   "type": "passenger",
    "code": "AA",
    "flight": "AA 2401",
    "city": "Dallas/Ft Worth",
@@ -477,41 +467,11 @@
   {
    "type": "passenger",
    "code": "AA",
-   "flight": "AA 5298",
-   "city": "Philadelphia",
-   "gate": "2A",
-   "sched": "2026-12-28T03:57:00Z",
-   "est": "2026-12-28T04:14:00Z",
-   "cancelled": false
-  },
-  {
-   "type": "passenger",
-   "code": "AA",
    "flight": "AA 2429",
    "city": "Charlotte",
    "gate": "5",
    "sched": "2026-12-28T04:06:00Z",
    "est": "2026-12-28T04:35:00Z",
-   "cancelled": false
-  },
-  {
-   "type": "passenger",
-   "code": "UA",
-   "flight": "UA 4186",
-   "city": "Newark",
-   "gate": "14",
-   "sched": "2026-12-28T04:09:00Z",
-   "est": "2026-12-28T03:50:00Z",
-   "cancelled": false
-  },
-  {
-   "type": "passenger",
-   "code": "DL",
-   "flight": "DL 5264",
-   "city": "New York-JFK",
-   "gate": "25",
-   "sched": "2026-12-28T04:10:00Z",
-   "est": "2026-12-28T03:47:00Z",
    "cancelled": false
   },
   {
@@ -581,7 +541,7 @@
    "city": "Orlando",
    "gate": "7",
    "sched": "2026-12-28T04:56:00Z",
-   "est": "2026-12-28T06:14:00Z",
+   "est": "2026-12-28T06:12:00Z",
    "cancelled": false
   },
   {
@@ -823,6 +783,16 @@
    "sched": "2026-12-28T18:03:00Z",
    "est": "2026-12-28T18:03:00Z",
    "cancelled": false
+  },
+  {
+   "type": "passenger",
+   "code": "B6",
+   "flight": "B6 1086",
+   "city": "Orlando",
+   "gate": "7",
+   "sched": "2026-12-28T18:04:00Z",
+   "est": "2026-12-28T18:04:00Z",
+   "cancelled": false
   }
  ],
  "trains": [
@@ -851,9 +821,9 @@
    "live": true,
    "state": "enroute",
    "arr": "2026-12-28T13:53:00Z",
-   "miles": 352.0,
-   "mph": 77.6,
-   "posAt": "2026-12-28T06:02:09Z"
+   "miles": 338.32,
+   "mph": 22.8,
+   "posAt": "2026-12-28T06:14:09Z"
   },
   {
    "no": "64",
@@ -1180,10 +1150,10 @@
  },
  "sabresScores": [],
  "weather": {
-  "temp": 35,
-  "desc": "Cloudy",
-  "at": "2026-12-28T04:54:00Z",
-  "wind": "N 8 mph",
-  "feels": 29
+  "temp": 36,
+  "desc": "Mostly Cloudy",
+  "at": "2026-12-28T05:55:00Z",
+  "wind": "NE 7 mph",
+  "feels": 30
  }
 }
