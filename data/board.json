@@ -1,17 +1,7 @@
 {
- "updated": "2026-12-28T19:25:51Z",
+ "updated": "2026-12-28T19:39:07Z",
  "source": "buffaloairport.com",
  "dep": [
-  {
-   "type": "passenger",
-   "code": "AA",
-   "flight": "AA 5661",
-   "city": "DC-Reagan",
-   "gate": "4",
-   "sched": "2026-12-28T17:19:00Z",
-   "est": "2026-12-28T17:38:00Z",
-   "cancelled": false
-  },
   {
    "type": "passenger",
    "code": "DL",
@@ -21,16 +11,6 @@
    "sched": "2026-12-28T17:20:00Z",
    "est": "2026-12-28T18:20:00Z",
    "cancelled": false
-  },
-  {
-   "type": "passenger",
-   "code": "AA",
-   "flight": "AA 4026",
-   "city": "Boston",
-   "gate": "",
-   "sched": "2026-12-28T17:30:00Z",
-   "est": "2026-12-28T17:30:00Z",
-   "cancelled": true
   },
   {
    "type": "passenger",
@@ -69,7 +49,7 @@
    "city": "Chicago-Midway",
    "gate": "18",
    "sched": "2026-12-28T19:30:00Z",
-   "est": "2026-12-28T19:35:00Z",
+   "est": "2026-12-28T19:37:00Z",
    "cancelled": false
   },
   {
@@ -89,7 +69,7 @@
    "city": "Baltimore",
    "gate": "16",
    "sched": "2026-12-28T20:05:00Z",
-   "est": "2026-12-28T20:28:00Z",
+   "est": "2026-12-28T20:29:00Z",
    "cancelled": false
   },
   {
@@ -119,7 +99,7 @@
    "city": "Las Vegas",
    "gate": "18",
    "sched": "2026-12-28T20:25:00Z",
-   "est": "2026-12-28T20:28:00Z",
+   "est": "2026-12-28T20:25:00Z",
    "cancelled": false
   },
   {
@@ -391,7 +371,7 @@
    "city": "Dallas",
    "gate": "16",
    "sched": "2026-12-28T19:25:00Z",
-   "est": "2026-12-28T19:48:00Z",
+   "est": "2026-12-28T19:49:00Z",
    "cancelled": false
   },
   {
@@ -401,7 +381,7 @@
    "city": "Nashville",
    "gate": "18",
    "sched": "2026-12-28T19:50:00Z",
-   "est": "2026-12-28T19:53:00Z",
+   "est": "2026-12-28T19:49:00Z",
    "cancelled": false
   },
   {
@@ -411,7 +391,7 @@
    "city": "Philadelphia",
    "gate": "4",
    "sched": "2026-12-28T19:55:00Z",
-   "est": "2026-12-28T20:27:00Z",
+   "est": "2026-12-28T21:19:00Z",
    "cancelled": false
   },
   {
@@ -451,7 +431,7 @@
    "city": "Newark",
    "gate": "10",
    "sched": "2026-12-28T21:04:00Z",
-   "est": "2026-12-28T21:04:00Z",
+   "est": "2026-12-28T21:29:00Z",
    "cancelled": false
   },
   {
@@ -471,7 +451,7 @@
    "city": "Orlando",
    "gate": "15",
    "sched": "2026-12-28T21:55:00Z",
-   "est": "2026-12-28T21:58:00Z",
+   "est": "2026-12-28T21:54:00Z",
    "cancelled": false
   },
   {
@@ -501,7 +481,7 @@
    "city": "New York-LGA",
    "gate": "20",
    "sched": "2026-12-28T22:19:00Z",
-   "est": "2026-12-28T22:19:00Z",
+   "est": "2026-12-28T21:57:00Z",
    "cancelled": false
   },
   {
@@ -631,7 +611,7 @@
    "city": "Fort Lauderdale",
    "gate": "7",
    "sched": "2026-12-29T01:43:00Z",
-   "est": "2026-12-29T01:43:00Z",
+   "est": "2026-12-29T01:32:00Z",
    "cancelled": false
   },
   {
@@ -651,7 +631,7 @@
    "city": "Chicago-Midway",
    "gate": "",
    "sched": "2026-12-29T02:35:00Z",
-   "est": "2026-12-29T03:00:00Z",
+   "est": "2026-12-29T02:56:00Z",
    "cancelled": false
   },
   {
@@ -669,7 +649,7 @@
    "code": "AA",
    "flight": "AA 4743",
    "city": "Boston",
-   "gate": "",
+   "gate": "1",
    "sched": "2026-12-29T02:58:00Z",
    "est": "2026-12-29T02:58:00Z",
    "cancelled": false
@@ -681,7 +661,7 @@
    "city": "Las Vegas",
    "gate": "",
    "sched": "2026-12-29T03:00:00Z",
-   "est": "2026-12-29T03:13:00Z",
+   "est": "2026-12-29T04:07:00Z",
    "cancelled": false
   },
   {
@@ -689,7 +669,7 @@
    "code": "AA",
    "flight": "AA 4772",
    "city": "New York-LGA",
-   "gate": "",
+   "gate": "2",
    "sched": "2026-12-29T03:07:00Z",
    "est": "2026-12-29T03:07:00Z",
    "cancelled": false
@@ -711,7 +691,7 @@
    "city": "Tampa",
    "gate": "",
    "sched": "2026-12-29T03:35:00Z",
-   "est": "2026-12-29T03:36:00Z",
+   "est": "2026-12-29T03:46:00Z",
    "cancelled": false
   },
   {
@@ -779,7 +759,7 @@
    "code": "AA",
    "flight": "AA 4408",
    "city": "Chicago-O'Hare",
-   "gate": "",
+   "gate": "4",
    "sched": "2026-12-29T04:42:00Z",
    "est": "2026-12-29T04:42:00Z",
    "cancelled": false
@@ -1208,6 +1188,7 @@
    }
   ],
   "news": [
+   "The sometimes strange health advice you may have seen in 2026",
    "What we know about the U.S. military strike on Cuba",
    "AI guardrails and pet-custody disputes top list of new laws taking effect in states",
    "Russian strikes on Ukraine kill 4 and bring new blackouts ahead of 2nd planned ceasefire",
@@ -1216,8 +1197,7 @@
    "6 people are hospitalized after a shooting at a Northern California Sikh temple",
    "Powerful storms bring heavy rain, snow to the East and West coasts",
    "Here's why experts say the U.S. attack on Cuba violates international law",
-   "Revelers flood Miami's Little Havana neighborhood to celebrate U.S. strikes on Cuba",
-   "A timeline of U.S.-Cuba tensions from revolution to Trump's energy blockade"
+   "Revelers flood Miami's Little Havana neighborhood to celebrate U.S. strikes on Cuba"
   ],
   "alerts": [],
   "newsSource": "PBS NewsHour"
