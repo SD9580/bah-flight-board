@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28T22:32:45Z",
+ "updated": "2026-12-28T22:46:05Z",
  "source": "buffaloairport.com",
  "dep": [
   {
@@ -19,17 +19,7 @@
    "city": "Philadelphia",
    "gate": "4",
    "sched": "2026-12-28T20:20:00Z",
-   "est": "2026-12-28T22:22:00Z",
-   "cancelled": false
-  },
-  {
-   "type": "passenger",
-   "code": "WN",
-   "flight": "WN 498",
-   "city": "Las Vegas",
-   "gate": "18",
-   "sched": "2026-12-28T20:25:00Z",
-   "est": "2026-12-28T20:40:00Z",
+   "est": "2026-12-28T22:36:00Z",
    "cancelled": false
   },
   {
@@ -89,7 +79,7 @@
    "city": "Detroit",
    "gate": "23",
    "sched": "2026-12-28T22:52:00Z",
-   "est": "2026-12-28T22:52:00Z",
+   "est": "2026-12-28T22:42:00Z",
    "cancelled": false
   },
   {
@@ -129,7 +119,7 @@
    "city": "Orlando",
    "gate": "16",
    "sched": "2026-12-28T23:30:00Z",
-   "est": "2026-12-28T23:32:00Z",
+   "est": "2026-12-28T23:33:00Z",
    "cancelled": false
   },
   {
@@ -261,6 +251,16 @@
    "sched": "2026-12-29T10:30:00Z",
    "est": "2026-12-29T10:30:00Z",
    "cancelled": false
+  },
+  {
+   "type": "passenger",
+   "code": "WN",
+   "flight": "WN 839",
+   "city": "Orlando",
+   "gate": "16",
+   "sched": "2026-12-29T10:35:00Z",
+   "est": "2026-12-29T10:35:00Z",
+   "cancelled": false
   }
  ],
  "arr": [
@@ -272,16 +272,6 @@
    "gate": "4",
    "sched": "2026-12-28T19:55:00Z",
    "est": "2026-12-28T20:54:00Z",
-   "cancelled": false
-  },
-  {
-   "type": "passenger",
-   "code": "WN",
-   "flight": "WN 4517",
-   "city": "Chicago-Midway",
-   "gate": "16",
-   "sched": "2026-12-28T20:35:00Z",
-   "est": "2026-12-28T20:38:00Z",
    "cancelled": false
   },
   {
@@ -301,7 +291,7 @@
    "city": "Newark",
    "gate": "10",
    "sched": "2026-12-28T21:04:00Z",
-   "est": "2026-12-29T00:39:00Z",
+   "est": "2026-12-29T00:33:00Z",
    "cancelled": false
   },
   {
@@ -371,7 +361,7 @@
    "city": "Denver",
    "gate": "16",
    "sched": "2026-12-28T22:45:00Z",
-   "est": "2026-12-28T22:52:00Z",
+   "est": "2026-12-28T22:53:00Z",
    "cancelled": false
   },
   {
@@ -391,7 +381,7 @@
    "city": "Phoenix",
    "gate": "18",
    "sched": "2026-12-28T23:00:00Z",
-   "est": "2026-12-28T22:49:00Z",
+   "est": "2026-12-28T22:51:00Z",
    "cancelled": false
   },
   {
@@ -441,7 +431,7 @@
    "city": "New York-JFK",
    "gate": "8",
    "sched": "2026-12-28T23:58:00Z",
-   "est": "2026-12-28T23:45:00Z",
+   "est": "2026-12-28T23:39:00Z",
    "cancelled": false
   },
   {
@@ -461,7 +451,7 @@
    "city": "Chicago-O'Hare",
    "gate": "4",
    "sched": "2026-12-29T00:12:00Z",
-   "est": "2026-12-28T23:47:00Z",
+   "est": "2026-12-28T23:53:00Z",
    "cancelled": false
   },
   {
@@ -511,7 +501,7 @@
    "city": "Chicago-Midway",
    "gate": "18",
    "sched": "2026-12-29T02:35:00Z",
-   "est": "2026-12-29T02:56:00Z",
+   "est": "2026-12-29T03:07:00Z",
    "cancelled": false
   },
   {
@@ -571,7 +561,7 @@
    "city": "Tampa",
    "gate": "16",
    "sched": "2026-12-29T03:35:00Z",
-   "est": "2026-12-29T03:57:00Z",
+   "est": "2026-12-29T03:53:00Z",
    "cancelled": false
   },
   {
@@ -581,7 +571,7 @@
    "city": "Denver",
    "gate": "12",
    "sched": "2026-12-29T03:45:00Z",
-   "est": "2026-12-29T03:45:00Z",
+   "est": "2026-12-29T03:31:00Z",
    "cancelled": false
   },
   {
@@ -725,9 +715,9 @@
    "live": true,
    "state": "enroute",
    "arr": "2026-12-28T23:38:00Z",
-   "miles": 75.62,
-   "mph": 65.7,
-   "posAt": "2026-12-28T22:29:11Z"
+   "miles": 60.49,
+   "mph": 48.0,
+   "posAt": "2026-12-28T22:44:11Z"
   },
   {
    "no": "283",
@@ -738,9 +728,9 @@
    "live": true,
    "state": "enroute",
    "arr": "2026-12-29T02:21:00Z",
-   "miles": 215.33,
-   "mph": 50.5,
-   "posAt": "2026-12-28T22:29:11Z"
+   "miles": 204.92,
+   "mph": 73.9,
+   "posAt": "2026-12-28T22:44:11Z"
   },
   {
    "no": "49",
@@ -751,9 +741,9 @@
    "live": true,
    "state": "enroute",
    "arr": "2026-12-29T05:29:00Z",
-   "miles": 252.85,
-   "mph": 0.0,
-   "posAt": "2026-12-28T22:29:11Z"
+   "miles": 251.61,
+   "mph": 80.2,
+   "posAt": "2026-12-28T22:44:10Z"
   },
   {
    "no": "280",
