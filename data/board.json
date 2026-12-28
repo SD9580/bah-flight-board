@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28T05:37:05Z",
+ "updated": "2026-12-28T05:50:21Z",
  "source": "buffaloairport.com",
  "dep": [
   {
@@ -349,7 +349,7 @@
    "city": "Charlotte",
    "gate": "",
    "sched": "2026-12-28T16:25:00Z",
-   "est": "2026-12-28T16:25:00Z",
+   "est": "2026-12-28T17:10:00Z",
    "cancelled": false
   },
   {
@@ -441,6 +441,16 @@
    "sched": "2026-12-28T17:30:00Z",
    "est": "2026-12-28T17:30:00Z",
    "cancelled": true
+  },
+  {
+   "type": "passenger",
+   "code": "WN",
+   "flight": "WN 1081",
+   "city": "Tampa",
+   "gate": "18",
+   "sched": "2026-12-28T17:40:00Z",
+   "est": "2026-12-28T17:40:00Z",
+   "cancelled": false
   }
  ],
  "arr": [
@@ -456,22 +466,12 @@
   },
   {
    "type": "passenger",
-   "code": "UA",
-   "flight": "UA 310",
-   "city": "Denver",
-   "gate": "12",
-   "sched": "2026-12-28T03:45:00Z",
-   "est": "2026-12-28T03:24:00Z",
-   "cancelled": false
-  },
-  {
-   "type": "passenger",
    "code": "AA",
    "flight": "AA 2401",
    "city": "Dallas/Ft Worth",
    "gate": "6",
    "sched": "2026-12-28T03:47:00Z",
-   "est": "2026-12-28T05:31:00Z",
+   "est": "2026-12-28T05:36:00Z",
    "cancelled": false
   },
   {
@@ -851,9 +851,9 @@
    "live": true,
    "state": "enroute",
    "arr": "2026-12-28T13:53:00Z",
-   "miles": 372.06,
-   "mph": 76.0,
-   "posAt": "2026-12-28T05:41:09Z"
+   "miles": 367.18,
+   "mph": 78.2,
+   "posAt": "2026-12-28T05:47:09Z"
   },
   {
    "no": "64",
