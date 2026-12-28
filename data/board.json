@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28T02:43:22Z",
+ "updated": "2026-12-28T02:56:39Z",
  "source": "buffaloairport.com",
  "dep": [
   {
@@ -30,26 +30,6 @@
    "gate": "5",
    "sched": "2026-12-28T00:47:00Z",
    "est": "2026-12-28T01:26:00Z",
-   "cancelled": false
-  },
-  {
-   "type": "passenger",
-   "code": "AA",
-   "flight": "AA 3711",
-   "city": "DC-Reagan",
-   "gate": "4",
-   "sched": "2026-12-28T00:52:00Z",
-   "est": "2026-12-28T00:40:00Z",
-   "cancelled": false
-  },
-  {
-   "type": "passenger",
-   "code": "UA",
-   "flight": "UA 4270",
-   "city": "DC-Dulles",
-   "gate": "12",
-   "sched": "2026-12-28T00:52:00Z",
-   "est": "2026-12-28T00:40:00Z",
    "cancelled": false
   },
   {
@@ -341,19 +321,19 @@
    "sched": "2026-12-28T14:20:00Z",
    "est": "2026-12-28T14:20:00Z",
    "cancelled": false
+  },
+  {
+   "type": "passenger",
+   "code": "F9",
+   "flight": "F9 1243",
+   "city": "Tampa",
+   "gate": "3",
+   "sched": "2026-12-28T14:47:00Z",
+   "est": "2026-12-28T14:47:00Z",
+   "cancelled": false
   }
  ],
  "arr": [
-  {
-   "type": "passenger",
-   "code": "WN",
-   "flight": "WN 830",
-   "city": "Baltimore",
-   "gate": "15",
-   "sched": "2026-12-27T23:50:00Z",
-   "est": "2026-12-28T00:47:00Z",
-   "cancelled": false
-  },
   {
    "type": "passenger",
    "code": "B6",
@@ -421,7 +401,7 @@
    "city": "New York-LGA",
    "gate": "2",
    "sched": "2026-12-28T03:07:00Z",
-   "est": "2026-12-28T02:48:00Z",
+   "est": "2026-12-28T02:46:00Z",
    "cancelled": false
   },
   {
@@ -431,7 +411,7 @@
    "city": "New York-LGA",
    "gate": "20",
    "sched": "2026-12-28T03:33:00Z",
-   "est": "2026-12-28T02:56:00Z",
+   "est": "2026-12-28T02:55:00Z",
    "cancelled": false
   },
   {
@@ -461,7 +441,7 @@
    "city": "Dallas/Ft Worth",
    "gate": "6",
    "sched": "2026-12-28T03:47:00Z",
-   "est": "2026-12-28T05:54:00Z",
+   "est": "2026-12-28T05:55:00Z",
    "cancelled": false
   },
   {
@@ -501,7 +481,7 @@
    "city": "New York-JFK",
    "gate": "25",
    "sched": "2026-12-28T04:10:00Z",
-   "est": "2026-12-28T03:29:00Z",
+   "est": "2026-12-28T03:44:00Z",
    "cancelled": false
   },
   {
@@ -531,7 +511,7 @@
    "city": "Baltimore",
    "gate": "21",
    "sched": "2026-12-28T04:50:00Z",
-   "est": "2026-12-28T05:19:00Z",
+   "est": "2026-12-28T05:23:00Z",
    "cancelled": false
   },
   {
@@ -541,7 +521,7 @@
    "city": "Atlanta",
    "gate": "22",
    "sched": "2026-12-28T04:55:00Z",
-   "est": "2026-12-28T05:14:00Z",
+   "est": "2026-12-28T05:29:00Z",
    "cancelled": false
   },
   {
@@ -551,7 +531,7 @@
    "city": "Orlando",
    "gate": "15",
    "sched": "2026-12-28T04:55:00Z",
-   "est": "2026-12-28T04:48:00Z",
+   "est": "2026-12-28T04:49:00Z",
    "cancelled": false
   },
   {
@@ -633,6 +613,16 @@
    "sched": "2026-12-28T14:43:00Z",
    "est": "2026-12-28T14:43:00Z",
    "cancelled": false
+  },
+  {
+   "type": "passenger",
+   "code": "UA",
+   "flight": "UA 4322",
+   "city": "DC-Dulles",
+   "gate": "12",
+   "sched": "2026-12-28T14:45:00Z",
+   "est": "2026-12-28T14:45:00Z",
+   "cancelled": false
   }
  ],
  "trains": [
@@ -655,9 +645,9 @@
    "live": true,
    "state": "enroute",
    "arr": "2026-12-28T05:29:00Z",
-   "miles": 135.17,
-   "mph": 39.2,
-   "posAt": "2026-12-28T02:44:10Z"
+   "miles": 129.72,
+   "mph": 0.0,
+   "posAt": "2026-12-28T02:53:10Z"
   },
   {
    "no": "280",
