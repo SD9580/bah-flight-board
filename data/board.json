@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28T20:59:05Z",
+ "updated": "2026-12-28T21:12:43Z",
  "source": "buffaloairport.com",
  "dep": [
   {
@@ -19,7 +19,7 @@
    "city": "DC-Dulles",
    "gate": "10",
    "sched": "2026-12-28T19:50:00Z",
-   "est": "2026-12-28T20:48:00Z",
+   "est": "2026-12-28T21:04:00Z",
    "cancelled": false
   },
   {
@@ -89,7 +89,7 @@
    "city": "Nashville",
    "gate": "18",
    "sched": "2026-12-28T21:30:00Z",
-   "est": "2026-12-28T21:52:00Z",
+   "est": "2026-12-28T21:47:00Z",
    "cancelled": false
   },
   {
@@ -351,7 +351,7 @@
    "city": "Tampa",
    "gate": "18",
    "sched": "2026-12-28T20:55:00Z",
-   "est": "2026-12-28T21:17:00Z",
+   "est": "2026-12-28T21:12:00Z",
    "cancelled": false
   },
   {
@@ -381,7 +381,7 @@
    "city": "Orlando",
    "gate": "15",
    "sched": "2026-12-28T21:55:00Z",
-   "est": "2026-12-28T21:55:00Z",
+   "est": "2026-12-28T21:54:00Z",
    "cancelled": false
   },
   {
@@ -391,7 +391,7 @@
    "city": "Detroit",
    "gate": "23",
    "sched": "2026-12-28T22:12:00Z",
-   "est": "2026-12-28T21:57:00Z",
+   "est": "2026-12-28T21:54:00Z",
    "cancelled": false
   },
   {
@@ -431,7 +431,7 @@
    "city": "Denver",
    "gate": "16",
    "sched": "2026-12-28T22:45:00Z",
-   "est": "2026-12-28T22:49:00Z",
+   "est": "2026-12-28T22:50:00Z",
    "cancelled": false
   },
   {
@@ -451,7 +451,7 @@
    "city": "Phoenix",
    "gate": "18",
    "sched": "2026-12-28T23:00:00Z",
-   "est": "2026-12-28T22:51:00Z",
+   "est": "2026-12-28T22:50:00Z",
    "cancelled": false
   },
   {
@@ -521,7 +521,7 @@
    "city": "Chicago-O'Hare",
    "gate": "4",
    "sched": "2026-12-29T00:12:00Z",
-   "est": "2026-12-29T00:12:00Z",
+   "est": "2026-12-29T00:02:00Z",
    "cancelled": false
   },
   {
@@ -581,7 +581,7 @@
    "city": "San Juan",
    "gate": "11",
    "sched": "2026-12-29T02:47:00Z",
-   "est": "2026-12-29T05:48:00Z",
+   "est": "2026-12-29T05:59:00Z",
    "cancelled": false
   },
   {
@@ -647,9 +647,9 @@
   {
    "type": "passenger",
    "code": "AA",
-   "flight": "AA 5298",
-   "city": "Philadelphia",
-   "gate": "2A",
+   "flight": "AA 2401",
+   "city": "Dallas/Ft Worth",
+   "gate": "6",
    "sched": "2026-12-29T03:47:00Z",
    "est": "2026-12-29T03:47:00Z",
    "cancelled": false
@@ -657,9 +657,9 @@
   {
    "type": "passenger",
    "code": "AA",
-   "flight": "AA 2401",
-   "city": "Dallas/Ft Worth",
-   "gate": "6",
+   "flight": "AA 5298",
+   "city": "Philadelphia",
+   "gate": "2A",
    "sched": "2026-12-29T03:47:00Z",
    "est": "2026-12-29T03:47:00Z",
    "cancelled": false
@@ -785,9 +785,9 @@
    "live": true,
    "state": "enroute",
    "arr": "2026-12-28T23:34:00Z",
-   "miles": 143.29,
-   "mph": 5.0,
-   "posAt": "2026-12-28T20:56:10Z"
+   "miles": 136.46,
+   "mph": 48.4,
+   "posAt": "2026-12-28T21:11:10Z"
   },
   {
    "no": "283",
@@ -798,9 +798,9 @@
    "live": true,
    "state": "enroute",
    "arr": "2026-12-29T02:21:00Z",
-   "miles": 253.44,
-   "mph": 0.0,
-   "posAt": "2026-12-28T20:56:11Z"
+   "miles": 253.41,
+   "mph": 14.8,
+   "posAt": "2026-12-28T21:10:40Z"
   },
   {
    "no": "49",
@@ -811,9 +811,9 @@
    "live": true,
    "state": "enroute",
    "arr": "2026-12-29T05:29:00Z",
-   "miles": 284.02,
-   "mph": 43.9,
-   "posAt": "2026-12-28T20:56:10Z"
+   "miles": 282.0,
+   "mph": 69.9,
+   "posAt": "2026-12-28T21:11:10Z"
   },
   {
    "no": "280",
@@ -1126,6 +1126,7 @@
    }
   ],
   "news": [
+   "A solar eclipse, a giant asteroid and rover moon landings: 2027 promises another big year in space",
    "Radomir Saicic wins Serbia's presidential election, early official tally confirms",
    "Democrats vow to restrain Trump on Cuba once they take power in Congress",
    "Flight disruptions ripple across Americas after U.S. attack on Cuba",
@@ -1134,8 +1135,7 @@
    "AI guardrails and pet-custody disputes top list of new laws taking effect in states",
    "Russian strikes on Ukraine kill 4 and bring new blackouts ahead of 2nd planned ceasefire",
    "Putin calls Russian missile crossing into Finland an 'unintentional' incident",
-   "Awoken by the sounds of explosions of U.S. attack, Cubans fear what will come next",
-   "6 people are hospitalized after a shooting at a Northern California Sikh temple"
+   "Awoken by the sounds of explosions of U.S. attack, Cubans fear what will come next"
   ],
   "alerts": [],
   "newsSource": "PBS NewsHour"
