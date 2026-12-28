@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28T08:30:22Z",
+ "updated": "2026-12-28T08:43:39Z",
  "source": "buffaloairport.com",
  "dep": [
   {
@@ -853,6 +853,16 @@
    "sched": "2026-12-28T19:57:00Z",
    "est": "2026-12-28T19:57:00Z",
    "cancelled": false
+  },
+  {
+   "type": "passenger",
+   "code": "WN",
+   "flight": "WN 4517",
+   "city": "Chicago-Midway",
+   "gate": "16",
+   "sched": "2026-12-28T20:35:00Z",
+   "est": "2026-12-28T20:35:00Z",
+   "cancelled": false
   }
  ],
  "trains": [
@@ -862,7 +872,8 @@
    "to": "New York",
    "sched": "2026-12-28T09:45:00Z",
    "late": 0,
-   "live": false
+   "live": true,
+   "state": "enroute"
   },
   {
    "no": "284",
@@ -881,9 +892,9 @@
    "live": true,
    "state": "enroute",
    "arr": "2026-12-28T13:53:00Z",
-   "miles": 261.21,
-   "mph": 0.1,
-   "posAt": "2026-12-28T08:29:09Z"
+   "miles": 258.92,
+   "mph": 71.6,
+   "posAt": "2026-12-28T08:41:09Z"
   },
   {
    "no": "64",
