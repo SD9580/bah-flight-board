@@ -1,17 +1,7 @@
 {
- "updated": "2026-12-28T02:56:39Z",
+ "updated": "2026-12-28T03:09:56Z",
  "source": "buffaloairport.com",
  "dep": [
-  {
-   "type": "passenger",
-   "code": "F9",
-   "flight": "F9 1691",
-   "city": "Orlando",
-   "gate": "3",
-   "sched": "2026-12-27T23:20:00Z",
-   "est": "2026-12-28T01:09:00Z",
-   "cancelled": false
-  },
   {
    "type": "passenger",
    "code": "WN",
@@ -30,26 +20,6 @@
    "gate": "5",
    "sched": "2026-12-28T00:47:00Z",
    "est": "2026-12-28T01:26:00Z",
-   "cancelled": false
-  },
-  {
-   "type": "passenger",
-   "code": "B6",
-   "flight": "B6 501",
-   "city": "New York-JFK",
-   "gate": "8",
-   "sched": "2026-12-28T01:00:00Z",
-   "est": "2026-12-28T00:56:00Z",
-   "cancelled": false
-  },
-  {
-   "type": "passenger",
-   "code": "B6",
-   "flight": "B6 491",
-   "city": "Los Angeles",
-   "gate": "7",
-   "sched": "2026-12-28T01:05:00Z",
-   "est": "2026-12-28T01:09:00Z",
    "cancelled": false
   },
   {
@@ -371,7 +341,7 @@
    "city": "Chicago-Midway",
    "gate": "16",
    "sched": "2026-12-28T02:35:00Z",
-   "est": "2026-12-28T03:02:00Z",
+   "est": "2026-12-28T02:59:00Z",
    "cancelled": false
   },
   {
@@ -391,7 +361,7 @@
    "city": "Las Vegas",
    "gate": "18",
    "sched": "2026-12-28T03:00:00Z",
-   "est": "2026-12-28T03:05:00Z",
+   "est": "2026-12-28T03:02:00Z",
    "cancelled": false
   },
   {
@@ -411,7 +381,7 @@
    "city": "New York-LGA",
    "gate": "20",
    "sched": "2026-12-28T03:33:00Z",
-   "est": "2026-12-28T02:55:00Z",
+   "est": "2026-12-28T02:58:00Z",
    "cancelled": false
   },
   {
@@ -441,7 +411,7 @@
    "city": "Dallas/Ft Worth",
    "gate": "6",
    "sched": "2026-12-28T03:47:00Z",
-   "est": "2026-12-28T05:55:00Z",
+   "est": "2026-12-28T05:48:00Z",
    "cancelled": false
   },
   {
@@ -451,7 +421,7 @@
    "city": "Philadelphia",
    "gate": "2A",
    "sched": "2026-12-28T03:57:00Z",
-   "est": "2026-12-28T04:27:00Z",
+   "est": "2026-12-28T04:24:00Z",
    "cancelled": false
   },
   {
@@ -461,7 +431,7 @@
    "city": "Charlotte",
    "gate": "5",
    "sched": "2026-12-28T04:06:00Z",
-   "est": "2026-12-28T04:48:00Z",
+   "est": "2026-12-28T04:43:00Z",
    "cancelled": false
   },
   {
@@ -471,7 +441,7 @@
    "city": "Newark",
    "gate": "14",
    "sched": "2026-12-28T04:09:00Z",
-   "est": "2026-12-28T04:11:00Z",
+   "est": "2026-12-28T03:50:00Z",
    "cancelled": false
   },
   {
@@ -541,7 +511,7 @@
    "city": "Chicago-O'Hare",
    "gate": "4",
    "sched": "2026-12-28T04:56:00Z",
-   "est": "2026-12-28T04:26:00Z",
+   "est": "2026-12-28T04:24:00Z",
    "cancelled": false
   },
   {
@@ -623,19 +593,39 @@
    "sched": "2026-12-28T14:45:00Z",
    "est": "2026-12-28T14:45:00Z",
    "cancelled": false
+  },
+  {
+   "type": "passenger",
+   "code": "B6",
+   "flight": "B6 2902",
+   "city": "New York-JFK",
+   "gate": "8",
+   "sched": "2026-12-28T14:59:00Z",
+   "est": "2026-12-28T14:59:00Z",
+   "cancelled": true
+  },
+  {
+   "type": "passenger",
+   "code": "WN",
+   "flight": "WN 1051",
+   "city": "Chicago-Midway",
+   "gate": "16",
+   "sched": "2026-12-28T15:05:00Z",
+   "est": "2026-12-28T15:05:00Z",
+   "cancelled": false
+  },
+  {
+   "type": "passenger",
+   "code": "B6",
+   "flight": "B6 2086",
+   "city": "Fort Lauderdale",
+   "gate": "7",
+   "sched": "2026-12-28T15:09:00Z",
+   "est": "2026-12-28T15:09:00Z",
+   "cancelled": false
   }
  ],
  "trains": [
-  {
-   "no": "283",
-   "name": "Empire Service",
-   "to": "Niagara Falls",
-   "sched": "2026-12-28T02:21:00Z",
-   "late": 22,
-   "live": true,
-   "state": "departed",
-   "arr": "2026-12-28T02:38:00Z"
-  },
   {
    "no": "49",
    "name": "Lake Shore Limited",
@@ -645,9 +635,9 @@
    "live": true,
    "state": "enroute",
    "arr": "2026-12-28T05:29:00Z",
-   "miles": 129.72,
+   "miles": 129.75,
    "mph": 0.0,
-   "posAt": "2026-12-28T02:53:10Z"
+   "posAt": "2026-12-28T03:08:10Z"
   },
   {
    "no": "280",
