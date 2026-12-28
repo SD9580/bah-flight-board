@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28T12:43:55Z",
+ "updated": "2026-12-28T12:57:14Z",
  "source": "buffaloairport.com",
  "dep": [
   {
@@ -661,6 +661,36 @@
    "sched": "2026-12-29T00:43:00Z",
    "est": "2026-12-29T00:43:00Z",
    "cancelled": false
+  },
+  {
+   "type": "passenger",
+   "code": "AA",
+   "flight": "AA 799",
+   "city": "Charlotte",
+   "gate": "",
+   "sched": "2026-12-29T00:47:00Z",
+   "est": "2026-12-29T00:47:00Z",
+   "cancelled": false
+  },
+  {
+   "type": "passenger",
+   "code": "AA",
+   "flight": "AA 3711",
+   "city": "DC-Reagan",
+   "gate": "",
+   "sched": "2026-12-29T00:52:00Z",
+   "est": "2026-12-29T00:52:00Z",
+   "cancelled": false
+  },
+  {
+   "type": "passenger",
+   "code": "UA",
+   "flight": "UA 4270",
+   "city": "DC-Dulles",
+   "gate": "12",
+   "sched": "2026-12-29T00:52:00Z",
+   "est": "2026-12-29T00:52:00Z",
+   "cancelled": false
   }
  ],
  "arr": [
@@ -711,7 +741,7 @@
    "city": "Chicago-O'Hare",
    "gate": "10",
    "sched": "2026-12-28T14:43:00Z",
-   "est": "2026-12-28T14:46:00Z",
+   "est": "2026-12-28T14:34:00Z",
    "cancelled": false
   },
   {
@@ -781,7 +811,7 @@
    "city": "Orlando",
    "gate": "19",
    "sched": "2026-12-28T15:55:00Z",
-   "est": "2026-12-28T15:58:00Z",
+   "est": "2026-12-28T15:59:00Z",
    "cancelled": false
   },
   {
@@ -901,7 +931,7 @@
    "city": "Orlando",
    "gate": "7",
    "sched": "2026-12-28T18:04:00Z",
-   "est": "2026-12-28T18:04:00Z",
+   "est": "2026-12-28T17:53:00Z",
    "cancelled": false
   },
   {
@@ -1181,9 +1211,9 @@
    "name": "Empire Service",
    "to": "New York",
    "sched": "2026-12-28T12:39:00Z",
-   "late": 13,
+   "late": 16,
    "live": true,
-   "state": "station",
+   "state": "departed",
    "arr": "2026-12-28T12:50:00Z"
   },
   {
@@ -1195,9 +1225,9 @@
    "live": true,
    "state": "enroute",
    "arr": "2026-12-28T13:43:00Z",
-   "miles": 54.52,
-   "mph": 75.0,
-   "posAt": "2026-12-28T12:53:10Z"
+   "miles": 50.87,
+   "mph": 73.9,
+   "posAt": "2026-12-28T12:56:10Z"
   },
   {
    "no": "64",
@@ -1218,9 +1248,9 @@
    "live": true,
    "state": "enroute",
    "arr": "2026-12-28T20:19:00Z",
-   "miles": 280.53,
-   "mph": 57.3,
-   "posAt": "2026-12-28T12:53:09Z"
+   "miles": 279.21,
+   "mph": 69.6,
+   "posAt": "2026-12-28T12:56:10Z"
   },
   {
    "no": "281",
@@ -1565,8 +1595,6 @@
  "weather": {
   "temp": 37,
   "desc": "Cloudy",
-  "at": "2026-12-28T12:00:00Z",
-  "wind": "NE 14 mph",
-  "feels": 29
+  "at": "2026-12-28T12:25:00Z"
  }
 }
