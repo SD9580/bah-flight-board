@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28T08:56:54Z",
+ "updated": "2026-12-28T09:10:14Z",
  "source": "buffaloairport.com",
  "dep": [
   {
@@ -541,6 +541,16 @@
    "sched": "2026-12-28T20:27:00Z",
    "est": "2026-12-28T20:27:00Z",
    "cancelled": false
+  },
+  {
+   "type": "passenger",
+   "code": "WN",
+   "flight": "WN 1472",
+   "city": "Dallas",
+   "gate": "16",
+   "sched": "2026-12-28T21:10:00Z",
+   "est": "2026-12-28T21:10:00Z",
+   "cancelled": false
   }
  ],
  "arr": [
@@ -873,6 +883,16 @@
    "sched": "2026-12-28T20:55:00Z",
    "est": "2026-12-28T20:55:00Z",
    "cancelled": false
+  },
+  {
+   "type": "passenger",
+   "code": "UA",
+   "flight": "UA 4459",
+   "city": "Newark",
+   "gate": "10",
+   "sched": "2026-12-28T21:04:00Z",
+   "est": "2026-12-28T21:04:00Z",
+   "cancelled": false
   }
  ],
  "trains": [
@@ -885,9 +905,9 @@
    "live": true,
    "state": "enroute",
    "arr": "2026-12-28T09:45:00Z",
-   "miles": 17.76,
-   "mph": 58.0,
-   "posAt": "2026-12-28T09:05:09Z"
+   "miles": 15.32,
+   "mph": 59.9,
+   "posAt": "2026-12-28T09:08:09Z"
   },
   {
    "no": "284",
@@ -906,9 +926,9 @@
    "live": true,
    "state": "enroute",
    "arr": "2026-12-28T13:53:00Z",
-   "miles": 236.07,
-   "mph": 61.8,
-   "posAt": "2026-12-28T09:05:09Z"
+   "miles": 232.93,
+   "mph": 71.8,
+   "posAt": "2026-12-28T09:08:09Z"
   },
   {
    "no": "64",
