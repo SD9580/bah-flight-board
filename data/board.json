@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28T09:37:13Z",
+ "updated": "2026-12-28T09:50:35Z",
  "source": "buffaloairport.com",
  "dep": [
   {
@@ -561,6 +561,16 @@
    "sched": "2026-12-28T21:30:00Z",
    "est": "2026-12-28T21:30:00Z",
    "cancelled": false
+  },
+  {
+   "type": "passenger",
+   "code": "UA",
+   "flight": "UA 4418",
+   "city": "Newark",
+   "gate": "10",
+   "sched": "2026-12-28T21:47:00Z",
+   "est": "2026-12-28T21:47:00Z",
+   "cancelled": false
   }
  ],
  "arr": [
@@ -591,7 +601,7 @@
    "city": "Tampa",
    "gate": "18",
    "sched": "2026-12-28T13:40:00Z",
-   "est": "2026-12-28T13:40:00Z",
+   "est": "2026-12-28T13:27:00Z",
    "cancelled": false
   },
   {
@@ -1271,9 +1281,7 @@
  "sabresScores": [],
  "weather": {
   "temp": 36,
-  "desc": "Cloudy",
-  "at": "2026-12-28T09:00:00Z",
-  "wind": "N 10 mph",
-  "feels": 28
+  "desc": "Mostly Cloudy",
+  "at": "2026-12-28T09:35:00Z"
  }
 }
