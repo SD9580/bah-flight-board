@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28T11:37:17Z",
+ "updated": "2026-12-28T11:50:34Z",
  "source": "buffaloairport.com",
  "dep": [
   {
@@ -641,6 +641,16 @@
    "sched": "2026-12-28T23:30:00Z",
    "est": "2026-12-28T23:30:00Z",
    "cancelled": false
+  },
+  {
+   "type": "passenger",
+   "code": "WN",
+   "flight": "WN 854",
+   "city": "Tampa",
+   "gate": "18",
+   "sched": "2026-12-28T23:40:00Z",
+   "est": "2026-12-28T23:45:00Z",
+   "cancelled": false
   }
  ],
  "arr": [
@@ -651,7 +661,7 @@
    "city": "Los Angeles",
    "gate": "7",
    "sched": "2026-12-28T12:25:00Z",
-   "est": "2026-12-28T11:57:00Z",
+   "est": "2026-12-28T12:02:00Z",
    "cancelled": false
   },
   {
@@ -661,7 +671,7 @@
    "city": "Baltimore",
    "gate": "16",
    "sched": "2026-12-28T12:55:00Z",
-   "est": "2026-12-28T12:36:00Z",
+   "est": "2026-12-28T12:32:00Z",
    "cancelled": false
   },
   {
@@ -1083,6 +1093,26 @@
    "sched": "2026-12-28T23:26:00Z",
    "est": "2026-12-28T23:26:00Z",
    "cancelled": false
+  },
+  {
+   "type": "passenger",
+   "code": "AA",
+   "flight": "AA 799",
+   "city": "Charlotte",
+   "gate": "",
+   "sched": "2026-12-28T23:50:00Z",
+   "est": "2026-12-28T23:50:00Z",
+   "cancelled": false
+  },
+  {
+   "type": "passenger",
+   "code": "WN",
+   "flight": "WN 830",
+   "city": "Baltimore",
+   "gate": "15",
+   "sched": "2026-12-28T23:50:00Z",
+   "est": "2026-12-28T23:50:00Z",
+   "cancelled": true
   }
  ],
  "trains": [
