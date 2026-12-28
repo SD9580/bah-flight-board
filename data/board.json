@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28T07:23:38Z",
+ "updated": "2026-12-28T07:36:53Z",
  "source": "buffaloairport.com",
  "dep": [
   {
@@ -471,39 +471,19 @@
    "sched": "2026-12-28T18:55:00Z",
    "est": "2026-12-28T18:55:00Z",
    "cancelled": false
-  }
- ],
- "arr": [
-  {
-   "type": "passenger",
-   "code": "AA",
-   "flight": "AA 2401",
-   "city": "Dallas/Ft Worth",
-   "gate": "6",
-   "sched": "2026-12-28T03:47:00Z",
-   "est": "2026-12-28T05:36:00Z",
-   "cancelled": false
   },
   {
    "type": "passenger",
    "code": "WN",
-   "flight": "WN 4310",
-   "city": "Baltimore",
-   "gate": "21",
-   "sched": "2026-12-28T04:50:00Z",
-   "est": "2026-12-28T05:27:00Z",
+   "flight": "WN 216",
+   "city": "Chicago-Midway",
+   "gate": "18",
+   "sched": "2026-12-28T19:30:00Z",
+   "est": "2026-12-28T19:30:00Z",
    "cancelled": false
-  },
-  {
-   "type": "passenger",
-   "code": "DL",
-   "flight": "DL 2334",
-   "city": "Atlanta",
-   "gate": "22",
-   "sched": "2026-12-28T04:55:00Z",
-   "est": "2026-12-28T05:32:00Z",
-   "cancelled": false
-  },
+  }
+ ],
+ "arr": [
   {
    "type": "passenger",
    "code": "B6",
@@ -521,7 +501,7 @@
    "city": "Los Angeles",
    "gate": "7",
    "sched": "2026-12-28T12:25:00Z",
-   "est": "2026-12-28T12:38:00Z",
+   "est": "2026-12-28T12:26:00Z",
    "cancelled": false
   },
   {
@@ -783,6 +763,16 @@
    "sched": "2026-12-28T19:18:00Z",
    "est": "2026-12-28T19:17:00Z",
    "cancelled": false
+  },
+  {
+   "type": "passenger",
+   "code": "WN",
+   "flight": "WN 2381",
+   "city": "Dallas",
+   "gate": "16",
+   "sched": "2026-12-28T19:25:00Z",
+   "est": "2026-12-28T19:30:00Z",
+   "cancelled": false
   }
  ],
  "trains": [
@@ -811,9 +801,9 @@
    "live": true,
    "state": "enroute",
    "arr": "2026-12-28T13:53:00Z",
-   "miles": 280.15,
-   "mph": 27.8,
-   "posAt": "2026-12-28T07:20:09Z"
+   "miles": 275.08,
+   "mph": 76.5,
+   "posAt": "2026-12-28T07:32:09Z"
   },
   {
    "no": "64",
@@ -1140,9 +1130,9 @@
  },
  "sabresScores": [],
  "weather": {
-  "temp": 35,
+  "temp": 36,
   "desc": "Cloudy",
-  "at": "2026-12-28T06:54:00Z",
+  "at": "2026-12-28T07:10:00Z",
   "wind": "NE 8 mph",
   "feels": 29
  }
