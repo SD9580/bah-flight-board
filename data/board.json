@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28T14:31:13Z",
+ "updated": "2026-12-28T14:44:36Z",
  "source": "buffaloairport.com",
  "dep": [
   {
@@ -19,7 +19,7 @@
    "city": "New York-LGA",
    "gate": "20",
    "sched": "2026-12-28T11:00:00Z",
-   "est": "2026-12-28T14:50:00Z",
+   "est": "2026-12-28T14:41:00Z",
    "cancelled": false
   },
   {
@@ -97,7 +97,7 @@
    "code": "UA",
    "flight": "UA 5223",
    "city": "Chicago-O'Hare",
-   "gate": "12",
+   "gate": "10",
    "sched": "2026-12-28T15:42:00Z",
    "est": "2026-12-28T15:42:00Z",
    "cancelled": false
@@ -117,7 +117,7 @@
    "code": "B6",
    "flight": "B6 716",
    "city": "Boston",
-   "gate": "8",
+   "gate": "",
    "sched": "2026-12-28T15:50:00Z",
    "est": "2026-12-28T15:50:00Z",
    "cancelled": true
@@ -309,7 +309,7 @@
    "city": "Baltimore",
    "gate": "16",
    "sched": "2026-12-28T20:05:00Z",
-   "est": "2026-12-28T20:22:00Z",
+   "est": "2026-12-28T20:34:00Z",
    "cancelled": false
   },
   {
@@ -369,7 +369,7 @@
    "city": "Nashville",
    "gate": "18",
    "sched": "2026-12-28T21:30:00Z",
-   "est": "2026-12-28T21:31:00Z",
+   "est": "2026-12-28T21:32:00Z",
    "cancelled": false
   },
   {
@@ -459,7 +459,7 @@
    "city": "Tampa",
    "gate": "18",
    "sched": "2026-12-28T23:40:00Z",
-   "est": "2026-12-28T23:45:00Z",
+   "est": "2026-12-28T23:40:00Z",
    "cancelled": false
   },
   {
@@ -609,7 +609,7 @@
    "code": "B6",
    "flight": "B6 2902",
    "city": "New York-JFK",
-   "gate": "8",
+   "gate": "",
    "sched": "2026-12-28T14:59:00Z",
    "est": "2026-12-28T14:59:00Z",
    "cancelled": true
@@ -691,7 +691,7 @@
    "city": "Boston",
    "gate": "8",
    "sched": "2026-12-28T16:15:00Z",
-   "est": "2026-12-28T16:01:00Z",
+   "est": "2026-12-28T15:57:00Z",
    "cancelled": false
   },
   {
@@ -701,7 +701,7 @@
    "city": "New York-LGA",
    "gate": "6",
    "sched": "2026-12-28T16:26:00Z",
-   "est": "2026-12-28T15:47:00Z",
+   "est": "2026-12-28T15:41:00Z",
    "cancelled": false
   },
   {
@@ -711,7 +711,7 @@
    "city": "Detroit",
    "gate": "25",
    "sched": "2026-12-28T16:27:00Z",
-   "est": "2026-12-28T16:11:00Z",
+   "est": "2026-12-28T16:10:00Z",
    "cancelled": false
   },
   {
@@ -741,7 +741,7 @@
    "city": "DC-Reagan",
    "gate": "4",
    "sched": "2026-12-28T16:42:00Z",
-   "est": "2026-12-28T16:43:00Z",
+   "est": "2026-12-28T17:00:00Z",
    "cancelled": false
   },
   {
@@ -821,7 +821,7 @@
    "city": "Dallas",
    "gate": "16",
    "sched": "2026-12-28T19:25:00Z",
-   "est": "2026-12-28T19:42:00Z",
+   "est": "2026-12-28T19:54:00Z",
    "cancelled": false
   },
   {
@@ -871,7 +871,7 @@
    "city": "Tampa",
    "gate": "18",
    "sched": "2026-12-28T20:55:00Z",
-   "est": "2026-12-28T20:56:00Z",
+   "est": "2026-12-28T20:57:00Z",
    "cancelled": false
   },
   {
@@ -971,7 +971,7 @@
    "city": "Phoenix",
    "gate": "18",
    "sched": "2026-12-28T23:00:00Z",
-   "est": "2026-12-28T23:05:00Z",
+   "est": "2026-12-28T23:00:00Z",
    "cancelled": false
   },
   {
@@ -1039,7 +1039,7 @@
    "code": "B6",
    "flight": "B6 415",
    "city": "Boston",
-   "gate": "7",
+   "gate": "",
    "sched": "2026-12-29T00:12:00Z",
    "est": "2026-12-29T00:12:00Z",
    "cancelled": true
@@ -1072,6 +1072,16 @@
    "gate": "10",
    "sched": "2026-12-29T01:47:00Z",
    "est": "2026-12-29T01:47:00Z",
+   "cancelled": false
+  },
+  {
+   "type": "passenger",
+   "code": "WN",
+   "flight": "WN 4340",
+   "city": "Chicago-Midway",
+   "gate": "",
+   "sched": "2026-12-29T02:35:00Z",
+   "est": "2026-12-29T02:35:00Z",
    "cancelled": false
   }
  ],
