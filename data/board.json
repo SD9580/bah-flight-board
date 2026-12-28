@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28T11:10:38Z",
+ "updated": "2026-12-28T11:23:59Z",
  "source": "buffaloairport.com",
  "dep": [
   {
@@ -37,7 +37,7 @@
    "code": "WN",
    "flight": "WN 839",
    "city": "Orlando",
-   "gate": "15",
+   "gate": "",
    "sched": "2026-12-28T10:35:00Z",
    "est": "2026-12-28T10:35:00Z",
    "cancelled": false
@@ -139,7 +139,7 @@
    "city": "Chicago-O'Hare",
    "gate": "10",
    "sched": "2026-12-28T11:30:00Z",
-   "est": "2026-12-28T11:30:00Z",
+   "est": "2026-12-28T11:20:00Z",
    "cancelled": false
   },
   {
@@ -661,7 +661,7 @@
    "city": "Tampa",
    "gate": "18",
    "sched": "2026-12-28T13:40:00Z",
-   "est": "2026-12-28T13:19:00Z",
+   "est": "2026-12-28T13:24:00Z",
    "cancelled": false
   },
   {
@@ -671,7 +671,7 @@
    "city": "Tampa",
    "gate": "3",
    "sched": "2026-12-28T13:52:00Z",
-   "est": "2026-12-28T13:25:00Z",
+   "est": "2026-12-28T13:39:00Z",
    "cancelled": false
   },
   {
@@ -711,7 +711,7 @@
    "city": "Chicago-Midway",
    "gate": "16",
    "sched": "2026-12-28T15:05:00Z",
-   "est": "2026-12-28T15:05:00Z",
+   "est": "2026-12-28T15:00:00Z",
    "cancelled": false
   },
   {
@@ -1071,8 +1071,10 @@
    "name": "Empire Service",
    "to": "New York",
    "sched": "2026-12-28T12:39:00Z",
-   "late": 0,
-   "live": false
+   "late": 2,
+   "live": true,
+   "state": "enroute",
+   "arr": "2026-12-28T12:39:00Z"
   },
   {
    "no": "48",
@@ -1083,9 +1085,9 @@
    "live": true,
    "state": "enroute",
    "arr": "2026-12-28T13:53:00Z",
-   "miles": 163.22,
-   "mph": 68.4,
-   "posAt": "2026-12-28T11:08:09Z"
+   "miles": 148.51,
+   "mph": 77.9,
+   "posAt": "2026-12-28T11:20:09Z"
   },
   {
    "no": "64",
@@ -1421,9 +1423,9 @@
  "sabresScores": [],
  "weather": {
   "temp": 36,
-  "desc": "Mostly Cloudy",
-  "at": "2026-12-28T10:42:00Z",
-  "wind": "NE 9 mph",
+  "desc": "Cloudy",
+  "at": "2026-12-28T11:00:00Z",
+  "wind": "N 9 mph",
   "feels": 29
  }
 }
