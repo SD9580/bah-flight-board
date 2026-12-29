@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T11:09:59Z",
+ "updated": "2026-12-29T11:23:16Z",
  "source": "buffaloairport.com",
  "dep": [
   {
@@ -59,7 +59,7 @@
    "city": "New York-LGA",
    "gate": "20",
    "sched": "2026-12-29T11:00:00Z",
-   "est": "2026-12-29T11:15:00Z",
+   "est": "2026-12-29T11:11:00Z",
    "cancelled": false
   },
   {
@@ -79,7 +79,7 @@
    "city": "New York-JFK",
    "gate": "7",
    "sched": "2026-12-29T11:00:00Z",
-   "est": "2026-12-29T11:00:00Z",
+   "est": "2026-12-29T11:06:00Z",
    "cancelled": false
   },
   {
@@ -109,7 +109,7 @@
    "city": "Atlanta",
    "gate": "22",
    "sched": "2026-12-29T11:10:00Z",
-   "est": "2026-12-29T11:05:00Z",
+   "est": "2026-12-29T11:16:00Z",
    "cancelled": false
   },
   {
@@ -129,7 +129,7 @@
    "city": "Chicago-O'Hare",
    "gate": "4",
    "sched": "2026-12-29T11:25:00Z",
-   "est": "2026-12-29T11:25:00Z",
+   "est": "2026-12-29T11:17:00Z",
    "cancelled": false
   },
   {
@@ -139,7 +139,7 @@
    "city": "Chicago-O'Hare",
    "gate": "10",
    "sched": "2026-12-29T11:30:00Z",
-   "est": "2026-12-29T11:30:00Z",
+   "est": "2026-12-29T11:20:00Z",
    "cancelled": false
   },
   {
@@ -429,7 +429,7 @@
    "city": "Tampa",
    "gate": "18",
    "sched": "2026-12-29T17:40:00Z",
-   "est": "2026-12-29T17:40:00Z",
+   "est": "2026-12-29T17:52:00Z",
    "cancelled": false
   },
   {
@@ -631,7 +631,7 @@
    "city": "Tampa",
    "gate": "18",
    "sched": "2026-12-29T13:40:00Z",
-   "est": "2026-12-29T13:19:00Z",
+   "est": "2026-12-29T13:20:00Z",
    "cancelled": false
   },
   {
@@ -671,7 +671,7 @@
    "city": "Chicago-Midway",
    "gate": "16",
    "sched": "2026-12-29T15:05:00Z",
-   "est": "2026-12-29T15:05:00Z",
+   "est": "2026-12-29T15:00:00Z",
    "cancelled": false
   },
   {
@@ -711,7 +711,7 @@
    "city": "Orlando",
    "gate": "18",
    "sched": "2026-12-29T15:55:00Z",
-   "est": "2026-12-29T15:32:00Z",
+   "est": "2026-12-29T15:41:00Z",
    "cancelled": false
   },
   {
@@ -801,7 +801,7 @@
    "city": "Fort Myers",
    "gate": "18",
    "sched": "2026-12-29T16:55:00Z",
-   "est": "2026-12-29T16:59:00Z",
+   "est": "2026-12-29T17:12:00Z",
    "cancelled": false
   },
   {
@@ -1013,6 +1013,16 @@
    "sched": "2026-12-29T23:00:00Z",
    "est": "2026-12-29T23:05:00Z",
    "cancelled": false
+  },
+  {
+   "type": "passenger",
+   "code": "AA",
+   "flight": "AA 5853",
+   "city": "Philadelphia",
+   "gate": "4",
+   "sched": "2026-12-29T23:17:00Z",
+   "est": "2026-12-29T23:17:00Z",
+   "cancelled": false
   }
  ],
  "trains": [
@@ -1035,9 +1045,9 @@
    "live": true,
    "state": "enroute",
    "arr": "2026-12-29T13:53:00Z",
-   "miles": 170.8,
-   "mph": 49.5,
-   "posAt": "2026-12-29T11:08:09Z"
+   "miles": 156.51,
+   "mph": 78.2,
+   "posAt": "2026-12-29T11:20:09Z"
   },
   {
    "no": "64",
@@ -1404,7 +1414,7 @@
  "weather": {
   "temp": 34,
   "desc": "Light Snow",
-  "at": "2026-12-29T10:45:00Z",
+  "at": "2026-12-29T10:54:00Z",
   "wind": "NW 10 mph",
   "feels": 26
  }
