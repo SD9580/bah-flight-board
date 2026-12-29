@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T02:32:56Z",
+ "updated": "2026-12-29T02:46:38Z",
  "source": "buffaloairport.com",
  "dep": [
   {
@@ -20,26 +20,6 @@
    "gate": "4",
    "sched": "2026-12-28T23:53:00Z",
    "est": "2026-12-29T01:24:00Z",
-   "cancelled": false
-  },
-  {
-   "type": "passenger",
-   "code": "WN",
-   "flight": "WN 830",
-   "city": "Chicago-Midway",
-   "gate": "19",
-   "sched": "2026-12-29T00:25:00Z",
-   "est": "2026-12-29T00:40:00Z",
-   "cancelled": false
-  },
-  {
-   "type": "passenger",
-   "code": "AA",
-   "flight": "AA 6308",
-   "city": "Chicago-O'Hare",
-   "gate": "4",
-   "sched": "2026-12-29T00:43:00Z",
-   "est": "2026-12-29T00:41:00Z",
    "cancelled": false
   },
   {
@@ -411,7 +391,7 @@
    "city": "Boston",
    "gate": "1",
    "sched": "2026-12-29T02:58:00Z",
-   "est": "2026-12-29T03:37:00Z",
+   "est": "2026-12-29T03:48:00Z",
    "cancelled": false
   },
   {
@@ -431,7 +411,7 @@
    "city": "New York-LGA",
    "gate": "2",
    "sched": "2026-12-29T03:07:00Z",
-   "est": "2026-12-29T03:05:00Z",
+   "est": "2026-12-29T03:04:00Z",
    "cancelled": false
   },
   {
@@ -451,7 +431,7 @@
    "city": "Tampa",
    "gate": "15",
    "sched": "2026-12-29T03:35:00Z",
-   "est": "2026-12-29T03:36:00Z",
+   "est": "2026-12-29T03:33:00Z",
    "cancelled": false
   },
   {
@@ -471,7 +451,7 @@
    "city": "Philadelphia",
    "gate": "2A",
    "sched": "2026-12-29T03:47:00Z",
-   "est": "2026-12-29T03:41:00Z",
+   "est": "2026-12-29T03:32:00Z",
    "cancelled": false
   },
   {
@@ -511,7 +491,7 @@
    "city": "New York-JFK",
    "gate": "25",
    "sched": "2026-12-29T04:10:00Z",
-   "est": "2026-12-29T03:43:00Z",
+   "est": "2026-12-29T03:42:00Z",
    "cancelled": false
   },
   {
@@ -521,7 +501,7 @@
    "city": "Chicago-O'Hare",
    "gate": "4",
    "sched": "2026-12-29T04:42:00Z",
-   "est": "2026-12-29T04:16:00Z",
+   "est": "2026-12-29T04:12:00Z",
    "cancelled": false
   },
   {
@@ -541,7 +521,7 @@
    "city": "Miami",
    "gate": "3",
    "sched": "2026-12-29T04:49:00Z",
-   "est": "2026-12-29T04:15:00Z",
+   "est": "2026-12-29T04:18:00Z",
    "cancelled": false
   },
   {
@@ -561,7 +541,7 @@
    "city": "Atlanta",
    "gate": "22",
    "sched": "2026-12-29T04:55:00Z",
-   "est": "2026-12-29T04:41:00Z",
+   "est": "2026-12-29T04:39:00Z",
    "cancelled": false
   },
   {
@@ -571,7 +551,7 @@
    "city": "Orlando",
    "gate": "19",
    "sched": "2026-12-29T04:55:00Z",
-   "est": "2026-12-29T04:54:00Z",
+   "est": "2026-12-29T04:53:00Z",
    "cancelled": false
   },
   {
@@ -623,6 +603,26 @@
    "sched": "2026-12-29T13:40:00Z",
    "est": "2026-12-29T13:40:00Z",
    "cancelled": false
+  },
+  {
+   "type": "passenger",
+   "code": "UA",
+   "flight": "UA 4633",
+   "city": "Chicago-O'Hare",
+   "gate": "",
+   "sched": "2026-12-29T14:43:00Z",
+   "est": "2026-12-29T14:43:00Z",
+   "cancelled": false
+  },
+  {
+   "type": "passenger",
+   "code": "UA",
+   "flight": "UA 4322",
+   "city": "DC-Dulles",
+   "gate": "",
+   "sched": "2026-12-29T14:45:00Z",
+   "est": "2026-12-29T14:45:00Z",
+   "cancelled": false
   }
  ],
  "trains": [
@@ -645,9 +645,9 @@
    "live": true,
    "state": "enroute",
    "arr": "2026-12-29T06:00:00Z",
-   "miles": 185.66,
-   "mph": 77.3,
-   "posAt": "2026-12-29T02:38:11Z"
+   "miles": 179.33,
+   "mph": 72.5,
+   "posAt": "2026-12-29T02:44:11Z"
   },
   {
    "no": "280",
@@ -759,7 +759,7 @@
    "opp": "Canadiens",
    "date": "2027-01-18T19:00Z",
    "k": "2027-01-18T19:00:00Z",
-   "tv": "On MSGB"
+   "tv": "On ESPN+, MSGB"
   },
   {
    "opp": "Kraken",
@@ -996,8 +996,8 @@
    "home": "BUF",
    "as": 6,
    "hs": 2,
-   "state": "in",
-   "detail": "End of 3rd",
+   "state": "post",
+   "detail": "Final",
    "k": "2026-12-29T00:00Z"
   }
  ],
