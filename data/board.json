@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T10:02:44Z",
+ "updated": "2026-12-29T10:16:18Z",
  "source": "buffaloairport.com",
  "dep": [
   {
@@ -447,7 +447,7 @@
    "code": "UA",
    "flight": "UA 4735",
    "city": "Chicago-O'Hare",
-   "gate": "12",
+   "gate": "10",
    "sched": "2026-12-29T18:38:00Z",
    "est": "2026-12-29T18:38:00Z",
    "cancelled": false
@@ -547,7 +547,7 @@
    "code": "UA",
    "flight": "UA 4418",
    "city": "Newark",
-   "gate": "",
+   "gate": "10",
    "sched": "2026-12-29T21:47:00Z",
    "est": "2026-12-29T21:47:00Z",
    "cancelled": false
@@ -631,7 +631,7 @@
    "city": "Fort Lauderdale",
    "gate": "7",
    "sched": "2026-12-29T15:09:00Z",
-   "est": "2026-12-29T15:09:00Z",
+   "est": "2026-12-29T15:01:00Z",
    "cancelled": false
   },
   {
@@ -769,7 +769,7 @@
    "code": "UA",
    "flight": "UA 6047",
    "city": "Chicago-O'Hare",
-   "gate": "12",
+   "gate": "10",
    "sched": "2026-12-29T18:03:00Z",
    "est": "2026-12-29T18:03:00Z",
    "cancelled": false
@@ -869,7 +869,7 @@
    "code": "UA",
    "flight": "UA 4459",
    "city": "Newark",
-   "gate": "",
+   "gate": "10",
    "sched": "2026-12-29T21:04:00Z",
    "est": "2026-12-29T21:04:00Z",
    "cancelled": false
@@ -879,7 +879,7 @@
    "code": "UA",
    "flight": "UA 5380",
    "city": "Chicago-O'Hare",
-   "gate": "",
+   "gate": "12",
    "sched": "2026-12-29T21:54:00Z",
    "est": "2026-12-29T21:54:00Z",
    "cancelled": false
@@ -892,6 +892,16 @@
    "gate": "15",
    "sched": "2026-12-29T21:55:00Z",
    "est": "2026-12-29T21:55:00Z",
+   "cancelled": false
+  },
+  {
+   "type": "passenger",
+   "code": "DL",
+   "flight": "DL 4642",
+   "city": "Detroit",
+   "gate": "23",
+   "sched": "2026-12-29T22:12:00Z",
+   "est": "2026-12-29T22:12:00Z",
    "cancelled": false
   }
  ],
@@ -915,9 +925,9 @@
    "live": true,
    "state": "enroute",
    "arr": "2026-12-29T13:53:00Z",
-   "miles": 202.72,
-   "mph": 0.0,
-   "posAt": "2026-12-29T09:59:09Z"
+   "miles": 192.45,
+   "mph": 48.0,
+   "posAt": "2026-12-29T10:14:09Z"
   },
   {
    "no": "64",
