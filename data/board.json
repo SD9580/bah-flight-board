@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T07:00:20Z",
+ "updated": "2026-12-29T07:13:44Z",
  "source": "buffaloairport.com",
  "dep": [
   {
@@ -476,32 +476,12 @@
   },
   {
    "type": "passenger",
-   "code": "AA",
-   "flight": "AA 2401",
-   "city": "Dallas/Ft Worth",
-   "gate": "6",
-   "sched": "2026-12-29T03:47:00Z",
-   "est": "2026-12-29T05:02:00Z",
-   "cancelled": false
-  },
-  {
-   "type": "passenger",
    "code": "UA",
    "flight": "UA 4186",
    "city": "Newark",
    "gate": "14",
    "sched": "2026-12-29T04:09:00Z",
    "est": "2026-12-29T06:05:00Z",
-   "cancelled": false
-  },
-  {
-   "type": "passenger",
-   "code": "WN",
-   "flight": "WN 4310",
-   "city": "Baltimore",
-   "gate": "21",
-   "sched": "2026-12-29T04:50:00Z",
-   "est": "2026-12-29T05:12:00Z",
    "cancelled": false
   },
   {
@@ -791,9 +771,9 @@
    "live": true,
    "state": "enroute",
    "arr": "2026-12-29T13:53:00Z",
-   "miles": 287.5,
-   "mph": 78.1,
-   "posAt": "2026-12-29T07:08:09Z"
+   "miles": 283.63,
+   "mph": 78.4,
+   "posAt": "2026-12-29T07:11:09Z"
   },
   {
    "no": "64",
