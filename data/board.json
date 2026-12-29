@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T02:19:33Z",
+ "updated": "2026-12-29T02:32:56Z",
  "source": "buffaloairport.com",
  "dep": [
   {
@@ -331,19 +331,19 @@
    "sched": "2026-12-29T14:00:00Z",
    "est": "2026-12-29T14:00:00Z",
    "cancelled": false
+  },
+  {
+   "type": "passenger",
+   "code": "WN",
+   "flight": "WN 1331",
+   "city": "Fort Myers",
+   "gate": "18",
+   "sched": "2026-12-29T14:20:00Z",
+   "est": "2026-12-29T14:20:00Z",
+   "cancelled": false
   }
  ],
  "arr": [
-  {
-   "type": "passenger",
-   "code": "UA",
-   "flight": "UA 4459",
-   "city": "Newark",
-   "gate": "10",
-   "sched": "2026-12-28T21:04:00Z",
-   "est": "2026-12-29T00:32:00Z",
-   "cancelled": false
-  },
   {
    "type": "passenger",
    "code": "AA",
@@ -366,32 +366,12 @@
   },
   {
    "type": "passenger",
-   "code": "AA",
-   "flight": "AA 3956",
-   "city": "DC-Reagan",
-   "gate": "6",
-   "sched": "2026-12-29T00:22:00Z",
-   "est": "2026-12-29T00:15:00Z",
-   "cancelled": false
-  },
-  {
-   "type": "passenger",
-   "code": "AA",
-   "flight": "AA 2779",
-   "city": "Buffalo",
-   "gate": "",
-   "sched": "2026-12-29T00:27:00Z",
-   "est": "2026-12-29T00:27:00Z",
-   "cancelled": false
-  },
-  {
-   "type": "passenger",
    "code": "B6",
    "flight": "B6 866",
    "city": "Fort Lauderdale",
    "gate": "7",
    "sched": "2026-12-29T01:43:00Z",
-   "est": "2026-12-29T02:23:00Z",
+   "est": "2026-12-29T02:22:00Z",
    "cancelled": false
   },
   {
@@ -431,7 +411,7 @@
    "city": "Boston",
    "gate": "1",
    "sched": "2026-12-29T02:58:00Z",
-   "est": "2026-12-29T03:01:00Z",
+   "est": "2026-12-29T03:37:00Z",
    "cancelled": false
   },
   {
@@ -451,7 +431,7 @@
    "city": "New York-LGA",
    "gate": "2",
    "sched": "2026-12-29T03:07:00Z",
-   "est": "2026-12-29T02:54:00Z",
+   "est": "2026-12-29T03:05:00Z",
    "cancelled": false
   },
   {
@@ -511,7 +491,7 @@
    "city": "Charlotte",
    "gate": "5",
    "sched": "2026-12-29T04:06:00Z",
-   "est": "2026-12-29T04:45:00Z",
+   "est": "2026-12-29T04:51:00Z",
    "cancelled": false
   },
   {
@@ -531,7 +511,7 @@
    "city": "New York-JFK",
    "gate": "25",
    "sched": "2026-12-29T04:10:00Z",
-   "est": "2026-12-29T03:46:00Z",
+   "est": "2026-12-29T03:43:00Z",
    "cancelled": false
   },
   {
@@ -601,7 +581,7 @@
    "city": "Orlando",
    "gate": "9",
    "sched": "2026-12-29T04:56:00Z",
-   "est": "2026-12-29T04:37:00Z",
+   "est": "2026-12-29T04:34:00Z",
    "cancelled": false
   },
   {
@@ -611,7 +591,7 @@
    "city": "Detroit",
    "gate": "23",
    "sched": "2026-12-29T05:01:00Z",
-   "est": "2026-12-29T05:00:00Z",
+   "est": "2026-12-29T04:56:00Z",
    "cancelled": false
   },
   {
@@ -752,13 +732,13 @@
    "opp": "Jets",
    "date": "2027-01-05T00:30Z",
    "k": "2027-01-05T00:30:00Z",
-   "tv": "On MSGB"
+   "tv": "On ESPN+, MSGB"
   },
   {
    "opp": "Hurricanes",
    "date": "2027-01-10T00:00Z",
    "k": "2027-01-10T00:00:00Z",
-   "tv": "On MSGB, CARNHL"
+   "tv": "On ESPN+, MSGB, CARNHL"
   },
   {
    "opp": "Devils",
@@ -776,7 +756,7 @@
    "opp": "Predators",
    "date": "2027-01-17T00:00Z",
    "k": "2027-01-17T00:00:00Z",
-   "tv": "On Scripps Sports, MSGB"
+   "tv": "On ESPN+, Scripps Sports, MSGB"
   },
   {
    "opp": "Canadiens",
@@ -788,7 +768,7 @@
    "opp": "Kraken",
    "date": "2027-01-22T00:00Z",
    "k": "2027-01-22T00:00:00Z",
-   "tv": "On MSGB, KONG, Prime Video (Local)"
+   "tv": "On ESPN+, MSGB, KONG"
   },
   {
    "opp": "Islanders",
@@ -857,7 +837,7 @@
     "away": "NYG",
     "home": "DET",
     "as": 0,
-    "hs": 13,
+    "hs": 14,
     "state": "in",
     "detail": "1:10 - 2nd",
     "k": "2026-12-29T01:15Z"
@@ -1020,7 +1000,7 @@
    "as": 4,
    "hs": 2,
    "state": "in",
-   "detail": "4:44 - 3rd",
+   "detail": "4:25 - 3rd",
    "k": "2026-12-29T00:00Z"
   }
  ],
