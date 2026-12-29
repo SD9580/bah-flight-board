@@ -1,17 +1,7 @@
 {
- "updated": "2026-12-29T22:04:56Z",
+ "updated": "2026-12-29T22:18:18Z",
  "source": "buffaloairport.com",
  "dep": [
-  {
-   "type": "passenger",
-   "code": "UA",
-   "flight": "UA 4291",
-   "city": "DC-Dulles",
-   "gate": "12",
-   "sched": "2026-12-29T19:50:00Z",
-   "est": "2026-12-29T20:06:00Z",
-   "cancelled": false
-  },
   {
    "type": "passenger",
    "code": "WN",
@@ -99,7 +89,7 @@
    "city": "Baltimore",
    "gate": "15",
    "sched": "2026-12-29T22:40:00Z",
-   "est": "2026-12-29T23:14:00Z",
+   "est": "2026-12-29T23:06:00Z",
    "cancelled": false
   },
   {
@@ -261,19 +251,19 @@
    "sched": "2026-12-30T10:00:00Z",
    "est": "2026-12-30T10:00:00Z",
    "cancelled": false
+  },
+  {
+   "type": "passenger",
+   "code": "WN",
+   "flight": "WN 852",
+   "city": "Tampa",
+   "gate": "21",
+   "sched": "2026-12-30T10:05:00Z",
+   "est": "2026-12-30T10:05:00Z",
+   "cancelled": false
   }
  ],
  "arr": [
-  {
-   "type": "passenger",
-   "code": "AA",
-   "flight": "AA 5866",
-   "city": "Philadelphia",
-   "gate": "4",
-   "sched": "2026-12-29T20:11:00Z",
-   "est": "2026-12-29T19:46:00Z",
-   "cancelled": false
-  },
   {
    "type": "passenger",
    "code": "WN",
@@ -321,7 +311,7 @@
    "city": "Orlando",
    "gate": "15",
    "sched": "2026-12-29T21:55:00Z",
-   "est": "2026-12-29T22:34:00Z",
+   "est": "2026-12-29T22:26:00Z",
    "cancelled": false
   },
   {
@@ -341,7 +331,7 @@
    "city": "New York-LGA",
    "gate": "23",
    "sched": "2026-12-29T22:19:00Z",
-   "est": "2026-12-29T22:06:00Z",
+   "est": "2026-12-29T22:04:00Z",
    "cancelled": false
   },
   {
@@ -351,7 +341,7 @@
    "city": "New York-LGA",
    "gate": "5",
    "sched": "2026-12-29T22:37:00Z",
-   "est": "2026-12-29T22:22:00Z",
+   "est": "2026-12-29T22:21:00Z",
    "cancelled": false
   },
   {
@@ -361,7 +351,7 @@
    "city": "Orlando",
    "gate": "3",
    "sched": "2026-12-29T22:40:00Z",
-   "est": "2026-12-29T22:22:00Z",
+   "est": "2026-12-29T22:20:00Z",
    "cancelled": false
   },
   {
@@ -401,7 +391,7 @@
    "city": "Philadelphia",
    "gate": "4",
    "sched": "2026-12-29T23:17:00Z",
-   "est": "2026-12-29T22:47:00Z",
+   "est": "2026-12-29T22:45:00Z",
    "cancelled": false
   },
   {
@@ -451,7 +441,7 @@
    "city": "Chicago-O'Hare",
    "gate": "6",
    "sched": "2026-12-30T00:12:00Z",
-   "est": "2026-12-30T00:04:00Z",
+   "est": "2026-12-30T00:00:00Z",
    "cancelled": false
   },
   {
@@ -491,7 +481,7 @@
    "city": "Fort Lauderdale",
    "gate": "11",
    "sched": "2026-12-30T01:43:00Z",
-   "est": "2026-12-30T02:01:00Z",
+   "est": "2026-12-30T02:06:00Z",
    "cancelled": false
   },
   {
@@ -531,7 +521,7 @@
    "city": "Las Vegas",
    "gate": "18",
    "sched": "2026-12-30T03:00:00Z",
-   "est": "2026-12-30T04:56:00Z",
+   "est": "2026-12-30T04:59:00Z",
    "cancelled": false
   },
   {
@@ -577,9 +567,9 @@
   {
    "type": "passenger",
    "code": "AA",
-   "flight": "AA 2401",
-   "city": "Dallas/Ft Worth",
-   "gate": "6",
+   "flight": "AA 5298",
+   "city": "Philadelphia",
+   "gate": "2A",
    "sched": "2026-12-30T03:47:00Z",
    "est": "2026-12-30T03:47:00Z",
    "cancelled": false
@@ -587,9 +577,9 @@
   {
    "type": "passenger",
    "code": "AA",
-   "flight": "AA 5298",
-   "city": "Philadelphia",
-   "gate": "2A",
+   "flight": "AA 2401",
+   "city": "Dallas/Ft Worth",
+   "gate": "6",
    "sched": "2026-12-30T03:47:00Z",
    "est": "2026-12-30T03:47:00Z",
    "cancelled": false
@@ -715,9 +705,9 @@
    "live": true,
    "state": "enroute",
    "arr": "2026-12-29T23:34:00Z",
-   "miles": 76.92,
-   "mph": 72.0,
-   "posAt": "2026-12-29T22:02:10Z"
+   "miles": 62.05,
+   "mph": 75.2,
+   "posAt": "2026-12-29T22:17:10Z"
   },
   {
    "no": "283",
@@ -728,9 +718,9 @@
    "live": true,
    "state": "enroute",
    "arr": "2026-12-30T02:21:00Z",
-   "miles": 223.57,
-   "mph": 50.9,
-   "posAt": "2026-12-29T22:02:11Z"
+   "miles": 209.38,
+   "mph": 41.1,
+   "posAt": "2026-12-29T22:17:11Z"
   },
   {
    "no": "49",
@@ -741,9 +731,9 @@
    "live": true,
    "state": "enroute",
    "arr": "2026-12-30T05:29:00Z",
-   "miles": 259.04,
-   "mph": 79.6,
-   "posAt": "2026-12-29T22:02:11Z"
+   "miles": 255.37,
+   "mph": 95.5,
+   "posAt": "2026-12-29T22:17:10Z"
   },
   {
    "no": "280",
@@ -1056,6 +1046,7 @@
    }
   ],
   "news": [
+   "In Havana neighborhood, doors are pocked by shrapnel after U.S. strike",
    "Beetles, spiders and flies, oh my! Scientists find 2,000 critter species sharing our homes",
    "Top AI leaders are set to testify before Congress as security fears grow",
    "Monster storms take aim at California with huge amounts of rain and snow possible",
@@ -1064,8 +1055,7 @@
    "For first time in decades, South Korea to end year without a single foreign adoption",
    "With Cuba strikes, Trump again seeks to dominate the Western Hemisphere",
    "Brush fire threatening homes and forcing evacuations on Hawaii's Big Island",
-   "Russia and Ukraine set to swap 700 more POWs this week",
-   "Mongolia enthrones an 11-year-old boy as the country's spiritual leader, drawing China's criticism"
+   "Russia and Ukraine set to swap 700 more POWs this week"
   ],
   "alerts": [],
   "newsSource": "PBS NewsHour"
