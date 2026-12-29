@@ -1,17 +1,7 @@
 {
- "updated": "2026-12-29T11:49:50Z",
+ "updated": "2026-12-29T12:03:06Z",
  "source": "buffaloairport.com",
  "dep": [
-  {
-   "type": "passenger",
-   "code": "AA",
-   "flight": "AA 3733",
-   "city": "Miami",
-   "gate": "3",
-   "sched": "2026-12-29T10:00:00Z",
-   "est": "2026-12-29T09:56:00Z",
-   "cancelled": false
-  },
   {
    "type": "passenger",
    "code": "WN",
@@ -159,7 +149,7 @@
    "city": "New York-JFK",
    "gate": "25",
    "sched": "2026-12-29T12:00:00Z",
-   "est": "2026-12-29T12:00:00Z",
+   "est": "2026-12-29T11:56:00Z",
    "cancelled": false
   },
   {
@@ -169,7 +159,7 @@
    "city": "Fort Lauderdale",
    "gate": "8",
    "sched": "2026-12-29T12:00:00Z",
-   "est": "2026-12-29T12:00:00Z",
+   "est": "2026-12-29T11:53:00Z",
    "cancelled": false
   },
   {
@@ -641,6 +631,16 @@
    "sched": "2026-12-29T23:44:00Z",
    "est": "2026-12-29T23:44:00Z",
    "cancelled": false
+  },
+  {
+   "type": "passenger",
+   "code": "DL",
+   "flight": "DL 2050",
+   "city": "Atlanta",
+   "gate": "25",
+   "sched": "2026-12-29T23:59:00Z",
+   "est": "2026-12-29T23:59:00Z",
+   "cancelled": false
   }
  ],
  "arr": [
@@ -661,7 +661,7 @@
    "city": "Baltimore",
    "gate": "16",
    "sched": "2026-12-29T12:55:00Z",
-   "est": "2026-12-29T12:50:00Z",
+   "est": "2026-12-29T12:49:00Z",
    "cancelled": false
   },
   {
@@ -681,7 +681,7 @@
    "city": "Chicago-O'Hare",
    "gate": "10",
    "sched": "2026-12-29T14:43:00Z",
-   "est": "2026-12-29T14:43:00Z",
+   "est": "2026-12-29T14:49:00Z",
    "cancelled": false
   },
   {
@@ -721,7 +721,7 @@
    "city": "Fort Lauderdale",
    "gate": "7",
    "sched": "2026-12-29T15:09:00Z",
-   "est": "2026-12-29T15:01:00Z",
+   "est": "2026-12-29T14:49:00Z",
    "cancelled": false
   },
   {
@@ -1072,6 +1072,26 @@
    "gate": "5",
    "sched": "2026-12-29T23:43:00Z",
    "est": "2026-12-29T23:43:00Z",
+   "cancelled": false
+  },
+  {
+   "type": "passenger",
+   "code": "WN",
+   "flight": "WN 830",
+   "city": "Baltimore",
+   "gate": "15",
+   "sched": "2026-12-29T23:50:00Z",
+   "est": "2026-12-30T00:05:00Z",
+   "cancelled": false
+  },
+  {
+   "type": "passenger",
+   "code": "B6",
+   "flight": "B6 1202",
+   "city": "New York-JFK",
+   "gate": "8",
+   "sched": "2026-12-29T23:58:00Z",
+   "est": "2026-12-29T23:58:00Z",
    "cancelled": false
   }
  ],
@@ -1466,7 +1486,7 @@
  ],
  "weather": {
   "temp": 34,
-  "desc": "Light Snow",
+  "desc": "",
   "at": "2026-12-29T10:54:00Z",
   "wind": "NW 10 mph",
   "feels": 26
