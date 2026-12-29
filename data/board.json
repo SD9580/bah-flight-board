@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T16:57:05Z",
+ "updated": "2026-12-29T17:10:30Z",
  "source": "buffaloairport.com",
  "dep": [
   {
@@ -109,7 +109,7 @@
    "city": "New York-LGA",
    "gate": "6",
    "sched": "2026-12-29T16:56:00Z",
-   "est": "2026-12-29T16:56:00Z",
+   "est": "2026-12-29T17:06:00Z",
    "cancelled": false
   },
   {
@@ -129,7 +129,7 @@
    "city": "Detroit",
    "gate": "25",
    "sched": "2026-12-29T17:07:00Z",
-   "est": "2026-12-29T17:07:00Z",
+   "est": "2026-12-29T17:06:00Z",
    "cancelled": false
   },
   {
@@ -229,7 +229,7 @@
    "city": "Chicago-Midway",
    "gate": "16",
    "sched": "2026-12-29T19:30:00Z",
-   "est": "2026-12-29T19:33:00Z",
+   "est": "2026-12-29T19:30:00Z",
    "cancelled": false
   },
   {
@@ -249,7 +249,7 @@
    "city": "Baltimore",
    "gate": "18",
    "sched": "2026-12-29T20:05:00Z",
-   "est": "2026-12-29T20:10:00Z",
+   "est": "2026-12-29T20:21:00Z",
    "cancelled": false
   },
   {
@@ -329,7 +329,7 @@
    "city": "Baltimore",
    "gate": "15",
    "sched": "2026-12-29T22:40:00Z",
-   "est": "2026-12-29T23:19:00Z",
+   "est": "2026-12-29T22:57:00Z",
    "cancelled": false
   },
   {
@@ -389,7 +389,7 @@
    "city": "Tampa",
    "gate": "16",
    "sched": "2026-12-29T23:40:00Z",
-   "est": "2026-12-29T23:50:00Z",
+   "est": "2026-12-29T23:40:00Z",
    "cancelled": false
   },
   {
@@ -419,7 +419,7 @@
    "city": "Chicago-Midway",
    "gate": "15",
    "sched": "2026-12-30T00:25:00Z",
-   "est": "2026-12-30T01:03:00Z",
+   "est": "2026-12-30T01:04:00Z",
    "cancelled": false
   },
   {
@@ -429,7 +429,7 @@
    "city": "Charlotte",
    "gate": "5",
    "sched": "2026-12-30T00:33:00Z",
-   "est": "2026-12-30T00:33:00Z",
+   "est": "2026-12-30T01:21:00Z",
    "cancelled": false
   },
   {
@@ -484,36 +484,6 @@
   }
  ],
  "arr": [
-  {
-   "type": "passenger",
-   "code": "B6",
-   "flight": "B6 2902",
-   "city": "New York-JFK",
-   "gate": "8",
-   "sched": "2026-12-29T14:59:00Z",
-   "est": "2026-12-29T14:47:00Z",
-   "cancelled": false
-  },
-  {
-   "type": "passenger",
-   "code": "WN",
-   "flight": "WN 1051",
-   "city": "Chicago-Midway",
-   "gate": "18",
-   "sched": "2026-12-29T15:05:00Z",
-   "est": "2026-12-29T14:54:00Z",
-   "cancelled": false
-  },
-  {
-   "type": "passenger",
-   "code": "B6",
-   "flight": "B6 2086",
-   "city": "Fort Lauderdale",
-   "gate": "7",
-   "sched": "2026-12-29T15:09:00Z",
-   "est": "2026-12-29T14:40:00Z",
-   "cancelled": false
-  },
   {
    "type": "passenger",
    "code": "AA",
@@ -621,7 +591,7 @@
    "city": "DC-Reagan",
    "gate": "4",
    "sched": "2026-12-29T16:42:00Z",
-   "est": "2026-12-29T17:51:00Z",
+   "est": "2026-12-29T17:41:00Z",
    "cancelled": false
   },
   {
@@ -681,7 +651,7 @@
    "city": "Baltimore",
    "gate": "16",
    "sched": "2026-12-29T18:55:00Z",
-   "est": "2026-12-29T18:58:00Z",
+   "est": "2026-12-29T18:53:00Z",
    "cancelled": false
   },
   {
@@ -711,7 +681,7 @@
    "city": "Dallas",
    "gate": "18",
    "sched": "2026-12-29T19:25:00Z",
-   "est": "2026-12-29T19:30:00Z",
+   "est": "2026-12-29T19:41:00Z",
    "cancelled": false
   },
   {
@@ -721,7 +691,7 @@
    "city": "Nashville",
    "gate": "16",
    "sched": "2026-12-29T19:50:00Z",
-   "est": "2026-12-29T19:42:00Z",
+   "est": "2026-12-29T19:41:00Z",
    "cancelled": false
   },
   {
@@ -741,7 +711,7 @@
    "city": "Chicago-Midway",
    "gate": "18",
    "sched": "2026-12-29T20:35:00Z",
-   "est": "2026-12-29T20:35:00Z",
+   "est": "2026-12-29T20:25:00Z",
    "cancelled": false
   },
   {
@@ -781,7 +751,7 @@
    "city": "Orlando",
    "gate": "15",
    "sched": "2026-12-29T21:55:00Z",
-   "est": "2026-12-29T22:39:00Z",
+   "est": "2026-12-29T22:17:00Z",
    "cancelled": false
   },
   {
@@ -851,7 +821,7 @@
    "city": "Phoenix",
    "gate": "16",
    "sched": "2026-12-29T23:00:00Z",
-   "est": "2026-12-29T23:10:00Z",
+   "est": "2026-12-29T22:52:00Z",
    "cancelled": false
   },
   {
@@ -871,7 +841,7 @@
    "city": "Charlotte",
    "gate": "5",
    "sched": "2026-12-29T23:43:00Z",
-   "est": "2026-12-29T23:43:00Z",
+   "est": "2026-12-30T00:51:00Z",
    "cancelled": false
   },
   {
@@ -881,7 +851,7 @@
    "city": "Baltimore",
    "gate": "15",
    "sched": "2026-12-29T23:50:00Z",
-   "est": "2026-12-30T00:28:00Z",
+   "est": "2026-12-30T00:29:00Z",
    "cancelled": false
   },
   {
@@ -1037,9 +1007,9 @@
   {
    "type": "passenger",
    "code": "AA",
-   "flight": "AA 5298",
-   "city": "Philadelphia",
-   "gate": "2A",
+   "flight": "AA 2401",
+   "city": "Dallas/Ft Worth",
+   "gate": "6",
    "sched": "2026-12-30T03:47:00Z",
    "est": "2026-12-30T03:47:00Z",
    "cancelled": false
@@ -1047,9 +1017,9 @@
   {
    "type": "passenger",
    "code": "AA",
-   "flight": "AA 2401",
-   "city": "Dallas/Ft Worth",
-   "gate": "6",
+   "flight": "AA 5298",
+   "city": "Philadelphia",
+   "gate": "2A",
    "sched": "2026-12-30T03:47:00Z",
    "est": "2026-12-30T03:47:00Z",
    "cancelled": false
@@ -1153,6 +1123,16 @@
    "sched": "2026-12-30T04:56:00Z",
    "est": "2026-12-30T04:56:00Z",
    "cancelled": false
+  },
+  {
+   "type": "passenger",
+   "code": "DL",
+   "flight": "DL 978",
+   "city": "Detroit",
+   "gate": "23",
+   "sched": "2026-12-30T05:01:00Z",
+   "est": "2026-12-30T04:55:00Z",
+   "cancelled": false
   }
  ],
  "trains": [
@@ -1165,9 +1145,9 @@
    "live": true,
    "state": "enroute",
    "arr": "2026-12-29T17:39:00Z",
-   "miles": 15.79,
-   "mph": 60.1,
-   "posAt": "2026-12-29T17:05:10Z"
+   "miles": 13.53,
+   "mph": 50.3,
+   "posAt": "2026-12-29T17:08:10Z"
   },
   {
    "no": "63",
@@ -1178,9 +1158,9 @@
    "live": true,
    "state": "enroute",
    "arr": "2026-12-29T20:19:00Z",
-   "miles": 169.5,
-   "mph": 75.5,
-   "posAt": "2026-12-29T17:05:10Z"
+   "miles": 166.7,
+   "mph": 11.4,
+   "posAt": "2026-12-29T17:08:10Z"
   },
   {
    "no": "281",
@@ -1191,9 +1171,9 @@
    "live": true,
    "state": "enroute",
    "arr": "2026-12-29T23:34:00Z",
-   "miles": 253.64,
-   "mph": 75.5,
-   "posAt": "2026-12-29T17:05:11Z"
+   "miles": 252.86,
+   "mph": 11.3,
+   "posAt": "2026-12-29T17:08:10Z"
   },
   {
    "no": "283",
@@ -1510,6 +1490,8 @@
    }
   ],
   "news": [
+   "The latest on U.S. strikes on Cuba",
+   "Vatican confirms chow chow puppy is part of Pope Leo's household",
    "Drones and Monroe Doctrine among reasons Trump and officials give to justify Cuban airstrikes",
    "Trump defends Cuba strikes, but critics question evidence of weapons threat",
    "Cuba experts weigh in on U.S. strikes and island's future",
@@ -1517,9 +1499,7 @@
    "Two years after Assad's fall, the push to rebuild Syria and bring people home",
    "Meet the new class of military veterans bringing their experience to Congress",
    "Tamara Keith and Amy Walter on Cuba strikes and Trump's foreign policy focus",
-   "Wheelchair users fight for the right to repair their devices",
-   "Why electric ferries could be the next wave of clean transportation",
-   "What to know about how new U.S. chip export controls may affect China and the world"
+   "Wheelchair users fight for the right to repair their devices"
   ],
   "alerts": [],
   "newsSource": "PBS NewsHour"
@@ -1527,9 +1507,9 @@
  "sabresScores": [],
  "weather": {
   "temp": 37,
-  "desc": "Mostly Cloudy",
-  "at": "2026-12-29T15:54:00Z",
-  "wind": "NW 11 mph",
+  "desc": "Cloudy",
+  "at": "2026-12-29T16:45:00Z",
+  "wind": "NW 13 mph",
   "feels": 29
  }
 }
