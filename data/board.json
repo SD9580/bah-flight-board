@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T12:16:28Z",
+ "updated": "2026-12-29T12:29:46Z",
  "source": "buffaloairport.com",
  "dep": [
   {
@@ -469,7 +469,7 @@
    "city": "Baltimore",
    "gate": "18",
    "sched": "2026-12-29T20:05:00Z",
-   "est": "2026-12-29T20:10:00Z",
+   "est": "2026-12-29T20:05:00Z",
    "cancelled": false
   },
   {
@@ -631,6 +631,16 @@
    "sched": "2026-12-29T23:59:00Z",
    "est": "2026-12-29T23:59:00Z",
    "cancelled": false
+  },
+  {
+   "type": "passenger",
+   "code": "WN",
+   "flight": "WN 830",
+   "city": "Chicago-Midway",
+   "gate": "15",
+   "sched": "2026-12-30T00:25:00Z",
+   "est": "2026-12-30T00:40:00Z",
+   "cancelled": false
   }
  ],
  "arr": [
@@ -651,7 +661,7 @@
    "city": "Baltimore",
    "gate": "16",
    "sched": "2026-12-29T12:55:00Z",
-   "est": "2026-12-29T12:49:00Z",
+   "est": "2026-12-29T12:45:00Z",
    "cancelled": false
   },
   {
@@ -741,7 +751,7 @@
    "city": "Orlando",
    "gate": "18",
    "sched": "2026-12-29T15:55:00Z",
-   "est": "2026-12-29T15:39:00Z",
+   "est": "2026-12-29T15:43:00Z",
    "cancelled": false
   },
   {
@@ -911,7 +921,7 @@
    "city": "Dallas",
    "gate": "18",
    "sched": "2026-12-29T19:25:00Z",
-   "est": "2026-12-29T19:30:00Z",
+   "est": "2026-12-29T19:25:00Z",
    "cancelled": false
   },
   {
@@ -1122,6 +1132,16 @@
    "gate": "7",
    "sched": "2026-12-30T00:12:00Z",
    "est": "2026-12-30T00:12:00Z",
+   "cancelled": false
+  },
+  {
+   "type": "passenger",
+   "code": "AA",
+   "flight": "AA 3956",
+   "city": "DC-Reagan",
+   "gate": "4",
+   "sched": "2026-12-30T00:22:00Z",
+   "est": "2026-12-30T00:22:00Z",
    "cancelled": false
   }
  ],
@@ -1520,8 +1540,8 @@
  "weather": {
   "temp": 34,
   "desc": "Light Snow",
-  "at": "2026-12-29T10:54:00Z",
-  "wind": "NW 10 mph",
-  "feels": 26
+  "at": "2026-12-29T12:05:00Z",
+  "wind": "N 11 mph",
+  "feels": 25
  }
 }
