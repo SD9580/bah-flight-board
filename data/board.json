@@ -1160,9 +1160,9 @@
    "away": "DET",
    "home": "BUF",
    "as": 0,
-   "hs": 0,
+   "hs": 1,
    "state": "in",
-   "detail": "3:48 - 1st",
+   "detail": "2:54 - 1st",
    "k": "2026-12-29T00:00Z"
   }
  ],
