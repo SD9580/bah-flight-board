@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T12:43:02Z",
+ "updated": "2026-12-29T12:56:21Z",
  "source": "buffaloairport.com",
  "dep": [
   {
@@ -459,7 +459,7 @@
    "city": "Baltimore",
    "gate": "18",
    "sched": "2026-12-29T20:05:00Z",
-   "est": "2026-12-29T20:05:00Z",
+   "est": "2026-12-29T20:18:00Z",
    "cancelled": false
   },
   {
@@ -629,7 +629,7 @@
    "city": "Chicago-Midway",
    "gate": "15",
    "sched": "2026-12-30T00:25:00Z",
-   "est": "2026-12-30T00:40:00Z",
+   "est": "2026-12-30T00:38:00Z",
    "cancelled": false
   },
   {
@@ -651,6 +651,26 @@
    "sched": "2026-12-30T00:43:00Z",
    "est": "2026-12-30T00:43:00Z",
    "cancelled": false
+  },
+  {
+   "type": "passenger",
+   "code": "AA",
+   "flight": "AA 3711",
+   "city": "DC-Reagan",
+   "gate": "4",
+   "sched": "2026-12-30T00:52:00Z",
+   "est": "2026-12-30T00:52:00Z",
+   "cancelled": false
+  },
+  {
+   "type": "passenger",
+   "code": "UA",
+   "flight": "UA 4270",
+   "city": "DC-Dulles",
+   "gate": "12",
+   "sched": "2026-12-30T00:52:00Z",
+   "est": "2026-12-30T00:52:00Z",
+   "cancelled": false
   }
  ],
  "arr": [
@@ -671,7 +691,7 @@
    "city": "Baltimore",
    "gate": "16",
    "sched": "2026-12-29T12:55:00Z",
-   "est": "2026-12-29T12:44:00Z",
+   "est": "2026-12-29T12:42:00Z",
    "cancelled": false
   },
   {
@@ -691,7 +711,7 @@
    "city": "Chicago-O'Hare",
    "gate": "10",
    "sched": "2026-12-29T14:43:00Z",
-   "est": "2026-12-29T14:49:00Z",
+   "est": "2026-12-29T14:41:00Z",
    "cancelled": false
   },
   {
@@ -761,7 +781,7 @@
    "city": "Orlando",
    "gate": "18",
    "sched": "2026-12-29T15:55:00Z",
-   "est": "2026-12-29T15:44:00Z",
+   "est": "2026-12-29T15:48:00Z",
    "cancelled": false
   },
   {
@@ -781,7 +801,7 @@
    "city": "Atlanta",
    "gate": "22",
    "sched": "2026-12-29T16:10:00Z",
-   "est": "2026-12-29T15:58:00Z",
+   "est": "2026-12-29T15:59:00Z",
    "cancelled": false
   },
   {
@@ -851,7 +871,7 @@
    "city": "Fort Myers",
    "gate": "18",
    "sched": "2026-12-29T16:55:00Z",
-   "est": "2026-12-29T16:46:00Z",
+   "est": "2026-12-29T16:48:00Z",
    "cancelled": false
   },
   {
@@ -869,9 +889,9 @@
    "code": "B6",
    "flight": "B6 8376",
    "city": "San Juan",
-   "gate": "",
+   "gate": "7",
    "sched": "2026-12-29T17:00:00Z",
-   "est": "2026-12-29T16:52:00Z",
+   "est": "2026-12-29T17:23:00Z",
    "cancelled": false
   },
   {
@@ -931,7 +951,7 @@
    "city": "Dallas",
    "gate": "18",
    "sched": "2026-12-29T19:25:00Z",
-   "est": "2026-12-29T19:25:00Z",
+   "est": "2026-12-29T19:38:00Z",
    "cancelled": false
   },
   {
@@ -1101,7 +1121,7 @@
    "city": "Baltimore",
    "gate": "15",
    "sched": "2026-12-29T23:50:00Z",
-   "est": "2026-12-30T00:05:00Z",
+   "est": "2026-12-30T00:03:00Z",
    "cancelled": false
   },
   {
@@ -1161,9 +1181,9 @@
    "name": "Empire Service",
    "to": "New York",
    "sched": "2026-12-29T12:39:00Z",
-   "late": 4,
+   "late": 8,
    "live": true,
-   "state": "station",
+   "state": "departed",
    "arr": "2026-12-29T12:41:00Z"
   },
   {
@@ -1171,13 +1191,13 @@
    "name": "Lake Shore Limited",
    "to": "New York",
    "sched": "2026-12-29T14:05:00Z",
-   "late": 2,
+   "late": 5,
    "live": true,
    "state": "enroute",
-   "arr": "2026-12-29T13:57:00Z",
-   "miles": 79.67,
-   "mph": 22.0,
-   "posAt": "2026-12-29T12:47:09Z"
+   "arr": "2026-12-29T14:00:00Z",
+   "miles": 75.05,
+   "mph": 45.9,
+   "posAt": "2026-12-29T12:53:09Z"
   },
   {
    "no": "64",
@@ -1198,9 +1218,9 @@
    "live": true,
    "state": "enroute",
    "arr": "2026-12-29T20:19:00Z",
-   "miles": 282.88,
-   "mph": 12.6,
-   "posAt": "2026-12-29T12:45:42Z"
+   "miles": 280.58,
+   "mph": 70.2,
+   "posAt": "2026-12-29T12:53:10Z"
   },
   {
    "no": "281",
@@ -1555,8 +1575,8 @@
  "weather": {
   "temp": 34,
   "desc": "Light Snow",
-  "at": "2026-12-29T12:20:00Z",
-  "wind": "N 10 mph",
+  "at": "2026-12-29T12:40:00Z",
+  "wind": "N 9 mph",
   "feels": 26
  }
 }
