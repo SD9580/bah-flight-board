@@ -1,17 +1,7 @@
 {
- "updated": "2026-12-29T23:38:14Z",
+ "updated": "2026-12-29T23:51:38Z",
  "source": "buffaloairport.com",
  "dep": [
-  {
-   "type": "passenger",
-   "code": "UA",
-   "flight": "UA 4418",
-   "city": "Newark",
-   "gate": "10",
-   "sched": "2026-12-29T21:47:00Z",
-   "est": "2026-12-29T21:40:00Z",
-   "cancelled": false
-  },
   {
    "type": "passenger",
    "code": "UA",
@@ -119,7 +109,7 @@
    "city": "Chicago-Midway",
    "gate": "15",
    "sched": "2026-12-30T00:25:00Z",
-   "est": "2026-12-30T01:11:00Z",
+   "est": "2026-12-30T01:08:00Z",
    "cancelled": false
   },
   {
@@ -411,7 +401,7 @@
    "city": "Phoenix",
    "gate": "16",
    "sched": "2026-12-29T23:00:00Z",
-   "est": "2026-12-29T23:37:00Z",
+   "est": "2026-12-29T23:35:00Z",
    "cancelled": false
   },
   {
@@ -431,7 +421,7 @@
    "city": "Charlotte",
    "gate": "5",
    "sched": "2026-12-29T23:43:00Z",
-   "est": "2026-12-30T01:42:00Z",
+   "est": "2026-12-30T01:45:00Z",
    "cancelled": false
   },
   {
@@ -441,7 +431,7 @@
    "city": "Baltimore",
    "gate": "15",
    "sched": "2026-12-29T23:50:00Z",
-   "est": "2026-12-30T00:36:00Z",
+   "est": "2026-12-30T00:33:00Z",
    "cancelled": false
   },
   {
@@ -471,7 +461,7 @@
    "city": "Chicago-O'Hare",
    "gate": "6",
    "sched": "2026-12-30T00:12:00Z",
-   "est": "2026-12-29T23:51:00Z",
+   "est": "2026-12-29T23:48:00Z",
    "cancelled": false
   },
   {
@@ -511,7 +501,7 @@
    "city": "Fort Lauderdale",
    "gate": "11",
    "sched": "2026-12-30T01:43:00Z",
-   "est": "2026-12-30T02:15:00Z",
+   "est": "2026-12-30T02:09:00Z",
    "cancelled": false
   },
   {
@@ -551,7 +541,7 @@
    "city": "Las Vegas",
    "gate": "18",
    "sched": "2026-12-30T03:00:00Z",
-   "est": "2026-12-30T05:10:00Z",
+   "est": "2026-12-30T05:12:00Z",
    "cancelled": false
   },
   {
@@ -581,7 +571,7 @@
    "city": "Tampa",
    "gate": "15",
    "sched": "2026-12-30T03:35:00Z",
-   "est": "2026-12-30T03:35:00Z",
+   "est": "2026-12-30T04:06:00Z",
    "cancelled": false
   },
   {
@@ -597,9 +587,9 @@
   {
    "type": "passenger",
    "code": "AA",
-   "flight": "AA 5298",
-   "city": "Philadelphia",
-   "gate": "2A",
+   "flight": "AA 2401",
+   "city": "Dallas/Ft Worth",
+   "gate": "6",
    "sched": "2026-12-30T03:47:00Z",
    "est": "2026-12-30T03:47:00Z",
    "cancelled": false
@@ -607,9 +597,9 @@
   {
    "type": "passenger",
    "code": "AA",
-   "flight": "AA 2401",
-   "city": "Dallas/Ft Worth",
-   "gate": "6",
+   "flight": "AA 5298",
+   "city": "Philadelphia",
+   "gate": "2A",
    "sched": "2026-12-30T03:47:00Z",
    "est": "2026-12-30T03:47:00Z",
    "cancelled": false
@@ -701,7 +691,7 @@
    "city": "Orlando",
    "gate": "16",
    "sched": "2026-12-30T04:55:00Z",
-   "est": "2026-12-30T04:55:00Z",
+   "est": "2026-12-30T04:41:00Z",
    "cancelled": false
   },
   {
@@ -727,16 +717,6 @@
  ],
  "trains": [
   {
-   "no": "281",
-   "name": "Empire Service",
-   "to": "Niagara Falls",
-   "sched": "2026-12-29T23:34:00Z",
-   "late": 0,
-   "live": true,
-   "state": "station",
-   "arr": "2026-12-29T23:17:00Z"
-  },
-  {
    "no": "283",
    "name": "Empire Service",
    "to": "Niagara Falls",
@@ -745,9 +725,9 @@
    "live": true,
    "state": "enroute",
    "arr": "2026-12-30T02:21:00Z",
-   "miles": 137.48,
-   "mph": 52.9,
-   "posAt": "2026-12-29T23:38:11Z"
+   "miles": 131.53,
+   "mph": 59.0,
+   "posAt": "2026-12-29T23:47:10Z"
   },
   {
    "no": "49",
@@ -1081,6 +1061,7 @@
    }
   ],
   "news": [
+   "How to keep your New Year's resolution to get healthy without spending a ton of money",
    "An overloaded truck crashes in Nigeria, killing at least 41",
    "In Havana neighborhood, doors are pocked by shrapnel after U.S. strike",
    "Beetles, spiders and flies, oh my! Scientists find 2,000 critter species sharing our homes",
@@ -1089,8 +1070,7 @@
    "Surging healthcare costs force schools to hike teachers' premiums and cut positions",
    "Taiwan pushes back against Trump's suggestions the island is part of China",
    "For first time in decades, South Korea to end year without a single foreign adoption",
-   "With Cuba strikes, Trump again seeks to dominate the Western Hemisphere",
-   "Brush fire threatening homes and forcing evacuations on Hawaii's Big Island"
+   "With Cuba strikes, Trump again seeks to dominate the Western Hemisphere"
   ],
   "alerts": [],
   "newsSource": "PBS NewsHour"
