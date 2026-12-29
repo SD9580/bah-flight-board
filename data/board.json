@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T05:40:27Z",
+ "updated": "2026-12-29T05:53:46Z",
  "source": "buffaloairport.com",
  "dep": [
   {
@@ -237,7 +237,7 @@
    "code": "B6",
    "flight": "B6 216",
    "city": "Boston",
-   "gate": "",
+   "gate": "26",
    "sched": "2026-12-29T14:00:00Z",
    "est": "2026-12-29T14:00:00Z",
    "cancelled": false
@@ -389,7 +389,7 @@
    "city": "DC-Reagan",
    "gate": "4",
    "sched": "2026-12-29T17:19:00Z",
-   "est": "2026-12-29T17:19:00Z",
+   "est": "2026-12-29T18:51:00Z",
    "cancelled": false
   },
   {
@@ -436,42 +436,12 @@
  "arr": [
   {
    "type": "passenger",
-   "code": "AA",
-   "flight": "AA 4743",
-   "city": "Boston",
-   "gate": "1",
-   "sched": "2026-12-29T02:58:00Z",
-   "est": "2026-12-29T03:42:00Z",
-   "cancelled": false
-  },
-  {
-   "type": "passenger",
    "code": "WN",
    "flight": "WN 4469",
    "city": "Las Vegas",
    "gate": "18",
    "sched": "2026-12-29T03:00:00Z",
    "est": "2026-12-29T05:41:00Z",
-   "cancelled": false
-  },
-  {
-   "type": "passenger",
-   "code": "UA",
-   "flight": "UA 310",
-   "city": "Denver",
-   "gate": "12",
-   "sched": "2026-12-29T03:45:00Z",
-   "est": "2026-12-29T03:35:00Z",
-   "cancelled": false
-  },
-  {
-   "type": "passenger",
-   "code": "AA",
-   "flight": "AA 5298",
-   "city": "Philadelphia",
-   "gate": "2A",
-   "sched": "2026-12-29T03:47:00Z",
-   "est": "2026-12-29T03:31:00Z",
    "cancelled": false
   },
   {
@@ -781,7 +751,7 @@
    "city": "DC-Reagan",
    "gate": "4",
    "sched": "2026-12-29T16:42:00Z",
-   "est": "2026-12-29T16:42:00Z",
+   "est": "2026-12-29T18:26:00Z",
    "cancelled": false
   },
   {
@@ -815,9 +785,9 @@
    "live": true,
    "state": "enroute",
    "arr": "2026-12-29T06:28:00Z",
-   "miles": 58.89,
-   "mph": 22.0,
-   "posAt": "2026-12-29T05:50:10Z"
+   "miles": 57.66,
+   "mph": 44.7,
+   "posAt": "2026-12-29T05:53:09Z"
   },
   {
    "no": "280",
@@ -844,9 +814,9 @@
    "live": true,
    "state": "enroute",
    "arr": "2026-12-29T13:53:00Z",
-   "miles": 365.43,
-   "mph": 50.4,
-   "posAt": "2026-12-29T05:50:09Z"
+   "miles": 362.36,
+   "mph": 77.3,
+   "posAt": "2026-12-29T05:53:09Z"
   },
   {
    "no": "64",
@@ -1183,10 +1153,10 @@
   }
  ],
  "weather": {
-  "temp": 35,
+  "temp": 34,
   "desc": "Cloudy",
-  "at": "2026-12-29T04:54:00Z",
-  "wind": "N 11 mph",
-  "feels": 27
+  "at": "2026-12-29T05:35:00Z",
+  "wind": "NW 11 mph",
+  "feels": 25
  }
 }
