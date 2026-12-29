@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T08:20:45Z",
+ "updated": "2026-12-29T08:55:43Z",
  "source": "buffaloairport.com",
  "dep": [
   {
@@ -257,7 +257,7 @@
    "code": "UA",
    "flight": "UA 4935",
    "city": "DC-Dulles",
-   "gate": "",
+   "gate": "12",
    "sched": "2026-12-29T15:20:00Z",
    "est": "2026-12-29T15:20:00Z",
    "cancelled": false
@@ -501,6 +501,26 @@
    "sched": "2026-12-29T20:20:00Z",
    "est": "2026-12-29T20:20:00Z",
    "cancelled": false
+  },
+  {
+   "type": "passenger",
+   "code": "WN",
+   "flight": "WN 498",
+   "city": "Las Vegas",
+   "gate": "16",
+   "sched": "2026-12-29T20:25:00Z",
+   "est": "2026-12-29T20:25:00Z",
+   "cancelled": false
+  },
+  {
+   "type": "passenger",
+   "code": "AA",
+   "flight": "AA 5866",
+   "city": "Philadelphia",
+   "gate": "4",
+   "sched": "2026-12-29T20:41:00Z",
+   "est": "2026-12-29T20:41:00Z",
+   "cancelled": false
   }
  ],
  "arr": [
@@ -539,7 +559,7 @@
    "code": "UA",
    "flight": "UA 4633",
    "city": "Chicago-O'Hare",
-   "gate": "",
+   "gate": "10",
    "sched": "2026-12-29T14:43:00Z",
    "est": "2026-12-29T14:43:00Z",
    "cancelled": false
@@ -549,7 +569,7 @@
    "code": "UA",
    "flight": "UA 4322",
    "city": "DC-Dulles",
-   "gate": "",
+   "gate": "12",
    "sched": "2026-12-29T14:45:00Z",
    "est": "2026-12-29T14:45:00Z",
    "cancelled": false
@@ -701,7 +721,7 @@
    "city": "Fort Myers",
    "gate": "18",
    "sched": "2026-12-29T16:55:00Z",
-   "est": "2026-12-29T16:55:00Z",
+   "est": "2026-12-29T16:57:00Z",
    "cancelled": false
   },
   {
@@ -719,7 +739,7 @@
    "code": "UA",
    "flight": "UA 6047",
    "city": "Chicago-O'Hare",
-   "gate": "",
+   "gate": "12",
    "sched": "2026-12-29T18:03:00Z",
    "est": "2026-12-29T18:03:00Z",
    "cancelled": false
@@ -749,7 +769,7 @@
    "code": "UA",
    "flight": "UA 4335",
    "city": "DC-Dulles",
-   "gate": "",
+   "gate": "12",
    "sched": "2026-12-29T19:15:00Z",
    "est": "2026-12-29T19:43:00Z",
    "cancelled": false
@@ -793,6 +813,26 @@
    "sched": "2026-12-29T20:11:00Z",
    "est": "2026-12-29T20:11:00Z",
    "cancelled": false
+  },
+  {
+   "type": "passenger",
+   "code": "WN",
+   "flight": "WN 4517",
+   "city": "Chicago-Midway",
+   "gate": "18",
+   "sched": "2026-12-29T20:35:00Z",
+   "est": "2026-12-29T20:35:00Z",
+   "cancelled": false
+  },
+  {
+   "type": "passenger",
+   "code": "WN",
+   "flight": "WN 1158",
+   "city": "Tampa",
+   "gate": "16",
+   "sched": "2026-12-29T20:55:00Z",
+   "est": "2026-12-29T20:55:00Z",
+   "cancelled": false
   }
  ],
  "trains": [
@@ -801,8 +841,13 @@
    "name": "Empire Service",
    "to": "New York",
    "sched": "2026-12-29T09:45:00Z",
-   "late": 0,
-   "live": false
+   "late": 2,
+   "live": true,
+   "state": "enroute",
+   "arr": "2026-12-29T09:45:00Z",
+   "miles": 21.66,
+   "mph": 8.5,
+   "posAt": "2026-12-29T08:53:10Z"
   },
   {
    "no": "284",
@@ -821,9 +866,9 @@
    "live": true,
    "state": "enroute",
    "arr": "2026-12-29T13:53:00Z",
-   "miles": 261.32,
-   "mph": 0.0,
-   "posAt": "2026-12-29T08:17:09Z"
+   "miles": 249.1,
+   "mph": 77.9,
+   "posAt": "2026-12-29T08:53:09Z"
   },
   {
    "no": "64",
@@ -1161,9 +1206,9 @@
  ],
  "weather": {
   "temp": 34,
-  "desc": "Cloudy",
-  "at": "2026-12-29T07:05:00Z",
-  "wind": "N 10 mph",
-  "feels": 26
+  "desc": "",
+  "at": "2026-12-29T08:00:00Z",
+  "wind": "NW 9 mph",
+  "feels": 27
  }
 }
