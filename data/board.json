@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T16:30:29Z",
+ "updated": "2026-12-29T16:43:46Z",
  "source": "buffaloairport.com",
  "dep": [
   {
@@ -9,7 +9,7 @@
    "city": "Boston",
    "gate": "1",
    "sched": "2026-12-29T12:00:00Z",
-   "est": "2026-12-29T16:27:00Z",
+   "est": "2026-12-29T16:34:00Z",
    "cancelled": false
   },
   {
@@ -119,7 +119,7 @@
    "city": "New York-JFK",
    "gate": "8",
    "sched": "2026-12-29T17:05:00Z",
-   "est": "2026-12-29T17:09:00Z",
+   "est": "2026-12-29T17:14:00Z",
    "cancelled": false
   },
   {
@@ -329,7 +329,7 @@
    "city": "Baltimore",
    "gate": "15",
    "sched": "2026-12-29T22:40:00Z",
-   "est": "2026-12-29T22:55:00Z",
+   "est": "2026-12-29T23:07:00Z",
    "cancelled": false
   },
   {
@@ -419,7 +419,7 @@
    "city": "Chicago-Midway",
    "gate": "15",
    "sched": "2026-12-30T00:25:00Z",
-   "est": "2026-12-30T01:00:00Z",
+   "est": "2026-12-30T01:10:00Z",
    "cancelled": false
   },
   {
@@ -484,16 +484,6 @@
   }
  ],
  "arr": [
-  {
-   "type": "passenger",
-   "code": "UA",
-   "flight": "UA 4633",
-   "city": "Chicago-O'Hare",
-   "gate": "10",
-   "sched": "2026-12-29T14:43:00Z",
-   "est": "2026-12-29T14:29:00Z",
-   "cancelled": false
-  },
   {
    "type": "passenger",
    "code": "UA",
@@ -601,7 +591,7 @@
    "city": "New York-LGA",
    "gate": "6",
    "sched": "2026-12-29T16:26:00Z",
-   "est": "2026-12-29T15:35:00Z",
+   "est": "2026-12-29T16:35:00Z",
    "cancelled": false
   },
   {
@@ -611,7 +601,7 @@
    "city": "Detroit",
    "gate": "25",
    "sched": "2026-12-29T16:27:00Z",
-   "est": "2026-12-29T16:39:00Z",
+   "est": "2026-12-29T16:32:00Z",
    "cancelled": false
   },
   {
@@ -641,7 +631,7 @@
    "city": "DC-Reagan",
    "gate": "4",
    "sched": "2026-12-29T16:42:00Z",
-   "est": "2026-12-29T18:00:00Z",
+   "est": "2026-12-29T17:59:00Z",
    "cancelled": false
   },
   {
@@ -651,7 +641,7 @@
    "city": "Fort Myers",
    "gate": "18",
    "sched": "2026-12-29T16:55:00Z",
-   "est": "2026-12-29T16:50:00Z",
+   "est": "2026-12-29T16:46:00Z",
    "cancelled": false
   },
   {
@@ -681,7 +671,7 @@
    "city": "Chicago-O'Hare",
    "gate": "10",
    "sched": "2026-12-29T18:03:00Z",
-   "est": "2026-12-29T17:35:00Z",
+   "est": "2026-12-29T17:42:00Z",
    "cancelled": false
   },
   {
@@ -801,7 +791,7 @@
    "city": "Orlando",
    "gate": "15",
    "sched": "2026-12-29T21:55:00Z",
-   "est": "2026-12-29T22:15:00Z",
+   "est": "2026-12-29T22:27:00Z",
    "cancelled": false
   },
   {
@@ -901,7 +891,7 @@
    "city": "Baltimore",
    "gate": "15",
    "sched": "2026-12-29T23:50:00Z",
-   "est": "2026-12-30T00:25:00Z",
+   "est": "2026-12-30T00:35:00Z",
    "cancelled": false
   },
   {
@@ -1103,6 +1093,16 @@
    "sched": "2026-12-30T04:10:00Z",
    "est": "2026-12-30T04:10:00Z",
    "cancelled": false
+  },
+  {
+   "type": "passenger",
+   "code": "AA",
+   "flight": "AA 4408",
+   "city": "Chicago-O'Hare",
+   "gate": "4",
+   "sched": "2026-12-30T04:42:00Z",
+   "est": "2026-12-30T04:42:00Z",
+   "cancelled": false
   }
  ],
  "trains": [
@@ -1115,9 +1115,9 @@
    "live": true,
    "state": "enroute",
    "arr": "2026-12-29T17:36:00Z",
-   "miles": 21.72,
+   "miles": 21.73,
    "mph": 0.0,
-   "posAt": "2026-12-29T16:26:10Z"
+   "posAt": "2026-12-29T16:41:10Z"
   },
   {
    "no": "63",
@@ -1128,9 +1128,9 @@
    "live": true,
    "state": "enroute",
    "arr": "2026-12-29T20:19:00Z",
-   "miles": 203.8,
-   "mph": 74.1,
-   "posAt": "2026-12-29T16:26:10Z"
+   "miles": 188.44,
+   "mph": 69.0,
+   "posAt": "2026-12-29T16:41:10Z"
   },
   {
    "no": "281",
@@ -1141,9 +1141,9 @@
    "live": true,
    "state": "enroute",
    "arr": "2026-12-29T23:34:00Z",
-   "miles": 266.75,
-   "mph": 58.9,
-   "posAt": "2026-12-29T16:26:10Z"
+   "miles": 260.7,
+   "mph": 79.4,
+   "posAt": "2026-12-29T16:41:11Z"
   },
   {
    "no": "283",
@@ -1460,6 +1460,7 @@
    }
   ],
   "news": [
+   "Drones and Monroe Doctrine among reasons Trump and officials give to justify Cuban airstrikes",
    "Trump defends Cuba strikes, but critics question evidence of weapons threat",
    "Cuba experts weigh in on U.S. strikes and island's future",
    "News Wrap: Powerful nor'easter batters East Coast",
@@ -1468,18 +1469,17 @@
    "Tamara Keith and Amy Walter on Cuba strikes and Trump's foreign policy focus",
    "Wheelchair users fight for the right to repair their devices",
    "Why electric ferries could be the next wave of clean transportation",
-   "What to know about how new U.S. chip export controls may affect China and the world",
-   "Palestinian death toll from Israel-Hamas war has reached 75,000, Gaza's Health Ministry says"
+   "What to know about how new U.S. chip export controls may affect China and the world"
   ],
   "alerts": [],
   "newsSource": "PBS NewsHour"
  },
  "sabresScores": [],
  "weather": {
-  "temp": 34,
-  "desc": "Mostly Cloudy",
-  "at": "2026-12-29T13:54:00Z",
-  "wind": "N 8 mph",
-  "feels": 27
+  "temp": 37,
+  "desc": "",
+  "at": "2026-12-29T15:54:00Z",
+  "wind": "NW 11 mph",
+  "feels": 29
  }
 }
