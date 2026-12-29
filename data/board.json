@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T18:44:00Z",
+ "updated": "2026-12-29T18:57:20Z",
  "source": "buffaloairport.com",
  "dep": [
   {
@@ -129,7 +129,7 @@
    "city": "Chicago-Midway",
    "gate": "16",
    "sched": "2026-12-29T19:30:00Z",
-   "est": "2026-12-29T19:37:00Z",
+   "est": "2026-12-29T19:34:00Z",
    "cancelled": false
   },
   {
@@ -149,7 +149,7 @@
    "city": "Baltimore",
    "gate": "18",
    "sched": "2026-12-29T20:05:00Z",
-   "est": "2026-12-29T20:24:00Z",
+   "est": "2026-12-29T20:23:00Z",
    "cancelled": false
   },
   {
@@ -319,7 +319,7 @@
    "city": "Chicago-Midway",
    "gate": "15",
    "sched": "2026-12-30T00:25:00Z",
-   "est": "2026-12-30T01:00:00Z",
+   "est": "2026-12-30T01:09:00Z",
    "cancelled": false
   },
   {
@@ -416,16 +416,6 @@
   },
   {
    "type": "passenger",
-   "code": "WN",
-   "flight": "WN 3656",
-   "city": "Fort Myers",
-   "gate": "18",
-   "sched": "2026-12-29T16:55:00Z",
-   "est": "2026-12-29T16:44:00Z",
-   "cancelled": false
-  },
-  {
-   "type": "passenger",
    "code": "AA",
    "flight": "AA 4079",
    "city": "Boston",
@@ -471,7 +461,7 @@
    "city": "Baltimore",
    "gate": "16",
    "sched": "2026-12-29T18:55:00Z",
-   "est": "2026-12-29T19:02:00Z",
+   "est": "2026-12-29T18:59:00Z",
    "cancelled": false
   },
   {
@@ -501,7 +491,7 @@
    "city": "Dallas",
    "gate": "18",
    "sched": "2026-12-29T19:25:00Z",
-   "est": "2026-12-29T19:44:00Z",
+   "est": "2026-12-29T19:43:00Z",
    "cancelled": false
   },
   {
@@ -521,7 +511,7 @@
    "city": "Philadelphia",
    "gate": "4",
    "sched": "2026-12-29T20:11:00Z",
-   "est": "2026-12-29T19:44:00Z",
+   "est": "2026-12-29T19:34:00Z",
    "cancelled": false
   },
   {
@@ -541,7 +531,7 @@
    "city": "Tampa",
    "gate": "16",
    "sched": "2026-12-29T20:55:00Z",
-   "est": "2026-12-29T20:37:00Z",
+   "est": "2026-12-29T20:39:00Z",
    "cancelled": false
   },
   {
@@ -561,7 +551,7 @@
    "city": "Chicago-O'Hare",
    "gate": "12",
    "sched": "2026-12-29T21:54:00Z",
-   "est": "2026-12-29T21:54:00Z",
+   "est": "2026-12-29T21:55:00Z",
    "cancelled": false
   },
   {
@@ -671,7 +661,7 @@
    "city": "Baltimore",
    "gate": "15",
    "sched": "2026-12-29T23:50:00Z",
-   "est": "2026-12-30T00:25:00Z",
+   "est": "2026-12-30T00:34:00Z",
    "cancelled": false
   },
   {
@@ -827,9 +817,9 @@
   {
    "type": "passenger",
    "code": "AA",
-   "flight": "AA 2401",
-   "city": "Dallas/Ft Worth",
-   "gate": "6",
+   "flight": "AA 5298",
+   "city": "Philadelphia",
+   "gate": "2A",
    "sched": "2026-12-30T03:47:00Z",
    "est": "2026-12-30T03:47:00Z",
    "cancelled": false
@@ -837,9 +827,9 @@
   {
    "type": "passenger",
    "code": "AA",
-   "flight": "AA 5298",
-   "city": "Philadelphia",
-   "gate": "2A",
+   "flight": "AA 2401",
+   "city": "Dallas/Ft Worth",
+   "gate": "6",
    "sched": "2026-12-30T03:47:00Z",
    "est": "2026-12-30T03:47:00Z",
    "cancelled": false
@@ -911,7 +901,7 @@
    "city": "Baltimore",
    "gate": "21",
    "sched": "2026-12-30T04:50:00Z",
-   "est": "2026-12-30T04:50:00Z",
+   "est": "2026-12-30T05:24:00Z",
    "cancelled": false
   },
   {
@@ -965,9 +955,9 @@
    "live": true,
    "state": "enroute",
    "arr": "2026-12-29T20:19:00Z",
-   "miles": 89.43,
-   "mph": 53.9,
-   "posAt": "2026-12-29T18:41:10Z"
+   "miles": 77.31,
+   "mph": 69.6,
+   "posAt": "2026-12-29T18:53:10Z"
   },
   {
    "no": "281",
@@ -978,9 +968,9 @@
    "live": true,
    "state": "enroute",
    "arr": "2026-12-29T23:34:00Z",
-   "miles": 242.37,
-   "mph": 0.1,
-   "posAt": "2026-12-29T18:41:10Z"
+   "miles": 234.85,
+   "mph": 41.1,
+   "posAt": "2026-12-29T18:52:40Z"
   },
   {
    "no": "283",
@@ -991,9 +981,9 @@
    "live": true,
    "state": "enroute",
    "arr": "2026-12-30T02:21:00Z",
-   "miles": 283.89,
-   "mph": 44.9,
-   "posAt": "2026-12-29T18:40:41Z"
+   "miles": 281.81,
+   "mph": 70.2,
+   "posAt": "2026-12-29T18:53:11Z"
   },
   {
    "no": "49",
@@ -1308,6 +1298,7 @@
    }
   ],
   "news": [
+   "Brush fire on Hawaii's Big Island grows, threatening homes and forcing evacuations",
    "Russia and Ukraine set to swap 700 more POWs this week",
    "Mongolia enthrones an 11-year-old boy as the country's spiritual leader, drawing China's criticism",
    "Lethal drones or a 'garage experiment'? Experts question U.S. claims about Cuban weapons",
@@ -1316,8 +1307,7 @@
    "Drones and Monroe Doctrine among reasons Trump and officials give to justify Cuban airstrikes",
    "Trump defends Cuba strikes, but critics question evidence of weapons threat",
    "Cuba experts weigh in on U.S. strikes and island's future",
-   "News Wrap: Powerful nor'easter batters East Coast",
-   "Two years after Assad's fall, the push to rebuild Syria and bring people home"
+   "News Wrap: Powerful nor'easter batters East Coast"
   ],
   "alerts": [],
   "newsSource": "PBS NewsHour"
