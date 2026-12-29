@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T10:16:18Z",
+ "updated": "2026-12-29T10:29:50Z",
  "source": "buffaloairport.com",
  "dep": [
   {
@@ -29,7 +29,7 @@
    "city": "Newark",
    "gate": "14",
    "sched": "2026-12-29T10:30:00Z",
-   "est": "2026-12-29T10:30:00Z",
+   "est": "2026-12-29T11:17:00Z",
    "cancelled": false
   },
   {
@@ -39,7 +39,7 @@
    "city": "Orlando",
    "gate": "15",
    "sched": "2026-12-29T10:35:00Z",
-   "est": "2026-12-29T10:35:00Z",
+   "est": "2026-12-29T10:28:00Z",
    "cancelled": false
   },
   {
@@ -903,6 +903,16 @@
    "sched": "2026-12-29T22:12:00Z",
    "est": "2026-12-29T22:12:00Z",
    "cancelled": false
+  },
+  {
+   "type": "passenger",
+   "code": "DL",
+   "flight": "DL 5113",
+   "city": "New York-LGA",
+   "gate": "20",
+   "sched": "2026-12-29T22:19:00Z",
+   "est": "2026-12-29T22:19:00Z",
+   "cancelled": false
   }
  ],
  "trains": [
@@ -925,9 +935,9 @@
    "live": true,
    "state": "enroute",
    "arr": "2026-12-29T13:53:00Z",
-   "miles": 192.45,
-   "mph": 48.0,
-   "posAt": "2026-12-29T10:14:09Z"
+   "miles": 181.61,
+   "mph": 12.7,
+   "posAt": "2026-12-29T10:26:09Z"
   },
   {
    "no": "64",
@@ -1294,8 +1304,8 @@
  "weather": {
   "temp": 34,
   "desc": "Light Snow",
-  "at": "2026-12-29T09:20:00Z",
-  "wind": "NW 8 mph",
-  "feels": 27
+  "at": "2026-12-29T09:54:00Z",
+  "wind": "NW 10 mph",
+  "feels": 26
  }
 }
