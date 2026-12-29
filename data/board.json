@@ -633,7 +633,7 @@
    "sched": "2026-12-29T02:21:00Z",
    "late": 14,
    "live": true,
-   "state": "station",
+   "state": "departed",
    "arr": "2026-12-29T02:33:00Z"
   },
   {
@@ -645,9 +645,9 @@
    "live": true,
    "state": "enroute",
    "arr": "2026-12-29T06:00:00Z",
-   "miles": 188.69,
-   "mph": 70.5,
-   "posAt": "2026-12-29T02:35:10Z"
+   "miles": 185.66,
+   "mph": 77.3,
+   "posAt": "2026-12-29T02:38:11Z"
   },
   {
    "no": "280",
@@ -836,7 +836,7 @@
     "as": 0,
     "hs": 14,
     "state": "in",
-    "detail": "0:02 - 2nd",
+    "detail": "Halftime",
     "k": "2026-12-29T01:15Z"
    },
    {
@@ -994,10 +994,10 @@
   {
    "away": "DET",
    "home": "BUF",
-   "as": 4,
+   "as": 5,
    "hs": 2,
    "state": "in",
-   "detail": "2:47 - 3rd",
+   "detail": "1:39 - 3rd",
    "k": "2026-12-29T00:00Z"
   }
  ],
