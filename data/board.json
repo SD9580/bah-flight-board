@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T09:09:02Z",
+ "updated": "2026-12-29T09:22:21Z",
  "source": "buffaloairport.com",
  "dep": [
   {
@@ -521,6 +521,16 @@
    "sched": "2026-12-29T20:41:00Z",
    "est": "2026-12-29T20:41:00Z",
    "cancelled": false
+  },
+  {
+   "type": "passenger",
+   "code": "WN",
+   "flight": "WN 1472",
+   "city": "Dallas",
+   "gate": "18",
+   "sched": "2026-12-29T21:10:00Z",
+   "est": "2026-12-29T21:10:00Z",
+   "cancelled": false
   }
  ],
  "arr": [
@@ -541,7 +551,7 @@
    "city": "Baltimore",
    "gate": "16",
    "sched": "2026-12-29T12:55:00Z",
-   "est": "2026-12-29T12:55:00Z",
+   "est": "2026-12-29T12:39:00Z",
    "cancelled": false
   },
   {
@@ -1239,8 +1249,8 @@
  "weather": {
   "temp": 34,
   "desc": "Light Snow",
-  "at": "2026-12-29T08:38:00Z",
-  "wind": "NW 9 mph",
-  "feels": 27
+  "at": "2026-12-29T08:54:00Z",
+  "wind": "NW 10 mph",
+  "feels": 26
  }
 }
