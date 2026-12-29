@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T07:40:37Z",
+ "updated": "2026-12-29T07:53:55Z",
  "source": "buffaloairport.com",
  "dep": [
   {
@@ -471,19 +471,19 @@
    "sched": "2026-12-29T19:30:00Z",
    "est": "2026-12-29T19:30:00Z",
    "cancelled": false
+  },
+  {
+   "type": "passenger",
+   "code": "UA",
+   "flight": "UA 4291",
+   "city": "DC-Dulles",
+   "gate": "",
+   "sched": "2026-12-29T19:50:00Z",
+   "est": "2026-12-29T19:50:00Z",
+   "cancelled": false
   }
  ],
  "arr": [
-  {
-   "type": "passenger",
-   "code": "WN",
-   "flight": "WN 4469",
-   "city": "Las Vegas",
-   "gate": "18",
-   "sched": "2026-12-29T03:00:00Z",
-   "est": "2026-12-29T05:41:00Z",
-   "cancelled": false
-  },
   {
    "type": "passenger",
    "code": "UA",
@@ -763,6 +763,16 @@
    "sched": "2026-12-29T19:25:00Z",
    "est": "2026-12-29T19:25:00Z",
    "cancelled": false
+  },
+  {
+   "type": "passenger",
+   "code": "WN",
+   "flight": "WN 498",
+   "city": "Nashville",
+   "gate": "16",
+   "sched": "2026-12-29T19:50:00Z",
+   "est": "2026-12-29T19:50:00Z",
+   "cancelled": false
   }
  ],
  "trains": [
@@ -791,9 +801,9 @@
    "live": true,
    "state": "enroute",
    "arr": "2026-12-29T13:53:00Z",
-   "miles": 261.69,
-   "mph": 12.7,
-   "posAt": "2026-12-29T07:38:09Z"
+   "miles": 261.32,
+   "mph": 0.0,
+   "posAt": "2026-12-29T07:50:09Z"
   },
   {
    "no": "64",
@@ -1131,7 +1141,7 @@
  ],
  "weather": {
   "temp": 34,
-  "desc": "",
+  "desc": "Cloudy",
   "at": "2026-12-29T07:05:00Z",
   "wind": "N 10 mph",
   "feels": 26
