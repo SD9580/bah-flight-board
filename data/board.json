@@ -1,17 +1,7 @@
 {
- "updated": "2026-12-29T22:44:59Z",
+ "updated": "2026-12-29T22:58:19Z",
  "source": "buffaloairport.com",
  "dep": [
-  {
-   "type": "passenger",
-   "code": "AA",
-   "flight": "AA 5866",
-   "city": "Philadelphia",
-   "gate": "4",
-   "sched": "2026-12-29T20:41:00Z",
-   "est": "2026-12-29T20:50:00Z",
-   "cancelled": false
-  },
   {
    "type": "passenger",
    "code": "WN",
@@ -79,7 +69,7 @@
    "city": "New York-LGA",
    "gate": "23",
    "sched": "2026-12-29T22:59:00Z",
-   "est": "2026-12-29T22:54:00Z",
+   "est": "2026-12-29T22:45:00Z",
    "cancelled": false
   },
   {
@@ -119,7 +109,7 @@
    "city": "Tampa",
    "gate": "16",
    "sched": "2026-12-29T23:40:00Z",
-   "est": "2026-12-30T00:15:00Z",
+   "est": "2026-12-30T00:21:00Z",
    "cancelled": false
   },
   {
@@ -256,16 +246,6 @@
  "arr": [
   {
    "type": "passenger",
-   "code": "WN",
-   "flight": "WN 1158",
-   "city": "Tampa",
-   "gate": "16",
-   "sched": "2026-12-29T20:55:00Z",
-   "est": "2026-12-29T20:46:00Z",
-   "cancelled": false
-  },
-  {
-   "type": "passenger",
    "code": "UA",
    "flight": "UA 4459",
    "city": "Newark",
@@ -351,7 +331,7 @@
    "city": "Atlanta",
    "gate": "25",
    "sched": "2026-12-29T22:54:00Z",
-   "est": "2026-12-29T22:43:00Z",
+   "est": "2026-12-29T22:58:00Z",
    "cancelled": false
   },
   {
@@ -361,7 +341,7 @@
    "city": "Phoenix",
    "gate": "16",
    "sched": "2026-12-29T23:00:00Z",
-   "est": "2026-12-29T23:35:00Z",
+   "est": "2026-12-29T23:41:00Z",
    "cancelled": false
   },
   {
@@ -371,7 +351,7 @@
    "city": "Philadelphia",
    "gate": "4",
    "sched": "2026-12-29T23:17:00Z",
-   "est": "2026-12-29T22:47:00Z",
+   "est": "2026-12-29T22:53:00Z",
    "cancelled": false
   },
   {
@@ -381,7 +361,7 @@
    "city": "Charlotte",
    "gate": "5",
    "sched": "2026-12-29T23:43:00Z",
-   "est": "2026-12-30T01:02:00Z",
+   "est": "2026-12-30T01:32:00Z",
    "cancelled": false
   },
   {
@@ -401,7 +381,7 @@
    "city": "New York-JFK",
    "gate": "8",
    "sched": "2026-12-29T23:58:00Z",
-   "est": "2026-12-29T23:56:00Z",
+   "est": "2026-12-29T23:51:00Z",
    "cancelled": false
   },
   {
@@ -431,7 +411,7 @@
    "city": "Boston",
    "gate": "7",
    "sched": "2026-12-30T00:12:00Z",
-   "est": "2026-12-29T23:49:00Z",
+   "est": "2026-12-29T23:42:00Z",
    "cancelled": false
   },
   {
@@ -481,7 +461,7 @@
    "city": "Chicago-Midway",
    "gate": "19",
    "sched": "2026-12-30T02:35:00Z",
-   "est": "2026-12-30T03:05:00Z",
+   "est": "2026-12-30T03:04:00Z",
    "cancelled": false
   },
   {
@@ -531,7 +511,7 @@
    "city": "Tampa",
    "gate": "15",
    "sched": "2026-12-30T03:35:00Z",
-   "est": "2026-12-30T03:54:00Z",
+   "est": "2026-12-30T04:25:00Z",
    "cancelled": false
   },
   {
@@ -631,7 +611,7 @@
    "city": "Baltimore",
    "gate": "21",
    "sched": "2026-12-30T04:50:00Z",
-   "est": "2026-12-30T05:10:00Z",
+   "est": "2026-12-30T05:09:00Z",
    "cancelled": false
   },
   {
@@ -685,9 +665,9 @@
    "live": true,
    "state": "enroute",
    "arr": "2026-12-29T23:25:00Z",
-   "miles": 30.77,
-   "mph": 76.3,
-   "posAt": "2026-12-29T22:53:11Z"
+   "miles": 27.21,
+   "mph": 78.2,
+   "posAt": "2026-12-29T22:56:11Z"
   },
   {
    "no": "283",
@@ -698,9 +678,9 @@
    "live": true,
    "state": "enroute",
    "arr": "2026-12-30T02:21:00Z",
-   "miles": 177.59,
-   "mph": 0.0,
-   "posAt": "2026-12-29T22:53:10Z"
+   "miles": 177.45,
+   "mph": 15.7,
+   "posAt": "2026-12-29T22:56:12Z"
   },
   {
    "no": "49",
@@ -711,9 +691,9 @@
    "live": true,
    "state": "enroute",
    "arr": "2026-12-30T05:29:00Z",
-   "miles": 254.02,
-   "mph": 75.3,
-   "posAt": "2026-12-29T22:53:10Z"
+   "miles": 253.8,
+   "mph": 92.6,
+   "posAt": "2026-12-29T22:55:41Z"
   },
   {
    "no": "280",
@@ -1043,9 +1023,9 @@
  "sabresScores": [],
  "weather": {
   "temp": 37,
-  "desc": "Mostly Cloudy",
-  "at": "2026-12-29T21:54:00Z",
-  "wind": "N 7 mph",
-  "feels": 32
+  "desc": "Cloudy",
+  "at": "2026-12-29T22:20:00Z",
+  "wind": "NW 6 mph",
+  "feels": 33
  }
 }
