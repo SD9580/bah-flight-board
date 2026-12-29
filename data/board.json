@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T11:23:16Z",
+ "updated": "2026-12-29T11:36:33Z",
  "source": "buffaloairport.com",
  "dep": [
   {
@@ -29,7 +29,7 @@
    "city": "Newark",
    "gate": "14",
    "sched": "2026-12-29T10:30:00Z",
-   "est": "2026-12-29T11:17:00Z",
+   "est": "2026-12-29T11:24:00Z",
    "cancelled": false
   },
   {
@@ -429,7 +429,7 @@
    "city": "Tampa",
    "gate": "18",
    "sched": "2026-12-29T17:40:00Z",
-   "est": "2026-12-29T17:52:00Z",
+   "est": "2026-12-29T17:50:00Z",
    "cancelled": false
   },
   {
@@ -569,7 +569,7 @@
    "city": "Baltimore",
    "gate": "15",
    "sched": "2026-12-29T22:40:00Z",
-   "est": "2026-12-29T22:40:00Z",
+   "est": "2026-12-29T22:42:00Z",
    "cancelled": false
   },
   {
@@ -600,6 +600,26 @@
    "gate": "5",
    "sched": "2026-12-29T23:07:00Z",
    "est": "2026-12-29T23:07:00Z",
+   "cancelled": false
+  },
+  {
+   "type": "passenger",
+   "code": "WN",
+   "flight": "WN 988",
+   "city": "Orlando",
+   "gate": "18",
+   "sched": "2026-12-29T23:30:00Z",
+   "est": "2026-12-29T23:30:00Z",
+   "cancelled": false
+  },
+  {
+   "type": "passenger",
+   "code": "F9",
+   "flight": "F9 1691",
+   "city": "Orlando",
+   "gate": "3",
+   "sched": "2026-12-29T23:35:00Z",
+   "est": "2026-12-29T23:35:00Z",
    "cancelled": false
   }
  ],
@@ -711,7 +731,7 @@
    "city": "Orlando",
    "gate": "18",
    "sched": "2026-12-29T15:55:00Z",
-   "est": "2026-12-29T15:41:00Z",
+   "est": "2026-12-29T15:39:00Z",
    "cancelled": false
   },
   {
@@ -801,7 +821,7 @@
    "city": "Fort Myers",
    "gate": "18",
    "sched": "2026-12-29T16:55:00Z",
-   "est": "2026-12-29T17:12:00Z",
+   "est": "2026-12-29T17:10:00Z",
    "cancelled": false
   },
   {
@@ -941,7 +961,7 @@
    "city": "Orlando",
    "gate": "15",
    "sched": "2026-12-29T21:55:00Z",
-   "est": "2026-12-29T21:55:00Z",
+   "est": "2026-12-29T22:02:00Z",
    "cancelled": false
   },
   {
@@ -1011,7 +1031,7 @@
    "city": "Phoenix",
    "gate": "16",
    "sched": "2026-12-29T23:00:00Z",
-   "est": "2026-12-29T23:05:00Z",
+   "est": "2026-12-29T23:10:00Z",
    "cancelled": false
   },
   {
@@ -1045,9 +1065,9 @@
    "live": true,
    "state": "enroute",
    "arr": "2026-12-29T13:53:00Z",
-   "miles": 156.51,
-   "mph": 78.2,
-   "posAt": "2026-12-29T11:20:09Z"
+   "miles": 137.9,
+   "mph": 78.4,
+   "posAt": "2026-12-29T11:35:09Z"
   },
   {
    "no": "64",
