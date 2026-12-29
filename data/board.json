@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T19:37:33Z",
+ "updated": "2026-12-29T19:51:04Z",
  "source": "buffaloairport.com",
  "dep": [
   {
@@ -30,16 +30,6 @@
    "gate": "18",
    "sched": "2026-12-29T17:20:00Z",
    "est": "2026-12-29T19:04:00Z",
-   "cancelled": false
-  },
-  {
-   "type": "passenger",
-   "code": "WN",
-   "flight": "WN 1081",
-   "city": "Tampa",
-   "gate": "18",
-   "sched": "2026-12-29T17:40:00Z",
-   "est": "2026-12-29T17:43:00Z",
    "cancelled": false
   },
   {
@@ -79,7 +69,7 @@
    "city": "Chicago-Midway",
    "gate": "16",
    "sched": "2026-12-29T19:30:00Z",
-   "est": "2026-12-29T19:32:00Z",
+   "est": "2026-12-29T19:37:00Z",
    "cancelled": false
   },
   {
@@ -99,7 +89,7 @@
    "city": "Baltimore",
    "gate": "18",
    "sched": "2026-12-29T20:05:00Z",
-   "est": "2026-12-29T20:24:00Z",
+   "est": "2026-12-29T20:23:00Z",
    "cancelled": false
   },
   {
@@ -239,7 +229,7 @@
    "city": "Tampa",
    "gate": "16",
    "sched": "2026-12-29T23:40:00Z",
-   "est": "2026-12-30T00:03:00Z",
+   "est": "2026-12-30T00:13:00Z",
    "cancelled": false
   },
   {
@@ -269,7 +259,7 @@
    "city": "Chicago-Midway",
    "gate": "15",
    "sched": "2026-12-30T00:25:00Z",
-   "est": "2026-12-30T01:00:00Z",
+   "est": "2026-12-30T01:04:00Z",
    "cancelled": false
   },
   {
@@ -346,26 +336,6 @@
   },
   {
    "type": "passenger",
-   "code": "AA",
-   "flight": "AA 5661",
-   "city": "DC-Reagan",
-   "gate": "4",
-   "sched": "2026-12-29T16:42:00Z",
-   "est": "2026-12-29T17:44:00Z",
-   "cancelled": false
-  },
-  {
-   "type": "passenger",
-   "code": "B6",
-   "flight": "B6 8376",
-   "city": "San Juan",
-   "gate": "7",
-   "sched": "2026-12-29T17:00:00Z",
-   "est": "2026-12-29T17:42:00Z",
-   "cancelled": false
-  },
-  {
-   "type": "passenger",
    "code": "UA",
    "flight": "UA 6047",
    "city": "Chicago-O'Hare",
@@ -421,7 +391,7 @@
    "city": "Dallas",
    "gate": "18",
    "sched": "2026-12-29T19:25:00Z",
-   "est": "2026-12-29T19:44:00Z",
+   "est": "2026-12-29T19:41:00Z",
    "cancelled": false
   },
   {
@@ -431,7 +401,7 @@
    "city": "Nashville",
    "gate": "16",
    "sched": "2026-12-29T19:50:00Z",
-   "est": "2026-12-29T19:46:00Z",
+   "est": "2026-12-29T19:43:00Z",
    "cancelled": false
   },
   {
@@ -441,7 +411,7 @@
    "city": "Philadelphia",
    "gate": "4",
    "sched": "2026-12-29T20:11:00Z",
-   "est": "2026-12-29T19:41:00Z",
+   "est": "2026-12-29T19:46:00Z",
    "cancelled": false
   },
   {
@@ -461,7 +431,7 @@
    "city": "Tampa",
    "gate": "16",
    "sched": "2026-12-29T20:55:00Z",
-   "est": "2026-12-29T20:39:00Z",
+   "est": "2026-12-29T20:38:00Z",
    "cancelled": false
   },
   {
@@ -471,7 +441,7 @@
    "city": "Newark",
    "gate": "10",
    "sched": "2026-12-29T21:04:00Z",
-   "est": "2026-12-29T20:50:00Z",
+   "est": "2026-12-29T20:57:00Z",
    "cancelled": false
   },
   {
@@ -501,7 +471,7 @@
    "city": "Detroit",
    "gate": "23",
    "sched": "2026-12-29T22:12:00Z",
-   "est": "2026-12-29T22:12:00Z",
+   "est": "2026-12-29T22:02:00Z",
    "cancelled": false
   },
   {
@@ -541,7 +511,7 @@
    "city": "Denver",
    "gate": "18",
    "sched": "2026-12-29T22:45:00Z",
-   "est": "2026-12-29T22:43:00Z",
+   "est": "2026-12-29T22:37:00Z",
    "cancelled": false
   },
   {
@@ -561,7 +531,7 @@
    "city": "Phoenix",
    "gate": "16",
    "sched": "2026-12-29T23:00:00Z",
-   "est": "2026-12-29T23:23:00Z",
+   "est": "2026-12-29T23:32:00Z",
    "cancelled": false
   },
   {
@@ -591,7 +561,7 @@
    "city": "Baltimore",
    "gate": "15",
    "sched": "2026-12-29T23:50:00Z",
-   "est": "2026-12-30T00:25:00Z",
+   "est": "2026-12-30T00:29:00Z",
    "cancelled": false
   },
   {
@@ -661,7 +631,7 @@
    "city": "Fort Lauderdale",
    "gate": "11",
    "sched": "2026-12-30T01:43:00Z",
-   "est": "2026-12-30T01:43:00Z",
+   "est": "2026-12-30T02:13:00Z",
    "cancelled": false
   },
   {
@@ -881,13 +851,13 @@
    "name": "Maple Leaf",
    "to": "Toronto",
    "sched": "2026-12-29T20:19:00Z",
-   "late": 4,
+   "late": 7,
    "live": true,
    "state": "enroute",
-   "arr": "2026-12-29T20:23:00Z",
-   "miles": 39.24,
-   "mph": 77.2,
-   "posAt": "2026-12-29T19:47:10Z"
+   "arr": "2026-12-29T20:26:00Z",
+   "miles": 36.49,
+   "mph": 39.3,
+   "posAt": "2026-12-29T19:50:10Z"
   },
   {
    "no": "281",
@@ -898,9 +868,9 @@
    "live": true,
    "state": "enroute",
    "arr": "2026-12-29T23:34:00Z",
-   "miles": 187.87,
-   "mph": 67.7,
-   "posAt": "2026-12-29T19:47:11Z"
+   "miles": 185.11,
+   "mph": 75.8,
+   "posAt": "2026-12-29T19:50:11Z"
   },
   {
    "no": "283",
@@ -911,9 +881,9 @@
    "live": true,
    "state": "enroute",
    "arr": "2026-12-30T02:21:00Z",
-   "miles": 258.88,
-   "mph": 39.7,
-   "posAt": "2026-12-29T19:47:10Z"
+   "miles": 258.31,
+   "mph": 0.0,
+   "posAt": "2026-12-29T19:50:11Z"
   },
   {
    "no": "49",
@@ -1228,6 +1198,7 @@
    }
   ],
   "news": [
+   "For first time in decades, South Korea to end year without a single foreign adoption",
    "With Cuba strikes, Trump again seeks to dominate the Western Hemisphere",
    "Brush fire on Hawaii's Big Island grows, threatening homes and forcing evacuations",
    "Russia and Ukraine set to swap 700 more POWs this week",
@@ -1236,8 +1207,7 @@
    "The latest on U.S. strikes on Cuba",
    "Vatican confirms chow chow puppy is part of Pope Leo's household",
    "Drones and Monroe Doctrine among reasons Trump and officials give to justify Cuban airstrikes",
-   "Trump defends Cuba strikes, but critics question evidence of weapons threat",
-   "Cuba experts weigh in on U.S. strikes and island's future"
+   "Trump defends Cuba strikes, but critics question evidence of weapons threat"
   ],
   "alerts": [],
   "newsSource": "PBS NewsHour"
@@ -1245,9 +1215,9 @@
  "sabresScores": [],
  "weather": {
   "temp": 37,
-  "desc": "Cloudy",
-  "at": "2026-12-29T18:50:00Z",
-  "wind": "N 9 mph",
+  "desc": "Mostly Cloudy",
+  "at": "2026-12-29T19:30:00Z",
+  "wind": "NW 9 mph",
   "feels": 31
  }
 }
