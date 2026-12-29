@@ -1121,9 +1121,9 @@
    "name": "Maple Leaf",
    "to": "New York",
    "sched": "2026-12-29T17:40:00Z",
-   "late": 4,
+   "late": 5,
    "live": true,
-   "state": "station",
+   "state": "departed",
    "arr": "2026-12-29T17:40:00Z"
   },
   {
@@ -1135,9 +1135,9 @@
    "live": true,
    "state": "enroute",
    "arr": "2026-12-29T20:19:00Z",
-   "miles": 133.12,
-   "mph": 60.1,
-   "posAt": "2026-12-29T17:44:10Z"
+   "miles": 130.73,
+   "mph": 38.5,
+   "posAt": "2026-12-29T17:47:10Z"
   },
   {
    "no": "281",
@@ -1148,9 +1148,9 @@
    "live": true,
    "state": "enroute",
    "arr": "2026-12-29T23:34:00Z",
-   "miles": 253.7,
-   "mph": 85.2,
-   "posAt": "2026-12-29T17:44:11Z"
+   "miles": 253.51,
+   "mph": 99.4,
+   "posAt": "2026-12-29T17:47:10Z"
   },
   {
    "no": "283",
