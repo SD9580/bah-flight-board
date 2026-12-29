@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T17:37:06Z",
+ "updated": "2026-12-29T17:50:25Z",
  "source": "buffaloairport.com",
  "dep": [
   {
@@ -10,36 +10,6 @@
    "gate": "1",
    "sched": "2026-12-29T12:00:00Z",
    "est": "2026-12-29T16:34:00Z",
-   "cancelled": false
-  },
-  {
-   "type": "passenger",
-   "code": "UA",
-   "flight": "UA 5223",
-   "city": "Chicago-O'Hare",
-   "gate": "10",
-   "sched": "2026-12-29T15:42:00Z",
-   "est": "2026-12-29T15:34:00Z",
-   "cancelled": false
-  },
-  {
-   "type": "passenger",
-   "code": "WN",
-   "flight": "WN 1051",
-   "city": "Phoenix",
-   "gate": "18",
-   "sched": "2026-12-29T15:45:00Z",
-   "est": "2026-12-29T15:45:00Z",
-   "cancelled": false
-  },
-  {
-   "type": "passenger",
-   "code": "B6",
-   "flight": "B6 716",
-   "city": "Boston",
-   "gate": "8",
-   "sched": "2026-12-29T15:50:00Z",
-   "est": "2026-12-29T15:46:00Z",
    "cancelled": false
   },
   {
@@ -169,7 +139,7 @@
    "city": "Boston",
    "gate": "5",
    "sched": "2026-12-29T17:30:00Z",
-   "est": "2026-12-29T17:30:00Z",
+   "est": "2026-12-29T17:37:00Z",
    "cancelled": false
   },
   {
@@ -179,7 +149,7 @@
    "city": "Tampa",
    "gate": "18",
    "sched": "2026-12-29T17:40:00Z",
-   "est": "2026-12-29T17:40:00Z",
+   "est": "2026-12-29T17:43:00Z",
    "cancelled": false
   },
   {
@@ -189,7 +159,7 @@
    "city": "Fort Myers",
    "gate": "7",
    "sched": "2026-12-29T18:30:00Z",
-   "est": "2026-12-29T18:30:00Z",
+   "est": "2026-12-29T18:32:00Z",
    "cancelled": false
   },
   {
@@ -476,16 +446,6 @@
  "arr": [
   {
    "type": "passenger",
-   "code": "AA",
-   "flight": "AA 1203",
-   "city": "Charlotte",
-   "gate": "5",
-   "sched": "2026-12-29T15:40:00Z",
-   "est": "2026-12-29T15:23:00Z",
-   "cancelled": false
-  },
-  {
-   "type": "passenger",
    "code": "WN",
    "flight": "WN 1323",
    "city": "Orlando",
@@ -571,7 +531,7 @@
    "city": "DC-Reagan",
    "gate": "4",
    "sched": "2026-12-29T16:42:00Z",
-   "est": "2026-12-29T17:43:00Z",
+   "est": "2026-12-29T17:44:00Z",
    "cancelled": false
   },
   {
@@ -601,7 +561,7 @@
    "city": "San Juan",
    "gate": "7",
    "sched": "2026-12-29T17:00:00Z",
-   "est": "2026-12-29T17:35:00Z",
+   "est": "2026-12-29T17:42:00Z",
    "cancelled": false
   },
   {
@@ -611,7 +571,7 @@
    "city": "Chicago-O'Hare",
    "gate": "10",
    "sched": "2026-12-29T18:03:00Z",
-   "est": "2026-12-29T17:42:00Z",
+   "est": "2026-12-29T17:39:00Z",
    "cancelled": false
   },
   {
@@ -651,7 +611,7 @@
    "city": "New York-JFK",
    "gate": "23",
    "sched": "2026-12-29T19:18:00Z",
-   "est": "2026-12-29T19:17:00Z",
+   "est": "2026-12-29T18:58:00Z",
    "cancelled": false
   },
   {
@@ -751,7 +711,7 @@
    "city": "New York-LGA",
    "gate": "20",
    "sched": "2026-12-29T22:19:00Z",
-   "est": "2026-12-29T22:19:00Z",
+   "est": "2026-12-29T22:29:00Z",
    "cancelled": false
   },
   {
@@ -1071,7 +1031,7 @@
    "city": "Baltimore",
    "gate": "",
    "sched": "2026-12-30T04:50:00Z",
-   "est": "2026-12-30T04:50:00Z",
+   "est": "2026-12-30T04:51:00Z",
    "cancelled": false
   },
   {
@@ -1475,6 +1435,7 @@
    }
   ],
   "news": [
+   "Lethal drones or a 'garage experiment'? Experts question U.S. claims about Cuban weapons",
    "The latest on U.S. strikes on Cuba",
    "Vatican confirms chow chow puppy is part of Pope Leo's household",
    "Drones and Monroe Doctrine among reasons Trump and officials give to justify Cuban airstrikes",
@@ -1483,8 +1444,7 @@
    "News Wrap: Powerful nor'easter batters East Coast",
    "Two years after Assad's fall, the push to rebuild Syria and bring people home",
    "Meet the new class of military veterans bringing their experience to Congress",
-   "Tamara Keith and Amy Walter on Cuba strikes and Trump's foreign policy focus",
-   "Wheelchair users fight for the right to repair their devices"
+   "Tamara Keith and Amy Walter on Cuba strikes and Trump's foreign policy focus"
   ],
   "alerts": [],
   "newsSource": "PBS NewsHour"
@@ -1493,8 +1453,8 @@
  "weather": {
   "temp": 37,
   "desc": "Cloudy",
-  "at": "2026-12-29T17:10:00Z",
-  "wind": "N 10 mph",
-  "feels": 30
+  "at": "2026-12-29T17:20:00Z",
+  "wind": "N 9 mph",
+  "feels": 31
  }
 }
