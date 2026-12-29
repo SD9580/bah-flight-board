@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T04:47:09Z",
+ "updated": "2026-12-29T05:00:29Z",
  "source": "buffaloairport.com",
  "dep": [
   {
@@ -341,19 +341,19 @@
    "sched": "2026-12-29T16:35:00Z",
    "est": "2026-12-29T16:35:00Z",
    "cancelled": false
+  },
+  {
+   "type": "passenger",
+   "code": "AA",
+   "flight": "AA 4404",
+   "city": "New York-LGA",
+   "gate": "6",
+   "sched": "2026-12-29T16:56:00Z",
+   "est": "2026-12-29T16:56:00Z",
+   "cancelled": false
   }
  ],
  "arr": [
-  {
-   "type": "passenger",
-   "code": "WN",
-   "flight": "WN 4340",
-   "city": "Chicago-Midway",
-   "gate": "16",
-   "sched": "2026-12-29T02:35:00Z",
-   "est": "2026-12-29T02:49:00Z",
-   "cancelled": false
-  },
   {
    "type": "passenger",
    "code": "AA",
@@ -371,7 +371,7 @@
    "city": "Las Vegas",
    "gate": "18",
    "sched": "2026-12-29T03:00:00Z",
-   "est": "2026-12-29T05:49:00Z",
+   "est": "2026-12-29T05:46:00Z",
    "cancelled": false
   },
   {
@@ -431,7 +431,7 @@
    "city": "Dallas/Ft Worth",
    "gate": "6",
    "sched": "2026-12-29T03:47:00Z",
-   "est": "2026-12-29T05:00:00Z",
+   "est": "2026-12-29T04:58:00Z",
    "cancelled": false
   },
   {
@@ -441,7 +441,7 @@
    "city": "Charlotte",
    "gate": "5",
    "sched": "2026-12-29T04:06:00Z",
-   "est": "2026-12-29T04:53:00Z",
+   "est": "2026-12-29T04:52:00Z",
    "cancelled": false
   },
   {
@@ -501,7 +501,7 @@
    "city": "Baltimore",
    "gate": "21",
    "sched": "2026-12-29T04:50:00Z",
-   "est": "2026-12-29T05:13:00Z",
+   "est": "2026-12-29T05:16:00Z",
    "cancelled": false
   },
   {
@@ -521,7 +521,7 @@
    "city": "Orlando",
    "gate": "19",
    "sched": "2026-12-29T04:55:00Z",
-   "est": "2026-12-29T05:00:00Z",
+   "est": "2026-12-29T04:54:00Z",
    "cancelled": false
   },
   {
@@ -733,6 +733,26 @@
    "sched": "2026-12-29T16:42:00Z",
    "est": "2026-12-29T16:42:00Z",
    "cancelled": false
+  },
+  {
+   "type": "passenger",
+   "code": "WN",
+   "flight": "WN 3656",
+   "city": "Fort Myers",
+   "gate": "18",
+   "sched": "2026-12-29T16:55:00Z",
+   "est": "2026-12-29T16:55:00Z",
+   "cancelled": false
+  },
+  {
+   "type": "passenger",
+   "code": "AA",
+   "flight": "AA 4079",
+   "city": "Boston",
+   "gate": "5",
+   "sched": "2026-12-29T17:00:00Z",
+   "est": "2026-12-29T17:00:00Z",
+   "cancelled": false
   }
  ],
  "trains": [
@@ -745,9 +765,9 @@
    "live": true,
    "state": "enroute",
    "arr": "2026-12-29T06:06:00Z",
-   "miles": 99.1,
-   "mph": 63.2,
-   "posAt": "2026-12-29T04:44:10Z"
+   "miles": 88.28,
+   "mph": 65.2,
+   "posAt": "2026-12-29T04:56:11Z"
   },
   {
    "no": "280",
@@ -774,9 +794,9 @@
    "live": true,
    "state": "enroute",
    "arr": "2026-12-29T13:53:00Z",
-   "miles": 411.97,
-   "mph": 77.5,
-   "posAt": "2026-12-29T04:44:10Z"
+   "miles": 397.64,
+   "mph": 77.4,
+   "posAt": "2026-12-29T04:56:11Z"
   },
   {
    "no": "64",
@@ -822,12 +842,6 @@
   }
  ],
  "sabres": [
-  {
-   "opp": "Red Wings",
-   "date": "2026-12-29T00:00Z",
-   "k": "2026-12-29T00:00:00Z",
-   "tv": "On ESPN+, MSGB, DSN"
-  },
   {
    "opp": "Jets",
    "date": "2027-01-05T00:30Z",
@@ -892,6 +906,12 @@
    "opp": "Maple Leafs",
    "date": "2027-02-28T00:00Z",
    "k": "2027-02-28T00:00:00Z",
+   "tv": "On MSGB"
+  },
+  {
+   "opp": "Penguins",
+   "date": "2027-03-03T00:00Z",
+   "k": "2027-03-03T00:00:00Z",
    "tv": "On MSGB"
   }
  ],
