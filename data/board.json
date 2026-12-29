@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T07:53:55Z",
+ "updated": "2026-12-29T08:07:16Z",
  "source": "buffaloairport.com",
  "dep": [
   {
@@ -481,19 +481,19 @@
    "sched": "2026-12-29T19:50:00Z",
    "est": "2026-12-29T19:50:00Z",
    "cancelled": false
+  },
+  {
+   "type": "passenger",
+   "code": "WN",
+   "flight": "WN 2381",
+   "city": "Baltimore",
+   "gate": "18",
+   "sched": "2026-12-29T20:05:00Z",
+   "est": "2026-12-29T20:05:00Z",
+   "cancelled": false
   }
  ],
  "arr": [
-  {
-   "type": "passenger",
-   "code": "UA",
-   "flight": "UA 4186",
-   "city": "Newark",
-   "gate": "14",
-   "sched": "2026-12-29T04:09:00Z",
-   "est": "2026-12-29T06:05:00Z",
-   "cancelled": false
-  },
   {
    "type": "passenger",
    "code": "B6",
@@ -803,7 +803,7 @@
    "arr": "2026-12-29T13:53:00Z",
    "miles": 261.32,
    "mph": 0.0,
-   "posAt": "2026-12-29T07:50:09Z"
+   "posAt": "2026-12-29T08:05:09Z"
   },
   {
    "no": "64",
@@ -1141,7 +1141,7 @@
  ],
  "weather": {
   "temp": 34,
-  "desc": "Cloudy",
+  "desc": "",
   "at": "2026-12-29T07:05:00Z",
   "wind": "N 10 mph",
   "feels": 26
