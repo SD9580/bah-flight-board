@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T19:51:04Z",
+ "updated": "2026-12-29T20:04:26Z",
  "source": "buffaloairport.com",
  "dep": [
   {
@@ -336,16 +336,6 @@
   },
   {
    "type": "passenger",
-   "code": "UA",
-   "flight": "UA 6047",
-   "city": "Chicago-O'Hare",
-   "gate": "10",
-   "sched": "2026-12-29T18:03:00Z",
-   "est": "2026-12-29T17:39:00Z",
-   "cancelled": false
-  },
-  {
-   "type": "passenger",
    "code": "B6",
    "flight": "B6 1086",
    "city": "Orlando",
@@ -441,7 +431,7 @@
    "city": "Newark",
    "gate": "10",
    "sched": "2026-12-29T21:04:00Z",
-   "est": "2026-12-29T20:57:00Z",
+   "est": "2026-12-29T20:46:00Z",
    "cancelled": false
   },
   {
@@ -451,7 +441,7 @@
    "city": "Chicago-O'Hare",
    "gate": "12",
    "sched": "2026-12-29T21:54:00Z",
-   "est": "2026-12-29T21:55:00Z",
+   "est": "2026-12-29T21:47:00Z",
    "cancelled": false
   },
   {
@@ -481,7 +471,7 @@
    "city": "New York-LGA",
    "gate": "20",
    "sched": "2026-12-29T22:19:00Z",
-   "est": "2026-12-29T22:29:00Z",
+   "est": "2026-12-29T22:33:00Z",
    "cancelled": false
   },
   {
@@ -501,7 +491,7 @@
    "city": "Orlando",
    "gate": "3",
    "sched": "2026-12-29T22:40:00Z",
-   "est": "2026-12-29T22:16:00Z",
+   "est": "2026-12-29T22:13:00Z",
    "cancelled": false
   },
   {
@@ -511,7 +501,7 @@
    "city": "Denver",
    "gate": "18",
    "sched": "2026-12-29T22:45:00Z",
-   "est": "2026-12-29T22:37:00Z",
+   "est": "2026-12-29T22:36:00Z",
    "cancelled": false
   },
   {
@@ -531,7 +521,7 @@
    "city": "Phoenix",
    "gate": "16",
    "sched": "2026-12-29T23:00:00Z",
-   "est": "2026-12-29T23:32:00Z",
+   "est": "2026-12-29T23:33:00Z",
    "cancelled": false
   },
   {
@@ -717,9 +707,9 @@
   {
    "type": "passenger",
    "code": "AA",
-   "flight": "AA 2401",
-   "city": "Dallas/Ft Worth",
-   "gate": "6",
+   "flight": "AA 5298",
+   "city": "Philadelphia",
+   "gate": "2A",
    "sched": "2026-12-30T03:47:00Z",
    "est": "2026-12-30T03:47:00Z",
    "cancelled": false
@@ -727,9 +717,9 @@
   {
    "type": "passenger",
    "code": "AA",
-   "flight": "AA 5298",
-   "city": "Philadelphia",
-   "gate": "2A",
+   "flight": "AA 2401",
+   "city": "Dallas/Ft Worth",
+   "gate": "6",
    "sched": "2026-12-30T03:47:00Z",
    "est": "2026-12-30T03:47:00Z",
    "cancelled": false
@@ -1198,6 +1188,7 @@
    }
   ],
   "news": [
+   "Taiwan pushes back against Trump's suggestions the island is part of China",
    "For first time in decades, South Korea to end year without a single foreign adoption",
    "With Cuba strikes, Trump again seeks to dominate the Western Hemisphere",
    "Brush fire on Hawaii's Big Island grows, threatening homes and forcing evacuations",
@@ -1206,8 +1197,7 @@
    "Lethal drones or a 'garage experiment'? Experts question U.S. claims about Cuban weapons",
    "The latest on U.S. strikes on Cuba",
    "Vatican confirms chow chow puppy is part of Pope Leo's household",
-   "Drones and Monroe Doctrine among reasons Trump and officials give to justify Cuban airstrikes",
-   "Trump defends Cuba strikes, but critics question evidence of weapons threat"
+   "Drones and Monroe Doctrine among reasons Trump and officials give to justify Cuban airstrikes"
   ],
   "alerts": [],
   "newsSource": "PBS NewsHour"
