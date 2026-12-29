@@ -1,17 +1,7 @@
 {
- "updated": "2026-12-29T03:40:24Z",
+ "updated": "2026-12-29T03:53:48Z",
  "source": "buffaloairport.com",
  "dep": [
-  {
-   "type": "passenger",
-   "code": "UA",
-   "flight": "UA 4270",
-   "city": "DC-Dulles",
-   "gate": "12",
-   "sched": "2026-12-29T00:52:00Z",
-   "est": "2026-12-29T01:49:00Z",
-   "cancelled": false
-  },
   {
    "type": "passenger",
    "code": "AA",
@@ -271,6 +261,36 @@
    "sched": "2026-12-29T15:20:00Z",
    "est": "2026-12-29T15:20:00Z",
    "cancelled": false
+  },
+  {
+   "type": "passenger",
+   "code": "UA",
+   "flight": "UA 5223",
+   "city": "Chicago-O'Hare",
+   "gate": "",
+   "sched": "2026-12-29T15:42:00Z",
+   "est": "2026-12-29T15:42:00Z",
+   "cancelled": false
+  },
+  {
+   "type": "passenger",
+   "code": "WN",
+   "flight": "WN 1051",
+   "city": "Phoenix",
+   "gate": "16",
+   "sched": "2026-12-29T15:45:00Z",
+   "est": "2026-12-29T15:45:00Z",
+   "cancelled": false
+  },
+  {
+   "type": "passenger",
+   "code": "B6",
+   "flight": "B6 716",
+   "city": "Boston",
+   "gate": "8",
+   "sched": "2026-12-29T15:50:00Z",
+   "est": "2026-12-29T15:50:00Z",
+   "cancelled": false
   }
  ],
  "arr": [
@@ -282,16 +302,6 @@
    "gate": "7",
    "sched": "2026-12-29T01:43:00Z",
    "est": "2026-12-29T02:22:00Z",
-   "cancelled": false
-  },
-  {
-   "type": "passenger",
-   "code": "UA",
-   "flight": "UA 6043",
-   "city": "Chicago-O'Hare",
-   "gate": "10",
-   "sched": "2026-12-29T01:47:00Z",
-   "est": "2026-12-29T01:33:00Z",
    "cancelled": false
   },
   {
@@ -321,7 +331,7 @@
    "city": "Boston",
    "gate": "1",
    "sched": "2026-12-29T02:58:00Z",
-   "est": "2026-12-29T03:40:00Z",
+   "est": "2026-12-29T03:42:00Z",
    "cancelled": false
   },
   {
@@ -401,7 +411,7 @@
    "city": "Charlotte",
    "gate": "5",
    "sched": "2026-12-29T04:06:00Z",
-   "est": "2026-12-29T04:53:00Z",
+   "est": "2026-12-29T04:56:00Z",
    "cancelled": false
   },
   {
@@ -431,7 +441,7 @@
    "city": "Chicago-O'Hare",
    "gate": "4",
    "sched": "2026-12-29T04:42:00Z",
-   "est": "2026-12-29T04:13:00Z",
+   "est": "2026-12-29T04:16:00Z",
    "cancelled": false
   },
   {
@@ -461,7 +471,7 @@
    "city": "Baltimore",
    "gate": "21",
    "sched": "2026-12-29T04:50:00Z",
-   "est": "2026-12-29T04:43:00Z",
+   "est": "2026-12-29T04:55:00Z",
    "cancelled": false
   },
   {
@@ -501,7 +511,7 @@
    "city": "Detroit",
    "gate": "23",
    "sched": "2026-12-29T05:01:00Z",
-   "est": "2026-12-29T04:56:00Z",
+   "est": "2026-12-29T04:53:00Z",
    "cancelled": false
   },
   {
@@ -611,13 +621,13 @@
    "name": "Lake Shore Limited",
    "to": "Chicago",
    "sched": "2026-12-29T05:39:00Z",
-   "late": 37,
+   "late": 41,
    "live": true,
    "state": "enroute",
-   "arr": "2026-12-29T06:12:00Z",
-   "miles": 143.63,
-   "mph": 78.0,
-   "posAt": "2026-12-29T03:38:10Z"
+   "arr": "2026-12-29T06:16:00Z",
+   "miles": 132.45,
+   "mph": 60.9,
+   "posAt": "2026-12-29T03:50:10Z"
   },
   {
    "no": "280",
@@ -644,9 +654,9 @@
    "live": true,
    "state": "enroute",
    "arr": "2026-12-29T13:53:00Z",
-   "miles": 460.34,
-   "mph": 9.4,
-   "posAt": "2026-12-29T03:38:10Z"
+   "miles": 458.56,
+   "mph": 68.4,
+   "posAt": "2026-12-29T03:50:10Z"
   },
   {
    "no": "64",
@@ -809,7 +819,7 @@
     "as": 10,
     "hs": 14,
     "state": "in",
-    "detail": "9:58 - 4th",
+    "detail": "9:47 - 4th",
     "k": "2026-12-29T01:15Z"
    },
    {
