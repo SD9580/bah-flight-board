@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T08:07:16Z",
+ "updated": "2026-12-29T08:20:45Z",
  "source": "buffaloairport.com",
  "dep": [
   {
@@ -491,6 +491,16 @@
    "sched": "2026-12-29T20:05:00Z",
    "est": "2026-12-29T20:05:00Z",
    "cancelled": false
+  },
+  {
+   "type": "passenger",
+   "code": "DL",
+   "flight": "DL 5666",
+   "city": "New York-JFK",
+   "gate": "23",
+   "sched": "2026-12-29T20:20:00Z",
+   "est": "2026-12-29T20:20:00Z",
+   "cancelled": false
   }
  ],
  "arr": [
@@ -773,6 +783,16 @@
    "sched": "2026-12-29T19:50:00Z",
    "est": "2026-12-29T19:50:00Z",
    "cancelled": false
+  },
+  {
+   "type": "passenger",
+   "code": "AA",
+   "flight": "AA 5866",
+   "city": "Philadelphia",
+   "gate": "4",
+   "sched": "2026-12-29T20:11:00Z",
+   "est": "2026-12-29T20:11:00Z",
+   "cancelled": false
   }
  ],
  "trains": [
@@ -803,7 +823,7 @@
    "arr": "2026-12-29T13:53:00Z",
    "miles": 261.32,
    "mph": 0.0,
-   "posAt": "2026-12-29T08:05:09Z"
+   "posAt": "2026-12-29T08:17:09Z"
   },
   {
    "no": "64",
@@ -1141,7 +1161,7 @@
  ],
  "weather": {
   "temp": 34,
-  "desc": "",
+  "desc": "Cloudy",
   "at": "2026-12-29T07:05:00Z",
   "wind": "N 10 mph",
   "feels": 26
