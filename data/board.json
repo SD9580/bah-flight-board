@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T06:33:40Z",
+ "updated": "2026-12-29T06:46:59Z",
  "source": "buffaloairport.com",
  "dep": [
   {
@@ -441,6 +441,16 @@
    "sched": "2026-12-29T18:30:00Z",
    "est": "2026-12-29T18:30:00Z",
    "cancelled": false
+  },
+  {
+   "type": "passenger",
+   "code": "UA",
+   "flight": "UA 4735",
+   "city": "Chicago-O'Hare",
+   "gate": "",
+   "sched": "2026-12-29T18:38:00Z",
+   "est": "2026-12-29T18:38:00Z",
+   "cancelled": false
   }
  ],
  "arr": [
@@ -482,16 +492,6 @@
    "gate": "14",
    "sched": "2026-12-29T04:09:00Z",
    "est": "2026-12-29T06:05:00Z",
-   "cancelled": false
-  },
-  {
-   "type": "passenger",
-   "code": "AA",
-   "flight": "AA 4408",
-   "city": "Chicago-O'Hare",
-   "gate": "4",
-   "sched": "2026-12-29T04:42:00Z",
-   "est": "2026-12-29T04:11:00Z",
    "cancelled": false
   },
   {
