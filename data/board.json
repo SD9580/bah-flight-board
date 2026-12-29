@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T01:25:54Z",
+ "updated": "2026-12-29T01:39:13Z",
  "source": "buffaloairport.com",
  "dep": [
   {
@@ -9,7 +9,7 @@
    "city": "Newark",
    "gate": "10",
    "sched": "2026-12-28T21:47:00Z",
-   "est": "2026-12-29T01:08:00Z",
+   "est": "2026-12-29T01:20:00Z",
    "cancelled": false
   },
   {
@@ -341,6 +341,16 @@
    "sched": "2026-12-29T13:15:00Z",
    "est": "2026-12-29T13:15:00Z",
    "cancelled": false
+  },
+  {
+   "type": "passenger",
+   "code": "WN",
+   "flight": "WN 1316",
+   "city": "Denver",
+   "gate": "16",
+   "sched": "2026-12-29T13:35:00Z",
+   "est": "2026-12-29T13:35:00Z",
+   "cancelled": false
   }
  ],
  "arr": [
@@ -471,7 +481,7 @@
    "city": "Chicago-O'Hare",
    "gate": "10",
    "sched": "2026-12-29T01:47:00Z",
-   "est": "2026-12-29T01:30:00Z",
+   "est": "2026-12-29T01:33:00Z",
    "cancelled": false
   },
   {
@@ -481,7 +491,7 @@
    "city": "Chicago-Midway",
    "gate": "16",
    "sched": "2026-12-29T02:35:00Z",
-   "est": "2026-12-29T02:53:00Z",
+   "est": "2026-12-29T02:51:00Z",
    "cancelled": false
   },
   {
@@ -501,7 +511,7 @@
    "city": "Boston",
    "gate": "1",
    "sched": "2026-12-29T02:58:00Z",
-   "est": "2026-12-29T02:43:00Z",
+   "est": "2026-12-29T02:58:00Z",
    "cancelled": false
   },
   {
@@ -511,7 +521,7 @@
    "city": "Las Vegas",
    "gate": "18",
    "sched": "2026-12-29T03:00:00Z",
-   "est": "2026-12-29T05:26:00Z",
+   "est": "2026-12-29T05:34:00Z",
    "cancelled": false
   },
   {
@@ -521,7 +531,7 @@
    "city": "New York-LGA",
    "gate": "2",
    "sched": "2026-12-29T03:07:00Z",
-   "est": "2026-12-29T02:35:00Z",
+   "est": "2026-12-29T02:32:00Z",
    "cancelled": false
   },
   {
@@ -541,7 +551,7 @@
    "city": "Tampa",
    "gate": "15",
    "sched": "2026-12-29T03:35:00Z",
-   "est": "2026-12-29T03:26:00Z",
+   "est": "2026-12-29T03:28:00Z",
    "cancelled": false
   },
   {
@@ -715,22 +725,22 @@
    "live": true,
    "state": "enroute",
    "arr": "2026-12-29T02:30:00Z",
-   "miles": 71.15,
-   "mph": 77.2,
-   "posAt": "2026-12-29T01:23:11Z"
+   "miles": 60.69,
+   "mph": 46.5,
+   "posAt": "2026-12-29T01:35:12Z"
   },
   {
    "no": "49",
    "name": "Lake Shore Limited",
    "to": "Chicago",
    "sched": "2026-12-29T05:39:00Z",
-   "late": 24,
+   "late": 21,
    "live": true,
    "state": "enroute",
-   "arr": "2026-12-29T05:59:00Z",
-   "miles": 246.27,
-   "mph": 87.3,
-   "posAt": "2026-12-29T01:23:10Z"
+   "arr": "2026-12-29T05:56:00Z",
+   "miles": 242.38,
+   "mph": 0.0,
+   "posAt": "2026-12-29T01:35:10Z"
   },
   {
    "no": "280",
@@ -911,7 +921,7 @@
     "as": 0,
     "hs": 0,
     "state": "in",
-    "detail": "3:35 - 1st",
+    "detail": "2:54 - 1st",
     "k": "2026-12-29T01:15Z"
    },
    {
@@ -1069,10 +1079,10 @@
   {
    "away": "DET",
    "home": "BUF",
-   "as": 0,
+   "as": 1,
    "hs": 1,
    "state": "in",
-   "detail": "3:35 - 2nd",
+   "detail": "2:43 - 2nd",
    "k": "2026-12-29T00:00Z"
   }
  ],
