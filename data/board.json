@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T19:10:37Z",
+ "updated": "2026-12-29T19:23:57Z",
  "source": "buffaloairport.com",
  "dep": [
   {
@@ -10,16 +10,6 @@
    "gate": "8",
    "sched": "2026-12-29T17:05:00Z",
    "est": "2026-12-29T17:24:00Z",
-   "cancelled": false
-  },
-  {
-   "type": "passenger",
-   "code": "DL",
-   "flight": "DL 5694",
-   "city": "New York-LGA",
-   "gate": "23",
-   "sched": "2026-12-29T17:15:00Z",
-   "est": "2026-12-29T17:12:00Z",
    "cancelled": false
   },
   {
@@ -209,7 +199,7 @@
    "city": "Baltimore",
    "gate": "15",
    "sched": "2026-12-29T22:40:00Z",
-   "est": "2026-12-29T22:59:00Z",
+   "est": "2026-12-29T23:03:00Z",
    "cancelled": false
   },
   {
@@ -441,7 +431,7 @@
    "city": "DC-Dulles",
    "gate": "12",
    "sched": "2026-12-29T19:15:00Z",
-   "est": "2026-12-29T19:14:00Z",
+   "est": "2026-12-29T19:20:00Z",
    "cancelled": false
   },
   {
@@ -531,7 +521,7 @@
    "city": "Orlando",
    "gate": "15",
    "sched": "2026-12-29T21:55:00Z",
-   "est": "2026-12-29T22:19:00Z",
+   "est": "2026-12-29T22:23:00Z",
    "cancelled": false
   },
   {
@@ -561,7 +551,7 @@
    "city": "New York-LGA",
    "gate": "5",
    "sched": "2026-12-29T22:37:00Z",
-   "est": "2026-12-29T23:23:00Z",
+   "est": "2026-12-29T22:48:00Z",
    "cancelled": false
   },
   {
@@ -721,7 +711,7 @@
    "city": "Chicago-Midway",
    "gate": "19",
    "sched": "2026-12-30T02:35:00Z",
-   "est": "2026-12-30T02:36:00Z",
+   "est": "2026-12-30T02:48:00Z",
    "cancelled": false
   },
   {
@@ -871,7 +861,7 @@
    "city": "Baltimore",
    "gate": "21",
    "sched": "2026-12-30T04:50:00Z",
-   "est": "2026-12-30T05:24:00Z",
+   "est": "2026-12-30T04:54:00Z",
    "cancelled": false
   },
   {
@@ -921,13 +911,13 @@
    "name": "Maple Leaf",
    "to": "Toronto",
    "sched": "2026-12-29T20:19:00Z",
-   "late": 2,
+   "late": 0,
    "live": true,
    "state": "enroute",
-   "arr": "2026-12-29T20:19:00Z",
-   "miles": 65.17,
-   "mph": 75.7,
-   "posAt": "2026-12-29T19:05:11Z"
+   "arr": "2026-12-29T20:09:00Z",
+   "miles": 58.24,
+   "mph": 42.4,
+   "posAt": "2026-12-29T19:20:10Z"
   },
   {
    "no": "281",
@@ -938,9 +928,9 @@
    "live": true,
    "state": "enroute",
    "arr": "2026-12-29T23:34:00Z",
-   "miles": 226.51,
-   "mph": 36.5,
-   "posAt": "2026-12-29T19:05:11Z"
+   "miles": 213.47,
+   "mph": 67.2,
+   "posAt": "2026-12-29T19:20:10Z"
   },
   {
    "no": "283",
@@ -951,9 +941,9 @@
    "live": true,
    "state": "enroute",
    "arr": "2026-12-30T02:21:00Z",
-   "miles": 275.74,
-   "mph": 38.6,
-   "posAt": "2026-12-29T19:05:10Z"
+   "miles": 270.12,
+   "mph": 43.2,
+   "posAt": "2026-12-29T19:20:10Z"
   },
   {
    "no": "49",
