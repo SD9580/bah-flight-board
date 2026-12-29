@@ -1125,9 +1125,9 @@
    "live": true,
    "state": "enroute",
    "arr": "2026-12-29T17:41:00Z",
-   "miles": 4.91,
-   "mph": 37.1,
-   "posAt": "2026-12-29T17:35:10Z"
+   "miles": 2.49,
+   "mph": 68.3,
+   "posAt": "2026-12-29T17:38:10Z"
   },
   {
    "no": "63",
@@ -1138,9 +1138,9 @@
    "live": true,
    "state": "enroute",
    "arr": "2026-12-29T20:19:00Z",
-   "miles": 140.96,
-   "mph": 60.3,
-   "posAt": "2026-12-29T17:35:10Z"
+   "miles": 137.61,
+   "mph": 76.2,
+   "posAt": "2026-12-29T17:38:10Z"
   },
   {
    "no": "281",
@@ -1151,9 +1151,9 @@
    "live": true,
    "state": "enroute",
    "arr": "2026-12-29T23:34:00Z",
-   "miles": 254.73,
-   "mph": 7.5,
-   "posAt": "2026-12-29T17:35:11Z"
+   "miles": 255.23,
+   "mph": 61.4,
+   "posAt": "2026-12-29T17:38:10Z"
   },
   {
    "no": "283",
@@ -1200,6 +1200,14 @@
    "live": true,
    "state": "enroute",
    "arr": "2026-12-30T13:53:00Z"
+  },
+  {
+   "no": "64",
+   "name": "Maple Leaf",
+   "to": "New York",
+   "sched": "2026-12-30T17:40:00Z",
+   "late": 0,
+   "live": false
   }
  ],
  "trainSource": "Intercity Rail Map",
