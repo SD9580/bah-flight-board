@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T20:31:04Z",
+ "updated": "2026-12-29T20:44:24Z",
  "source": "buffaloairport.com",
  "dep": [
   {
@@ -10,16 +10,6 @@
    "gate": "18",
    "sched": "2026-12-29T17:20:00Z",
    "est": "2026-12-29T19:04:00Z",
-   "cancelled": false
-  },
-  {
-   "type": "passenger",
-   "code": "UA",
-   "flight": "UA 4735",
-   "city": "Chicago-O'Hare",
-   "gate": "10",
-   "sched": "2026-12-29T18:38:00Z",
-   "est": "2026-12-29T18:29:00Z",
    "cancelled": false
   },
   {
@@ -59,7 +49,7 @@
    "city": "Baltimore",
    "gate": "18",
    "sched": "2026-12-29T20:05:00Z",
-   "est": "2026-12-29T20:28:00Z",
+   "est": "2026-12-29T20:30:00Z",
    "cancelled": false
   },
   {
@@ -79,7 +69,7 @@
    "city": "Las Vegas",
    "gate": "16",
    "sched": "2026-12-29T20:25:00Z",
-   "est": "2026-12-29T20:30:00Z",
+   "est": "2026-12-29T20:41:00Z",
    "cancelled": false
   },
   {
@@ -99,7 +89,7 @@
    "city": "Dallas",
    "gate": "18",
    "sched": "2026-12-29T21:10:00Z",
-   "est": "2026-12-29T21:10:00Z",
+   "est": "2026-12-29T21:13:00Z",
    "cancelled": false
   },
   {
@@ -229,7 +219,7 @@
    "city": "Chicago-Midway",
    "gate": "15",
    "sched": "2026-12-30T00:25:00Z",
-   "est": "2026-12-30T01:02:00Z",
+   "est": "2026-12-30T01:08:00Z",
    "cancelled": false
   },
   {
@@ -361,7 +351,7 @@
    "city": "Chicago-Midway",
    "gate": "18",
    "sched": "2026-12-29T20:35:00Z",
-   "est": "2026-12-29T20:33:00Z",
+   "est": "2026-12-29T20:36:00Z",
    "cancelled": false
   },
   {
@@ -371,7 +361,7 @@
    "city": "Tampa",
    "gate": "16",
    "sched": "2026-12-29T20:55:00Z",
-   "est": "2026-12-29T20:35:00Z",
+   "est": "2026-12-29T20:42:00Z",
    "cancelled": false
   },
   {
@@ -391,7 +381,7 @@
    "city": "Chicago-O'Hare",
    "gate": "12",
    "sched": "2026-12-29T21:54:00Z",
-   "est": "2026-12-29T22:02:00Z",
+   "est": "2026-12-29T22:17:00Z",
    "cancelled": false
   },
   {
@@ -481,7 +471,7 @@
    "city": "Philadelphia",
    "gate": "4",
    "sched": "2026-12-29T23:17:00Z",
-   "est": "2026-12-29T23:17:00Z",
+   "est": "2026-12-29T23:01:00Z",
    "cancelled": false
   },
   {
@@ -501,7 +491,7 @@
    "city": "Baltimore",
    "gate": "15",
    "sched": "2026-12-29T23:50:00Z",
-   "est": "2026-12-30T00:27:00Z",
+   "est": "2026-12-30T00:33:00Z",
    "cancelled": false
   },
   {
@@ -571,7 +561,7 @@
    "city": "Fort Lauderdale",
    "gate": "11",
    "sched": "2026-12-30T01:43:00Z",
-   "est": "2026-12-30T02:13:00Z",
+   "est": "2026-12-30T02:01:00Z",
    "cancelled": false
   },
   {
@@ -591,7 +581,7 @@
    "city": "Chicago-Midway",
    "gate": "19",
    "sched": "2026-12-30T02:35:00Z",
-   "est": "2026-12-30T02:35:00Z",
+   "est": "2026-12-30T02:43:00Z",
    "cancelled": false
   },
   {
@@ -611,7 +601,7 @@
    "city": "Las Vegas",
    "gate": "18",
    "sched": "2026-12-30T03:00:00Z",
-   "est": "2026-12-30T05:10:00Z",
+   "est": "2026-12-30T04:53:00Z",
    "cancelled": false
   },
   {
@@ -787,16 +777,6 @@
  ],
  "trains": [
   {
-   "no": "63",
-   "name": "Maple Leaf",
-   "to": "Toronto",
-   "sched": "2026-12-29T20:19:00Z",
-   "late": 9,
-   "live": true,
-   "state": "departed",
-   "arr": "2026-12-29T20:22:00Z"
-  },
-  {
    "no": "281",
    "name": "Empire Service",
    "to": "Niagara Falls",
@@ -805,9 +785,9 @@
    "live": true,
    "state": "enroute",
    "arr": "2026-12-29T23:34:00Z",
-   "miles": 155.37,
-   "mph": 76.7,
-   "posAt": "2026-12-29T20:29:10Z"
+   "miles": 140.54,
+   "mph": 69.0,
+   "posAt": "2026-12-29T20:41:11Z"
   },
   {
    "no": "283",
@@ -818,9 +798,9 @@
    "live": true,
    "state": "enroute",
    "arr": "2026-12-30T02:21:00Z",
-   "miles": 253.75,
-   "mph": 68.8,
-   "posAt": "2026-12-29T20:29:10Z"
+   "miles": 254.72,
+   "mph": 83.0,
+   "posAt": "2026-12-29T20:41:11Z"
   },
   {
    "no": "49",
@@ -830,7 +810,10 @@
    "late": 0,
    "live": true,
    "state": "enroute",
-   "arr": "2026-12-30T05:29:00Z"
+   "arr": "2026-12-30T05:29:00Z",
+   "miles": 287.85,
+   "mph": 24.5,
+   "posAt": "2026-12-29T20:41:10Z"
   },
   {
    "no": "280",
