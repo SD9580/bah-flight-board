@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T04:33:49Z",
+ "updated": "2026-12-29T04:47:09Z",
  "source": "buffaloairport.com",
  "dep": [
   {
@@ -331,6 +331,16 @@
    "sched": "2026-12-29T16:25:00Z",
    "est": "2026-12-29T16:25:00Z",
    "cancelled": false
+  },
+  {
+   "type": "passenger",
+   "code": "WN",
+   "flight": "WN 1323",
+   "city": "Baltimore",
+   "gate": "18",
+   "sched": "2026-12-29T16:35:00Z",
+   "est": "2026-12-29T16:35:00Z",
+   "cancelled": false
   }
  ],
  "arr": [
@@ -343,16 +353,6 @@
    "sched": "2026-12-29T02:35:00Z",
    "est": "2026-12-29T02:49:00Z",
    "cancelled": false
-  },
-  {
-   "type": "passenger",
-   "code": "B6",
-   "flight": "B6 634",
-   "city": "San Juan",
-   "gate": "11",
-   "sched": "2026-12-29T02:47:00Z",
-   "est": "2026-12-29T02:47:00Z",
-   "cancelled": true
   },
   {
    "type": "passenger",
@@ -451,7 +451,7 @@
    "city": "Newark",
    "gate": "14",
    "sched": "2026-12-29T04:09:00Z",
-   "est": "2026-12-29T06:10:00Z",
+   "est": "2026-12-29T06:24:00Z",
    "cancelled": false
   },
   {
@@ -511,7 +511,7 @@
    "city": "Atlanta",
    "gate": "22",
    "sched": "2026-12-29T04:55:00Z",
-   "est": "2026-12-29T04:36:00Z",
+   "est": "2026-12-29T04:32:00Z",
    "cancelled": false
   },
   {
@@ -521,7 +521,7 @@
    "city": "Orlando",
    "gate": "19",
    "sched": "2026-12-29T04:55:00Z",
-   "est": "2026-12-29T04:54:00Z",
+   "est": "2026-12-29T05:00:00Z",
    "cancelled": false
   },
   {
@@ -531,7 +531,7 @@
    "city": "Orlando",
    "gate": "9",
    "sched": "2026-12-29T04:56:00Z",
-   "est": "2026-12-29T04:34:00Z",
+   "est": "2026-12-29T04:35:00Z",
    "cancelled": false
   },
   {
@@ -541,7 +541,7 @@
    "city": "Detroit",
    "gate": "23",
    "sched": "2026-12-29T05:01:00Z",
-   "est": "2026-12-29T05:21:00Z",
+   "est": "2026-12-29T05:17:00Z",
    "cancelled": false
   },
   {
@@ -713,6 +713,26 @@
    "sched": "2026-12-29T16:33:00Z",
    "est": "2026-12-29T16:21:00Z",
    "cancelled": false
+  },
+  {
+   "type": "passenger",
+   "code": "WN",
+   "flight": "WN 1374",
+   "city": "Baltimore",
+   "gate": "16",
+   "sched": "2026-12-29T16:40:00Z",
+   "est": "2026-12-29T16:40:00Z",
+   "cancelled": false
+  },
+  {
+   "type": "passenger",
+   "code": "AA",
+   "flight": "AA 5661",
+   "city": "DC-Reagan",
+   "gate": "4",
+   "sched": "2026-12-29T16:42:00Z",
+   "est": "2026-12-29T16:42:00Z",
+   "cancelled": false
   }
  ],
  "trains": [
@@ -725,9 +745,9 @@
    "live": true,
    "state": "enroute",
    "arr": "2026-12-29T06:06:00Z",
-   "miles": 108.36,
-   "mph": 70.7,
-   "posAt": "2026-12-29T04:32:10Z"
+   "miles": 99.1,
+   "mph": 63.2,
+   "posAt": "2026-12-29T04:44:10Z"
   },
   {
    "no": "280",
@@ -754,9 +774,9 @@
    "live": true,
    "state": "enroute",
    "arr": "2026-12-29T13:53:00Z",
-   "miles": 425.97,
-   "mph": 68.7,
-   "posAt": "2026-12-29T04:32:11Z"
+   "miles": 411.97,
+   "mph": 77.5,
+   "posAt": "2026-12-29T04:44:10Z"
   },
   {
    "no": "64",
@@ -1085,10 +1105,10 @@
   }
  ],
  "weather": {
-  "temp": 36,
+  "temp": 34,
   "desc": "Cloudy",
-  "at": "2026-12-29T02:00:00Z",
-  "wind": "N 8 mph",
-  "feels": 29
+  "at": "2026-12-29T04:35:00Z",
+  "wind": "N 11 mph",
+  "feels": 25
  }
 }
