@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T08:55:43Z",
+ "updated": "2026-12-29T09:09:02Z",
  "source": "buffaloairport.com",
  "dep": [
   {
@@ -149,7 +149,7 @@
    "city": "Boston",
    "gate": "1",
    "sched": "2026-12-29T12:00:00Z",
-   "est": "2026-12-29T12:00:00Z",
+   "est": "2026-12-29T15:47:00Z",
    "cancelled": false
   },
   {
@@ -267,7 +267,7 @@
    "code": "UA",
    "flight": "UA 5223",
    "city": "Chicago-O'Hare",
-   "gate": "",
+   "gate": "10",
    "sched": "2026-12-29T15:42:00Z",
    "est": "2026-12-29T15:42:00Z",
    "cancelled": false
@@ -307,7 +307,7 @@
    "code": "AA",
    "flight": "AA 4969",
    "city": "Chicago-O'Hare",
-   "gate": "4",
+   "gate": "6",
    "sched": "2026-12-29T16:10:00Z",
    "est": "2026-12-29T16:10:00Z",
    "cancelled": false
@@ -447,7 +447,7 @@
    "code": "UA",
    "flight": "UA 4735",
    "city": "Chicago-O'Hare",
-   "gate": "",
+   "gate": "12",
    "sched": "2026-12-29T18:38:00Z",
    "est": "2026-12-29T18:38:00Z",
    "cancelled": false
@@ -477,7 +477,7 @@
    "code": "UA",
    "flight": "UA 4291",
    "city": "DC-Dulles",
-   "gate": "",
+   "gate": "12",
    "sched": "2026-12-29T19:50:00Z",
    "est": "2026-12-29T19:50:00Z",
    "cancelled": false
@@ -609,7 +609,7 @@
    "code": "AA",
    "flight": "AA 4969",
    "city": "Chicago-O'Hare",
-   "gate": "4",
+   "gate": "6",
    "sched": "2026-12-29T15:17:00Z",
    "est": "2026-12-29T15:17:00Z",
    "cancelled": false
@@ -833,6 +833,16 @@
    "sched": "2026-12-29T20:55:00Z",
    "est": "2026-12-29T20:55:00Z",
    "cancelled": false
+  },
+  {
+   "type": "passenger",
+   "code": "UA",
+   "flight": "UA 4459",
+   "city": "Newark",
+   "gate": "",
+   "sched": "2026-12-29T21:04:00Z",
+   "est": "2026-12-29T21:04:00Z",
+   "cancelled": false
   }
  ],
  "trains": [
@@ -845,9 +855,9 @@
    "live": true,
    "state": "enroute",
    "arr": "2026-12-29T09:45:00Z",
-   "miles": 17.77,
-   "mph": 58.3,
-   "posAt": "2026-12-29T09:05:09Z"
+   "miles": 15.3,
+   "mph": 60.2,
+   "posAt": "2026-12-29T09:08:09Z"
   },
   {
    "no": "284",
@@ -868,9 +878,9 @@
    "live": true,
    "state": "enroute",
    "arr": "2026-12-29T13:53:00Z",
-   "miles": 237.25,
-   "mph": 38.8,
-   "posAt": "2026-12-29T09:05:09Z"
+   "miles": 234.99,
+   "mph": 77.8,
+   "posAt": "2026-12-29T09:08:09Z"
   },
   {
    "no": "64",
@@ -1228,8 +1238,8 @@
  ],
  "weather": {
   "temp": 34,
-  "desc": "",
-  "at": "2026-12-29T08:00:00Z",
+  "desc": "Light Snow",
+  "at": "2026-12-29T08:38:00Z",
   "wind": "NW 9 mph",
   "feels": 27
  }
