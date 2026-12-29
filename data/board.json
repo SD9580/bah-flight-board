@@ -1,27 +1,7 @@
 {
- "updated": "2026-12-29T03:13:43Z",
+ "updated": "2026-12-29T03:27:02Z",
  "source": "buffaloairport.com",
  "dep": [
-  {
-   "type": "passenger",
-   "code": "UA",
-   "flight": "UA 4418",
-   "city": "Newark",
-   "gate": "10",
-   "sched": "2026-12-28T21:47:00Z",
-   "est": "2026-12-29T01:20:00Z",
-   "cancelled": false
-  },
-  {
-   "type": "passenger",
-   "code": "AA",
-   "flight": "AA 6058",
-   "city": "Philadelphia",
-   "gate": "4",
-   "sched": "2026-12-28T23:53:00Z",
-   "est": "2026-12-29T01:24:00Z",
-   "cancelled": false
-  },
   {
    "type": "passenger",
    "code": "UA",
@@ -281,6 +261,16 @@
    "sched": "2026-12-29T14:20:00Z",
    "est": "2026-12-29T14:20:00Z",
    "cancelled": false
+  },
+  {
+   "type": "passenger",
+   "code": "UA",
+   "flight": "UA 4935",
+   "city": "DC-Dulles",
+   "gate": "",
+   "sched": "2026-12-29T15:20:00Z",
+   "est": "2026-12-29T15:20:00Z",
+   "cancelled": false
   }
  ],
  "arr": [
@@ -351,7 +341,7 @@
    "city": "New York-LGA",
    "gate": "2",
    "sched": "2026-12-29T03:07:00Z",
-   "est": "2026-12-29T03:10:00Z",
+   "est": "2026-12-29T03:12:00Z",
    "cancelled": false
   },
   {
@@ -371,7 +361,7 @@
    "city": "Tampa",
    "gate": "15",
    "sched": "2026-12-29T03:35:00Z",
-   "est": "2026-12-29T03:27:00Z",
+   "est": "2026-12-29T03:28:00Z",
    "cancelled": false
   },
   {
@@ -411,7 +401,7 @@
    "city": "Charlotte",
    "gate": "5",
    "sched": "2026-12-29T04:06:00Z",
-   "est": "2026-12-29T04:51:00Z",
+   "est": "2026-12-29T04:54:00Z",
    "cancelled": false
   },
   {
@@ -451,7 +441,7 @@
    "city": "New York-JFK",
    "gate": "8",
    "sched": "2026-12-29T04:47:00Z",
-   "est": "2026-12-29T04:35:00Z",
+   "est": "2026-12-29T04:28:00Z",
    "cancelled": false
   },
   {
@@ -481,7 +471,7 @@
    "city": "Atlanta",
    "gate": "22",
    "sched": "2026-12-29T04:55:00Z",
-   "est": "2026-12-29T04:41:00Z",
+   "est": "2026-12-29T04:36:00Z",
    "cancelled": false
   },
   {
@@ -593,6 +583,16 @@
    "sched": "2026-12-29T15:09:00Z",
    "est": "2026-12-29T15:09:00Z",
    "cancelled": false
+  },
+  {
+   "type": "passenger",
+   "code": "AA",
+   "flight": "AA 4969",
+   "city": "Chicago-O'Hare",
+   "gate": "4",
+   "sched": "2026-12-29T15:17:00Z",
+   "est": "2026-12-29T15:17:00Z",
+   "cancelled": false
   }
  ],
  "trains": [
@@ -605,9 +605,9 @@
    "live": true,
    "state": "enroute",
    "arr": "2026-12-29T06:12:00Z",
-   "miles": 173.48,
-   "mph": 64.9,
-   "posAt": "2026-12-29T03:11:10Z"
+   "miles": 158.34,
+   "mph": 75.1,
+   "posAt": "2026-12-29T03:26:11Z"
   },
   {
    "no": "280",
@@ -796,7 +796,7 @@
     "as": 0,
     "hs": 14,
     "state": "in",
-    "detail": "2:52 - 3rd",
+    "detail": "1:53 - 3rd",
     "k": "2026-12-29T01:15Z"
    },
    {
