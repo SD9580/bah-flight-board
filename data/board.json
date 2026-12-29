@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T21:37:59Z",
+ "updated": "2026-12-29T21:51:20Z",
  "source": "buffaloairport.com",
  "dep": [
   {
@@ -79,7 +79,7 @@
    "city": "Newark",
    "gate": "10",
    "sched": "2026-12-29T21:47:00Z",
-   "est": "2026-12-29T21:47:00Z",
+   "est": "2026-12-29T21:40:00Z",
    "cancelled": false
   },
   {
@@ -99,7 +99,7 @@
    "city": "Baltimore",
    "gate": "15",
    "sched": "2026-12-29T22:40:00Z",
-   "est": "2026-12-29T23:10:00Z",
+   "est": "2026-12-29T23:14:00Z",
    "cancelled": false
   },
   {
@@ -159,7 +159,7 @@
    "city": "Tampa",
    "gate": "16",
    "sched": "2026-12-29T23:40:00Z",
-   "est": "2026-12-30T00:16:00Z",
+   "est": "2026-12-30T00:15:00Z",
    "cancelled": false
   },
   {
@@ -189,7 +189,7 @@
    "city": "Chicago-Midway",
    "gate": "15",
    "sched": "2026-12-30T00:25:00Z",
-   "est": "2026-12-30T01:18:00Z",
+   "est": "2026-12-30T01:10:00Z",
    "cancelled": false
   },
   {
@@ -256,26 +256,6 @@
  "arr": [
   {
    "type": "passenger",
-   "code": "WN",
-   "flight": "WN 2381",
-   "city": "Dallas",
-   "gate": "18",
-   "sched": "2026-12-29T19:25:00Z",
-   "est": "2026-12-29T19:41:00Z",
-   "cancelled": false
-  },
-  {
-   "type": "passenger",
-   "code": "WN",
-   "flight": "WN 498",
-   "city": "Nashville",
-   "gate": "16",
-   "sched": "2026-12-29T19:50:00Z",
-   "est": "2026-12-29T19:43:00Z",
-   "cancelled": false
-  },
-  {
-   "type": "passenger",
    "code": "AA",
    "flight": "AA 5866",
    "city": "Philadelphia",
@@ -331,7 +311,7 @@
    "city": "Orlando",
    "gate": "15",
    "sched": "2026-12-29T21:55:00Z",
-   "est": "2026-12-29T22:30:00Z",
+   "est": "2026-12-29T22:34:00Z",
    "cancelled": false
   },
   {
@@ -341,7 +321,7 @@
    "city": "Detroit",
    "gate": "25",
    "sched": "2026-12-29T22:12:00Z",
-   "est": "2026-12-29T21:47:00Z",
+   "est": "2026-12-29T21:46:00Z",
    "cancelled": false
   },
   {
@@ -361,7 +341,7 @@
    "city": "New York-LGA",
    "gate": "5",
    "sched": "2026-12-29T22:37:00Z",
-   "est": "2026-12-29T22:11:00Z",
+   "est": "2026-12-29T22:22:00Z",
    "cancelled": false
   },
   {
@@ -381,7 +361,7 @@
    "city": "Denver",
    "gate": "18",
    "sched": "2026-12-29T22:45:00Z",
-   "est": "2026-12-29T22:35:00Z",
+   "est": "2026-12-29T22:39:00Z",
    "cancelled": false
   },
   {
@@ -401,7 +381,7 @@
    "city": "Phoenix",
    "gate": "16",
    "sched": "2026-12-29T23:00:00Z",
-   "est": "2026-12-29T23:36:00Z",
+   "est": "2026-12-29T23:35:00Z",
    "cancelled": false
   },
   {
@@ -421,7 +401,7 @@
    "city": "Charlotte",
    "gate": "5",
    "sched": "2026-12-29T23:43:00Z",
-   "est": "2026-12-30T00:51:00Z",
+   "est": "2026-12-30T01:02:00Z",
    "cancelled": false
   },
   {
@@ -431,7 +411,7 @@
    "city": "Baltimore",
    "gate": "15",
    "sched": "2026-12-29T23:50:00Z",
-   "est": "2026-12-30T00:43:00Z",
+   "est": "2026-12-30T00:35:00Z",
    "cancelled": false
   },
   {
@@ -481,7 +461,7 @@
    "city": "DC-Reagan",
    "gate": "4",
    "sched": "2026-12-30T00:22:00Z",
-   "est": "2026-12-30T00:22:00Z",
+   "est": "2026-12-30T00:14:00Z",
    "cancelled": false
   },
   {
@@ -587,9 +567,9 @@
   {
    "type": "passenger",
    "code": "AA",
-   "flight": "AA 5298",
-   "city": "Philadelphia",
-   "gate": "2A",
+   "flight": "AA 2401",
+   "city": "Dallas/Ft Worth",
+   "gate": "6",
    "sched": "2026-12-30T03:47:00Z",
    "est": "2026-12-30T03:47:00Z",
    "cancelled": false
@@ -597,9 +577,9 @@
   {
    "type": "passenger",
    "code": "AA",
-   "flight": "AA 2401",
-   "city": "Dallas/Ft Worth",
-   "gate": "6",
+   "flight": "AA 5298",
+   "city": "Philadelphia",
+   "gate": "2A",
    "sched": "2026-12-30T03:47:00Z",
    "est": "2026-12-30T03:47:00Z",
    "cancelled": false
@@ -725,9 +705,9 @@
    "live": true,
    "state": "enroute",
    "arr": "2026-12-29T23:34:00Z",
-   "miles": 102.02,
-   "mph": 25.4,
-   "posAt": "2026-12-29T21:35:11Z"
+   "miles": 90.32,
+   "mph": 51.6,
+   "posAt": "2026-12-29T21:47:11Z"
   },
   {
    "no": "283",
@@ -738,9 +718,9 @@
    "live": true,
    "state": "enroute",
    "arr": "2026-12-30T02:21:00Z",
-   "miles": 242.32,
-   "mph": 14.2,
-   "posAt": "2026-12-29T21:35:11Z"
+   "miles": 234.17,
+   "mph": 45.6,
+   "posAt": "2026-12-29T21:47:10Z"
   },
   {
    "no": "49",
@@ -751,9 +731,9 @@
    "live": true,
    "state": "enroute",
    "arr": "2026-12-30T05:29:00Z",
-   "miles": 270.24,
-   "mph": 58.3,
-   "posAt": "2026-12-29T21:35:11Z"
+   "miles": 265.13,
+   "mph": 73.0,
+   "posAt": "2026-12-29T21:47:10Z"
   },
   {
    "no": "280",
@@ -1072,7 +1052,7 @@
    "Taiwan pushes back against Trump's suggestions the island is part of China",
    "For first time in decades, South Korea to end year without a single foreign adoption",
    "With Cuba strikes, Trump again seeks to dominate the Western Hemisphere",
-   "Brush fire on Hawaii's Big Island grows, threatening homes and forcing evacuations",
+   "Brush fire threatening homes and forcing evacuations on Hawaii's Big Island",
    "Russia and Ukraine set to swap 700 more POWs this week",
    "Mongolia enthrones an 11-year-old boy as the country's spiritual leader, drawing China's criticism",
    "Lethal drones or a 'garage experiment'? Experts question U.S. claims about Cuban weapons"
