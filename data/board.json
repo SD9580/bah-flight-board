@@ -1,27 +1,7 @@
 {
- "updated": "2026-12-29T21:24:32Z",
+ "updated": "2026-12-29T21:37:59Z",
  "source": "buffaloairport.com",
  "dep": [
-  {
-   "type": "passenger",
-   "code": "B6",
-   "flight": "B6 1085",
-   "city": "Orlando",
-   "gate": "8",
-   "sched": "2026-12-29T18:55:00Z",
-   "est": "2026-12-29T19:28:00Z",
-   "cancelled": false
-  },
-  {
-   "type": "passenger",
-   "code": "WN",
-   "flight": "WN 216",
-   "city": "Chicago-Midway",
-   "gate": "16",
-   "sched": "2026-12-29T19:30:00Z",
-   "est": "2026-12-29T19:37:00Z",
-   "cancelled": false
-  },
   {
    "type": "passenger",
    "code": "UA",
@@ -89,7 +69,7 @@
    "city": "Nashville",
    "gate": "16",
    "sched": "2026-12-29T21:30:00Z",
-   "est": "2026-12-29T21:30:00Z",
+   "est": "2026-12-29T21:29:00Z",
    "cancelled": false
   },
   {
@@ -127,7 +107,7 @@
    "code": "DL",
    "flight": "DL 4642",
    "city": "Detroit",
-   "gate": "23",
+   "gate": "25",
    "sched": "2026-12-29T22:52:00Z",
    "est": "2026-12-29T22:52:00Z",
    "cancelled": false
@@ -137,7 +117,7 @@
    "code": "DL",
    "flight": "DL 5113",
    "city": "New York-LGA",
-   "gate": "20",
+   "gate": "23",
    "sched": "2026-12-29T22:59:00Z",
    "est": "2026-12-29T22:59:00Z",
    "cancelled": false
@@ -359,7 +339,7 @@
    "code": "DL",
    "flight": "DL 4642",
    "city": "Detroit",
-   "gate": "23",
+   "gate": "25",
    "sched": "2026-12-29T22:12:00Z",
    "est": "2026-12-29T21:47:00Z",
    "cancelled": false
@@ -369,7 +349,7 @@
    "code": "DL",
    "flight": "DL 5113",
    "city": "New York-LGA",
-   "gate": "20",
+   "gate": "23",
    "sched": "2026-12-29T22:19:00Z",
    "est": "2026-12-29T22:05:00Z",
    "cancelled": false
@@ -381,7 +361,7 @@
    "city": "New York-LGA",
    "gate": "5",
    "sched": "2026-12-29T22:37:00Z",
-   "est": "2026-12-29T22:12:00Z",
+   "est": "2026-12-29T22:11:00Z",
    "cancelled": false
   },
   {
@@ -411,7 +391,7 @@
    "city": "Atlanta",
    "gate": "25",
    "sched": "2026-12-29T22:54:00Z",
-   "est": "2026-12-29T22:48:00Z",
+   "est": "2026-12-29T22:43:00Z",
    "cancelled": false
   },
   {
@@ -431,7 +411,7 @@
    "city": "Philadelphia",
    "gate": "4",
    "sched": "2026-12-29T23:17:00Z",
-   "est": "2026-12-29T23:01:00Z",
+   "est": "2026-12-29T22:51:00Z",
    "cancelled": false
   },
   {
@@ -541,7 +521,7 @@
    "city": "Chicago-Midway",
    "gate": "19",
    "sched": "2026-12-30T02:35:00Z",
-   "est": "2026-12-30T02:48:00Z",
+   "est": "2026-12-30T02:49:00Z",
    "cancelled": false
   },
   {
@@ -561,7 +541,7 @@
    "city": "Las Vegas",
    "gate": "18",
    "sched": "2026-12-30T03:00:00Z",
-   "est": "2026-12-30T04:49:00Z",
+   "est": "2026-12-30T04:56:00Z",
    "cancelled": false
   },
   {
@@ -691,7 +671,7 @@
    "city": "Baltimore",
    "gate": "21",
    "sched": "2026-12-30T04:50:00Z",
-   "est": "2026-12-30T04:58:00Z",
+   "est": "2026-12-30T05:10:00Z",
    "cancelled": false
   },
   {
@@ -745,9 +725,9 @@
    "live": true,
    "state": "enroute",
    "arr": "2026-12-29T23:34:00Z",
-   "miles": 119.1,
-   "mph": 77.1,
-   "posAt": "2026-12-29T21:20:10Z"
+   "miles": 102.02,
+   "mph": 25.4,
+   "posAt": "2026-12-29T21:35:11Z"
   },
   {
    "no": "283",
@@ -758,9 +738,9 @@
    "live": true,
    "state": "enroute",
    "arr": "2026-12-30T02:21:00Z",
-   "miles": 251.95,
-   "mph": 42.4,
-   "posAt": "2026-12-29T21:20:11Z"
+   "miles": 242.32,
+   "mph": 14.2,
+   "posAt": "2026-12-29T21:35:11Z"
   },
   {
    "no": "49",
@@ -771,9 +751,9 @@
    "live": true,
    "state": "enroute",
    "arr": "2026-12-30T05:29:00Z",
-   "miles": 277.85,
-   "mph": 69.8,
-   "posAt": "2026-12-29T21:20:11Z"
+   "miles": 270.24,
+   "mph": 58.3,
+   "posAt": "2026-12-29T21:35:11Z"
   },
   {
    "no": "280",
@@ -1086,6 +1066,7 @@
    }
   ],
   "news": [
+   "Top AI leaders are set to testify before Congress as security fears grow",
    "Monster storms take aim at California with huge amounts of rain and snow possible",
    "Surging healthcare costs force schools to hike teachers' premiums and cut positions",
    "Taiwan pushes back against Trump's suggestions the island is part of China",
@@ -1094,8 +1075,7 @@
    "Brush fire on Hawaii's Big Island grows, threatening homes and forcing evacuations",
    "Russia and Ukraine set to swap 700 more POWs this week",
    "Mongolia enthrones an 11-year-old boy as the country's spiritual leader, drawing China's criticism",
-   "Lethal drones or a 'garage experiment'? Experts question U.S. claims about Cuban weapons",
-   "The latest on U.S. strikes on Cuba"
+   "Lethal drones or a 'garage experiment'? Experts question U.S. claims about Cuban weapons"
   ],
   "alerts": [],
   "newsSource": "PBS NewsHour"
