@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T00:59:20Z",
+ "updated": "2026-12-29T01:12:39Z",
  "source": "buffaloairport.com",
  "dep": [
   {
@@ -10,26 +10,6 @@
    "gate": "10",
    "sched": "2026-12-28T21:47:00Z",
    "est": "2026-12-29T01:08:00Z",
-   "cancelled": false
-  },
-  {
-   "type": "passenger",
-   "code": "F9",
-   "flight": "F9 1407",
-   "city": "Atlanta",
-   "gate": "3",
-   "sched": "2026-12-28T23:02:00Z",
-   "est": "2026-12-28T22:51:00Z",
-   "cancelled": false
-  },
-  {
-   "type": "passenger",
-   "code": "AA",
-   "flight": "AA 4496",
-   "city": "New York-LGA",
-   "gate": "5",
-   "sched": "2026-12-28T23:07:00Z",
-   "est": "2026-12-28T23:00:00Z",
    "cancelled": false
   },
   {
@@ -59,7 +39,7 @@
    "city": "Philadelphia",
    "gate": "4",
    "sched": "2026-12-28T23:53:00Z",
-   "est": "2026-12-29T01:08:00Z",
+   "est": "2026-12-29T01:21:00Z",
    "cancelled": false
   },
   {
@@ -341,6 +321,16 @@
    "sched": "2026-12-29T12:20:00Z",
    "est": "2026-12-29T12:20:00Z",
    "cancelled": false
+  },
+  {
+   "type": "passenger",
+   "code": "WN",
+   "flight": "WN 827",
+   "city": "Baltimore",
+   "gate": "15",
+   "sched": "2026-12-29T13:10:00Z",
+   "est": "2026-12-29T13:10:00Z",
+   "cancelled": false
   }
  ],
  "arr": [
@@ -352,16 +342,6 @@
    "gate": "10",
    "sched": "2026-12-28T21:04:00Z",
    "est": "2026-12-29T00:32:00Z",
-   "cancelled": false
-  },
-  {
-   "type": "passenger",
-   "code": "WN",
-   "flight": "WN 854",
-   "city": "Phoenix",
-   "gate": "18",
-   "sched": "2026-12-28T23:00:00Z",
-   "est": "2026-12-28T22:49:00Z",
    "cancelled": false
   },
   {
@@ -481,7 +461,7 @@
    "city": "Chicago-O'Hare",
    "gate": "10",
    "sched": "2026-12-29T01:47:00Z",
-   "est": "2026-12-29T01:27:00Z",
+   "est": "2026-12-29T01:30:00Z",
    "cancelled": false
   },
   {
@@ -501,8 +481,8 @@
    "city": "San Juan",
    "gate": "11",
    "sched": "2026-12-29T02:47:00Z",
-   "est": "2026-12-29T07:42:00Z",
-   "cancelled": false
+   "est": "2026-12-29T02:47:00Z",
+   "cancelled": true
   },
   {
    "type": "passenger",
@@ -551,7 +531,7 @@
    "city": "Tampa",
    "gate": "16",
    "sched": "2026-12-29T03:35:00Z",
-   "est": "2026-12-29T03:35:00Z",
+   "est": "2026-12-29T03:28:00Z",
    "cancelled": false
   },
   {
@@ -567,21 +547,21 @@
   {
    "type": "passenger",
    "code": "AA",
-   "flight": "AA 5298",
-   "city": "Philadelphia",
-   "gate": "2A",
-   "sched": "2026-12-29T03:47:00Z",
-   "est": "2026-12-29T03:51:00Z",
-   "cancelled": false
-  },
-  {
-   "type": "passenger",
-   "code": "AA",
    "flight": "AA 2401",
    "city": "Dallas/Ft Worth",
    "gate": "6",
    "sched": "2026-12-29T03:47:00Z",
    "est": "2026-12-29T04:46:00Z",
+   "cancelled": false
+  },
+  {
+   "type": "passenger",
+   "code": "AA",
+   "flight": "AA 5298",
+   "city": "Philadelphia",
+   "gate": "2A",
+   "sched": "2026-12-29T03:47:00Z",
+   "est": "2026-12-29T03:51:00Z",
    "cancelled": false
   },
   {
@@ -601,7 +581,7 @@
    "city": "Newark",
    "gate": "14",
    "sched": "2026-12-29T04:09:00Z",
-   "est": "2026-12-29T04:09:00Z",
+   "est": "2026-12-29T05:34:00Z",
    "cancelled": false
   },
   {
@@ -631,7 +611,7 @@
    "city": "New York-JFK",
    "gate": "8",
    "sched": "2026-12-29T04:47:00Z",
-   "est": "2026-12-29T04:47:00Z",
+   "est": "2026-12-29T04:35:00Z",
    "cancelled": false
   },
   {
@@ -725,22 +705,22 @@
    "live": true,
    "state": "enroute",
    "arr": "2026-12-29T02:30:00Z",
-   "miles": 97.84,
-   "mph": 77.0,
-   "posAt": "2026-12-29T00:56:11Z"
+   "miles": 83.12,
+   "mph": 74.7,
+   "posAt": "2026-12-29T01:11:12Z"
   },
   {
    "no": "49",
    "name": "Lake Shore Limited",
    "to": "Chicago",
    "sched": "2026-12-29T05:39:00Z",
-   "late": 12,
+   "late": 24,
    "live": true,
    "state": "enroute",
-   "arr": "2026-12-29T05:47:00Z",
-   "miles": 253.45,
-   "mph": 0.1,
-   "posAt": "2026-12-29T00:56:11Z"
+   "arr": "2026-12-29T05:59:00Z",
+   "miles": 253.2,
+   "mph": 17.2,
+   "posAt": "2026-12-29T01:11:10Z"
   },
   {
    "no": "280",
@@ -1082,15 +1062,15 @@
    "as": 0,
    "hs": 0,
    "state": "in",
-   "detail": "18:18 - 2nd",
+   "detail": "17:20 - 2nd",
    "k": "2026-12-29T00:00Z"
   }
  ],
  "weather": {
   "temp": 37,
   "desc": "Cloudy",
-  "at": "2026-12-29T00:35:00Z",
-  "wind": "N 13 mph",
-  "feels": 29
+  "at": "2026-12-29T00:55:00Z",
+  "wind": "N 9 mph",
+  "feels": 31
  }
 }
