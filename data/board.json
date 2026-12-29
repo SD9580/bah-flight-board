@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T03:53:48Z",
+ "updated": "2026-12-29T04:07:09Z",
  "source": "buffaloairport.com",
  "dep": [
   {
@@ -291,6 +291,16 @@
    "sched": "2026-12-29T15:50:00Z",
    "est": "2026-12-29T15:50:00Z",
    "cancelled": false
+  },
+  {
+   "type": "passenger",
+   "code": "B6",
+   "flight": "B6 2085",
+   "city": "Fort Lauderdale",
+   "gate": "7",
+   "sched": "2026-12-29T16:00:00Z",
+   "est": "2026-12-29T16:00:00Z",
+   "cancelled": false
   }
  ],
  "arr": [
@@ -341,7 +351,7 @@
    "city": "Las Vegas",
    "gate": "18",
    "sched": "2026-12-29T03:00:00Z",
-   "est": "2026-12-29T05:45:00Z",
+   "est": "2026-12-29T05:49:00Z",
    "cancelled": false
   },
   {
@@ -431,7 +441,7 @@
    "city": "New York-JFK",
    "gate": "25",
    "sched": "2026-12-29T04:10:00Z",
-   "est": "2026-12-29T04:03:00Z",
+   "est": "2026-12-29T04:05:00Z",
    "cancelled": false
   },
   {
@@ -441,7 +451,7 @@
    "city": "Chicago-O'Hare",
    "gate": "4",
    "sched": "2026-12-29T04:42:00Z",
-   "est": "2026-12-29T04:16:00Z",
+   "est": "2026-12-29T04:12:00Z",
    "cancelled": false
   },
   {
@@ -471,7 +481,7 @@
    "city": "Baltimore",
    "gate": "21",
    "sched": "2026-12-29T04:50:00Z",
-   "est": "2026-12-29T04:55:00Z",
+   "est": "2026-12-29T05:02:00Z",
    "cancelled": false
   },
   {
@@ -613,6 +623,26 @@
    "sched": "2026-12-29T15:40:00Z",
    "est": "2026-12-29T15:40:00Z",
    "cancelled": false
+  },
+  {
+   "type": "passenger",
+   "code": "WN",
+   "flight": "WN 1323",
+   "city": "Orlando",
+   "gate": "18",
+   "sched": "2026-12-29T15:55:00Z",
+   "est": "2026-12-29T15:55:00Z",
+   "cancelled": false
+  },
+  {
+   "type": "passenger",
+   "code": "AA",
+   "flight": "AA 5868",
+   "city": "Philadelphia",
+   "gate": "4",
+   "sched": "2026-12-29T15:56:00Z",
+   "est": "2026-12-29T15:56:00Z",
+   "cancelled": false
   }
  ],
  "trains": [
@@ -621,13 +651,13 @@
    "name": "Lake Shore Limited",
    "to": "Chicago",
    "sched": "2026-12-29T05:39:00Z",
-   "late": 41,
+   "late": 39,
    "live": true,
    "state": "enroute",
-   "arr": "2026-12-29T06:16:00Z",
-   "miles": 132.45,
-   "mph": 60.9,
-   "posAt": "2026-12-29T03:50:10Z"
+   "arr": "2026-12-29T06:14:00Z",
+   "miles": 129.85,
+   "mph": 0.1,
+   "posAt": "2026-12-29T04:05:11Z"
   },
   {
    "no": "280",
@@ -654,9 +684,9 @@
    "live": true,
    "state": "enroute",
    "arr": "2026-12-29T13:53:00Z",
-   "miles": 458.56,
-   "mph": 68.4,
-   "posAt": "2026-12-29T03:50:10Z"
+   "miles": 452.64,
+   "mph": 70.3,
+   "posAt": "2026-12-29T04:05:11Z"
   },
   {
    "no": "64",
