@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T20:44:24Z",
+ "updated": "2026-12-29T20:57:42Z",
  "source": "buffaloairport.com",
  "dep": [
   {
@@ -79,7 +79,7 @@
    "city": "Philadelphia",
    "gate": "4",
    "sched": "2026-12-29T20:41:00Z",
-   "est": "2026-12-29T20:41:00Z",
+   "est": "2026-12-29T20:50:00Z",
    "cancelled": false
   },
   {
@@ -189,7 +189,7 @@
    "city": "Tampa",
    "gate": "16",
    "sched": "2026-12-29T23:40:00Z",
-   "est": "2026-12-30T00:13:00Z",
+   "est": "2026-12-30T00:16:00Z",
    "cancelled": false
   },
   {
@@ -286,16 +286,6 @@
  "arr": [
   {
    "type": "passenger",
-   "code": "WN",
-   "flight": "WN 216",
-   "city": "Baltimore",
-   "gate": "16",
-   "sched": "2026-12-29T18:55:00Z",
-   "est": "2026-12-29T18:56:00Z",
-   "cancelled": false
-  },
-  {
-   "type": "passenger",
    "code": "UA",
    "flight": "UA 4335",
    "city": "DC-Dulles",
@@ -361,7 +351,7 @@
    "city": "Tampa",
    "gate": "16",
    "sched": "2026-12-29T20:55:00Z",
-   "est": "2026-12-29T20:42:00Z",
+   "est": "2026-12-29T20:46:00Z",
    "cancelled": false
   },
   {
@@ -371,7 +361,7 @@
    "city": "Newark",
    "gate": "10",
    "sched": "2026-12-29T21:04:00Z",
-   "est": "2026-12-29T20:46:00Z",
+   "est": "2026-12-29T20:45:00Z",
    "cancelled": false
   },
   {
@@ -381,7 +371,7 @@
    "city": "Chicago-O'Hare",
    "gate": "12",
    "sched": "2026-12-29T21:54:00Z",
-   "est": "2026-12-29T22:17:00Z",
+   "est": "2026-12-29T22:06:00Z",
    "cancelled": false
   },
   {
@@ -401,7 +391,7 @@
    "city": "Detroit",
    "gate": "23",
    "sched": "2026-12-29T22:12:00Z",
-   "est": "2026-12-29T21:55:00Z",
+   "est": "2026-12-29T21:48:00Z",
    "cancelled": false
   },
   {
@@ -411,7 +401,7 @@
    "city": "New York-LGA",
    "gate": "20",
    "sched": "2026-12-29T22:19:00Z",
-   "est": "2026-12-29T22:33:00Z",
+   "est": "2026-12-29T22:28:00Z",
    "cancelled": false
   },
   {
@@ -421,7 +411,7 @@
    "city": "New York-LGA",
    "gate": "5",
    "sched": "2026-12-29T22:37:00Z",
-   "est": "2026-12-29T22:12:00Z",
+   "est": "2026-12-29T22:21:00Z",
    "cancelled": false
   },
   {
@@ -441,7 +431,7 @@
    "city": "Denver",
    "gate": "18",
    "sched": "2026-12-29T22:45:00Z",
-   "est": "2026-12-29T22:36:00Z",
+   "est": "2026-12-29T22:35:00Z",
    "cancelled": false
   },
   {
@@ -451,7 +441,7 @@
    "city": "Atlanta",
    "gate": "25",
    "sched": "2026-12-29T22:54:00Z",
-   "est": "2026-12-29T22:40:00Z",
+   "est": "2026-12-29T22:42:00Z",
    "cancelled": false
   },
   {
@@ -461,7 +451,7 @@
    "city": "Phoenix",
    "gate": "16",
    "sched": "2026-12-29T23:00:00Z",
-   "est": "2026-12-29T23:33:00Z",
+   "est": "2026-12-29T23:36:00Z",
    "cancelled": false
   },
   {
@@ -551,7 +541,7 @@
    "city": "Fort Myers",
    "gate": "8",
    "sched": "2026-12-30T01:22:00Z",
-   "est": "2026-12-30T01:22:00Z",
+   "est": "2026-12-30T01:18:00Z",
    "cancelled": false
   },
   {
@@ -601,7 +591,7 @@
    "city": "Las Vegas",
    "gate": "18",
    "sched": "2026-12-30T03:00:00Z",
-   "est": "2026-12-30T04:53:00Z",
+   "est": "2026-12-30T04:40:00Z",
    "cancelled": false
   },
   {
@@ -785,9 +775,9 @@
    "live": true,
    "state": "enroute",
    "arr": "2026-12-29T23:34:00Z",
-   "miles": 140.54,
-   "mph": 69.0,
-   "posAt": "2026-12-29T20:41:11Z"
+   "miles": 130.2,
+   "mph": 26.5,
+   "posAt": "2026-12-29T20:56:11Z"
   },
   {
    "no": "283",
@@ -798,9 +788,9 @@
    "live": true,
    "state": "enroute",
    "arr": "2026-12-30T02:21:00Z",
-   "miles": 254.72,
-   "mph": 83.0,
-   "posAt": "2026-12-29T20:41:11Z"
+   "miles": 253.44,
+   "mph": 0.0,
+   "posAt": "2026-12-29T20:56:10Z"
   },
   {
    "no": "49",
@@ -811,9 +801,9 @@
    "live": true,
    "state": "enroute",
    "arr": "2026-12-30T05:29:00Z",
-   "miles": 287.85,
-   "mph": 24.5,
-   "posAt": "2026-12-29T20:41:10Z"
+   "miles": 284.45,
+   "mph": 55.6,
+   "posAt": "2026-12-29T20:56:10Z"
   },
   {
    "no": "280",
@@ -1144,8 +1134,8 @@
  "weather": {
   "temp": 37,
   "desc": "Mostly Cloudy",
-  "at": "2026-12-29T20:15:00Z",
-  "wind": "N 9 mph",
-  "feels": 31
+  "at": "2026-12-29T20:35:00Z",
+  "wind": "N 10 mph",
+  "feels": 30
  }
 }
