@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T22:33:52Z",
+ "updated": "2026-12-30T22:47:06Z",
  "source": "buffaloairport.com",
  "dep": [
   {
@@ -20,26 +20,6 @@
    "gate": "5",
    "sched": "2026-12-30T20:27:00Z",
    "est": "2026-12-30T22:11:00Z",
-   "cancelled": false
-  },
-  {
-   "type": "passenger",
-   "code": "WN",
-   "flight": "WN 298",
-   "city": "Chicago-Midway",
-   "gate": "15",
-   "sched": "2026-12-30T20:35:00Z",
-   "est": "2026-12-30T20:34:00Z",
-   "cancelled": false
-  },
-  {
-   "type": "passenger",
-   "code": "AA",
-   "flight": "AA 5866",
-   "city": "Philadelphia",
-   "gate": "4",
-   "sched": "2026-12-30T20:41:00Z",
-   "est": "2026-12-30T20:39:00Z",
    "cancelled": false
   },
   {
@@ -89,7 +69,7 @@
    "city": "Chicago-O'Hare",
    "gate": "12",
    "sched": "2026-12-30T22:35:00Z",
-   "est": "2026-12-30T22:53:00Z",
+   "est": "2026-12-30T23:00:00Z",
    "cancelled": false
   },
   {
@@ -149,7 +129,7 @@
    "city": "Orlando",
    "gate": "18",
    "sched": "2026-12-30T23:30:00Z",
-   "est": "2026-12-31T00:16:00Z",
+   "est": "2026-12-31T00:14:00Z",
    "cancelled": false
   },
   {
@@ -189,7 +169,7 @@
    "city": "Chicago-Midway",
    "gate": "15",
    "sched": "2026-12-31T00:25:00Z",
-   "est": "2026-12-31T00:52:00Z",
+   "est": "2026-12-31T00:55:00Z",
    "cancelled": false
   },
   {
@@ -287,16 +267,6 @@
   {
    "type": "passenger",
    "code": "WN",
-   "flight": "WN 4517",
-   "city": "Chicago-Midway",
-   "gate": "18",
-   "sched": "2026-12-30T20:35:00Z",
-   "est": "2026-12-30T20:42:00Z",
-   "cancelled": false
-  },
-  {
-   "type": "passenger",
-   "code": "WN",
    "flight": "WN 1158",
    "city": "Tampa",
    "gate": "16",
@@ -351,7 +321,7 @@
    "city": "Detroit",
    "gate": "23",
    "sched": "2026-12-30T22:12:00Z",
-   "est": "2026-12-30T22:37:00Z",
+   "est": "2026-12-30T22:38:00Z",
    "cancelled": false
   },
   {
@@ -391,7 +361,7 @@
    "city": "Denver",
    "gate": "18",
    "sched": "2026-12-30T22:45:00Z",
-   "est": "2026-12-30T23:36:00Z",
+   "est": "2026-12-30T23:34:00Z",
    "cancelled": false
   },
   {
@@ -421,7 +391,7 @@
    "city": "Philadelphia",
    "gate": "4",
    "sched": "2026-12-30T23:17:00Z",
-   "est": "2026-12-30T22:52:00Z",
+   "est": "2026-12-30T22:54:00Z",
    "cancelled": false
   },
   {
@@ -441,7 +411,7 @@
    "city": "Baltimore",
    "gate": "15",
    "sched": "2026-12-30T23:50:00Z",
-   "est": "2026-12-31T00:17:00Z",
+   "est": "2026-12-31T00:20:00Z",
    "cancelled": false
   },
   {
@@ -461,7 +431,7 @@
    "city": "DC-Dulles",
    "gate": "12",
    "sched": "2026-12-31T00:05:00Z",
-   "est": "2026-12-30T23:42:00Z",
+   "est": "2026-12-30T23:57:00Z",
    "cancelled": false
   },
   {
@@ -521,7 +491,7 @@
    "city": "Chicago-Midway",
    "gate": "16",
    "sched": "2026-12-31T02:35:00Z",
-   "est": "2026-12-31T02:58:00Z",
+   "est": "2026-12-31T03:09:00Z",
    "cancelled": false
   },
   {
@@ -551,7 +521,7 @@
    "city": "Las Vegas",
    "gate": "15",
    "sched": "2026-12-31T03:00:00Z",
-   "est": "2026-12-31T08:21:00Z",
+   "est": "2026-12-31T08:27:00Z",
    "cancelled": false
   },
   {
@@ -581,7 +551,7 @@
    "city": "Tampa",
    "gate": "21",
    "sched": "2026-12-31T03:35:00Z",
-   "est": "2026-12-31T03:59:00Z",
+   "est": "2026-12-31T03:58:00Z",
    "cancelled": false
   },
   {
@@ -701,7 +671,7 @@
    "city": "Orlando",
    "gate": "19",
    "sched": "2026-12-31T04:55:00Z",
-   "est": "2026-12-31T06:37:00Z",
+   "est": "2026-12-31T06:24:00Z",
    "cancelled": false
   },
   {
@@ -711,7 +681,7 @@
    "city": "Orlando",
    "gate": "",
    "sched": "2026-12-31T04:56:00Z",
-   "est": "2026-12-31T04:59:00Z",
+   "est": "2026-12-31T04:56:00Z",
    "cancelled": false
   },
   {
@@ -1076,6 +1046,7 @@
    }
   ],
   "news": [
+   "Snap settles with dozens of states as social media faces growing pushback from parents and lawmakers",
    "Blizzard conditions and flooding hit California while southern areas prepare for heavy rain",
    "Democrats' promises to get tough on data centers face a big test in booming Texas",
    "Social media ban for children under 15 goes into effect in Greece on New Year's Day",
@@ -1084,8 +1055,7 @@
    "Cuba detains and harasses dissenters after U.S. strike, rights groups say, fueling fear of a crackdown",
    "UN enters 2027 in uncharted waters with a caretaker chief and deeply divided major powers",
    "As Democrats vow to investigate Trump, here's what Congress can and can't do",
-   "Kering CEO apologizes for saying Gucci's biggest spenders were milked 'like cows'",
-   "Meta AI chief apologizes for using a slur at private event"
+   "Kering CEO apologizes for saying Gucci's biggest spenders were milked 'like cows'"
   ],
   "alerts": [],
   "newsSource": "PBS NewsHour"
