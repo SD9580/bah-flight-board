@@ -1,27 +1,7 @@
 {
- "updated": "2026-12-30T01:25:18Z",
+ "updated": "2026-12-30T01:38:36Z",
  "source": "buffaloairport.com",
  "dep": [
-  {
-   "type": "passenger",
-   "code": "WN",
-   "flight": "WN 988",
-   "city": "Orlando",
-   "gate": "18",
-   "sched": "2026-12-29T23:30:00Z",
-   "est": "2026-12-29T23:25:00Z",
-   "cancelled": false
-  },
-  {
-   "type": "passenger",
-   "code": "F9",
-   "flight": "F9 1691",
-   "city": "Orlando",
-   "gate": "3",
-   "sched": "2026-12-29T23:35:00Z",
-   "est": "2026-12-29T23:25:00Z",
-   "cancelled": false
-  },
   {
    "type": "passenger",
    "code": "WN",
@@ -351,19 +331,19 @@
    "sched": "2026-12-30T13:15:00Z",
    "est": "2026-12-30T13:15:00Z",
    "cancelled": false
-  }
- ],
- "arr": [
+  },
   {
    "type": "passenger",
    "code": "WN",
-   "flight": "WN 854",
-   "city": "Phoenix",
+   "flight": "WN 1316",
+   "city": "Denver",
    "gate": "16",
-   "sched": "2026-12-29T23:00:00Z",
-   "est": "2026-12-29T23:35:00Z",
+   "sched": "2026-12-30T13:35:00Z",
+   "est": "2026-12-30T13:35:00Z",
    "cancelled": false
-  },
+  }
+ ],
+ "arr": [
   {
    "type": "passenger",
    "code": "AA",
@@ -471,7 +451,7 @@
    "city": "Chicago-Midway",
    "gate": "19",
    "sched": "2026-12-30T02:35:00Z",
-   "est": "2026-12-30T02:50:00Z",
+   "est": "2026-12-30T02:48:00Z",
    "cancelled": false
   },
   {
@@ -481,7 +461,7 @@
    "city": "Boston",
    "gate": "1",
    "sched": "2026-12-30T02:58:00Z",
-   "est": "2026-12-30T02:13:00Z",
+   "est": "2026-12-30T02:35:00Z",
    "cancelled": false
   },
   {
@@ -491,7 +471,7 @@
    "city": "Las Vegas",
    "gate": "18",
    "sched": "2026-12-30T03:00:00Z",
-   "est": "2026-12-30T05:08:00Z",
+   "est": "2026-12-30T05:19:00Z",
    "cancelled": false
   },
   {
@@ -521,7 +501,7 @@
    "city": "Tampa",
    "gate": "15",
    "sched": "2026-12-30T03:35:00Z",
-   "est": "2026-12-30T03:46:00Z",
+   "est": "2026-12-30T03:57:00Z",
    "cancelled": false
   },
   {
@@ -537,16 +517,6 @@
   {
    "type": "passenger",
    "code": "AA",
-   "flight": "AA 5298",
-   "city": "Philadelphia",
-   "gate": "2A",
-   "sched": "2026-12-30T03:47:00Z",
-   "est": "2026-12-30T03:47:00Z",
-   "cancelled": false
-  },
-  {
-   "type": "passenger",
-   "code": "AA",
    "flight": "AA 2401",
    "city": "Dallas/Ft Worth",
    "gate": "6",
@@ -557,11 +527,21 @@
   {
    "type": "passenger",
    "code": "AA",
+   "flight": "AA 5298",
+   "city": "Philadelphia",
+   "gate": "2A",
+   "sched": "2026-12-30T03:47:00Z",
+   "est": "2026-12-30T03:47:00Z",
+   "cancelled": false
+  },
+  {
+   "type": "passenger",
+   "code": "AA",
    "flight": "AA 2429",
    "city": "Charlotte",
    "gate": "5",
    "sched": "2026-12-30T04:06:00Z",
-   "est": "2026-12-30T04:05:00Z",
+   "est": "2026-12-30T04:13:00Z",
    "cancelled": false
   },
   {
@@ -581,7 +561,7 @@
    "city": "New York-JFK",
    "gate": "25",
    "sched": "2026-12-30T04:10:00Z",
-   "est": "2026-12-30T04:10:00Z",
+   "est": "2026-12-30T03:46:00Z",
    "cancelled": false
   },
   {
@@ -641,7 +621,7 @@
    "city": "Orlando",
    "gate": "16",
    "sched": "2026-12-30T04:55:00Z",
-   "est": "2026-12-30T04:43:00Z",
+   "est": "2026-12-30T04:46:00Z",
    "cancelled": false
   },
   {
