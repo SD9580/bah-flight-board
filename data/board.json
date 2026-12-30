@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T04:46:24Z",
+ "updated": "2026-12-30T04:59:42Z",
  "source": "buffaloairport.com",
  "dep": [
   {
@@ -351,29 +351,19 @@
    "sched": "2026-12-30T16:35:00Z",
    "est": "2026-12-30T16:35:00Z",
    "cancelled": false
-  }
- ],
- "arr": [
-  {
-   "type": "passenger",
-   "code": "WN",
-   "flight": "WN 4340",
-   "city": "Chicago-Midway",
-   "gate": "19",
-   "sched": "2026-12-30T02:35:00Z",
-   "est": "2026-12-30T02:50:00Z",
-   "cancelled": false
   },
   {
    "type": "passenger",
    "code": "AA",
-   "flight": "AA 4743",
-   "city": "Boston",
-   "gate": "1",
-   "sched": "2026-12-30T02:58:00Z",
-   "est": "2026-12-30T02:36:00Z",
+   "flight": "AA 4404",
+   "city": "New York-LGA",
+   "gate": "6",
+   "sched": "2026-12-30T16:56:00Z",
+   "est": "2026-12-30T16:56:00Z",
    "cancelled": false
-  },
+  }
+ ],
+ "arr": [
   {
    "type": "passenger",
    "code": "WN",
@@ -381,7 +371,7 @@
    "city": "Las Vegas",
    "gate": "18",
    "sched": "2026-12-30T03:00:00Z",
-   "est": "2026-12-30T05:19:00Z",
+   "est": "2026-12-30T05:18:00Z",
    "cancelled": false
   },
   {
@@ -427,21 +417,21 @@
   {
    "type": "passenger",
    "code": "AA",
-   "flight": "AA 2401",
-   "city": "Dallas/Ft Worth",
-   "gate": "6",
-   "sched": "2026-12-30T03:47:00Z",
-   "est": "2026-12-30T03:44:00Z",
-   "cancelled": false
-  },
-  {
-   "type": "passenger",
-   "code": "AA",
    "flight": "AA 5298",
    "city": "Philadelphia",
    "gate": "2A",
    "sched": "2026-12-30T03:47:00Z",
    "est": "2026-12-30T03:27:00Z",
+   "cancelled": false
+  },
+  {
+   "type": "passenger",
+   "code": "AA",
+   "flight": "AA 2401",
+   "city": "Dallas/Ft Worth",
+   "gate": "6",
+   "sched": "2026-12-30T03:47:00Z",
+   "est": "2026-12-30T03:44:00Z",
    "cancelled": false
   },
   {
@@ -461,7 +451,7 @@
    "city": "Newark",
    "gate": "14",
    "sched": "2026-12-30T04:09:00Z",
-   "est": "2026-12-30T04:55:00Z",
+   "est": "2026-12-30T04:57:00Z",
    "cancelled": false
   },
   {
@@ -471,7 +461,7 @@
    "city": "New York-JFK",
    "gate": "25",
    "sched": "2026-12-30T04:10:00Z",
-   "est": "2026-12-30T04:52:00Z",
+   "est": "2026-12-30T04:51:00Z",
    "cancelled": false
   },
   {
@@ -511,7 +501,7 @@
    "city": "Baltimore",
    "gate": "21",
    "sched": "2026-12-30T04:50:00Z",
-   "est": "2026-12-30T05:13:00Z",
+   "est": "2026-12-30T05:08:00Z",
    "cancelled": false
   },
   {
@@ -531,7 +521,7 @@
    "city": "Orlando",
    "gate": "16",
    "sched": "2026-12-30T04:55:00Z",
-   "est": "2026-12-30T04:57:00Z",
+   "est": "2026-12-30T04:59:00Z",
    "cancelled": false
   },
   {
@@ -742,6 +732,16 @@
    "gate": "4",
    "sched": "2026-12-30T16:42:00Z",
    "est": "2026-12-30T16:42:00Z",
+   "cancelled": false
+  },
+  {
+   "type": "passenger",
+   "code": "WN",
+   "flight": "WN 3656",
+   "city": "Fort Myers",
+   "gate": "18",
+   "sched": "2026-12-30T16:55:00Z",
+   "est": "2026-12-30T16:55:00Z",
    "cancelled": false
   }
  ],
