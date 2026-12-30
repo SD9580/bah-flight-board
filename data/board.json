@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T07:40:04Z",
+ "updated": "2026-12-30T07:53:24Z",
  "source": "buffaloairport.com",
  "dep": [
   {
@@ -481,19 +481,19 @@
    "sched": "2026-12-30T19:40:00Z",
    "est": "2026-12-30T19:40:00Z",
    "cancelled": false
+  },
+  {
+   "type": "passenger",
+   "code": "UA",
+   "flight": "UA 4291",
+   "city": "DC-Dulles",
+   "gate": "",
+   "sched": "2026-12-30T19:50:00Z",
+   "est": "2026-12-30T19:50:00Z",
+   "cancelled": false
   }
  ],
  "arr": [
-  {
-   "type": "passenger",
-   "code": "B6",
-   "flight": "B6 1586",
-   "city": "Orlando",
-   "gate": "9",
-   "sched": "2026-12-30T04:56:00Z",
-   "est": "2026-12-30T05:41:00Z",
-   "cancelled": false
-  },
   {
    "type": "passenger",
    "code": "B6",
@@ -801,9 +801,9 @@
    "live": true,
    "state": "enroute",
    "arr": "2026-12-30T13:53:00Z",
-   "miles": 271.02,
-   "mph": 70.8,
-   "posAt": "2026-12-30T07:38:09Z"
+   "miles": 261.7,
+   "mph": 12.3,
+   "posAt": "2026-12-30T07:50:09Z"
   },
   {
    "no": "64",
