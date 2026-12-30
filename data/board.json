@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T08:47:11Z",
+ "updated": "2026-12-30T09:00:31Z",
  "source": "buffaloairport.com",
  "dep": [
   {
@@ -863,6 +863,16 @@
    "sched": "2026-12-30T20:35:00Z",
    "est": "2026-12-30T20:35:00Z",
    "cancelled": false
+  },
+  {
+   "type": "passenger",
+   "code": "WN",
+   "flight": "WN 1158",
+   "city": "Tampa",
+   "gate": "16",
+   "sched": "2026-12-30T20:55:00Z",
+   "est": "2026-12-30T20:55:00Z",
+   "cancelled": false
   }
  ],
  "trains": [
@@ -875,9 +885,9 @@
    "live": true,
    "state": "enroute",
    "arr": "2026-12-30T09:45:00Z",
-   "miles": 21.67,
-   "mph": 5.4,
-   "posAt": "2026-12-30T08:53:39Z"
+   "miles": 20.31,
+   "mph": 27.8,
+   "posAt": "2026-12-30T08:59:09Z"
   },
   {
    "no": "284",
@@ -896,9 +906,9 @@
    "live": true,
    "state": "enroute",
    "arr": "2026-12-30T13:53:00Z",
-   "miles": 246.96,
-   "mph": 78.0,
-   "posAt": "2026-12-30T08:56:09Z"
+   "miles": 243.65,
+   "mph": 78.1,
+   "posAt": "2026-12-30T08:59:09Z"
   },
   {
    "no": "64",
@@ -1227,8 +1237,8 @@
  "weather": {
   "temp": 28,
   "desc": "Clear",
-  "at": "2026-12-30T07:55:00Z",
-  "wind": "NW 6 mph",
-  "feels": 22
+  "at": "2026-12-30T08:40:00Z",
+  "wind": "NW 7 mph",
+  "feels": 21
  }
 }
