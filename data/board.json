@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T23:51:38Z",
+ "updated": "2026-12-30T00:05:20Z",
  "source": "buffaloairport.com",
  "dep": [
   {
@@ -311,19 +311,59 @@
    "sched": "2026-12-30T11:30:00Z",
    "est": "2026-12-30T11:30:00Z",
    "cancelled": false
+  },
+  {
+   "type": "passenger",
+   "code": "AA",
+   "flight": "AA 4788",
+   "city": "Boston",
+   "gate": "1",
+   "sched": "2026-12-30T12:00:00Z",
+   "est": "2026-12-30T12:00:00Z",
+   "cancelled": false
+  },
+  {
+   "type": "passenger",
+   "code": "DL",
+   "flight": "DL 5284",
+   "city": "New York-JFK",
+   "gate": "25",
+   "sched": "2026-12-30T12:00:00Z",
+   "est": "2026-12-30T12:00:00Z",
+   "cancelled": false
+  },
+  {
+   "type": "passenger",
+   "code": "B6",
+   "flight": "B6 635",
+   "city": "San Juan",
+   "gate": "8",
+   "sched": "2026-12-30T12:00:00Z",
+   "est": "2026-12-30T12:00:00Z",
+   "cancelled": false
+  },
+  {
+   "type": "passenger",
+   "code": "B6",
+   "flight": "B6 865",
+   "city": "Fort Lauderdale",
+   "gate": "11",
+   "sched": "2026-12-30T12:00:00Z",
+   "est": "2026-12-30T12:00:00Z",
+   "cancelled": false
+  },
+  {
+   "type": "passenger",
+   "code": "AA",
+   "flight": "AA 2405",
+   "city": "Dallas/Ft Worth",
+   "gate": "6",
+   "sched": "2026-12-30T12:03:00Z",
+   "est": "2026-12-30T12:03:00Z",
+   "cancelled": false
   }
  ],
  "arr": [
-  {
-   "type": "passenger",
-   "code": "UA",
-   "flight": "UA 5380",
-   "city": "Chicago-O'Hare",
-   "gate": "12",
-   "sched": "2026-12-29T21:54:00Z",
-   "est": "2026-12-29T22:02:00Z",
-   "cancelled": false
-  },
   {
    "type": "passenger",
    "code": "WN",
@@ -441,7 +481,7 @@
    "city": "New York-JFK",
    "gate": "8",
    "sched": "2026-12-29T23:58:00Z",
-   "est": "2026-12-29T23:51:00Z",
+   "est": "2026-12-29T23:53:00Z",
    "cancelled": false
   },
   {
@@ -481,7 +521,7 @@
    "city": "DC-Reagan",
    "gate": "4",
    "sched": "2026-12-30T00:22:00Z",
-   "est": "2026-12-30T00:15:00Z",
+   "est": "2026-12-30T00:13:00Z",
    "cancelled": false
   },
   {
@@ -511,7 +551,7 @@
    "city": "Chicago-O'Hare",
    "gate": "10",
    "sched": "2026-12-30T01:47:00Z",
-   "est": "2026-12-30T01:48:00Z",
+   "est": "2026-12-30T01:41:00Z",
    "cancelled": false
   },
   {
@@ -561,7 +601,7 @@
    "city": "New York-LGA",
    "gate": "20",
    "sched": "2026-12-30T03:33:00Z",
-   "est": "2026-12-30T03:33:00Z",
+   "est": "2026-12-30T03:08:00Z",
    "cancelled": false
   },
   {
@@ -671,7 +711,7 @@
    "city": "Baltimore",
    "gate": "21",
    "sched": "2026-12-30T04:50:00Z",
-   "est": "2026-12-30T04:51:00Z",
+   "est": "2026-12-30T04:52:00Z",
    "cancelled": false
   },
   {
@@ -725,9 +765,9 @@
    "live": true,
    "state": "enroute",
    "arr": "2026-12-30T02:21:00Z",
-   "miles": 131.53,
-   "mph": 59.0,
-   "posAt": "2026-12-29T23:47:10Z"
+   "miles": 129.77,
+   "mph": 0.0,
+   "posAt": "2026-12-29T23:59:10Z"
   },
   {
    "no": "49",
@@ -1061,26 +1101,26 @@
    }
   ],
   "news": [
+   "U.S. stands by Cuba strikes as world leaders voice criticism at United Nations",
+   "Experts assess fallout and stakes of U.S. strikes on Cuba",
+   "North Korean leader condemns U.S. over Cuba strike and vows to expand nuclear arsenal",
+   "What the U.S. demanded from Cuba before launching military attack",
+   "News Wrap: Russia intensifies attacks on Ukraine ahead of 2nd holiday ceasefire",
    "How to keep your New Year's resolution to get healthy without spending a ton of money",
+   "How deportees from U.S. overpowered guards and escaped plane in Ecuador",
+   "New York doctor accused of giving risky medicines to pregnant women without full consent",
    "An overloaded truck crashes in Nigeria, killing at least 41",
-   "In Havana neighborhood, doors are pocked by shrapnel after U.S. strike",
-   "Beetles, spiders and flies, oh my! Scientists find 2,000 critter species sharing our homes",
-   "Top AI leaders are set to testify before Congress as security fears grow",
-   "Monster storms take aim at California with huge amounts of rain and snow possible",
-   "Surging healthcare costs force schools to hike teachers' premiums and cut positions",
-   "Taiwan pushes back against Trump's suggestions the island is part of China",
-   "For first time in decades, South Korea to end year without a single foreign adoption",
-   "With Cuba strikes, Trump again seeks to dominate the Western Hemisphere"
+   "In Havana neighborhood, doors are pocked by shrapnel after U.S. strike"
   ],
   "alerts": [],
   "newsSource": "PBS NewsHour"
  },
  "sabresScores": [],
  "weather": {
-  "temp": 37,
+  "temp": 36,
   "desc": "Cloudy",
-  "at": "2026-12-29T23:05:00Z",
-  "wind": "N 13 mph",
+  "at": "2026-12-29T23:40:00Z",
+  "wind": "N 9 mph",
   "feels": 29
  }
 }
