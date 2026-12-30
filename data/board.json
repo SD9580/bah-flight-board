@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T10:07:04Z",
+ "updated": "2026-12-30T10:20:25Z",
  "source": "buffaloairport.com",
  "dep": [
   {
@@ -953,6 +953,26 @@
    "sched": "2026-12-30T21:55:00Z",
    "est": "2026-12-30T21:55:00Z",
    "cancelled": false
+  },
+  {
+   "type": "passenger",
+   "code": "DL",
+   "flight": "DL 4642",
+   "city": "Detroit",
+   "gate": "25",
+   "sched": "2026-12-30T22:12:00Z",
+   "est": "2026-12-30T22:12:00Z",
+   "cancelled": false
+  },
+  {
+   "type": "passenger",
+   "code": "DL",
+   "flight": "DL 5113",
+   "city": "New York-LGA",
+   "gate": "23",
+   "sched": "2026-12-30T22:19:00Z",
+   "est": "2026-12-30T22:19:00Z",
+   "cancelled": false
   }
  ],
  "trains": [
@@ -975,9 +995,9 @@
    "live": true,
    "state": "enroute",
    "arr": "2026-12-30T13:53:00Z",
-   "miles": 205.82,
-   "mph": 78.8,
-   "posAt": "2026-12-30T10:05:09Z"
+   "miles": 200.71,
+   "mph": 70.7,
+   "posAt": "2026-12-30T10:17:09Z"
   },
   {
    "no": "64",
