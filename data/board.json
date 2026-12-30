@@ -1,17 +1,7 @@
 {
- "updated": "2026-12-30T14:20:19Z",
+ "updated": "2026-12-30T14:33:38Z",
  "source": "buffaloairport.com",
  "dep": [
-  {
-   "type": "passenger",
-   "code": "AA",
-   "flight": "AA 5294",
-   "city": "Philadelphia",
-   "gate": "2A",
-   "sched": "2026-12-30T12:15:00Z",
-   "est": "2026-12-30T12:28:00Z",
-   "cancelled": false
-  },
   {
    "type": "passenger",
    "code": "WN",
@@ -59,7 +49,7 @@
    "city": "Fort Myers",
    "gate": "18",
    "sched": "2026-12-30T14:20:00Z",
-   "est": "2026-12-30T14:20:00Z",
+   "est": "2026-12-30T14:32:00Z",
    "cancelled": false
   },
   {
@@ -299,7 +289,7 @@
    "city": "Baltimore",
    "gate": "18",
    "sched": "2026-12-30T20:05:00Z",
-   "est": "2026-12-30T20:24:00Z",
+   "est": "2026-12-30T20:25:00Z",
    "cancelled": false
   },
   {
@@ -459,7 +449,7 @@
    "city": "Tampa",
    "gate": "16",
    "sched": "2026-12-30T23:40:00Z",
-   "est": "2026-12-31T00:02:00Z",
+   "est": "2026-12-31T00:15:00Z",
    "cancelled": false
   },
   {
@@ -556,16 +546,6 @@
  "arr": [
   {
    "type": "passenger",
-   "code": "B6",
-   "flight": "B6 492",
-   "city": "Los Angeles",
-   "gate": "7",
-   "sched": "2026-12-30T12:25:00Z",
-   "est": "2026-12-30T12:25:00Z",
-   "cancelled": true
-  },
-  {
-   "type": "passenger",
    "code": "WN",
    "flight": "WN 1316",
    "city": "Baltimore",
@@ -591,7 +571,7 @@
    "city": "Chicago-O'Hare",
    "gate": "10",
    "sched": "2026-12-30T14:43:00Z",
-   "est": "2026-12-30T14:30:00Z",
+   "est": "2026-12-30T14:28:00Z",
    "cancelled": false
   },
   {
@@ -651,7 +631,7 @@
    "city": "Charlotte",
    "gate": "5",
    "sched": "2026-12-30T15:40:00Z",
-   "est": "2026-12-30T15:36:00Z",
+   "est": "2026-12-30T15:33:00Z",
    "cancelled": false
   },
   {
@@ -681,7 +661,7 @@
    "city": "Atlanta",
    "gate": "22",
    "sched": "2026-12-30T16:10:00Z",
-   "est": "2026-12-30T15:54:00Z",
+   "est": "2026-12-30T16:10:00Z",
    "cancelled": false
   },
   {
@@ -701,7 +681,7 @@
    "city": "New York-LGA",
    "gate": "6",
    "sched": "2026-12-30T16:26:00Z",
-   "est": "2026-12-30T15:39:00Z",
+   "est": "2026-12-30T15:32:00Z",
    "cancelled": false
   },
   {
@@ -751,7 +731,7 @@
    "city": "Fort Myers",
    "gate": "18",
    "sched": "2026-12-30T16:55:00Z",
-   "est": "2026-12-30T16:37:00Z",
+   "est": "2026-12-30T16:36:00Z",
    "cancelled": false
   },
   {
@@ -831,7 +811,7 @@
    "city": "Dallas",
    "gate": "18",
    "sched": "2026-12-30T19:25:00Z",
-   "est": "2026-12-30T19:44:00Z",
+   "est": "2026-12-30T19:45:00Z",
    "cancelled": false
   },
   {
@@ -991,7 +971,7 @@
    "city": "Phoenix",
    "gate": "16",
    "sched": "2026-12-30T23:00:00Z",
-   "est": "2026-12-30T23:22:00Z",
+   "est": "2026-12-30T23:35:00Z",
    "cancelled": false
   },
   {
@@ -1097,16 +1077,6 @@
  ],
  "trains": [
   {
-   "no": "48",
-   "name": "Lake Shore Limited",
-   "to": "New York",
-   "sched": "2026-12-30T14:05:00Z",
-   "late": 11,
-   "live": true,
-   "state": "departed",
-   "arr": "2026-12-30T13:48:00Z"
-  },
-  {
    "no": "64",
    "name": "Maple Leaf",
    "to": "New York",
@@ -1115,9 +1085,9 @@
    "live": true,
    "state": "enroute",
    "arr": "2026-12-30T17:36:00Z",
-   "miles": 62.5,
-   "mph": 29.6,
-   "posAt": "2026-12-30T14:15:41Z"
+   "miles": 53.46,
+   "mph": 27.4,
+   "posAt": "2026-12-30T14:30:40Z"
   },
   {
    "no": "63",
@@ -1128,9 +1098,9 @@
    "live": true,
    "state": "enroute",
    "arr": "2026-12-30T20:19:00Z",
-   "miles": 253.51,
-   "mph": 87.3,
-   "posAt": "2026-12-30T14:17:10Z"
+   "miles": 253.75,
+   "mph": 108.4,
+   "posAt": "2026-12-30T14:32:10Z"
   },
   {
    "no": "281",
@@ -1457,6 +1427,7 @@
    }
   ],
   "news": [
+   "Russia and Ukraine begin prisoner swap before brief holiday ceasefire begins",
    "Google says hacker stole Gemini 4 AI code in Christmas intrusion",
    "Pope calls for urgent U.S.-Cuba talks and respect for Cuban sovereignty",
    "U.S. stands by Cuba strikes as world leaders voice criticism at United Nations",
@@ -1465,18 +1436,17 @@
    "What the U.S. demanded from Cuba before launching military attack",
    "News Wrap: Russia intensifies attacks on Ukraine ahead of 2nd holiday ceasefire",
    "How to keep your New Year's resolution to get healthy without spending a ton of money",
-   "How deportees from U.S. overpowered guards and escaped plane in Ecuador",
-   "New York doctor accused of giving risky medicines to pregnant women without full consent"
+   "How deportees from U.S. overpowered guards and escaped plane in Ecuador"
   ],
   "alerts": [],
   "newsSource": "PBS NewsHour"
  },
  "sabresScores": [],
  "weather": {
-  "temp": 27,
+  "temp": 30,
   "desc": "Clear",
-  "at": "2026-12-30T12:55:00Z",
-  "wind": "W 7 mph",
-  "feels": 19
+  "at": "2026-12-30T14:05:00Z",
+  "wind": "NW 7 mph",
+  "feels": 23
  }
 }
