@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T11:27:05Z",
+ "updated": "2026-12-30T11:40:23Z",
  "source": "buffaloairport.com",
  "dep": [
   {
@@ -129,7 +129,7 @@
    "city": "Chicago-O'Hare",
    "gate": "4",
    "sched": "2026-12-30T11:25:00Z",
-   "est": "2026-12-30T11:25:00Z",
+   "est": "2026-12-30T11:32:00Z",
    "cancelled": false
   },
   {
@@ -549,7 +549,7 @@
    "city": "Dallas",
    "gate": "18",
    "sched": "2026-12-30T21:10:00Z",
-   "est": "2026-12-30T21:39:00Z",
+   "est": "2026-12-30T21:47:00Z",
    "cancelled": false
   },
   {
@@ -641,6 +641,26 @@
    "sched": "2026-12-30T23:24:00Z",
    "est": "2026-12-30T23:24:00Z",
    "cancelled": false
+  },
+  {
+   "type": "passenger",
+   "code": "WN",
+   "flight": "WN 988",
+   "city": "Orlando",
+   "gate": "18",
+   "sched": "2026-12-30T23:30:00Z",
+   "est": "2026-12-30T23:30:00Z",
+   "cancelled": false
+  },
+  {
+   "type": "passenger",
+   "code": "WN",
+   "flight": "WN 854",
+   "city": "Tampa",
+   "gate": "16",
+   "sched": "2026-12-30T23:40:00Z",
+   "est": "2026-12-30T23:55:00Z",
+   "cancelled": false
   }
  ],
  "arr": [
@@ -661,7 +681,7 @@
    "city": "Baltimore",
    "gate": "16",
    "sched": "2026-12-30T12:55:00Z",
-   "est": "2026-12-30T12:40:00Z",
+   "est": "2026-12-30T12:44:00Z",
    "cancelled": false
   },
   {
@@ -761,7 +781,7 @@
    "city": "Orlando",
    "gate": "18",
    "sched": "2026-12-30T16:00:00Z",
-   "est": "2026-12-30T15:43:00Z",
+   "est": "2026-12-30T15:39:00Z",
    "cancelled": false
   },
   {
@@ -961,7 +981,7 @@
    "city": "Chicago-Midway",
    "gate": "18",
    "sched": "2026-12-30T20:35:00Z",
-   "est": "2026-12-30T21:04:00Z",
+   "est": "2026-12-30T21:12:00Z",
    "cancelled": false
   },
   {
@@ -1081,7 +1101,7 @@
    "city": "Phoenix",
    "gate": "16",
    "sched": "2026-12-30T23:00:00Z",
-   "est": "2026-12-30T23:12:00Z",
+   "est": "2026-12-30T23:15:00Z",
    "cancelled": false
   },
   {
@@ -1115,9 +1135,9 @@
    "live": true,
    "state": "enroute",
    "arr": "2026-12-30T13:53:00Z",
-   "miles": 146.61,
-   "mph": 77.9,
-   "posAt": "2026-12-30T11:23:09Z"
+   "miles": 128.13,
+   "mph": 29.5,
+   "posAt": "2026-12-30T11:38:09Z"
   },
   {
    "no": "64",
