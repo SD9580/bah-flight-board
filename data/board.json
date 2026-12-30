@@ -1,27 +1,7 @@
 {
- "updated": "2026-12-30T13:27:00Z",
+ "updated": "2026-12-30T13:40:20Z",
  "source": "buffaloairport.com",
  "dep": [
-  {
-   "type": "passenger",
-   "code": "AA",
-   "flight": "AA 4447",
-   "city": "Chicago-O'Hare",
-   "gate": "4",
-   "sched": "2026-12-30T11:25:00Z",
-   "est": "2026-12-30T11:32:00Z",
-   "cancelled": false
-  },
-  {
-   "type": "passenger",
-   "code": "UA",
-   "flight": "UA 4681",
-   "city": "Chicago-O'Hare",
-   "gate": "10",
-   "sched": "2026-12-30T11:30:00Z",
-   "est": "2026-12-30T11:22:00Z",
-   "cancelled": false
-  },
   {
    "type": "passenger",
    "code": "AA",
@@ -349,7 +329,7 @@
    "city": "Orlando",
    "gate": "7",
    "sched": "2026-12-30T18:55:00Z",
-   "est": "2026-12-30T19:31:00Z",
+   "est": "2026-12-30T19:36:00Z",
    "cancelled": false
   },
   {
@@ -681,7 +661,7 @@
    "city": "DC-Dulles",
    "gate": "12",
    "sched": "2026-12-30T14:45:00Z",
-   "est": "2026-12-30T14:29:00Z",
+   "est": "2026-12-30T14:44:00Z",
    "cancelled": false
   },
   {
@@ -751,7 +731,7 @@
    "city": "Orlando",
    "gate": "18",
    "sched": "2026-12-30T16:00:00Z",
-   "est": "2026-12-30T15:47:00Z",
+   "est": "2026-12-30T15:43:00Z",
    "cancelled": false
   },
   {
@@ -761,7 +741,7 @@
    "city": "Atlanta",
    "gate": "22",
    "sched": "2026-12-30T16:10:00Z",
-   "est": "2026-12-30T16:00:00Z",
+   "est": "2026-12-30T15:55:00Z",
    "cancelled": false
   },
   {
@@ -781,7 +761,7 @@
    "city": "New York-LGA",
    "gate": "6",
    "sched": "2026-12-30T16:26:00Z",
-   "est": "2026-12-30T16:26:00Z",
+   "est": "2026-12-30T15:39:00Z",
    "cancelled": false
   },
   {
@@ -811,7 +791,7 @@
    "city": "Baltimore",
    "gate": "16",
    "sched": "2026-12-30T16:40:00Z",
-   "est": "2026-12-30T16:40:00Z",
+   "est": "2026-12-30T16:32:00Z",
    "cancelled": false
   },
   {
@@ -831,7 +811,7 @@
    "city": "Fort Myers",
    "gate": "18",
    "sched": "2026-12-30T16:55:00Z",
-   "est": "2026-12-30T16:43:00Z",
+   "est": "2026-12-30T16:44:00Z",
    "cancelled": false
   },
   {
@@ -861,7 +841,7 @@
    "city": "Orlando",
    "gate": "7",
    "sched": "2026-12-30T18:04:00Z",
-   "est": "2026-12-30T18:46:00Z",
+   "est": "2026-12-30T18:51:00Z",
    "cancelled": false
   },
   {
