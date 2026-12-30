@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T00:05:20Z",
+ "updated": "2026-12-30T00:18:44Z",
  "source": "buffaloairport.com",
  "dep": [
   {
@@ -109,7 +109,7 @@
    "city": "Chicago-Midway",
    "gate": "15",
    "sched": "2026-12-30T00:25:00Z",
-   "est": "2026-12-30T01:08:00Z",
+   "est": "2026-12-30T01:06:00Z",
    "cancelled": false
   },
   {
@@ -361,6 +361,16 @@
    "sched": "2026-12-30T12:03:00Z",
    "est": "2026-12-30T12:03:00Z",
    "cancelled": false
+  },
+  {
+   "type": "passenger",
+   "code": "AA",
+   "flight": "AA 5294",
+   "city": "Philadelphia",
+   "gate": "2A",
+   "sched": "2026-12-30T12:15:00Z",
+   "est": "2026-12-30T12:15:00Z",
+   "cancelled": false
   }
  ],
  "arr": [
@@ -372,16 +382,6 @@
    "gate": "15",
    "sched": "2026-12-29T21:55:00Z",
    "est": "2026-12-29T22:27:00Z",
-   "cancelled": false
-  },
-  {
-   "type": "passenger",
-   "code": "DL",
-   "flight": "DL 4642",
-   "city": "Detroit",
-   "gate": "25",
-   "sched": "2026-12-29T22:12:00Z",
-   "est": "2026-12-29T21:46:00Z",
    "cancelled": false
   },
   {
@@ -471,7 +471,7 @@
    "city": "Baltimore",
    "gate": "15",
    "sched": "2026-12-29T23:50:00Z",
-   "est": "2026-12-30T00:33:00Z",
+   "est": "2026-12-30T00:31:00Z",
    "cancelled": false
   },
   {
@@ -491,7 +491,7 @@
    "city": "DC-Dulles",
    "gate": "12",
    "sched": "2026-12-30T00:05:00Z",
-   "est": "2026-12-30T00:03:00Z",
+   "est": "2026-12-30T00:00:00Z",
    "cancelled": false
   },
   {
@@ -521,7 +521,7 @@
    "city": "DC-Reagan",
    "gate": "4",
    "sched": "2026-12-30T00:22:00Z",
-   "est": "2026-12-30T00:13:00Z",
+   "est": "2026-12-30T00:14:00Z",
    "cancelled": false
   },
   {
@@ -541,7 +541,7 @@
    "city": "Fort Lauderdale",
    "gate": "11",
    "sched": "2026-12-30T01:43:00Z",
-   "est": "2026-12-30T02:09:00Z",
+   "est": "2026-12-30T02:14:00Z",
    "cancelled": false
   },
   {
@@ -551,7 +551,7 @@
    "city": "Chicago-O'Hare",
    "gate": "10",
    "sched": "2026-12-30T01:47:00Z",
-   "est": "2026-12-30T01:41:00Z",
+   "est": "2026-12-30T01:30:00Z",
    "cancelled": false
   },
   {
@@ -571,7 +571,7 @@
    "city": "Boston",
    "gate": "1",
    "sched": "2026-12-30T02:58:00Z",
-   "est": "2026-12-30T02:58:00Z",
+   "est": "2026-12-30T02:25:00Z",
    "cancelled": false
   },
   {
@@ -581,7 +581,7 @@
    "city": "Las Vegas",
    "gate": "18",
    "sched": "2026-12-30T03:00:00Z",
-   "est": "2026-12-30T05:12:00Z",
+   "est": "2026-12-30T05:13:00Z",
    "cancelled": false
   },
   {
@@ -611,7 +611,7 @@
    "city": "Tampa",
    "gate": "15",
    "sched": "2026-12-30T03:35:00Z",
-   "est": "2026-12-30T04:06:00Z",
+   "est": "2026-12-30T03:35:00Z",
    "cancelled": false
   },
   {
@@ -627,9 +627,9 @@
   {
    "type": "passenger",
    "code": "AA",
-   "flight": "AA 2401",
-   "city": "Dallas/Ft Worth",
-   "gate": "6",
+   "flight": "AA 5298",
+   "city": "Philadelphia",
+   "gate": "2A",
    "sched": "2026-12-30T03:47:00Z",
    "est": "2026-12-30T03:47:00Z",
    "cancelled": false
@@ -637,9 +637,9 @@
   {
    "type": "passenger",
    "code": "AA",
-   "flight": "AA 5298",
-   "city": "Philadelphia",
-   "gate": "2A",
+   "flight": "AA 2401",
+   "city": "Dallas/Ft Worth",
+   "gate": "6",
    "sched": "2026-12-30T03:47:00Z",
    "est": "2026-12-30T03:47:00Z",
    "cancelled": false
@@ -701,7 +701,7 @@
    "city": "Miami",
    "gate": "3",
    "sched": "2026-12-30T04:49:00Z",
-   "est": "2026-12-30T04:49:00Z",
+   "est": "2026-12-30T04:28:00Z",
    "cancelled": false
   },
   {
@@ -741,7 +741,7 @@
    "city": "Orlando",
    "gate": "9",
    "sched": "2026-12-30T04:56:00Z",
-   "est": "2026-12-30T04:56:00Z",
+   "est": "2026-12-30T04:42:00Z",
    "cancelled": false
   },
   {
@@ -765,9 +765,9 @@
    "live": true,
    "state": "enroute",
    "arr": "2026-12-30T02:21:00Z",
-   "miles": 129.77,
-   "mph": 0.0,
-   "posAt": "2026-12-29T23:59:10Z"
+   "miles": 116.47,
+   "mph": 78.7,
+   "posAt": "2026-12-30T00:14:11Z"
   },
   {
    "no": "49",
@@ -778,9 +778,9 @@
    "live": true,
    "state": "enroute",
    "arr": "2026-12-30T05:29:00Z",
-   "miles": 253.42,
-   "mph": 22.1,
-   "posAt": "2026-12-29T23:07:40Z"
+   "miles": 251.91,
+   "mph": 40.3,
+   "posAt": "2026-12-30T00:14:10Z"
   },
   {
    "no": "280",
@@ -1109,8 +1109,8 @@
    "How to keep your New Year's resolution to get healthy without spending a ton of money",
    "How deportees from U.S. overpowered guards and escaped plane in Ecuador",
    "New York doctor accused of giving risky medicines to pregnant women without full consent",
-   "An overloaded truck crashes in Nigeria, killing at least 41",
-   "In Havana neighborhood, doors are pocked by shrapnel after U.S. strike"
+   "Inside the community where adults with autism live independently",
+   "Hannah Lillith Assadi on exploring Palestinian displacement and exile in 'Paradiso 17'"
   ],
   "alerts": [],
   "newsSource": "PBS NewsHour"
