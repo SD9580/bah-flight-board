@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T23:40:28Z",
+ "updated": "2026-12-30T23:53:50Z",
  "source": "buffaloairport.com",
  "dep": [
   {
@@ -10,16 +10,6 @@
    "gate": "5",
    "sched": "2026-12-30T20:27:00Z",
    "est": "2026-12-30T22:11:00Z",
-   "cancelled": false
-  },
-  {
-   "type": "passenger",
-   "code": "UA",
-   "flight": "UA 4418",
-   "city": "Newark",
-   "gate": "10",
-   "sched": "2026-12-30T21:47:00Z",
-   "est": "2026-12-30T21:41:00Z",
    "cancelled": false
   },
   {
@@ -69,7 +59,7 @@
    "city": "New York-LGA",
    "gate": "25",
    "sched": "2026-12-30T22:59:00Z",
-   "est": "2026-12-30T23:33:00Z",
+   "est": "2026-12-30T23:42:00Z",
    "cancelled": false
   },
   {
@@ -139,7 +129,7 @@
    "city": "Chicago-Midway",
    "gate": "18",
    "sched": "2026-12-31T00:25:00Z",
-   "est": "2026-12-31T01:01:00Z",
+   "est": "2026-12-31T01:04:00Z",
    "cancelled": false
   },
   {
@@ -391,7 +381,7 @@
    "city": "Phoenix",
    "gate": "16",
    "sched": "2026-12-30T23:00:00Z",
-   "est": "2026-12-30T23:45:00Z",
+   "est": "2026-12-30T23:44:00Z",
    "cancelled": false
   },
   {
@@ -411,7 +401,7 @@
    "city": "Charlotte",
    "gate": "5",
    "sched": "2026-12-30T23:50:00Z",
-   "est": "2026-12-31T00:09:00Z",
+   "est": "2026-12-31T00:07:00Z",
    "cancelled": false
   },
   {
@@ -421,7 +411,7 @@
    "city": "Baltimore",
    "gate": "18",
    "sched": "2026-12-30T23:50:00Z",
-   "est": "2026-12-31T00:26:00Z",
+   "est": "2026-12-31T00:29:00Z",
    "cancelled": false
   },
   {
@@ -471,7 +461,7 @@
    "city": "DC-Reagan",
    "gate": "4",
    "sched": "2026-12-31T00:22:00Z",
-   "est": "2026-12-31T00:30:00Z",
+   "est": "2026-12-31T00:33:00Z",
    "cancelled": false
   },
   {
@@ -501,7 +491,7 @@
    "city": "Chicago-Midway",
    "gate": "16",
    "sched": "2026-12-31T02:35:00Z",
-   "est": "2026-12-31T03:14:00Z",
+   "est": "2026-12-31T03:18:00Z",
    "cancelled": false
   },
   {
@@ -511,7 +501,7 @@
    "city": "San Juan",
    "gate": "9",
    "sched": "2026-12-31T02:47:00Z",
-   "est": "2026-12-31T04:03:00Z",
+   "est": "2026-12-31T04:05:00Z",
    "cancelled": false
   },
   {
@@ -661,7 +651,7 @@
    "city": "Baltimore",
    "gate": "18",
    "sched": "2026-12-31T04:50:00Z",
-   "est": "2026-12-31T04:50:00Z",
+   "est": "2026-12-31T05:01:00Z",
    "cancelled": false
   },
   {
@@ -681,7 +671,7 @@
    "city": "Orlando",
    "gate": "19",
    "sched": "2026-12-31T04:55:00Z",
-   "est": "2026-12-31T06:20:00Z",
+   "est": "2026-12-31T06:24:00Z",
    "cancelled": false
   },
   {
@@ -707,27 +697,17 @@
  ],
  "trains": [
   {
-   "no": "281",
-   "name": "Empire Service",
-   "to": "Niagara Falls",
-   "sched": "2026-12-30T23:34:00Z",
-   "late": 0,
-   "live": true,
-   "state": "station",
-   "arr": "2026-12-30T23:21:00Z"
-  },
-  {
    "no": "283",
    "name": "Empire Service",
    "to": "Niagara Falls",
    "sched": "2026-12-31T02:21:00Z",
-   "late": 2,
+   "late": 21,
    "live": true,
    "state": "enroute",
-   "arr": "2026-12-31T02:21:00Z",
-   "miles": 169.88,
-   "mph": 11.9,
-   "posAt": "2026-12-30T23:38:11Z"
+   "arr": "2026-12-31T02:40:00Z",
+   "miles": 165.5,
+   "mph": 29.2,
+   "posAt": "2026-12-30T23:50:11Z"
   },
   {
    "no": "49",
@@ -1061,16 +1041,16 @@
    }
   ],
   "news": [
+   "Inside Cuba, reporter describes reaction to U.S. strikes",
+   "News Wrap: Ukraine and Russia swap prisoners ahead of 2nd holiday ceasefire",
+   "Ant\u00f3nio Guterres reflects on decade leading UN and global challenges that remain",
    "Squinting into 2027 through the frames of those New Year's Eve glasses",
    "Snap settles with dozens of states as social media faces growing pushback from parents and lawmakers",
    "Blizzard conditions and flooding hit California while southern areas prepare for heavy rain",
    "Democrats' promises to get tough on data centers face a big test in booming Texas",
    "Social media ban for children under 15 goes into effect in Greece on New Year's Day",
    "South Asians to take elected offices across the U.S. in the new year, a first in some states",
-   "Massachusetts voters said they want more government transparency. Lawmakers say not for them.",
-   "Cuba detains and harasses dissenters after U.S. strike, rights groups say, fueling fear of a crackdown",
-   "UN enters 2027 in uncharted waters with a caretaker chief and deeply divided major powers",
-   "As Democrats vow to investigate Trump, here's what Congress can and can't do"
+   "Massachusetts voters said they want more government transparency. Lawmakers say not for them."
   ],
   "alerts": [],
   "newsSource": "PBS NewsHour"
