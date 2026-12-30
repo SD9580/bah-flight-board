@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T05:53:11Z",
+ "updated": "2026-12-30T06:06:36Z",
  "source": "buffaloairport.com",
  "dep": [
   {
@@ -456,16 +456,6 @@
   },
   {
    "type": "passenger",
-   "code": "WN",
-   "flight": "WN 4229",
-   "city": "Tampa",
-   "gate": "15",
-   "sched": "2026-12-30T03:35:00Z",
-   "est": "2026-12-30T04:06:00Z",
-   "cancelled": false
-  },
-  {
-   "type": "passenger",
    "code": "AA",
    "flight": "AA 2429",
    "city": "Charlotte",
@@ -581,7 +571,7 @@
    "city": "Los Angeles",
    "gate": "7",
    "sched": "2026-12-30T12:25:00Z",
-   "est": "2026-12-30T13:25:00Z",
+   "est": "2026-12-30T13:46:00Z",
    "cancelled": false
   },
   {
@@ -783,19 +773,29 @@
    "sched": "2026-12-30T17:00:00Z",
    "est": "2026-12-30T17:00:00Z",
    "cancelled": false
+  },
+  {
+   "type": "passenger",
+   "code": "UA",
+   "flight": "UA 6047",
+   "city": "Chicago-O'Hare",
+   "gate": "",
+   "sched": "2026-12-30T18:03:00Z",
+   "est": "2026-12-30T18:03:00Z",
+   "cancelled": false
+  },
+  {
+   "type": "passenger",
+   "code": "B6",
+   "flight": "B6 1086",
+   "city": "Orlando",
+   "gate": "7",
+   "sched": "2026-12-30T18:04:00Z",
+   "est": "2026-12-30T18:04:00Z",
+   "cancelled": false
   }
  ],
  "trains": [
-  {
-   "no": "49",
-   "name": "Lake Shore Limited",
-   "to": "Chicago",
-   "sched": "2026-12-30T05:39:00Z",
-   "late": 0,
-   "live": true,
-   "state": "departed",
-   "arr": "2026-12-30T05:18:00Z"
-  },
   {
    "no": "280",
    "name": "Empire Service",
@@ -821,9 +821,9 @@
    "live": true,
    "state": "enroute",
    "arr": "2026-12-30T13:53:00Z",
-   "miles": 375.65,
-   "mph": 0.0,
-   "posAt": "2026-12-30T05:50:09Z"
+   "miles": 367.39,
+   "mph": 77.7,
+   "posAt": "2026-12-30T06:02:09Z"
   },
   {
    "no": "64",
