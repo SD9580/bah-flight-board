@@ -1,17 +1,7 @@
 {
- "updated": "2026-12-30T15:00:19Z",
+ "updated": "2026-12-30T15:13:39Z",
  "source": "buffaloairport.com",
  "dep": [
-  {
-   "type": "passenger",
-   "code": "WN",
-   "flight": "WN 827",
-   "city": "Baltimore",
-   "gate": "18",
-   "sched": "2026-12-30T13:10:00Z",
-   "est": "2026-12-30T13:02:00Z",
-   "cancelled": false
-  },
   {
    "type": "passenger",
    "code": "UA",
@@ -49,7 +39,7 @@
    "city": "Fort Myers",
    "gate": "18",
    "sched": "2026-12-30T14:20:00Z",
-   "est": "2026-12-30T15:03:00Z",
+   "est": "2026-12-30T15:08:00Z",
    "cancelled": false
   },
   {
@@ -339,7 +329,7 @@
    "city": "Dallas",
    "gate": "18",
    "sched": "2026-12-30T21:10:00Z",
-   "est": "2026-12-30T21:29:00Z",
+   "est": "2026-12-30T21:38:00Z",
    "cancelled": false
   },
   {
@@ -479,7 +469,7 @@
    "city": "Chicago-Midway",
    "gate": "15",
    "sched": "2026-12-31T00:25:00Z",
-   "est": "2026-12-31T00:50:00Z",
+   "est": "2026-12-31T00:39:00Z",
    "cancelled": false
   },
   {
@@ -611,7 +601,7 @@
    "city": "Chicago-O'Hare",
    "gate": "6",
    "sched": "2026-12-30T15:17:00Z",
-   "est": "2026-12-30T15:09:00Z",
+   "est": "2026-12-30T15:10:00Z",
    "cancelled": false
   },
   {
@@ -631,7 +621,7 @@
    "city": "Philadelphia",
    "gate": "4",
    "sched": "2026-12-30T15:56:00Z",
-   "est": "2026-12-30T15:33:00Z",
+   "est": "2026-12-30T15:35:00Z",
    "cancelled": false
   },
   {
@@ -641,7 +631,7 @@
    "city": "Orlando",
    "gate": "18",
    "sched": "2026-12-30T16:00:00Z",
-   "est": "2026-12-30T15:46:00Z",
+   "est": "2026-12-30T15:52:00Z",
    "cancelled": false
   },
   {
@@ -661,7 +651,7 @@
    "city": "Boston",
    "gate": "8",
    "sched": "2026-12-30T16:25:00Z",
-   "est": "2026-12-30T16:12:00Z",
+   "est": "2026-12-30T16:22:00Z",
    "cancelled": false
   },
   {
@@ -671,7 +661,7 @@
    "city": "New York-LGA",
    "gate": "6",
    "sched": "2026-12-30T16:26:00Z",
-   "est": "2026-12-30T15:46:00Z",
+   "est": "2026-12-30T15:44:00Z",
    "cancelled": false
   },
   {
@@ -731,7 +721,7 @@
    "city": "Boston",
    "gate": "5",
    "sched": "2026-12-30T17:00:00Z",
-   "est": "2026-12-30T17:06:00Z",
+   "est": "2026-12-30T17:11:00Z",
    "cancelled": false
   },
   {
@@ -741,7 +731,7 @@
    "city": "Chicago-O'Hare",
    "gate": "10",
    "sched": "2026-12-30T18:03:00Z",
-   "est": "2026-12-30T18:03:00Z",
+   "est": "2026-12-30T18:01:00Z",
    "cancelled": false
   },
   {
@@ -841,7 +831,7 @@
    "city": "Chicago-Midway",
    "gate": "18",
    "sched": "2026-12-30T20:35:00Z",
-   "est": "2026-12-30T20:54:00Z",
+   "est": "2026-12-30T21:03:00Z",
    "cancelled": false
   },
   {
@@ -991,7 +981,7 @@
    "city": "Baltimore",
    "gate": "15",
    "sched": "2026-12-30T23:50:00Z",
-   "est": "2026-12-31T00:15:00Z",
+   "est": "2026-12-31T00:04:00Z",
    "cancelled": false
   },
   {
@@ -1103,6 +1093,16 @@
    "sched": "2026-12-31T03:00:00Z",
    "est": "2026-12-31T03:00:00Z",
    "cancelled": false
+  },
+  {
+   "type": "passenger",
+   "code": "AA",
+   "flight": "AA 4772",
+   "city": "New York-LGA",
+   "gate": "2",
+   "sched": "2026-12-31T03:07:00Z",
+   "est": "2026-12-31T03:07:00Z",
+   "cancelled": false
   }
  ],
  "trains": [
@@ -1115,9 +1115,9 @@
    "live": true,
    "state": "enroute",
    "arr": "2026-12-30T17:36:00Z",
-   "miles": 34.01,
-   "mph": 58.0,
-   "posAt": "2026-12-30T14:55:41Z"
+   "miles": 27.42,
+   "mph": 60.5,
+   "posAt": "2026-12-30T15:10:40Z"
   },
   {
    "no": "63",
@@ -1130,7 +1130,7 @@
    "arr": "2026-12-30T20:19:00Z",
    "miles": 253.46,
    "mph": 0.0,
-   "posAt": "2026-12-30T14:56:14Z"
+   "posAt": "2026-12-30T15:11:09Z"
   },
   {
    "no": "281",
@@ -1457,16 +1457,16 @@
    }
   ],
   "news": [
+   "Elizabeth Holmes' new court fight rests on 'repackaged' failed arguments, prosecutor says",
    "Pentagon says China has advanced its military capabilities as concerns grow over Taiwan",
-   "Russia and Ukraine begin prisoner swap before brief holiday ceasefire begins",
+   "Russia and Ukraine swap more prisoners before brief holiday ceasefire begins",
    "Google says hacker stole Gemini 4 AI code in Christmas intrusion",
    "Pope calls for urgent U.S.-Cuba talks and respect for Cuban sovereignty",
    "U.S. stands by Cuba strikes as world leaders voice criticism at United Nations",
    "Experts assess fallout and stakes of U.S. strikes on Cuba",
    "North Korean leader condemns U.S. over Cuba strike and vows to expand nuclear arsenal",
    "What the U.S. demanded from Cuba before launching military attack",
-   "News Wrap: Russia intensifies attacks on Ukraine ahead of 2nd holiday ceasefire",
-   "How to keep your New Year's resolution to get healthy without spending a ton of money"
+   "News Wrap: Russia intensifies attacks on Ukraine ahead of 2nd holiday ceasefire"
   ],
   "alerts": [],
   "newsSource": "PBS NewsHour"
@@ -1474,9 +1474,9 @@
  "sabresScores": [],
  "weather": {
   "temp": 32,
-  "desc": "Clear",
-  "at": "2026-12-30T14:30:00Z",
-  "wind": "NW 8 mph",
-  "feels": 25
+  "desc": "",
+  "at": "2026-12-30T14:50:00Z",
+  "wind": "NW 10 mph",
+  "feels": 24
  }
 }
