@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T09:13:48Z",
+ "updated": "2026-12-30T09:27:06Z",
  "source": "buffaloairport.com",
  "dep": [
   {
@@ -561,7 +561,7 @@
    "city": "Los Angeles",
    "gate": "7",
    "sched": "2026-12-30T12:25:00Z",
-   "est": "2026-12-30T14:11:00Z",
+   "est": "2026-12-30T15:41:00Z",
    "cancelled": false
   },
   {
@@ -1289,8 +1289,8 @@
  "weather": {
   "temp": 28,
   "desc": "Clear",
-  "at": "2026-12-30T08:40:00Z",
-  "wind": "NW 7 mph",
-  "feels": 21
+  "at": "2026-12-30T09:05:00Z",
+  "wind": "NW 6 mph",
+  "feels": 22
  }
 }
