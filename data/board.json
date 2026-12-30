@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T16:33:35Z",
+ "updated": "2026-12-30T16:46:56Z",
  "source": "buffaloairport.com",
  "dep": [
   {
@@ -89,7 +89,7 @@
    "city": "Charlotte",
    "gate": "5",
    "sched": "2026-12-30T16:25:00Z",
-   "est": "2026-12-30T16:25:00Z",
+   "est": "2026-12-30T16:42:00Z",
    "cancelled": false
   },
   {
@@ -139,7 +139,7 @@
    "city": "New York-JFK",
    "gate": "8",
    "sched": "2026-12-30T17:15:00Z",
-   "est": "2026-12-30T17:27:00Z",
+   "est": "2026-12-30T17:29:00Z",
    "cancelled": false
   },
   {
@@ -269,7 +269,7 @@
    "city": "Charlotte",
    "gate": "5",
    "sched": "2026-12-30T20:27:00Z",
-   "est": "2026-12-30T20:52:00Z",
+   "est": "2026-12-30T21:52:00Z",
    "cancelled": false
   },
   {
@@ -409,7 +409,7 @@
    "city": "Tampa",
    "gate": "16",
    "sched": "2026-12-30T23:40:00Z",
-   "est": "2026-12-31T00:08:00Z",
+   "est": "2026-12-31T00:09:00Z",
    "cancelled": false
   },
   {
@@ -439,7 +439,7 @@
    "city": "Chicago-Midway",
    "gate": "15",
    "sched": "2026-12-31T00:25:00Z",
-   "est": "2026-12-31T00:58:00Z",
+   "est": "2026-12-31T00:54:00Z",
    "cancelled": false
   },
   {
@@ -504,16 +504,6 @@
   }
  ],
  "arr": [
-  {
-   "type": "passenger",
-   "code": "UA",
-   "flight": "UA 4633",
-   "city": "Chicago-O'Hare",
-   "gate": "10",
-   "sched": "2026-12-30T14:43:00Z",
-   "est": "2026-12-30T14:28:00Z",
-   "cancelled": false
-  },
   {
    "type": "passenger",
    "code": "UA",
@@ -641,7 +631,7 @@
    "city": "New York-LGA",
    "gate": "23",
    "sched": "2026-12-30T16:33:00Z",
-   "est": "2026-12-30T16:38:00Z",
+   "est": "2026-12-30T16:40:00Z",
    "cancelled": false
   },
   {
@@ -661,7 +651,7 @@
    "city": "DC-Reagan",
    "gate": "4",
    "sched": "2026-12-30T16:42:00Z",
-   "est": "2026-12-30T16:41:00Z",
+   "est": "2026-12-30T16:40:00Z",
    "cancelled": false
   },
   {
@@ -691,7 +681,7 @@
    "city": "Chicago-O'Hare",
    "gate": "10",
    "sched": "2026-12-30T18:03:00Z",
-   "est": "2026-12-30T17:35:00Z",
+   "est": "2026-12-30T17:45:00Z",
    "cancelled": false
   },
   {
@@ -761,7 +751,7 @@
    "city": "Charlotte",
    "gate": "5",
    "sched": "2026-12-30T19:57:00Z",
-   "est": "2026-12-30T20:22:00Z",
+   "est": "2026-12-30T21:22:00Z",
    "cancelled": false
   },
   {
@@ -841,7 +831,7 @@
    "city": "Orlando",
    "gate": "15",
    "sched": "2026-12-30T21:55:00Z",
-   "est": "2026-12-30T21:57:00Z",
+   "est": "2026-12-30T21:59:00Z",
    "cancelled": false
   },
   {
@@ -911,7 +901,7 @@
    "city": "Phoenix",
    "gate": "16",
    "sched": "2026-12-30T23:00:00Z",
-   "est": "2026-12-30T23:28:00Z",
+   "est": "2026-12-30T23:29:00Z",
    "cancelled": false
   },
   {
@@ -941,7 +931,7 @@
    "city": "Baltimore",
    "gate": "15",
    "sched": "2026-12-30T23:50:00Z",
-   "est": "2026-12-31T00:23:00Z",
+   "est": "2026-12-31T00:19:00Z",
    "cancelled": false
   },
   {
@@ -1143,6 +1133,16 @@
    "sched": "2026-12-31T04:10:00Z",
    "est": "2026-12-31T04:10:00Z",
    "cancelled": false
+  },
+  {
+   "type": "passenger",
+   "code": "AA",
+   "flight": "AA 4408",
+   "city": "Chicago-O'Hare",
+   "gate": "4",
+   "sched": "2026-12-31T04:42:00Z",
+   "est": "2026-12-31T04:42:00Z",
+   "cancelled": false
   }
  ],
  "trains": [
@@ -1157,7 +1157,7 @@
    "arr": "2026-12-30T17:36:00Z",
    "miles": 21.72,
    "mph": 0.0,
-   "posAt": "2026-12-30T16:29:10Z"
+   "posAt": "2026-12-30T16:44:10Z"
   },
   {
    "no": "63",
@@ -1168,9 +1168,9 @@
    "live": true,
    "state": "enroute",
    "arr": "2026-12-30T20:19:00Z",
-   "miles": 210.79,
-   "mph": 62.7,
-   "posAt": "2026-12-30T16:29:09Z"
+   "miles": 197.85,
+   "mph": 65.3,
+   "posAt": "2026-12-30T16:44:10Z"
   },
   {
    "no": "281",
@@ -1181,9 +1181,9 @@
    "live": true,
    "state": "enroute",
    "arr": "2026-12-30T23:34:00Z",
-   "miles": 264.95,
-   "mph": 56.1,
-   "posAt": "2026-12-30T16:29:10Z"
+   "miles": 259.19,
+   "mph": 78.4,
+   "posAt": "2026-12-30T16:44:10Z"
   },
   {
    "no": "283",
@@ -1500,6 +1500,7 @@
    }
   ],
   "news": [
+   "Meta AI chief apologizes for using a slur at private event",
    "Trump signs bill designating Oklahoma's 1921 Tulsa Race Massacre site a national monument",
    "At Miami's Our Lady of Charity shrine, cheers for U.S. strikes mix with fears for relatives in Cuba",
    "Elizabeth Holmes' new court fight rests on 'repackaged' failed arguments, prosecutor says",
@@ -1508,8 +1509,7 @@
    "Google says hacker stole Gemini 4 AI code in Christmas intrusion",
    "Pope calls for urgent U.S.-Cuba talks and respect for Cuban sovereignty",
    "U.S. stands by Cuba strikes as world leaders voice criticism at United Nations",
-   "Experts assess fallout and stakes of U.S. strikes on Cuba",
-   "North Korean leader condemns U.S. over Cuba strike and vows to expand nuclear arsenal"
+   "Experts assess fallout and stakes of U.S. strikes on Cuba"
   ],
   "alerts": [],
   "newsSource": "PBS NewsHour"
@@ -1528,8 +1528,8 @@
  "weather": {
   "temp": 36,
   "desc": "Clear",
-  "at": "2026-12-30T16:15:00Z",
-  "wind": "NW 10 mph",
-  "feels": 28
+  "at": "2026-12-30T16:20:00Z",
+  "wind": "NW 13 mph",
+  "feels": 27
  }
 }
