@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T23:27:09Z",
+ "updated": "2026-12-30T23:40:28Z",
  "source": "buffaloairport.com",
  "dep": [
   {
@@ -10,16 +10,6 @@
    "gate": "5",
    "sched": "2026-12-30T20:27:00Z",
    "est": "2026-12-30T22:11:00Z",
-   "cancelled": false
-  },
-  {
-   "type": "passenger",
-   "code": "WN",
-   "flight": "WN 1973",
-   "city": "Nashville",
-   "gate": "16",
-   "sched": "2026-12-30T21:30:00Z",
-   "est": "2026-12-30T21:35:00Z",
    "cancelled": false
   },
   {
@@ -109,7 +99,7 @@
    "city": "Orlando",
    "gate": "18",
    "sched": "2026-12-30T23:30:00Z",
-   "est": "2026-12-31T00:17:00Z",
+   "est": "2026-12-31T00:19:00Z",
    "cancelled": false
   },
   {
@@ -129,7 +119,7 @@
    "city": "Philadelphia",
    "gate": "4",
    "sched": "2026-12-30T23:44:00Z",
-   "est": "2026-12-30T23:44:00Z",
+   "est": "2026-12-30T23:33:00Z",
    "cancelled": false
   },
   {
@@ -149,7 +139,7 @@
    "city": "Chicago-Midway",
    "gate": "18",
    "sched": "2026-12-31T00:25:00Z",
-   "est": "2026-12-31T01:06:00Z",
+   "est": "2026-12-31T01:01:00Z",
    "cancelled": false
   },
   {
@@ -199,7 +189,7 @@
    "city": "New York-JFK",
    "gate": "8",
    "sched": "2026-12-31T01:00:00Z",
-   "est": "2026-12-31T01:01:00Z",
+   "est": "2026-12-31T01:12:00Z",
    "cancelled": false
   },
   {
@@ -257,7 +247,7 @@
    "code": "B6",
    "flight": "B6 85",
    "city": "Orlando",
-   "gate": "",
+   "gate": "11",
    "sched": "2026-12-31T11:00:00Z",
    "est": "2026-12-31T11:00:00Z",
    "cancelled": false
@@ -301,19 +291,19 @@
    "sched": "2026-12-31T11:25:00Z",
    "est": "2026-12-31T11:25:00Z",
    "cancelled": false
+  },
+  {
+   "type": "passenger",
+   "code": "UA",
+   "flight": "UA 4681",
+   "city": "Chicago-O'Hare",
+   "gate": "10",
+   "sched": "2026-12-31T11:30:00Z",
+   "est": "2026-12-31T11:30:00Z",
+   "cancelled": false
   }
  ],
  "arr": [
-  {
-   "type": "passenger",
-   "code": "AA",
-   "flight": "AA 3962",
-   "city": "Charlotte",
-   "gate": "5",
-   "sched": "2026-12-30T19:57:00Z",
-   "est": "2026-12-30T21:33:00Z",
-   "cancelled": false
-  },
   {
    "type": "passenger",
    "code": "UA",
@@ -381,7 +371,7 @@
    "city": "Denver",
    "gate": "18",
    "sched": "2026-12-30T22:45:00Z",
-   "est": "2026-12-30T23:37:00Z",
+   "est": "2026-12-30T23:36:00Z",
    "cancelled": false
   },
   {
@@ -431,7 +421,7 @@
    "city": "Baltimore",
    "gate": "18",
    "sched": "2026-12-30T23:50:00Z",
-   "est": "2026-12-31T00:31:00Z",
+   "est": "2026-12-31T00:26:00Z",
    "cancelled": false
   },
   {
@@ -441,7 +431,7 @@
    "city": "New York-JFK",
    "gate": "8",
    "sched": "2026-12-30T23:58:00Z",
-   "est": "2026-12-31T00:25:00Z",
+   "est": "2026-12-31T00:27:00Z",
    "cancelled": false
   },
   {
@@ -461,7 +451,7 @@
    "city": "Chicago-O'Hare",
    "gate": "6",
    "sched": "2026-12-31T00:12:00Z",
-   "est": "2026-12-31T00:37:00Z",
+   "est": "2026-12-31T00:39:00Z",
    "cancelled": false
   },
   {
@@ -481,7 +471,7 @@
    "city": "DC-Reagan",
    "gate": "4",
    "sched": "2026-12-31T00:22:00Z",
-   "est": "2026-12-31T00:39:00Z",
+   "est": "2026-12-31T00:30:00Z",
    "cancelled": false
   },
   {
@@ -491,7 +481,7 @@
    "city": "Fort Lauderdale",
    "gate": "8",
    "sched": "2026-12-31T01:43:00Z",
-   "est": "2026-12-31T01:50:00Z",
+   "est": "2026-12-31T01:55:00Z",
    "cancelled": false
   },
   {
@@ -519,7 +509,7 @@
    "code": "B6",
    "flight": "B6 634",
    "city": "San Juan",
-   "gate": "",
+   "gate": "9",
    "sched": "2026-12-31T02:47:00Z",
    "est": "2026-12-31T04:03:00Z",
    "cancelled": false
@@ -571,7 +561,7 @@
    "city": "Tampa",
    "gate": "21",
    "sched": "2026-12-31T03:35:00Z",
-   "est": "2026-12-31T03:37:00Z",
+   "est": "2026-12-31T03:33:00Z",
    "cancelled": false
   },
   {
@@ -649,7 +639,7 @@
    "code": "B6",
    "flight": "B6 1602",
    "city": "New York-JFK",
-   "gate": "11",
+   "gate": "7",
    "sched": "2026-12-31T04:47:00Z",
    "est": "2026-12-31T06:17:00Z",
    "cancelled": false
@@ -699,7 +689,7 @@
    "code": "B6",
    "flight": "B6 1586",
    "city": "Orlando",
-   "gate": "",
+   "gate": "11",
    "sched": "2026-12-31T04:56:00Z",
    "est": "2026-12-31T04:56:00Z",
    "cancelled": false
@@ -1099,8 +1089,8 @@
  "weather": {
   "temp": 34,
   "desc": "Clear",
-  "at": "2026-12-30T23:00:00Z",
-  "wind": "SW 5 mph",
-  "feels": 30
+  "at": "2026-12-30T23:10:00Z",
+  "wind": "SW 6 mph",
+  "feels": 29
  }
 }
