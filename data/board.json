@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T03:25:56Z",
+ "updated": "2026-12-30T03:39:26Z",
  "source": "buffaloairport.com",
  "dep": [
   {
@@ -351,7 +351,7 @@
    "city": "Las Vegas",
    "gate": "18",
    "sched": "2026-12-30T03:00:00Z",
-   "est": "2026-12-30T05:23:00Z",
+   "est": "2026-12-30T05:20:00Z",
    "cancelled": false
   },
   {
@@ -401,7 +401,7 @@
    "city": "Dallas/Ft Worth",
    "gate": "6",
    "sched": "2026-12-30T03:47:00Z",
-   "est": "2026-12-30T03:42:00Z",
+   "est": "2026-12-30T03:44:00Z",
    "cancelled": false
   },
   {
@@ -411,7 +411,7 @@
    "city": "Philadelphia",
    "gate": "2A",
    "sched": "2026-12-30T03:47:00Z",
-   "est": "2026-12-30T03:24:00Z",
+   "est": "2026-12-30T03:27:00Z",
    "cancelled": false
   },
   {
@@ -431,7 +431,7 @@
    "city": "Newark",
    "gate": "14",
    "sched": "2026-12-30T04:09:00Z",
-   "est": "2026-12-30T05:09:00Z",
+   "est": "2026-12-30T05:16:00Z",
    "cancelled": false
   },
   {
@@ -451,7 +451,7 @@
    "city": "Chicago-O'Hare",
    "gate": "4",
    "sched": "2026-12-30T04:42:00Z",
-   "est": "2026-12-30T04:12:00Z",
+   "est": "2026-12-30T04:11:00Z",
    "cancelled": false
   },
   {
@@ -491,7 +491,7 @@
    "city": "Atlanta",
    "gate": "22",
    "sched": "2026-12-30T04:55:00Z",
-   "est": "2026-12-30T05:18:00Z",
+   "est": "2026-12-30T05:16:00Z",
    "cancelled": false
   },
   {
@@ -511,7 +511,7 @@
    "city": "Orlando",
    "gate": "9",
    "sched": "2026-12-30T04:56:00Z",
-   "est": "2026-12-30T05:40:00Z",
+   "est": "2026-12-30T05:47:00Z",
    "cancelled": false
   },
   {
@@ -521,7 +521,7 @@
    "city": "Detroit",
    "gate": "23",
    "sched": "2026-12-30T05:01:00Z",
-   "est": "2026-12-30T04:55:00Z",
+   "est": "2026-12-30T04:48:00Z",
    "cancelled": false
   },
   {
@@ -625,9 +625,9 @@
    "live": true,
    "state": "enroute",
    "arr": "2026-12-30T05:29:00Z",
-   "miles": 111.05,
-   "mph": 77.6,
-   "posAt": "2026-12-30T03:23:10Z"
+   "miles": 99.42,
+   "mph": 78.8,
+   "posAt": "2026-12-30T03:35:10Z"
   },
   {
    "no": "280",
@@ -653,7 +653,10 @@
    "late": 0,
    "live": true,
    "state": "enroute",
-   "arr": "2026-12-30T13:53:00Z"
+   "arr": "2026-12-30T13:53:00Z",
+   "miles": 460.06,
+   "mph": 0.7,
+   "posAt": "2026-12-30T03:31:11Z"
   },
   {
    "no": "64",
