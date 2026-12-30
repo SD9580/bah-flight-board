@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T04:59:42Z",
+ "updated": "2026-12-30T05:13:00Z",
  "source": "buffaloairport.com",
  "dep": [
   {
@@ -361,6 +361,16 @@
    "sched": "2026-12-30T16:56:00Z",
    "est": "2026-12-30T16:56:00Z",
    "cancelled": false
+  },
+  {
+   "type": "passenger",
+   "code": "DL",
+   "flight": "DL 4636",
+   "city": "Detroit",
+   "gate": "25",
+   "sched": "2026-12-30T17:07:00Z",
+   "est": "2026-12-30T17:07:00Z",
+   "cancelled": false
   }
  ],
  "arr": [
@@ -371,17 +381,7 @@
    "city": "Las Vegas",
    "gate": "18",
    "sched": "2026-12-30T03:00:00Z",
-   "est": "2026-12-30T05:18:00Z",
-   "cancelled": false
-  },
-  {
-   "type": "passenger",
-   "code": "AA",
-   "flight": "AA 4772",
-   "city": "New York-LGA",
-   "gate": "2",
-   "sched": "2026-12-30T03:07:00Z",
-   "est": "2026-12-30T02:48:00Z",
+   "est": "2026-12-30T05:14:00Z",
    "cancelled": false
   },
   {
@@ -501,7 +501,7 @@
    "city": "Baltimore",
    "gate": "21",
    "sched": "2026-12-30T04:50:00Z",
-   "est": "2026-12-30T05:08:00Z",
+   "est": "2026-12-30T05:07:00Z",
    "cancelled": false
   },
   {
@@ -521,7 +521,7 @@
    "city": "Orlando",
    "gate": "16",
    "sched": "2026-12-30T04:55:00Z",
-   "est": "2026-12-30T04:59:00Z",
+   "est": "2026-12-30T04:58:00Z",
    "cancelled": false
   },
   {
@@ -743,6 +743,16 @@
    "sched": "2026-12-30T16:55:00Z",
    "est": "2026-12-30T16:55:00Z",
    "cancelled": false
+  },
+  {
+   "type": "passenger",
+   "code": "AA",
+   "flight": "AA 4079",
+   "city": "Boston",
+   "gate": "5",
+   "sched": "2026-12-30T17:00:00Z",
+   "est": "2026-12-30T17:00:00Z",
+   "cancelled": false
   }
  ],
  "trains": [
@@ -755,9 +765,9 @@
    "live": true,
    "state": "enroute",
    "arr": "2026-12-30T05:15:00Z",
-   "miles": 12.77,
-   "mph": 77.7,
-   "posAt": "2026-12-30T05:08:09Z"
+   "miles": 8.52,
+   "mph": 78.7,
+   "posAt": "2026-12-30T05:11:09Z"
   },
   {
    "no": "280",
@@ -786,7 +796,7 @@
    "arr": "2026-12-30T13:53:00Z",
    "miles": 395.63,
    "mph": 0.2,
-   "posAt": "2026-12-30T05:08:09Z"
+   "posAt": "2026-12-30T05:11:09Z"
   },
   {
    "no": "64",
@@ -944,148 +954,148 @@
  "ticker": {
   "scores": [
    {
-    "away": "HOU",
-    "home": "PHI",
-    "as": 17,
-    "hs": 13,
-    "state": "post",
-    "detail": "Final",
-    "k": "2026-12-25T01:15Z"
-   },
-   {
-    "away": "GB",
-    "home": "CHI",
-    "as": 19,
-    "hs": 21,
-    "state": "post",
-    "detail": "Final",
-    "k": "2026-12-25T18:00Z"
-   },
-   {
-    "away": "BUF",
-    "home": "DEN",
-    "as": 24,
-    "hs": 20,
-    "state": "post",
-    "detail": "Final",
-    "k": "2026-12-25T21:30Z"
-   },
-   {
-    "away": "LAR",
-    "home": "SEA",
-    "as": 13,
-    "hs": 20,
-    "state": "post",
-    "detail": "Final",
-    "k": "2026-12-26T01:15Z"
-   },
-   {
-    "away": "CIN",
-    "home": "IND",
-    "as": 41,
-    "hs": 23,
-    "state": "post",
-    "detail": "Final",
-    "k": "2026-12-26T21:30Z"
+    "away": "BAL",
+    "home": "CIN",
+    "as": 0,
+    "hs": 0,
+    "state": "pre",
+    "detail": "12/31 - 8:15 PM EST",
+    "k": "2027-01-01T01:15Z"
    },
    {
     "away": "WSH",
-    "home": "MIN",
-    "as": 17,
-    "hs": 10,
-    "state": "post",
-    "detail": "Final",
-    "k": "2026-12-27T01:00Z"
-   },
-   {
-    "away": "TB",
-    "home": "ATL",
-    "as": 26,
-    "hs": 9,
-    "state": "post",
-    "detail": "Final",
-    "k": "2026-12-27T18:00Z"
-   },
-   {
-    "away": "LAC",
-    "home": "MIA",
-    "as": 22,
-    "hs": 20,
-    "state": "post",
-    "detail": "Final",
-    "k": "2026-12-27T18:00Z"
-   },
-   {
-    "away": "ARI",
-    "home": "NO",
-    "as": 16,
-    "hs": 41,
-    "state": "post",
-    "detail": "Final",
-    "k": "2026-12-27T18:00Z"
-   },
-   {
-    "away": "NE",
-    "home": "NYJ",
+    "home": "JAX",
     "as": 0,
-    "hs": 34,
-    "state": "post",
-    "detail": "Final",
-    "k": "2026-12-27T18:00Z"
+    "hs": 0,
+    "state": "pre",
+    "detail": "1/2 - 4:30 PM EST",
+    "k": "2027-01-02T21:30Z"
    },
    {
-    "away": "CAR",
-    "home": "PIT",
-    "as": 16,
-    "hs": 6,
-    "state": "post",
-    "detail": "Final",
-    "k": "2026-12-27T18:00Z"
+    "away": "KC",
+    "home": "LAC",
+    "as": 0,
+    "hs": 0,
+    "state": "pre",
+    "detail": "1/2 - 8:00 PM EST",
+    "k": "2027-01-03T01:00Z"
    },
    {
-    "away": "CLE",
-    "home": "BAL",
-    "as": 20,
-    "hs": 23,
-    "state": "post",
-    "detail": "Final/OT",
-    "k": "2026-12-27T18:00Z"
+    "away": "NO",
+    "home": "ATL",
+    "as": 0,
+    "hs": 0,
+    "state": "pre",
+    "detail": "1/3 - 1:00 PM EST",
+    "k": "2027-01-03T18:00Z"
    },
    {
-    "away": "TEN",
-    "home": "LV",
-    "as": 10,
-    "hs": 16,
-    "state": "post",
-    "detail": "Final",
-    "k": "2026-12-27T21:05Z"
-   },
-   {
-    "away": "SF",
-    "home": "KC",
-    "as": 9,
-    "hs": 20,
-    "state": "post",
-    "detail": "Final",
-    "k": "2026-12-27T21:25Z"
-   },
-   {
-    "away": "JAX",
-    "home": "DAL",
-    "as": 30,
-    "hs": 24,
-    "state": "post",
-    "detail": "Final",
-    "k": "2026-12-28T01:20Z"
+    "away": "IND",
+    "home": "CLE",
+    "as": 0,
+    "hs": 0,
+    "state": "pre",
+    "detail": "1/3 - 1:00 PM EST",
+    "k": "2027-01-03T18:00Z"
    },
    {
     "away": "NYG",
-    "home": "DET",
-    "as": 10,
-    "hs": 17,
-    "state": "post",
-    "detail": "Final",
-    "k": "2026-12-29T01:15Z"
+    "home": "DAL",
+    "as": 0,
+    "hs": 0,
+    "state": "pre",
+    "detail": "1/3 - 1:00 PM EST",
+    "k": "2027-01-03T18:00Z"
+   },
+   {
+    "away": "PIT",
+    "home": "TEN",
+    "as": 0,
+    "hs": 0,
+    "state": "pre",
+    "detail": "1/3 - 1:00 PM EST",
+    "k": "2027-01-03T18:00Z"
+   },
+   {
+    "away": "BUF",
+    "home": "MIA",
+    "as": 0,
+    "hs": 0,
+    "state": "pre",
+    "detail": "1/3 - 1:00 PM EST",
+    "k": "2027-01-03T18:00Z"
+   },
+   {
+    "away": "MIN",
+    "home": "NYJ",
+    "as": 0,
+    "hs": 0,
+    "state": "pre",
+    "detail": "1/3 - 1:00 PM EST",
+    "k": "2027-01-03T18:00Z"
+   },
+   {
+    "away": "LAR",
+    "home": "TB",
+    "as": 0,
+    "hs": 0,
+    "state": "pre",
+    "detail": "1/3 - 1:00 PM EST",
+    "k": "2027-01-03T18:00Z"
+   },
+   {
+    "away": "SEA",
+    "home": "CAR",
+    "as": 0,
+    "hs": 0,
+    "state": "pre",
+    "detail": "1/3 - 1:00 PM EST",
+    "k": "2027-01-03T18:00Z"
+   },
+   {
+    "away": "LV",
+    "home": "ARI",
+    "as": 0,
+    "hs": 0,
+    "state": "pre",
+    "detail": "1/3 - 4:05 PM EST",
+    "k": "2027-01-03T21:05Z"
+   },
+   {
+    "away": "DET",
+    "home": "CHI",
+    "as": 0,
+    "hs": 0,
+    "state": "pre",
+    "detail": "1/3 - 4:25 PM EST",
+    "k": "2027-01-03T21:25Z"
+   },
+   {
+    "away": "PHI",
+    "home": "SF",
+    "as": 0,
+    "hs": 0,
+    "state": "pre",
+    "detail": "1/3 - 4:25 PM EST",
+    "k": "2027-01-03T21:25Z"
+   },
+   {
+    "away": "DEN",
+    "home": "NE",
+    "as": 0,
+    "hs": 0,
+    "state": "pre",
+    "detail": "1/3 - 8:20 PM EST",
+    "k": "2027-01-04T01:20Z"
+   },
+   {
+    "away": "HOU",
+    "home": "GB",
+    "as": 0,
+    "hs": 0,
+    "state": "pre",
+    "detail": "1/4 - 8:15 PM EST",
+    "k": "2027-01-05T01:15Z"
    }
   ],
   "news": [
