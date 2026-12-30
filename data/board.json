@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T01:38:36Z",
+ "updated": "2026-12-30T01:51:54Z",
  "source": "buffaloairport.com",
  "dep": [
   {
@@ -10,16 +10,6 @@
    "gate": "16",
    "sched": "2026-12-29T23:40:00Z",
    "est": "2026-12-30T00:25:00Z",
-   "cancelled": false
-  },
-  {
-   "type": "passenger",
-   "code": "AA",
-   "flight": "AA 6058",
-   "city": "Philadelphia",
-   "gate": "4",
-   "sched": "2026-12-29T23:44:00Z",
-   "est": "2026-12-29T23:33:00Z",
    "cancelled": false
   },
   {
@@ -351,7 +341,7 @@
    "city": "Charlotte",
    "gate": "5",
    "sched": "2026-12-29T23:43:00Z",
-   "est": "2026-12-30T01:34:00Z",
+   "est": "2026-12-30T01:47:00Z",
    "cancelled": false
   },
   {
@@ -451,7 +441,7 @@
    "city": "Chicago-Midway",
    "gate": "19",
    "sched": "2026-12-30T02:35:00Z",
-   "est": "2026-12-30T02:48:00Z",
+   "est": "2026-12-30T02:49:00Z",
    "cancelled": false
   },
   {
@@ -461,7 +451,7 @@
    "city": "Boston",
    "gate": "1",
    "sched": "2026-12-30T02:58:00Z",
-   "est": "2026-12-30T02:35:00Z",
+   "est": "2026-12-30T02:37:00Z",
    "cancelled": false
   },
   {
@@ -481,7 +471,7 @@
    "city": "New York-LGA",
    "gate": "2",
    "sched": "2026-12-30T03:07:00Z",
-   "est": "2026-12-30T02:22:00Z",
+   "est": "2026-12-30T02:25:00Z",
    "cancelled": false
   },
   {
@@ -491,7 +481,7 @@
    "city": "New York-LGA",
    "gate": "20",
    "sched": "2026-12-30T03:33:00Z",
-   "est": "2026-12-30T03:12:00Z",
+   "est": "2026-12-30T03:14:00Z",
    "cancelled": false
   },
   {
@@ -501,7 +491,7 @@
    "city": "Tampa",
    "gate": "15",
    "sched": "2026-12-30T03:35:00Z",
-   "est": "2026-12-30T03:57:00Z",
+   "est": "2026-12-30T04:02:00Z",
    "cancelled": false
   },
   {
@@ -517,21 +507,21 @@
   {
    "type": "passenger",
    "code": "AA",
-   "flight": "AA 2401",
-   "city": "Dallas/Ft Worth",
-   "gate": "6",
-   "sched": "2026-12-30T03:47:00Z",
-   "est": "2026-12-30T03:45:00Z",
-   "cancelled": false
-  },
-  {
-   "type": "passenger",
-   "code": "AA",
    "flight": "AA 5298",
    "city": "Philadelphia",
    "gate": "2A",
    "sched": "2026-12-30T03:47:00Z",
    "est": "2026-12-30T03:47:00Z",
+   "cancelled": false
+  },
+  {
+   "type": "passenger",
+   "code": "AA",
+   "flight": "AA 2401",
+   "city": "Dallas/Ft Worth",
+   "gate": "6",
+   "sched": "2026-12-30T03:47:00Z",
+   "est": "2026-12-30T03:45:00Z",
    "cancelled": false
   },
   {
@@ -571,7 +561,7 @@
    "city": "Chicago-O'Hare",
    "gate": "4",
    "sched": "2026-12-30T04:42:00Z",
-   "est": "2026-12-30T04:42:00Z",
+   "est": "2026-12-30T04:17:00Z",
    "cancelled": false
   },
   {
@@ -591,7 +581,7 @@
    "city": "Miami",
    "gate": "3",
    "sched": "2026-12-30T04:49:00Z",
-   "est": "2026-12-30T04:15:00Z",
+   "est": "2026-12-30T04:21:00Z",
    "cancelled": false
   },
   {
@@ -601,7 +591,7 @@
    "city": "Baltimore",
    "gate": "21",
    "sched": "2026-12-30T04:50:00Z",
-   "est": "2026-12-30T04:56:00Z",
+   "est": "2026-12-30T04:52:00Z",
    "cancelled": false
   },
   {
@@ -663,6 +653,16 @@
    "sched": "2026-12-30T12:55:00Z",
    "est": "2026-12-30T12:55:00Z",
    "cancelled": false
+  },
+  {
+   "type": "passenger",
+   "code": "WN",
+   "flight": "WN 714",
+   "city": "Tampa",
+   "gate": "18",
+   "sched": "2026-12-30T13:40:00Z",
+   "est": "2026-12-30T13:40:00Z",
+   "cancelled": false
   }
  ],
  "trains": [
@@ -675,9 +675,9 @@
    "live": true,
    "state": "enroute",
    "arr": "2026-12-30T02:12:00Z",
-   "miles": 22.42,
+   "miles": 18.49,
    "mph": 79.1,
-   "posAt": "2026-12-30T01:47:11Z"
+   "posAt": "2026-12-30T01:50:11Z"
   },
   {
    "no": "49",
@@ -690,7 +690,7 @@
    "arr": "2026-12-30T05:29:00Z",
    "miles": 177.52,
    "mph": 0.0,
-   "posAt": "2026-12-30T01:47:10Z"
+   "posAt": "2026-12-30T01:50:10Z"
   },
   {
    "no": "280",
@@ -1029,8 +1029,8 @@
  "weather": {
   "temp": 37,
   "desc": "Cloudy",
-  "at": "2026-12-29T23:54:00Z",
+  "at": "2026-12-30T01:30:00Z",
   "wind": "N 14 mph",
-  "feels": 28
+  "feels": 29
  }
 }
