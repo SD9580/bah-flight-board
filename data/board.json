@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T17:00:25Z",
+ "updated": "2026-12-30T17:13:55Z",
  "source": "buffaloairport.com",
  "dep": [
   {
@@ -249,7 +249,7 @@
    "city": "Baltimore",
    "gate": "18",
    "sched": "2026-12-30T20:05:00Z",
-   "est": "2026-12-30T20:15:00Z",
+   "est": "2026-12-30T20:21:00Z",
    "cancelled": false
   },
   {
@@ -269,7 +269,7 @@
    "city": "Charlotte",
    "gate": "5",
    "sched": "2026-12-30T20:27:00Z",
-   "est": "2026-12-30T21:52:00Z",
+   "est": "2026-12-30T22:22:00Z",
    "cancelled": false
   },
   {
@@ -299,7 +299,7 @@
    "city": "Dallas",
    "gate": "18",
    "sched": "2026-12-30T21:10:00Z",
-   "est": "2026-12-30T21:29:00Z",
+   "est": "2026-12-30T21:28:00Z",
    "cancelled": false
   },
   {
@@ -506,26 +506,6 @@
  "arr": [
   {
    "type": "passenger",
-   "code": "WN",
-   "flight": "WN 1051",
-   "city": "Chicago-Midway",
-   "gate": "15",
-   "sched": "2026-12-30T15:05:00Z",
-   "est": "2026-12-30T15:12:00Z",
-   "cancelled": false
-  },
-  {
-   "type": "passenger",
-   "code": "B6",
-   "flight": "B6 2086",
-   "city": "Fort Lauderdale",
-   "gate": "7",
-   "sched": "2026-12-30T15:09:00Z",
-   "est": "2026-12-30T14:52:00Z",
-   "cancelled": false
-  },
-  {
-   "type": "passenger",
    "code": "AA",
    "flight": "AA 4969",
    "city": "Chicago-O'Hare",
@@ -651,7 +631,7 @@
    "city": "Boston",
    "gate": "5",
    "sched": "2026-12-30T17:00:00Z",
-   "est": "2026-12-30T17:36:00Z",
+   "est": "2026-12-30T17:31:00Z",
    "cancelled": false
   },
   {
@@ -671,7 +651,7 @@
    "city": "Orlando",
    "gate": "7",
    "sched": "2026-12-30T18:04:00Z",
-   "est": "2026-12-30T19:15:00Z",
+   "est": "2026-12-30T19:04:00Z",
    "cancelled": false
   },
   {
@@ -721,7 +701,7 @@
    "city": "Dallas",
    "gate": "18",
    "sched": "2026-12-30T19:25:00Z",
-   "est": "2026-12-30T19:35:00Z",
+   "est": "2026-12-30T19:41:00Z",
    "cancelled": false
   },
   {
@@ -761,7 +741,7 @@
    "city": "Chicago-Midway",
    "gate": "18",
    "sched": "2026-12-30T20:35:00Z",
-   "est": "2026-12-30T20:54:00Z",
+   "est": "2026-12-30T20:53:00Z",
    "cancelled": false
   },
   {
@@ -861,7 +841,7 @@
    "city": "Denver",
    "gate": "18",
    "sched": "2026-12-30T22:45:00Z",
-   "est": "2026-12-30T22:45:00Z",
+   "est": "2026-12-30T22:43:00Z",
    "cancelled": false
   },
   {
@@ -1021,7 +1001,7 @@
    "city": "Las Vegas",
    "gate": "",
    "sched": "2026-12-31T03:00:00Z",
-   "est": "2026-12-31T07:50:00Z",
+   "est": "2026-12-31T07:48:00Z",
    "cancelled": false
   },
   {
@@ -1171,7 +1151,7 @@
    "city": "Orlando",
    "gate": "",
    "sched": "2026-12-31T04:55:00Z",
-   "est": "2026-12-31T06:53:00Z",
+   "est": "2026-12-31T07:04:00Z",
    "cancelled": false
   },
   {
@@ -1182,6 +1162,16 @@
    "gate": "",
    "sched": "2026-12-31T04:56:00Z",
    "est": "2026-12-31T04:56:00Z",
+   "cancelled": false
+  },
+  {
+   "type": "passenger",
+   "code": "DL",
+   "flight": "DL 978",
+   "city": "Detroit",
+   "gate": "23",
+   "sched": "2026-12-31T05:01:00Z",
+   "est": "2026-12-31T04:55:00Z",
    "cancelled": false
   }
  ],
