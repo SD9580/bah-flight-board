@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T09:53:46Z",
+ "updated": "2026-12-30T10:07:04Z",
  "source": "buffaloairport.com",
  "dep": [
   {
@@ -9,7 +9,7 @@
    "city": "Miami",
    "gate": "3",
    "sched": "2026-12-30T10:00:00Z",
-   "est": "2026-12-30T10:00:00Z",
+   "est": "2026-12-30T09:56:00Z",
    "cancelled": false
   },
   {
@@ -19,7 +19,7 @@
    "city": "Tampa",
    "gate": "21",
    "sched": "2026-12-30T10:05:00Z",
-   "est": "2026-12-30T10:05:00Z",
+   "est": "2026-12-30T10:02:00Z",
    "cancelled": false
   },
   {
@@ -571,6 +571,16 @@
    "sched": "2026-12-30T21:47:00Z",
    "est": "2026-12-30T21:47:00Z",
    "cancelled": false
+  },
+  {
+   "type": "passenger",
+   "code": "F9",
+   "flight": "F9 1407",
+   "city": "Atlanta",
+   "gate": "3",
+   "sched": "2026-12-30T21:54:00Z",
+   "est": "2026-12-30T21:54:00Z",
+   "cancelled": false
   }
  ],
  "arr": [
@@ -923,19 +933,29 @@
    "sched": "2026-12-30T21:09:00Z",
    "est": "2026-12-30T21:09:00Z",
    "cancelled": false
+  },
+  {
+   "type": "passenger",
+   "code": "UA",
+   "flight": "UA 5380",
+   "city": "Chicago-O'Hare",
+   "gate": "",
+   "sched": "2026-12-30T21:54:00Z",
+   "est": "2026-12-30T21:54:00Z",
+   "cancelled": false
+  },
+  {
+   "type": "passenger",
+   "code": "WN",
+   "flight": "WN 1481",
+   "city": "Orlando",
+   "gate": "15",
+   "sched": "2026-12-30T21:55:00Z",
+   "est": "2026-12-30T21:55:00Z",
+   "cancelled": false
   }
  ],
  "trains": [
-  {
-   "no": "280",
-   "name": "Empire Service",
-   "to": "New York",
-   "sched": "2026-12-30T09:45:00Z",
-   "late": 3,
-   "live": true,
-   "state": "departed",
-   "arr": "2026-12-30T09:44:00Z"
-  },
   {
    "no": "284",
    "name": "Empire Service",
@@ -955,9 +975,9 @@
    "live": true,
    "state": "enroute",
    "arr": "2026-12-30T13:53:00Z",
-   "miles": 221.32,
-   "mph": 71.4,
-   "posAt": "2026-12-30T09:50:09Z"
+   "miles": 205.82,
+   "mph": 78.8,
+   "posAt": "2026-12-30T10:05:09Z"
   },
   {
    "no": "64",
