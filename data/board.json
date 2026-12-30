@@ -1,17 +1,7 @@
 {
- "updated": "2026-12-30T12:33:33Z",
+ "updated": "2026-12-30T12:46:56Z",
  "source": "buffaloairport.com",
  "dep": [
-  {
-   "type": "passenger",
-   "code": "WN",
-   "flight": "WN 839",
-   "city": "Orlando",
-   "gate": "15",
-   "sched": "2026-12-30T10:35:00Z",
-   "est": "2026-12-30T10:32:00Z",
-   "cancelled": false
-  },
   {
    "type": "passenger",
    "code": "DL",
@@ -661,6 +651,16 @@
    "sched": "2026-12-31T00:25:00Z",
    "est": "2026-12-31T00:25:00Z",
    "cancelled": false
+  },
+  {
+   "type": "passenger",
+   "code": "AA",
+   "flight": "AA 6308",
+   "city": "Chicago-O'Hare",
+   "gate": "6",
+   "sched": "2026-12-31T00:43:00Z",
+   "est": "2026-12-31T00:43:00Z",
+   "cancelled": false
   }
  ],
  "arr": [
@@ -681,7 +681,7 @@
    "city": "Baltimore",
    "gate": "16",
    "sched": "2026-12-30T12:55:00Z",
-   "est": "2026-12-30T12:33:00Z",
+   "est": "2026-12-30T12:39:00Z",
    "cancelled": false
   },
   {
@@ -701,7 +701,7 @@
    "city": "Chicago-O'Hare",
    "gate": "10",
    "sched": "2026-12-30T14:43:00Z",
-   "est": "2026-12-30T14:43:00Z",
+   "est": "2026-12-30T14:30:00Z",
    "cancelled": false
   },
   {
@@ -761,7 +761,7 @@
    "city": "Charlotte",
    "gate": "5",
    "sched": "2026-12-30T15:40:00Z",
-   "est": "2026-12-30T15:40:00Z",
+   "est": "2026-12-30T15:41:00Z",
    "cancelled": false
   },
   {
@@ -781,7 +781,7 @@
    "city": "Orlando",
    "gate": "18",
    "sched": "2026-12-30T16:00:00Z",
-   "est": "2026-12-30T15:44:00Z",
+   "est": "2026-12-30T15:47:00Z",
    "cancelled": false
   },
   {
@@ -791,7 +791,7 @@
    "city": "Atlanta",
    "gate": "22",
    "sched": "2026-12-30T16:10:00Z",
-   "est": "2026-12-30T15:58:00Z",
+   "est": "2026-12-30T16:00:00Z",
    "cancelled": false
   },
   {
@@ -861,7 +861,7 @@
    "city": "Fort Myers",
    "gate": "18",
    "sched": "2026-12-30T16:55:00Z",
-   "est": "2026-12-30T16:42:00Z",
+   "est": "2026-12-30T16:43:00Z",
    "cancelled": false
   },
   {
@@ -1575,7 +1575,7 @@
  "weather": {
   "temp": 27,
   "desc": "Clear",
-  "at": "2026-12-30T12:15:00Z",
+  "at": "2026-12-30T12:30:00Z",
   "wind": "NW 6 mph",
   "feels": 20
  }
