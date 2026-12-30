@@ -1,37 +1,7 @@
 {
- "updated": "2026-12-30T13:00:18Z",
+ "updated": "2026-12-30T13:13:40Z",
  "source": "buffaloairport.com",
  "dep": [
-  {
-   "type": "passenger",
-   "code": "B6",
-   "flight": "B6 85",
-   "city": "Orlando",
-   "gate": "9",
-   "sched": "2026-12-30T11:00:00Z",
-   "est": "2026-12-30T11:07:00Z",
-   "cancelled": false
-  },
-  {
-   "type": "passenger",
-   "code": "AA",
-   "flight": "AA 1659",
-   "city": "Charlotte",
-   "gate": "5",
-   "sched": "2026-12-30T11:01:00Z",
-   "est": "2026-12-30T10:59:00Z",
-   "cancelled": false
-  },
-  {
-   "type": "passenger",
-   "code": "WN",
-   "flight": "WN 1355",
-   "city": "Baltimore",
-   "gate": "19",
-   "sched": "2026-12-30T11:05:00Z",
-   "est": "2026-12-30T11:00:00Z",
-   "cancelled": false
-  },
   {
    "type": "passenger",
    "code": "AA",
@@ -149,7 +119,7 @@
    "city": "Baltimore",
    "gate": "18",
    "sched": "2026-12-30T13:10:00Z",
-   "est": "2026-12-30T13:10:00Z",
+   "est": "2026-12-30T13:02:00Z",
    "cancelled": false
   },
   {
@@ -319,7 +289,7 @@
    "city": "New York-JFK",
    "gate": "8",
    "sched": "2026-12-30T17:15:00Z",
-   "est": "2026-12-30T17:15:00Z",
+   "est": "2026-12-30T17:36:00Z",
    "cancelled": false
   },
   {
@@ -589,7 +559,7 @@
    "city": "Tampa",
    "gate": "16",
    "sched": "2026-12-30T23:40:00Z",
-   "est": "2026-12-30T23:55:00Z",
+   "est": "2026-12-30T23:52:00Z",
    "cancelled": false
   },
   {
@@ -671,6 +641,16 @@
    "sched": "2026-12-31T01:00:00Z",
    "est": "2026-12-31T01:00:00Z",
    "cancelled": false
+  },
+  {
+   "type": "passenger",
+   "code": "B6",
+   "flight": "B6 491",
+   "city": "Los Angeles",
+   "gate": "7",
+   "sched": "2026-12-31T01:05:00Z",
+   "est": "2026-12-31T01:05:00Z",
+   "cancelled": false
   }
  ],
  "arr": [
@@ -701,7 +681,7 @@
    "city": "Tampa",
    "gate": "18",
    "sched": "2026-12-30T13:40:00Z",
-   "est": "2026-12-30T13:25:00Z",
+   "est": "2026-12-30T13:24:00Z",
    "cancelled": false
   },
   {
@@ -711,7 +691,7 @@
    "city": "Chicago-O'Hare",
    "gate": "10",
    "sched": "2026-12-30T14:43:00Z",
-   "est": "2026-12-30T14:30:00Z",
+   "est": "2026-12-30T14:45:00Z",
    "cancelled": false
   },
   {
@@ -721,7 +701,7 @@
    "city": "DC-Dulles",
    "gate": "12",
    "sched": "2026-12-30T14:45:00Z",
-   "est": "2026-12-30T14:45:00Z",
+   "est": "2026-12-30T14:29:00Z",
    "cancelled": false
   },
   {
@@ -841,7 +821,7 @@
    "city": "New York-LGA",
    "gate": "23",
    "sched": "2026-12-30T16:33:00Z",
-   "est": "2026-12-30T16:21:00Z",
+   "est": "2026-12-30T16:40:00Z",
    "cancelled": false
   },
   {
@@ -871,7 +851,7 @@
    "city": "Fort Myers",
    "gate": "18",
    "sched": "2026-12-30T16:55:00Z",
-   "est": "2026-12-30T16:43:00Z",
+   "est": "2026-12-30T16:42:00Z",
    "cancelled": false
   },
   {
@@ -1111,7 +1091,7 @@
    "city": "Phoenix",
    "gate": "16",
    "sched": "2026-12-30T23:00:00Z",
-   "est": "2026-12-30T23:15:00Z",
+   "est": "2026-12-30T23:12:00Z",
    "cancelled": false
   },
   {
@@ -1205,9 +1185,9 @@
    "live": true,
    "state": "enroute",
    "arr": "2026-12-30T13:43:00Z",
-   "miles": 36.05,
-   "mph": 77.1,
-   "posAt": "2026-12-30T13:08:09Z"
+   "miles": 33.09,
+   "mph": 43.4,
+   "posAt": "2026-12-30T13:11:10Z"
   },
   {
    "no": "64",
@@ -1228,9 +1208,9 @@
    "live": true,
    "state": "enroute",
    "arr": "2026-12-30T20:19:00Z",
-   "miles": 273.12,
-   "mph": 61.1,
-   "posAt": "2026-12-30T13:08:10Z"
+   "miles": 271.37,
+   "mph": 65.4,
+   "posAt": "2026-12-30T13:11:10Z"
   },
   {
    "no": "281",
@@ -1575,8 +1555,8 @@
  "weather": {
   "temp": 27,
   "desc": "Clear",
-  "at": "2026-12-30T12:35:00Z",
-  "wind": "W 5 mph",
-  "feels": 21
+  "at": "2026-12-30T12:55:00Z",
+  "wind": "W 7 mph",
+  "feels": 19
  }
 }
