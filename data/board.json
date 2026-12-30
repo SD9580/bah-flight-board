@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T14:33:38Z",
+ "updated": "2026-12-30T14:46:58Z",
  "source": "buffaloairport.com",
  "dep": [
   {
@@ -49,7 +49,7 @@
    "city": "Fort Myers",
    "gate": "18",
    "sched": "2026-12-30T14:20:00Z",
-   "est": "2026-12-30T14:32:00Z",
+   "est": "2026-12-30T15:03:00Z",
    "cancelled": false
   },
   {
@@ -269,7 +269,7 @@
    "city": "Las Vegas",
    "gate": "16",
    "sched": "2026-12-30T19:40:00Z",
-   "est": "2026-12-30T19:40:00Z",
+   "est": "2026-12-30T19:41:00Z",
    "cancelled": false
   },
   {
@@ -289,7 +289,7 @@
    "city": "Baltimore",
    "gate": "18",
    "sched": "2026-12-30T20:05:00Z",
-   "est": "2026-12-30T20:25:00Z",
+   "est": "2026-12-30T20:23:00Z",
    "cancelled": false
   },
   {
@@ -449,7 +449,7 @@
    "city": "Tampa",
    "gate": "16",
    "sched": "2026-12-30T23:40:00Z",
-   "est": "2026-12-31T00:15:00Z",
+   "est": "2026-12-31T00:13:00Z",
    "cancelled": false
   },
   {
@@ -479,7 +479,7 @@
    "city": "Chicago-Midway",
    "gate": "15",
    "sched": "2026-12-31T00:25:00Z",
-   "est": "2026-12-31T00:25:00Z",
+   "est": "2026-12-31T00:50:00Z",
    "cancelled": false
   },
   {
@@ -621,7 +621,7 @@
    "city": "Chicago-O'Hare",
    "gate": "6",
    "sched": "2026-12-30T15:17:00Z",
-   "est": "2026-12-30T15:11:00Z",
+   "est": "2026-12-30T15:09:00Z",
    "cancelled": false
   },
   {
@@ -641,7 +641,7 @@
    "city": "Philadelphia",
    "gate": "4",
    "sched": "2026-12-30T15:56:00Z",
-   "est": "2026-12-30T15:29:00Z",
+   "est": "2026-12-30T15:28:00Z",
    "cancelled": false
   },
   {
@@ -661,7 +661,7 @@
    "city": "Atlanta",
    "gate": "22",
    "sched": "2026-12-30T16:10:00Z",
-   "est": "2026-12-30T16:10:00Z",
+   "est": "2026-12-30T16:13:00Z",
    "cancelled": false
   },
   {
@@ -671,7 +671,7 @@
    "city": "Boston",
    "gate": "8",
    "sched": "2026-12-30T16:25:00Z",
-   "est": "2026-12-30T16:19:00Z",
+   "est": "2026-12-30T16:12:00Z",
    "cancelled": false
   },
   {
@@ -691,7 +691,7 @@
    "city": "Detroit",
    "gate": "25",
    "sched": "2026-12-30T16:27:00Z",
-   "est": "2026-12-30T16:10:00Z",
+   "est": "2026-12-30T16:09:00Z",
    "cancelled": false
   },
   {
@@ -781,7 +781,7 @@
    "city": "Nashville",
    "gate": "16",
    "sched": "2026-12-30T19:05:00Z",
-   "est": "2026-12-30T19:05:00Z",
+   "est": "2026-12-30T19:06:00Z",
    "cancelled": false
   },
   {
@@ -811,7 +811,7 @@
    "city": "Dallas",
    "gate": "18",
    "sched": "2026-12-30T19:25:00Z",
-   "est": "2026-12-30T19:45:00Z",
+   "est": "2026-12-30T19:43:00Z",
    "cancelled": false
   },
   {
@@ -971,7 +971,7 @@
    "city": "Phoenix",
    "gate": "16",
    "sched": "2026-12-30T23:00:00Z",
-   "est": "2026-12-30T23:35:00Z",
+   "est": "2026-12-30T23:33:00Z",
    "cancelled": false
   },
   {
@@ -1001,7 +1001,7 @@
    "city": "Baltimore",
    "gate": "15",
    "sched": "2026-12-30T23:50:00Z",
-   "est": "2026-12-30T23:50:00Z",
+   "est": "2026-12-31T00:15:00Z",
    "cancelled": false
   },
   {
@@ -1072,6 +1072,16 @@
    "gate": "10",
    "sched": "2026-12-31T01:47:00Z",
    "est": "2026-12-31T01:47:00Z",
+   "cancelled": false
+  },
+  {
+   "type": "passenger",
+   "code": "WN",
+   "flight": "WN 4340",
+   "city": "Chicago-Midway",
+   "gate": "",
+   "sched": "2026-12-31T02:35:00Z",
+   "est": "2026-12-31T02:36:00Z",
    "cancelled": false
   }
  ],
@@ -1443,10 +1453,10 @@
  },
  "sabresScores": [],
  "weather": {
-  "temp": 30,
+  "temp": 32,
   "desc": "Clear",
-  "at": "2026-12-30T14:05:00Z",
-  "wind": "NW 7 mph",
-  "feels": 23
+  "at": "2026-12-30T14:30:00Z",
+  "wind": "NW 8 mph",
+  "feels": 25
  }
 }
