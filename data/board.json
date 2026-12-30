@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T10:20:25Z",
+ "updated": "2026-12-30T10:33:40Z",
  "source": "buffaloairport.com",
  "dep": [
   {
@@ -29,7 +29,7 @@
    "city": "Newark",
    "gate": "14",
    "sched": "2026-12-30T10:30:00Z",
-   "est": "2026-12-30T10:30:00Z",
+   "est": "2026-12-30T10:26:00Z",
    "cancelled": false
   },
   {
@@ -109,7 +109,7 @@
    "city": "New York-LGA",
    "gate": "2",
    "sched": "2026-12-30T11:12:00Z",
-   "est": "2026-12-30T11:12:00Z",
+   "est": "2026-12-30T11:32:00Z",
    "cancelled": false
   },
   {
@@ -249,7 +249,7 @@
    "city": "Boston",
    "gate": "7",
    "sched": "2026-12-30T14:00:00Z",
-   "est": "2026-12-30T14:00:00Z",
+   "est": "2026-12-30T16:00:00Z",
    "cancelled": false
   },
   {
@@ -973,6 +973,16 @@
    "sched": "2026-12-30T22:19:00Z",
    "est": "2026-12-30T22:19:00Z",
    "cancelled": false
+  },
+  {
+   "type": "passenger",
+   "code": "F9",
+   "flight": "F9 1692",
+   "city": "Orlando",
+   "gate": "3",
+   "sched": "2026-12-30T22:29:00Z",
+   "est": "2026-12-30T22:29:00Z",
+   "cancelled": false
   }
  ],
  "trains": [
@@ -995,9 +1005,9 @@
    "live": true,
    "state": "enroute",
    "arr": "2026-12-30T13:53:00Z",
-   "miles": 200.71,
-   "mph": 70.7,
-   "posAt": "2026-12-30T10:17:09Z"
+   "miles": 190.32,
+   "mph": 71.0,
+   "posAt": "2026-12-30T10:29:09Z"
   },
   {
    "no": "64",
