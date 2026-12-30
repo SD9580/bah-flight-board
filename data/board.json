@@ -925,9 +925,9 @@
    "live": true,
    "state": "enroute",
    "arr": "2026-12-30T09:45:00Z",
-   "miles": 3.0,
-   "mph": 56.0,
-   "posAt": "2026-12-30T09:41:09Z"
+   "miles": 0.17,
+   "mph": 24.1,
+   "posAt": "2026-12-30T09:44:09Z"
   },
   {
    "no": "284",
@@ -948,9 +948,9 @@
    "live": true,
    "state": "enroute",
    "arr": "2026-12-30T13:53:00Z",
-   "miles": 226.87,
-   "mph": 67.2,
-   "posAt": "2026-12-30T09:41:09Z"
+   "miles": 224.58,
+   "mph": 75.4,
+   "posAt": "2026-12-30T09:44:09Z"
   },
   {
    "no": "64",
@@ -1001,6 +1001,14 @@
    "live": true,
    "state": "enroute",
    "arr": "2026-12-31T05:29:00Z"
+  },
+  {
+   "no": "280",
+   "name": "Empire Service",
+   "to": "New York",
+   "sched": "2026-12-31T09:45:00Z",
+   "late": 0,
+   "live": false
   },
   {
    "no": "48",
