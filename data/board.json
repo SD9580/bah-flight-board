@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T03:39:26Z",
+ "updated": "2026-12-30T03:52:46Z",
  "source": "buffaloairport.com",
  "dep": [
   {
@@ -291,6 +291,36 @@
    "sched": "2026-12-30T15:20:00Z",
    "est": "2026-12-30T15:20:00Z",
    "cancelled": false
+  },
+  {
+   "type": "passenger",
+   "code": "UA",
+   "flight": "UA 5223",
+   "city": "Chicago-O'Hare",
+   "gate": "",
+   "sched": "2026-12-30T15:42:00Z",
+   "est": "2026-12-30T15:42:00Z",
+   "cancelled": false
+  },
+  {
+   "type": "passenger",
+   "code": "WN",
+   "flight": "WN 1051",
+   "city": "Phoenix",
+   "gate": "16",
+   "sched": "2026-12-30T15:45:00Z",
+   "est": "2026-12-30T15:45:00Z",
+   "cancelled": false
+  },
+  {
+   "type": "passenger",
+   "code": "B6",
+   "flight": "B6 716",
+   "city": "Boston",
+   "gate": "8",
+   "sched": "2026-12-30T15:50:00Z",
+   "est": "2026-12-30T15:50:00Z",
+   "cancelled": false
   }
  ],
  "arr": [
@@ -312,16 +342,6 @@
    "gate": "11",
    "sched": "2026-12-30T01:43:00Z",
    "est": "2026-12-30T02:12:00Z",
-   "cancelled": false
-  },
-  {
-   "type": "passenger",
-   "code": "UA",
-   "flight": "UA 6043",
-   "city": "Chicago-O'Hare",
-   "gate": "10",
-   "sched": "2026-12-30T01:47:00Z",
-   "est": "2026-12-30T01:40:00Z",
    "cancelled": false
   },
   {
@@ -397,21 +417,21 @@
   {
    "type": "passenger",
    "code": "AA",
-   "flight": "AA 2401",
-   "city": "Dallas/Ft Worth",
-   "gate": "6",
-   "sched": "2026-12-30T03:47:00Z",
-   "est": "2026-12-30T03:44:00Z",
-   "cancelled": false
-  },
-  {
-   "type": "passenger",
-   "code": "AA",
    "flight": "AA 5298",
    "city": "Philadelphia",
    "gate": "2A",
    "sched": "2026-12-30T03:47:00Z",
    "est": "2026-12-30T03:27:00Z",
+   "cancelled": false
+  },
+  {
+   "type": "passenger",
+   "code": "AA",
+   "flight": "AA 2401",
+   "city": "Dallas/Ft Worth",
+   "gate": "6",
+   "sched": "2026-12-30T03:47:00Z",
+   "est": "2026-12-30T03:44:00Z",
    "cancelled": false
   },
   {
@@ -431,7 +451,7 @@
    "city": "Newark",
    "gate": "14",
    "sched": "2026-12-30T04:09:00Z",
-   "est": "2026-12-30T05:16:00Z",
+   "est": "2026-12-30T05:27:00Z",
    "cancelled": false
   },
   {
@@ -461,7 +481,7 @@
    "city": "New York-JFK",
    "gate": "7",
    "sched": "2026-12-30T04:47:00Z",
-   "est": "2026-12-30T05:15:00Z",
+   "est": "2026-12-30T05:06:00Z",
    "cancelled": false
   },
   {
@@ -491,7 +511,7 @@
    "city": "Atlanta",
    "gate": "22",
    "sched": "2026-12-30T04:55:00Z",
-   "est": "2026-12-30T05:16:00Z",
+   "est": "2026-12-30T05:14:00Z",
    "cancelled": false
   },
   {
@@ -613,6 +633,16 @@
    "sched": "2026-12-30T15:17:00Z",
    "est": "2026-12-30T15:17:00Z",
    "cancelled": false
+  },
+  {
+   "type": "passenger",
+   "code": "AA",
+   "flight": "AA 1203",
+   "city": "Charlotte",
+   "gate": "5",
+   "sched": "2026-12-30T15:40:00Z",
+   "est": "2026-12-30T15:40:00Z",
+   "cancelled": false
   }
  ],
  "trains": [
@@ -625,9 +655,9 @@
    "live": true,
    "state": "enroute",
    "arr": "2026-12-30T05:29:00Z",
-   "miles": 99.42,
-   "mph": 78.8,
-   "posAt": "2026-12-30T03:35:10Z"
+   "miles": 84.17,
+   "mph": 70.6,
+   "posAt": "2026-12-30T03:50:10Z"
   },
   {
    "no": "280",
@@ -654,9 +684,9 @@
    "live": true,
    "state": "enroute",
    "arr": "2026-12-30T13:53:00Z",
-   "miles": 460.06,
-   "mph": 0.7,
-   "posAt": "2026-12-30T03:31:11Z"
+   "miles": 459.55,
+   "mph": 69.7,
+   "posAt": "2026-12-30T03:50:10Z"
   },
   {
    "no": "64",
@@ -976,9 +1006,9 @@
  "sabresScores": [],
  "weather": {
   "temp": 34,
-  "desc": "Clear",
-  "at": "2026-12-30T03:05:00Z",
-  "wind": "N 14 mph",
+  "desc": "Mostly Cloudy",
+  "at": "2026-12-30T03:35:00Z",
+  "wind": "N 15 mph",
   "feels": 24
  }
 }
