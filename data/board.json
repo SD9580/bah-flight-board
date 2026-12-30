@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T08:33:39Z",
+ "updated": "2026-12-30T08:47:11Z",
  "source": "buffaloairport.com",
  "dep": [
   {
@@ -521,6 +521,26 @@
    "sched": "2026-12-30T20:27:00Z",
    "est": "2026-12-30T20:27:00Z",
    "cancelled": false
+  },
+  {
+   "type": "passenger",
+   "code": "WN",
+   "flight": "WN 298",
+   "city": "Chicago-Midway",
+   "gate": "16",
+   "sched": "2026-12-30T20:35:00Z",
+   "est": "2026-12-30T20:35:00Z",
+   "cancelled": false
+  },
+  {
+   "type": "passenger",
+   "code": "AA",
+   "flight": "AA 5866",
+   "city": "Philadelphia",
+   "gate": "5",
+   "sched": "2026-12-30T20:41:00Z",
+   "est": "2026-12-30T20:41:00Z",
+   "cancelled": false
   }
  ],
  "arr": [
@@ -531,7 +551,7 @@
    "city": "Los Angeles",
    "gate": "7",
    "sched": "2026-12-30T12:25:00Z",
-   "est": "2026-12-30T13:46:00Z",
+   "est": "2026-12-30T14:11:00Z",
    "cancelled": false
   },
   {
@@ -833,6 +853,16 @@
    "sched": "2026-12-30T20:11:00Z",
    "est": "2026-12-30T20:11:00Z",
    "cancelled": false
+  },
+  {
+   "type": "passenger",
+   "code": "WN",
+   "flight": "WN 4517",
+   "city": "Chicago-Midway",
+   "gate": "18",
+   "sched": "2026-12-30T20:35:00Z",
+   "est": "2026-12-30T20:35:00Z",
+   "cancelled": false
   }
  ],
  "trains": [
@@ -862,9 +892,9 @@
    "live": true,
    "state": "enroute",
    "arr": "2026-12-30T13:53:00Z",
-   "miles": 261.21,
-   "mph": 0.0,
-   "posAt": "2026-12-30T08:30:09Z"
+   "miles": 258.65,
+   "mph": 70.6,
+   "posAt": "2026-12-30T08:44:09Z"
   },
   {
    "no": "64",
