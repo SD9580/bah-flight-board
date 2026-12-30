@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T13:40:20Z",
+ "updated": "2026-12-30T13:53:39Z",
  "source": "buffaloairport.com",
  "dep": [
   {
@@ -149,7 +149,7 @@
    "city": "Phoenix",
    "gate": "16",
    "sched": "2026-12-30T15:45:00Z",
-   "est": "2026-12-30T15:51:00Z",
+   "est": "2026-12-30T15:45:00Z",
    "cancelled": false
   },
   {
@@ -661,7 +661,7 @@
    "city": "DC-Dulles",
    "gate": "12",
    "sched": "2026-12-30T14:45:00Z",
-   "est": "2026-12-30T14:44:00Z",
+   "est": "2026-12-30T14:59:00Z",
    "cancelled": false
   },
   {
@@ -681,7 +681,7 @@
    "city": "Chicago-Midway",
    "gate": "16",
    "sched": "2026-12-30T15:05:00Z",
-   "est": "2026-12-30T15:11:00Z",
+   "est": "2026-12-30T15:01:00Z",
    "cancelled": false
   },
   {
@@ -711,7 +711,7 @@
    "city": "Charlotte",
    "gate": "5",
    "sched": "2026-12-30T15:40:00Z",
-   "est": "2026-12-30T15:41:00Z",
+   "est": "2026-12-30T15:36:00Z",
    "cancelled": false
   },
   {
@@ -731,7 +731,7 @@
    "city": "Orlando",
    "gate": "18",
    "sched": "2026-12-30T16:00:00Z",
-   "est": "2026-12-30T15:43:00Z",
+   "est": "2026-12-30T15:46:00Z",
    "cancelled": false
   },
   {
@@ -801,7 +801,7 @@
    "city": "DC-Reagan",
    "gate": "4",
    "sched": "2026-12-30T16:42:00Z",
-   "est": "2026-12-30T16:42:00Z",
+   "est": "2026-12-30T16:53:00Z",
    "cancelled": false
   },
   {
@@ -841,7 +841,7 @@
    "city": "Orlando",
    "gate": "7",
    "sched": "2026-12-30T18:04:00Z",
-   "est": "2026-12-30T18:51:00Z",
+   "est": "2026-12-30T18:37:00Z",
    "cancelled": false
   },
   {
@@ -1132,6 +1132,26 @@
    "gate": "4",
    "sched": "2026-12-31T00:22:00Z",
    "est": "2026-12-31T00:22:00Z",
+   "cancelled": false
+  },
+  {
+   "type": "passenger",
+   "code": "B6",
+   "flight": "B6 866",
+   "city": "Fort Lauderdale",
+   "gate": "8",
+   "sched": "2026-12-31T01:43:00Z",
+   "est": "2026-12-31T01:43:00Z",
+   "cancelled": false
+  },
+  {
+   "type": "passenger",
+   "code": "UA",
+   "flight": "UA 6043",
+   "city": "Chicago-O'Hare",
+   "gate": "10",
+   "sched": "2026-12-31T01:47:00Z",
+   "est": "2026-12-31T01:47:00Z",
    "cancelled": false
   }
  ],
@@ -1497,6 +1517,7 @@
    }
   ],
   "news": [
+   "Pope calls for urgent U.S.-Cuba talks and respect for Cuban sovereignty",
    "U.S. stands by Cuba strikes as world leaders voice criticism at United Nations",
    "Experts assess fallout and stakes of U.S. strikes on Cuba",
    "North Korean leader condemns U.S. over Cuba strike and vows to expand nuclear arsenal",
@@ -1505,8 +1526,7 @@
    "How to keep your New Year's resolution to get healthy without spending a ton of money",
    "How deportees from U.S. overpowered guards and escaped plane in Ecuador",
    "New York doctor accused of giving risky medicines to pregnant women without full consent",
-   "Inside the community where adults with autism live independently",
-   "Hannah Lillith Assadi on exploring Palestinian displacement and exile in 'Paradiso 17'"
+   "Inside the community where adults with autism live independently"
   ],
   "alerts": [],
   "newsSource": "PBS NewsHour"
