@@ -1,17 +1,7 @@
 {
- "updated": "2026-12-30T20:07:25Z",
+ "updated": "2026-12-30T20:20:43Z",
  "source": "buffaloairport.com",
  "dep": [
-  {
-   "type": "passenger",
-   "code": "AA",
-   "flight": "AA 4026",
-   "city": "Boston",
-   "gate": "5",
-   "sched": "2026-12-30T17:30:00Z",
-   "est": "2026-12-30T18:18:00Z",
-   "cancelled": false
-  },
   {
    "type": "passenger",
    "code": "UA",
@@ -39,7 +29,7 @@
    "city": "Orlando",
    "gate": "7",
    "sched": "2026-12-30T18:55:00Z",
-   "est": "2026-12-30T19:55:00Z",
+   "est": "2026-12-30T20:02:00Z",
    "cancelled": false
   },
   {
@@ -79,7 +69,7 @@
    "city": "New York-JFK",
    "gate": "23",
    "sched": "2026-12-30T20:20:00Z",
-   "est": "2026-12-30T20:20:00Z",
+   "est": "2026-12-30T20:08:00Z",
    "cancelled": false
   },
   {
@@ -179,7 +169,7 @@
    "city": "Detroit",
    "gate": "23",
    "sched": "2026-12-30T22:52:00Z",
-   "est": "2026-12-30T22:52:00Z",
+   "est": "2026-12-30T22:57:00Z",
    "cancelled": false
   },
   {
@@ -189,7 +179,7 @@
    "city": "New York-LGA",
    "gate": "23",
    "sched": "2026-12-30T22:59:00Z",
-   "est": "2026-12-30T22:59:00Z",
+   "est": "2026-12-30T23:19:00Z",
    "cancelled": false
   },
   {
@@ -229,7 +219,7 @@
    "city": "Tampa",
    "gate": "16",
    "sched": "2026-12-30T23:40:00Z",
-   "est": "2026-12-31T00:16:00Z",
+   "est": "2026-12-31T00:19:00Z",
    "cancelled": false
   },
   {
@@ -336,16 +326,6 @@
   },
   {
    "type": "passenger",
-   "code": "F9",
-   "flight": "F9 1244",
-   "city": "Tampa",
-   "gate": "3",
-   "sched": "2026-12-30T18:08:00Z",
-   "est": "2026-12-30T17:56:00Z",
-   "cancelled": false
-  },
-  {
-   "type": "passenger",
    "code": "WN",
    "flight": "WN 125",
    "city": "Nashville",
@@ -391,7 +371,7 @@
    "city": "Charlotte",
    "gate": "5",
    "sched": "2026-12-30T19:57:00Z",
-   "est": "2026-12-30T21:42:00Z",
+   "est": "2026-12-30T21:38:00Z",
    "cancelled": false
   },
   {
@@ -441,7 +421,7 @@
    "city": "Newark",
    "gate": "10",
    "sched": "2026-12-30T21:04:00Z",
-   "est": "2026-12-30T21:15:00Z",
+   "est": "2026-12-30T21:02:00Z",
    "cancelled": false
   },
   {
@@ -481,7 +461,7 @@
    "city": "Detroit",
    "gate": "23",
    "sched": "2026-12-30T22:12:00Z",
-   "est": "2026-12-30T22:23:00Z",
+   "est": "2026-12-30T22:27:00Z",
    "cancelled": false
   },
   {
@@ -491,7 +471,7 @@
    "city": "New York-LGA",
    "gate": "23",
    "sched": "2026-12-30T22:19:00Z",
-   "est": "2026-12-30T22:45:00Z",
+   "est": "2026-12-30T22:49:00Z",
    "cancelled": false
   },
   {
@@ -531,7 +511,7 @@
    "city": "Atlanta",
    "gate": "25",
    "sched": "2026-12-30T22:54:00Z",
-   "est": "2026-12-30T22:45:00Z",
+   "est": "2026-12-30T22:39:00Z",
    "cancelled": false
   },
   {
@@ -541,7 +521,7 @@
    "city": "Phoenix",
    "gate": "16",
    "sched": "2026-12-30T23:00:00Z",
-   "est": "2026-12-30T23:36:00Z",
+   "est": "2026-12-30T23:39:00Z",
    "cancelled": false
   },
   {
@@ -1216,7 +1196,8 @@
    }
   ],
   "news": [
-   "Cuba seeks to intimidate dissenters in wake of U.S. strike, fueling fear of a wider crackdown",
+   "Massachusetts voters said they want more government transparency. Lawmakers say not for them.",
+   "Cuba detains and harasses dissenters after U.S. strike, rights groups say, fueling fear of a crackdown",
    "UN enters 2027 in uncharted waters with a caretaker chief and deeply divided major powers",
    "As Democrats vow to investigate Trump, here's what Congress can and can't do",
    "Kering CEO apologizes for saying Gucci's biggest spenders were milked 'like cows'",
@@ -1224,8 +1205,7 @@
    "Trump signs bill designating Oklahoma's 1921 Tulsa Race Massacre site a national monument",
    "At Miami's Our Lady of Charity shrine, cheers for U.S. strikes mix with fears for relatives in Cuba",
    "Elizabeth Holmes' new court fight rests on 'repackaged' failed arguments, prosecutor says",
-   "Pentagon says China has advanced its military capabilities as concerns grow over Taiwan",
-   "Russia and Ukraine swap more prisoners before brief holiday ceasefire begins"
+   "Pentagon says China has advanced its military capabilities as concerns grow over Taiwan"
   ],
   "alerts": [],
   "newsSource": "PBS NewsHour"
