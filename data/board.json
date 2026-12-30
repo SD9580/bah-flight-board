@@ -1,17 +1,7 @@
 {
- "updated": "2026-12-30T14:07:01Z",
+ "updated": "2026-12-30T14:20:19Z",
  "source": "buffaloairport.com",
  "dep": [
-  {
-   "type": "passenger",
-   "code": "AA",
-   "flight": "AA 2405",
-   "city": "Dallas/Ft Worth",
-   "gate": "6",
-   "sched": "2026-12-30T12:03:00Z",
-   "est": "2026-12-30T12:13:00Z",
-   "cancelled": false
-  },
   {
    "type": "passenger",
    "code": "AA",
@@ -20,16 +10,6 @@
    "gate": "2A",
    "sched": "2026-12-30T12:15:00Z",
    "est": "2026-12-30T12:28:00Z",
-   "cancelled": false
-  },
-  {
-   "type": "passenger",
-   "code": "WN",
-   "flight": "WN 845",
-   "city": "Chicago-Midway",
-   "gate": "16",
-   "sched": "2026-12-30T12:20:00Z",
-   "est": "2026-12-30T12:20:00Z",
    "cancelled": false
   },
   {
@@ -109,7 +89,7 @@
    "city": "Phoenix",
    "gate": "16",
    "sched": "2026-12-30T15:45:00Z",
-   "est": "2026-12-30T15:49:00Z",
+   "est": "2026-12-30T15:51:00Z",
    "cancelled": false
   },
   {
@@ -319,7 +299,7 @@
    "city": "Baltimore",
    "gate": "18",
    "sched": "2026-12-30T20:05:00Z",
-   "est": "2026-12-30T20:14:00Z",
+   "est": "2026-12-30T20:24:00Z",
    "cancelled": false
   },
   {
@@ -369,7 +349,7 @@
    "city": "Dallas",
    "gate": "18",
    "sched": "2026-12-30T21:10:00Z",
-   "est": "2026-12-30T21:27:00Z",
+   "est": "2026-12-30T21:29:00Z",
    "cancelled": false
   },
   {
@@ -641,7 +621,7 @@
    "city": "Chicago-Midway",
    "gate": "16",
    "sched": "2026-12-30T15:05:00Z",
-   "est": "2026-12-30T15:09:00Z",
+   "est": "2026-12-30T15:11:00Z",
    "cancelled": false
   },
   {
@@ -661,7 +641,7 @@
    "city": "Chicago-O'Hare",
    "gate": "6",
    "sched": "2026-12-30T15:17:00Z",
-   "est": "2026-12-30T15:14:00Z",
+   "est": "2026-12-30T15:11:00Z",
    "cancelled": false
   },
   {
@@ -681,7 +661,7 @@
    "city": "Philadelphia",
    "gate": "4",
    "sched": "2026-12-30T15:56:00Z",
-   "est": "2026-12-30T15:35:00Z",
+   "est": "2026-12-30T15:29:00Z",
    "cancelled": false
   },
   {
@@ -741,7 +721,7 @@
    "city": "New York-LGA",
    "gate": "23",
    "sched": "2026-12-30T16:33:00Z",
-   "est": "2026-12-30T16:49:00Z",
+   "est": "2026-12-30T16:46:00Z",
    "cancelled": false
   },
   {
@@ -771,7 +751,7 @@
    "city": "Fort Myers",
    "gate": "18",
    "sched": "2026-12-30T16:55:00Z",
-   "est": "2026-12-30T16:38:00Z",
+   "est": "2026-12-30T16:37:00Z",
    "cancelled": false
   },
   {
@@ -851,7 +831,7 @@
    "city": "Dallas",
    "gate": "18",
    "sched": "2026-12-30T19:25:00Z",
-   "est": "2026-12-30T19:34:00Z",
+   "est": "2026-12-30T19:44:00Z",
    "cancelled": false
   },
   {
@@ -891,7 +871,7 @@
    "city": "Chicago-Midway",
    "gate": "18",
    "sched": "2026-12-30T20:35:00Z",
-   "est": "2026-12-30T20:52:00Z",
+   "est": "2026-12-30T20:54:00Z",
    "cancelled": false
   },
   {
@@ -1121,9 +1101,9 @@
    "name": "Lake Shore Limited",
    "to": "New York",
    "sched": "2026-12-30T14:05:00Z",
-   "late": 0,
+   "late": 11,
    "live": true,
-   "state": "station",
+   "state": "departed",
    "arr": "2026-12-30T13:48:00Z"
   },
   {
@@ -1135,9 +1115,9 @@
    "live": true,
    "state": "enroute",
    "arr": "2026-12-30T17:36:00Z",
-   "miles": 63.47,
-   "mph": 0.0,
-   "posAt": "2026-12-30T14:05:40Z"
+   "miles": 62.5,
+   "mph": 29.6,
+   "posAt": "2026-12-30T14:15:41Z"
   },
   {
    "no": "63",
@@ -1148,9 +1128,9 @@
    "live": true,
    "state": "enroute",
    "arr": "2026-12-30T20:19:00Z",
-   "miles": 251.47,
-   "mph": 90.8,
-   "posAt": "2026-12-30T14:08:11Z"
+   "miles": 253.51,
+   "mph": 87.3,
+   "posAt": "2026-12-30T14:17:10Z"
   },
   {
    "no": "281",
@@ -1477,6 +1457,7 @@
    }
   ],
   "news": [
+   "Google says hacker stole Gemini 4 AI code in Christmas intrusion",
    "Pope calls for urgent U.S.-Cuba talks and respect for Cuban sovereignty",
    "U.S. stands by Cuba strikes as world leaders voice criticism at United Nations",
    "Experts assess fallout and stakes of U.S. strikes on Cuba",
@@ -1485,8 +1466,7 @@
    "News Wrap: Russia intensifies attacks on Ukraine ahead of 2nd holiday ceasefire",
    "How to keep your New Year's resolution to get healthy without spending a ton of money",
    "How deportees from U.S. overpowered guards and escaped plane in Ecuador",
-   "New York doctor accused of giving risky medicines to pregnant women without full consent",
-   "Inside the community where adults with autism live independently"
+   "New York doctor accused of giving risky medicines to pregnant women without full consent"
   ],
   "alerts": [],
   "newsSource": "PBS NewsHour"
