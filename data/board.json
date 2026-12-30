@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T05:39:56Z",
+ "updated": "2026-12-30T05:53:11Z",
  "source": "buffaloairport.com",
  "dep": [
   {
@@ -431,6 +431,16 @@
    "sched": "2026-12-30T17:30:00Z",
    "est": "2026-12-30T17:30:00Z",
    "cancelled": false
+  },
+  {
+   "type": "passenger",
+   "code": "WN",
+   "flight": "WN 1081",
+   "city": "Tampa",
+   "gate": "18",
+   "sched": "2026-12-30T17:40:00Z",
+   "est": "2026-12-30T17:40:00Z",
+   "cancelled": false
   }
  ],
  "arr": [
@@ -452,36 +462,6 @@
    "gate": "15",
    "sched": "2026-12-30T03:35:00Z",
    "est": "2026-12-30T04:06:00Z",
-   "cancelled": false
-  },
-  {
-   "type": "passenger",
-   "code": "UA",
-   "flight": "UA 310",
-   "city": "Denver",
-   "gate": "12",
-   "sched": "2026-12-30T03:45:00Z",
-   "est": "2026-12-30T03:25:00Z",
-   "cancelled": false
-  },
-  {
-   "type": "passenger",
-   "code": "AA",
-   "flight": "AA 2401",
-   "city": "Dallas/Ft Worth",
-   "gate": "6",
-   "sched": "2026-12-30T03:47:00Z",
-   "est": "2026-12-30T03:44:00Z",
-   "cancelled": false
-  },
-  {
-   "type": "passenger",
-   "code": "AA",
-   "flight": "AA 5298",
-   "city": "Philadelphia",
-   "gate": "2A",
-   "sched": "2026-12-30T03:47:00Z",
-   "est": "2026-12-30T03:27:00Z",
    "cancelled": false
   },
   {
@@ -581,7 +561,7 @@
    "city": "Orlando",
    "gate": "9",
    "sched": "2026-12-30T04:56:00Z",
-   "est": "2026-12-30T05:47:00Z",
+   "est": "2026-12-30T05:41:00Z",
    "cancelled": false
   },
   {
@@ -841,9 +821,9 @@
    "live": true,
    "state": "enroute",
    "arr": "2026-12-30T13:53:00Z",
-   "miles": 376.44,
-   "mph": 48.8,
-   "posAt": "2026-12-30T05:44:09Z"
+   "miles": 375.65,
+   "mph": 0.0,
+   "posAt": "2026-12-30T05:50:09Z"
   },
   {
    "no": "64",
