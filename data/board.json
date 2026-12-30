@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T11:00:23Z",
+ "updated": "2026-12-30T11:13:47Z",
  "source": "buffaloairport.com",
  "dep": [
   {
@@ -69,7 +69,7 @@
    "city": "Orlando",
    "gate": "9",
    "sched": "2026-12-30T11:00:00Z",
-   "est": "2026-12-30T11:00:00Z",
+   "est": "2026-12-30T11:07:00Z",
    "cancelled": false
   },
   {
@@ -79,7 +79,7 @@
    "city": "New York-JFK",
    "gate": "7",
    "sched": "2026-12-30T11:00:00Z",
-   "est": "2026-12-30T11:00:00Z",
+   "est": "2026-12-30T10:59:00Z",
    "cancelled": false
   },
   {
@@ -89,7 +89,7 @@
    "city": "Charlotte",
    "gate": "5",
    "sched": "2026-12-30T11:01:00Z",
-   "est": "2026-12-30T11:01:00Z",
+   "est": "2026-12-30T10:59:00Z",
    "cancelled": false
   },
   {
@@ -99,7 +99,7 @@
    "city": "Baltimore",
    "gate": "19",
    "sched": "2026-12-30T11:05:00Z",
-   "est": "2026-12-30T11:05:00Z",
+   "est": "2026-12-30T11:00:00Z",
    "cancelled": false
   },
   {
@@ -277,7 +277,7 @@
    "code": "UA",
    "flight": "UA 5223",
    "city": "Chicago-O'Hare",
-   "gate": "12",
+   "gate": "10",
    "sched": "2026-12-30T15:42:00Z",
    "est": "2026-12-30T15:42:00Z",
    "cancelled": false
@@ -439,7 +439,7 @@
    "city": "Tampa",
    "gate": "18",
    "sched": "2026-12-30T17:40:00Z",
-   "est": "2026-12-30T17:40:00Z",
+   "est": "2026-12-30T17:47:00Z",
    "cancelled": false
   },
   {
@@ -447,7 +447,7 @@
    "code": "UA",
    "flight": "UA 4735",
    "city": "Chicago-O'Hare",
-   "gate": "",
+   "gate": "10",
    "sched": "2026-12-30T18:38:00Z",
    "est": "2026-12-30T18:38:00Z",
    "cancelled": false
@@ -549,7 +549,7 @@
    "city": "Dallas",
    "gate": "18",
    "sched": "2026-12-30T21:10:00Z",
-   "est": "2026-12-30T21:10:00Z",
+   "est": "2026-12-30T21:27:00Z",
    "cancelled": false
   },
   {
@@ -567,7 +567,7 @@
    "code": "UA",
    "flight": "UA 4418",
    "city": "Newark",
-   "gate": "",
+   "gate": "10",
    "sched": "2026-12-30T21:47:00Z",
    "est": "2026-12-30T21:47:00Z",
    "cancelled": false
@@ -587,7 +587,7 @@
    "code": "UA",
    "flight": "UA 4683",
    "city": "Chicago-O'Hare",
-   "gate": "",
+   "gate": "12",
    "sched": "2026-12-30T22:35:00Z",
    "est": "2026-12-30T22:35:00Z",
    "cancelled": false
@@ -621,6 +621,16 @@
    "sched": "2026-12-30T22:59:00Z",
    "est": "2026-12-30T22:59:00Z",
    "cancelled": false
+  },
+  {
+   "type": "passenger",
+   "code": "AA",
+   "flight": "AA 4496",
+   "city": "New York-LGA",
+   "gate": "6",
+   "sched": "2026-12-30T23:07:00Z",
+   "est": "2026-12-30T23:07:00Z",
+   "cancelled": false
   }
  ],
  "arr": [
@@ -651,7 +661,7 @@
    "city": "Tampa",
    "gate": "18",
    "sched": "2026-12-30T13:40:00Z",
-   "est": "2026-12-30T13:25:00Z",
+   "est": "2026-12-30T13:24:00Z",
    "cancelled": false
   },
   {
@@ -821,7 +831,7 @@
    "city": "Fort Myers",
    "gate": "18",
    "sched": "2026-12-30T16:55:00Z",
-   "est": "2026-12-30T16:55:00Z",
+   "est": "2026-12-30T17:07:00Z",
    "cancelled": false
   },
   {
@@ -839,7 +849,7 @@
    "code": "UA",
    "flight": "UA 6047",
    "city": "Chicago-O'Hare",
-   "gate": "12",
+   "gate": "10",
    "sched": "2026-12-30T18:03:00Z",
    "est": "2026-12-30T18:03:00Z",
    "cancelled": false
@@ -941,7 +951,7 @@
    "city": "Chicago-Midway",
    "gate": "18",
    "sched": "2026-12-30T20:35:00Z",
-   "est": "2026-12-30T20:35:00Z",
+   "est": "2026-12-30T20:52:00Z",
    "cancelled": false
   },
   {
@@ -959,7 +969,7 @@
    "code": "UA",
    "flight": "UA 4459",
    "city": "Newark",
-   "gate": "",
+   "gate": "10",
    "sched": "2026-12-30T21:04:00Z",
    "est": "2026-12-30T21:04:00Z",
    "cancelled": false
@@ -979,7 +989,7 @@
    "code": "UA",
    "flight": "UA 5380",
    "city": "Chicago-O'Hare",
-   "gate": "",
+   "gate": "12",
    "sched": "2026-12-30T21:54:00Z",
    "est": "2026-12-30T21:54:00Z",
    "cancelled": false
@@ -1061,7 +1071,7 @@
    "city": "Phoenix",
    "gate": "16",
    "sched": "2026-12-30T23:00:00Z",
-   "est": "2026-12-30T23:05:00Z",
+   "est": "2026-12-30T23:09:00Z",
    "cancelled": false
   }
  ],
@@ -1085,9 +1095,9 @@
    "live": true,
    "state": "enroute",
    "arr": "2026-12-30T13:53:00Z",
-   "miles": 173.76,
-   "mph": 48.6,
-   "posAt": "2026-12-30T10:59:09Z"
+   "miles": 161.46,
+   "mph": 69.9,
+   "posAt": "2026-12-30T11:11:09Z"
   },
   {
    "no": "64",
@@ -1443,9 +1453,9 @@
  "sabresScores": [],
  "weather": {
   "temp": 28,
-  "desc": "Mostly Clear",
-  "at": "2026-12-30T09:54:00Z",
-  "wind": "NW 9 mph",
-  "feels": 19
+  "desc": "Clear",
+  "at": "2026-12-30T10:55:00Z",
+  "wind": "NW 8 mph",
+  "feels": 20
  }
 }
