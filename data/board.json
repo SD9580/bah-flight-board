@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T19:54:07Z",
+ "updated": "2026-12-30T20:07:25Z",
  "source": "buffaloairport.com",
  "dep": [
   {
@@ -229,7 +229,7 @@
    "city": "Tampa",
    "gate": "16",
    "sched": "2026-12-30T23:40:00Z",
-   "est": "2026-12-31T00:15:00Z",
+   "est": "2026-12-31T00:16:00Z",
    "cancelled": false
   },
   {
@@ -259,7 +259,7 @@
    "city": "Chicago-Midway",
    "gate": "15",
    "sched": "2026-12-31T00:25:00Z",
-   "est": "2026-12-31T01:08:00Z",
+   "est": "2026-12-31T01:05:00Z",
    "cancelled": false
   },
   {
@@ -324,16 +324,6 @@
   }
  ],
  "arr": [
-  {
-   "type": "passenger",
-   "code": "UA",
-   "flight": "UA 6047",
-   "city": "Chicago-O'Hare",
-   "gate": "10",
-   "sched": "2026-12-30T18:03:00Z",
-   "est": "2026-12-30T17:40:00Z",
-   "cancelled": false
-  },
   {
    "type": "passenger",
    "code": "B6",
@@ -401,7 +391,7 @@
    "city": "Charlotte",
    "gate": "5",
    "sched": "2026-12-30T19:57:00Z",
-   "est": "2026-12-30T21:40:00Z",
+   "est": "2026-12-30T21:42:00Z",
    "cancelled": false
   },
   {
@@ -421,7 +411,7 @@
    "city": "Philadelphia",
    "gate": "4",
    "sched": "2026-12-30T20:11:00Z",
-   "est": "2026-12-30T19:57:00Z",
+   "est": "2026-12-30T19:56:00Z",
    "cancelled": false
   },
   {
@@ -451,7 +441,7 @@
    "city": "Newark",
    "gate": "10",
    "sched": "2026-12-30T21:04:00Z",
-   "est": "2026-12-30T21:19:00Z",
+   "est": "2026-12-30T21:15:00Z",
    "cancelled": false
   },
   {
@@ -471,7 +461,7 @@
    "city": "Chicago-O'Hare",
    "gate": "12",
    "sched": "2026-12-30T21:54:00Z",
-   "est": "2026-12-30T21:52:00Z",
+   "est": "2026-12-30T21:45:00Z",
    "cancelled": false
   },
   {
@@ -521,7 +511,7 @@
    "city": "New York-LGA",
    "gate": "6",
    "sched": "2026-12-30T22:37:00Z",
-   "est": "2026-12-30T22:37:00Z",
+   "est": "2026-12-30T22:04:00Z",
    "cancelled": false
   },
   {
@@ -551,7 +541,7 @@
    "city": "Phoenix",
    "gate": "16",
    "sched": "2026-12-30T23:00:00Z",
-   "est": "2026-12-30T23:35:00Z",
+   "est": "2026-12-30T23:36:00Z",
    "cancelled": false
   },
   {
@@ -581,7 +571,7 @@
    "city": "Baltimore",
    "gate": "15",
    "sched": "2026-12-30T23:50:00Z",
-   "est": "2026-12-31T00:33:00Z",
+   "est": "2026-12-31T00:30:00Z",
    "cancelled": false
   },
   {
@@ -1218,6 +1208,7 @@
    }
   ],
   "news": [
+   "Cuba seeks to intimidate dissenters in wake of U.S. strike, fueling fear of a wider crackdown",
    "UN enters 2027 in uncharted waters with a caretaker chief and deeply divided major powers",
    "As Democrats vow to investigate Trump, here's what Congress can and can't do",
    "Kering CEO apologizes for saying Gucci's biggest spenders were milked 'like cows'",
@@ -1226,8 +1217,7 @@
    "At Miami's Our Lady of Charity shrine, cheers for U.S. strikes mix with fears for relatives in Cuba",
    "Elizabeth Holmes' new court fight rests on 'repackaged' failed arguments, prosecutor says",
    "Pentagon says China has advanced its military capabilities as concerns grow over Taiwan",
-   "Russia and Ukraine swap more prisoners before brief holiday ceasefire begins",
-   "Google says hacker stole Gemini 4 AI code in Christmas intrusion"
+   "Russia and Ukraine swap more prisoners before brief holiday ceasefire begins"
   ],
   "alerts": [],
   "newsSource": "PBS NewsHour"
@@ -1246,8 +1236,8 @@
  "weather": {
   "temp": 37,
   "desc": "Clear",
-  "at": "2026-12-30T19:30:00Z",
-  "wind": "NW 9 mph",
-  "feels": 31
+  "at": "2026-12-30T19:40:00Z",
+  "wind": "W 10 mph",
+  "feels": 30
  }
 }
