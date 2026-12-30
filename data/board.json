@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T14:46:58Z",
+ "updated": "2026-12-30T15:00:19Z",
  "source": "buffaloairport.com",
  "dep": [
   {
@@ -77,9 +77,9 @@
    "code": "WN",
    "flight": "WN 1051",
    "city": "Phoenix",
-   "gate": "16",
+   "gate": "15",
    "sched": "2026-12-30T15:45:00Z",
-   "est": "2026-12-30T15:51:00Z",
+   "est": "2026-12-30T15:53:00Z",
    "cancelled": false
   },
   {
@@ -289,7 +289,7 @@
    "city": "Baltimore",
    "gate": "18",
    "sched": "2026-12-30T20:05:00Z",
-   "est": "2026-12-30T20:23:00Z",
+   "est": "2026-12-30T20:12:00Z",
    "cancelled": false
   },
   {
@@ -547,16 +547,6 @@
   {
    "type": "passenger",
    "code": "WN",
-   "flight": "WN 1316",
-   "city": "Baltimore",
-   "gate": "16",
-   "sched": "2026-12-30T12:55:00Z",
-   "est": "2026-12-30T12:39:00Z",
-   "cancelled": false
-  },
-  {
-   "type": "passenger",
-   "code": "WN",
    "flight": "WN 714",
    "city": "Tampa",
    "gate": "18",
@@ -581,7 +571,7 @@
    "city": "DC-Dulles",
    "gate": "12",
    "sched": "2026-12-30T14:45:00Z",
-   "est": "2026-12-30T14:48:00Z",
+   "est": "2026-12-30T14:57:00Z",
    "cancelled": false
   },
   {
@@ -591,7 +581,7 @@
    "city": "New York-JFK",
    "gate": "8",
    "sched": "2026-12-30T14:59:00Z",
-   "est": "2026-12-30T14:52:00Z",
+   "est": "2026-12-30T14:48:00Z",
    "cancelled": false
   },
   {
@@ -599,9 +589,9 @@
    "code": "WN",
    "flight": "WN 1051",
    "city": "Chicago-Midway",
-   "gate": "16",
+   "gate": "15",
    "sched": "2026-12-30T15:05:00Z",
-   "est": "2026-12-30T15:11:00Z",
+   "est": "2026-12-30T15:13:00Z",
    "cancelled": false
   },
   {
@@ -611,7 +601,7 @@
    "city": "Fort Lauderdale",
    "gate": "7",
    "sched": "2026-12-30T15:09:00Z",
-   "est": "2026-12-30T14:54:00Z",
+   "est": "2026-12-30T14:52:00Z",
    "cancelled": false
   },
   {
@@ -641,7 +631,7 @@
    "city": "Philadelphia",
    "gate": "4",
    "sched": "2026-12-30T15:56:00Z",
-   "est": "2026-12-30T15:28:00Z",
+   "est": "2026-12-30T15:33:00Z",
    "cancelled": false
   },
   {
@@ -661,7 +651,7 @@
    "city": "Atlanta",
    "gate": "22",
    "sched": "2026-12-30T16:10:00Z",
-   "est": "2026-12-30T16:13:00Z",
+   "est": "2026-12-30T16:08:00Z",
    "cancelled": false
   },
   {
@@ -681,7 +671,7 @@
    "city": "New York-LGA",
    "gate": "6",
    "sched": "2026-12-30T16:26:00Z",
-   "est": "2026-12-30T15:32:00Z",
+   "est": "2026-12-30T15:46:00Z",
    "cancelled": false
   },
   {
@@ -691,7 +681,7 @@
    "city": "Detroit",
    "gate": "25",
    "sched": "2026-12-30T16:27:00Z",
-   "est": "2026-12-30T16:09:00Z",
+   "est": "2026-12-30T16:03:00Z",
    "cancelled": false
   },
   {
@@ -701,7 +691,7 @@
    "city": "New York-LGA",
    "gate": "23",
    "sched": "2026-12-30T16:33:00Z",
-   "est": "2026-12-30T16:46:00Z",
+   "est": "2026-12-30T16:43:00Z",
    "cancelled": false
   },
   {
@@ -741,7 +731,7 @@
    "city": "Boston",
    "gate": "5",
    "sched": "2026-12-30T17:00:00Z",
-   "est": "2026-12-30T17:00:00Z",
+   "est": "2026-12-30T17:06:00Z",
    "cancelled": false
   },
   {
@@ -811,7 +801,7 @@
    "city": "Dallas",
    "gate": "18",
    "sched": "2026-12-30T19:25:00Z",
-   "est": "2026-12-30T19:43:00Z",
+   "est": "2026-12-30T19:32:00Z",
    "cancelled": false
   },
   {
@@ -1083,6 +1073,36 @@
    "sched": "2026-12-31T02:35:00Z",
    "est": "2026-12-31T02:36:00Z",
    "cancelled": false
+  },
+  {
+   "type": "passenger",
+   "code": "B6",
+   "flight": "B6 634",
+   "city": "San Juan",
+   "gate": "",
+   "sched": "2026-12-31T02:47:00Z",
+   "est": "2026-12-31T02:47:00Z",
+   "cancelled": false
+  },
+  {
+   "type": "passenger",
+   "code": "AA",
+   "flight": "AA 4743",
+   "city": "Boston",
+   "gate": "1",
+   "sched": "2026-12-31T02:58:00Z",
+   "est": "2026-12-31T02:58:00Z",
+   "cancelled": false
+  },
+  {
+   "type": "passenger",
+   "code": "WN",
+   "flight": "WN 4469",
+   "city": "Las Vegas",
+   "gate": "",
+   "sched": "2026-12-31T03:00:00Z",
+   "est": "2026-12-31T03:00:00Z",
+   "cancelled": false
   }
  ],
  "trains": [
@@ -1095,9 +1115,9 @@
    "live": true,
    "state": "enroute",
    "arr": "2026-12-30T17:36:00Z",
-   "miles": 53.46,
-   "mph": 27.4,
-   "posAt": "2026-12-30T14:30:40Z"
+   "miles": 34.01,
+   "mph": 58.0,
+   "posAt": "2026-12-30T14:55:41Z"
   },
   {
    "no": "63",
@@ -1108,9 +1128,9 @@
    "live": true,
    "state": "enroute",
    "arr": "2026-12-30T20:19:00Z",
-   "miles": 253.75,
-   "mph": 108.4,
-   "posAt": "2026-12-30T14:32:10Z"
+   "miles": 253.46,
+   "mph": 0.0,
+   "posAt": "2026-12-30T14:56:14Z"
   },
   {
    "no": "281",
@@ -1437,6 +1457,7 @@
    }
   ],
   "news": [
+   "Pentagon says China has advanced its military capabilities as concerns grow over Taiwan",
    "Russia and Ukraine begin prisoner swap before brief holiday ceasefire begins",
    "Google says hacker stole Gemini 4 AI code in Christmas intrusion",
    "Pope calls for urgent U.S.-Cuba talks and respect for Cuban sovereignty",
@@ -1445,8 +1466,7 @@
    "North Korean leader condemns U.S. over Cuba strike and vows to expand nuclear arsenal",
    "What the U.S. demanded from Cuba before launching military attack",
    "News Wrap: Russia intensifies attacks on Ukraine ahead of 2nd holiday ceasefire",
-   "How to keep your New Year's resolution to get healthy without spending a ton of money",
-   "How deportees from U.S. overpowered guards and escaped plane in Ecuador"
+   "How to keep your New Year's resolution to get healthy without spending a ton of money"
   ],
   "alerts": [],
   "newsSource": "PBS NewsHour"
