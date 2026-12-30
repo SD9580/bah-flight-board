@@ -1,17 +1,7 @@
 {
- "updated": "2026-12-30T15:13:39Z",
+ "updated": "2026-12-30T15:26:58Z",
  "source": "buffaloairport.com",
  "dep": [
-  {
-   "type": "passenger",
-   "code": "UA",
-   "flight": "UA 1727",
-   "city": "Denver",
-   "gate": "12",
-   "sched": "2026-12-30T13:15:00Z",
-   "est": "2026-12-30T13:14:00Z",
-   "cancelled": false
-  },
   {
    "type": "passenger",
    "code": "WN",
@@ -39,7 +29,7 @@
    "city": "Fort Myers",
    "gate": "18",
    "sched": "2026-12-30T14:20:00Z",
-   "est": "2026-12-30T15:08:00Z",
+   "est": "2026-12-30T15:26:00Z",
    "cancelled": false
   },
   {
@@ -49,7 +39,7 @@
    "city": "DC-Dulles",
    "gate": "12",
    "sched": "2026-12-30T15:20:00Z",
-   "est": "2026-12-30T15:20:00Z",
+   "est": "2026-12-30T15:35:00Z",
    "cancelled": false
   },
   {
@@ -169,7 +159,7 @@
    "city": "New York-JFK",
    "gate": "8",
    "sched": "2026-12-30T17:15:00Z",
-   "est": "2026-12-30T17:36:00Z",
+   "est": "2026-12-30T17:17:00Z",
    "cancelled": false
   },
   {
@@ -249,7 +239,7 @@
    "city": "Orlando",
    "gate": "7",
    "sched": "2026-12-30T18:55:00Z",
-   "est": "2026-12-30T19:36:00Z",
+   "est": "2026-12-30T19:22:00Z",
    "cancelled": false
   },
   {
@@ -329,7 +319,7 @@
    "city": "Dallas",
    "gate": "18",
    "sched": "2026-12-30T21:10:00Z",
-   "est": "2026-12-30T21:38:00Z",
+   "est": "2026-12-30T21:39:00Z",
    "cancelled": false
   },
   {
@@ -581,7 +571,7 @@
    "city": "Chicago-Midway",
    "gate": "15",
    "sched": "2026-12-30T15:05:00Z",
-   "est": "2026-12-30T15:13:00Z",
+   "est": "2026-12-30T15:12:00Z",
    "cancelled": false
   },
   {
@@ -651,7 +641,7 @@
    "city": "Boston",
    "gate": "8",
    "sched": "2026-12-30T16:25:00Z",
-   "est": "2026-12-30T16:22:00Z",
+   "est": "2026-12-30T16:32:00Z",
    "cancelled": false
   },
   {
@@ -671,7 +661,7 @@
    "city": "Detroit",
    "gate": "25",
    "sched": "2026-12-30T16:27:00Z",
-   "est": "2026-12-30T16:03:00Z",
+   "est": "2026-12-30T16:17:00Z",
    "cancelled": false
   },
   {
@@ -681,7 +671,7 @@
    "city": "New York-LGA",
    "gate": "23",
    "sched": "2026-12-30T16:33:00Z",
-   "est": "2026-12-30T16:43:00Z",
+   "est": "2026-12-30T16:41:00Z",
    "cancelled": false
   },
   {
@@ -721,7 +711,7 @@
    "city": "Boston",
    "gate": "5",
    "sched": "2026-12-30T17:00:00Z",
-   "est": "2026-12-30T17:11:00Z",
+   "est": "2026-12-30T17:23:00Z",
    "cancelled": false
   },
   {
@@ -751,7 +741,7 @@
    "city": "Tampa",
    "gate": "3",
    "sched": "2026-12-30T18:08:00Z",
-   "est": "2026-12-30T17:40:00Z",
+   "est": "2026-12-30T17:46:00Z",
    "cancelled": false
   },
   {
@@ -831,7 +821,7 @@
    "city": "Chicago-Midway",
    "gate": "18",
    "sched": "2026-12-30T20:35:00Z",
-   "est": "2026-12-30T21:03:00Z",
+   "est": "2026-12-30T21:04:00Z",
    "cancelled": false
   },
   {
@@ -1115,9 +1105,9 @@
    "live": true,
    "state": "enroute",
    "arr": "2026-12-30T17:36:00Z",
-   "miles": 27.42,
-   "mph": 60.5,
-   "posAt": "2026-12-30T15:10:40Z"
+   "miles": 22.81,
+   "mph": 10.6,
+   "posAt": "2026-12-30T15:22:10Z"
   },
   {
    "no": "63",
@@ -1130,7 +1120,7 @@
    "arr": "2026-12-30T20:19:00Z",
    "miles": 253.46,
    "mph": 0.0,
-   "posAt": "2026-12-30T15:11:09Z"
+   "posAt": "2026-12-30T15:23:10Z"
   },
   {
    "no": "281",
@@ -1140,7 +1130,10 @@
    "late": 2,
    "live": true,
    "state": "enroute",
-   "arr": "2026-12-30T23:34:00Z"
+   "arr": "2026-12-30T23:34:00Z",
+   "miles": 285.63,
+   "mph": 0.7,
+   "posAt": "2026-12-30T15:23:10Z"
   },
   {
    "no": "283",
@@ -1457,6 +1450,7 @@
    }
   ],
   "news": [
+   "At Miami's Our Lady of Charity shrine, cheers for U.S. strikes mix with fears for relatives in Cuba",
    "Elizabeth Holmes' new court fight rests on 'repackaged' failed arguments, prosecutor says",
    "Pentagon says China has advanced its military capabilities as concerns grow over Taiwan",
    "Russia and Ukraine swap more prisoners before brief holiday ceasefire begins",
@@ -1465,18 +1459,17 @@
    "U.S. stands by Cuba strikes as world leaders voice criticism at United Nations",
    "Experts assess fallout and stakes of U.S. strikes on Cuba",
    "North Korean leader condemns U.S. over Cuba strike and vows to expand nuclear arsenal",
-   "What the U.S. demanded from Cuba before launching military attack",
-   "News Wrap: Russia intensifies attacks on Ukraine ahead of 2nd holiday ceasefire"
+   "What the U.S. demanded from Cuba before launching military attack"
   ],
   "alerts": [],
   "newsSource": "PBS NewsHour"
  },
  "sabresScores": [],
  "weather": {
-  "temp": 32,
-  "desc": "",
-  "at": "2026-12-30T14:50:00Z",
-  "wind": "NW 10 mph",
-  "feels": 24
+  "temp": 34,
+  "desc": "Clear",
+  "at": "2026-12-30T15:05:00Z",
+  "wind": "NW 9 mph",
+  "feels": 26
  }
 }
