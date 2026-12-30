@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T09:00:31Z",
+ "updated": "2026-12-30T09:13:48Z",
  "source": "buffaloairport.com",
  "dep": [
   {
@@ -479,7 +479,7 @@
    "city": "Las Vegas",
    "gate": "16",
    "sched": "2026-12-30T19:40:00Z",
-   "est": "2026-12-30T19:40:00Z",
+   "est": "2026-12-30T19:45:00Z",
    "cancelled": false
   },
   {
@@ -540,6 +540,16 @@
    "gate": "5",
    "sched": "2026-12-30T20:41:00Z",
    "est": "2026-12-30T20:41:00Z",
+   "cancelled": false
+  },
+  {
+   "type": "passenger",
+   "code": "WN",
+   "flight": "WN 1472",
+   "city": "Dallas",
+   "gate": "18",
+   "sched": "2026-12-30T21:10:00Z",
+   "est": "2026-12-30T21:10:00Z",
    "cancelled": false
   }
  ],
@@ -791,7 +801,7 @@
    "city": "Nashville",
    "gate": "16",
    "sched": "2026-12-30T19:05:00Z",
-   "est": "2026-12-30T19:05:00Z",
+   "est": "2026-12-30T19:10:00Z",
    "cancelled": false
   },
   {
@@ -872,6 +882,26 @@
    "gate": "16",
    "sched": "2026-12-30T20:55:00Z",
    "est": "2026-12-30T20:55:00Z",
+   "cancelled": false
+  },
+  {
+   "type": "passenger",
+   "code": "UA",
+   "flight": "UA 4459",
+   "city": "Newark",
+   "gate": "",
+   "sched": "2026-12-30T21:04:00Z",
+   "est": "2026-12-30T21:04:00Z",
+   "cancelled": false
+  },
+  {
+   "type": "passenger",
+   "code": "F9",
+   "flight": "F9 1408",
+   "city": "Atlanta",
+   "gate": "3",
+   "sched": "2026-12-30T21:09:00Z",
+   "est": "2026-12-30T21:09:00Z",
    "cancelled": false
   }
  ],
