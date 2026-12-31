@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T05:13:43Z",
+ "updated": "2026-12-31T05:27:14Z",
  "source": "buffaloairport.com",
  "dep": [
   {
@@ -331,19 +331,19 @@
    "sched": "2026-12-31T17:07:00Z",
    "est": "2026-12-31T17:07:00Z",
    "cancelled": false
+  },
+  {
+   "type": "passenger",
+   "code": "AA",
+   "flight": "AA 5661",
+   "city": "DC-Reagan",
+   "gate": "4",
+   "sched": "2026-12-31T17:19:00Z",
+   "est": "2026-12-31T17:19:00Z",
+   "cancelled": false
   }
  ],
  "arr": [
-  {
-   "type": "passenger",
-   "code": "WN",
-   "flight": "WN 4340",
-   "city": "Chicago-Midway",
-   "gate": "16",
-   "sched": "2026-12-31T02:35:00Z",
-   "est": "2026-12-31T03:14:00Z",
-   "cancelled": false
-  },
   {
    "type": "passenger",
    "code": "B6",
@@ -461,7 +461,7 @@
    "city": "New York-JFK",
    "gate": "7",
    "sched": "2026-12-31T04:47:00Z",
-   "est": "2026-12-31T07:20:00Z",
+   "est": "2026-12-31T07:21:00Z",
    "cancelled": false
   },
   {
@@ -1057,7 +1057,7 @@
  "weather": {
   "temp": 30,
   "desc": "Clear",
-  "at": "2026-12-31T04:55:00Z",
+  "at": "2026-12-31T05:00:00Z",
   "wind": "NW 3 mph",
   "feels": 27
  }
