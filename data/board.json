@@ -1,37 +1,7 @@
 {
- "updated": "2026-12-31T18:20:23Z",
+ "updated": "2026-12-31T18:33:38Z",
  "source": "buffaloairport.com",
  "dep": [
-  {
-   "type": "passenger",
-   "code": "WN",
-   "flight": "WN 1374",
-   "city": "Orlando",
-   "gate": "18",
-   "sched": "2026-12-31T16:20:00Z",
-   "est": "2026-12-31T16:24:00Z",
-   "cancelled": false
-  },
-  {
-   "type": "passenger",
-   "code": "AA",
-   "flight": "AA 5868",
-   "city": "Philadelphia",
-   "gate": "4",
-   "sched": "2026-12-31T16:24:00Z",
-   "est": "2026-12-31T16:19:00Z",
-   "cancelled": false
-  },
-  {
-   "type": "passenger",
-   "code": "AA",
-   "flight": "AA 1203",
-   "city": "Charlotte",
-   "gate": "5",
-   "sched": "2026-12-31T16:25:00Z",
-   "est": "2026-12-31T16:25:00Z",
-   "cancelled": false
-  },
   {
    "type": "passenger",
    "code": "B6",
@@ -179,7 +149,7 @@
    "city": "Denver",
    "gate": "16",
    "sched": "2026-12-31T19:40:00Z",
-   "est": "2026-12-31T19:52:00Z",
+   "est": "2026-12-31T19:53:00Z",
    "cancelled": false
   },
   {
@@ -356,16 +326,6 @@
   },
   {
    "type": "passenger",
-   "code": "DL",
-   "flight": "DL 4636",
-   "city": "Detroit",
-   "gate": "23",
-   "sched": "2026-12-31T16:27:00Z",
-   "est": "2026-12-31T16:13:00Z",
-   "cancelled": false
-  },
-  {
-   "type": "passenger",
    "code": "AA",
    "flight": "AA 2153",
    "city": "Miami",
@@ -461,7 +421,7 @@
    "city": "Tampa",
    "gate": "16",
    "sched": "2026-12-31T19:00:00Z",
-   "est": "2026-12-31T19:17:00Z",
+   "est": "2026-12-31T19:18:00Z",
    "cancelled": false
   },
   {
@@ -471,7 +431,7 @@
    "city": "Charlotte",
    "gate": "5",
    "sched": "2026-12-31T19:57:00Z",
-   "est": "2026-12-31T19:59:00Z",
+   "est": "2026-12-31T19:58:00Z",
    "cancelled": false
   },
   {
@@ -711,7 +671,7 @@
    "city": "Denver",
    "gate": "19",
    "sched": "2027-01-01T01:50:00Z",
-   "est": "2027-01-01T02:31:00Z",
+   "est": "2027-01-01T03:31:00Z",
    "cancelled": false
   },
   {
@@ -741,7 +701,7 @@
    "city": "Orlando",
    "gate": "21",
    "sched": "2027-01-01T03:25:00Z",
-   "est": "2027-01-01T03:33:00Z",
+   "est": "2027-01-01T03:25:00Z",
    "cancelled": false
   },
   {
@@ -861,13 +821,13 @@
    "name": "Maple Leaf",
    "to": "Toronto",
    "sched": "2026-12-31T20:19:00Z",
-   "late": 31,
+   "late": 34,
    "live": true,
    "state": "enroute",
-   "arr": "2026-12-31T20:48:00Z",
-   "miles": 148.3,
-   "mph": 75.0,
-   "posAt": "2026-12-31T18:17:10Z"
+   "arr": "2026-12-31T20:51:00Z",
+   "miles": 136.04,
+   "mph": 41.5,
+   "posAt": "2026-12-31T18:29:10Z"
   },
   {
    "no": "281",
@@ -878,9 +838,9 @@
    "live": true,
    "state": "enroute",
    "arr": "2026-12-31T23:34:00Z",
-   "miles": 282.88,
-   "mph": 0.0,
-   "posAt": "2026-12-31T18:16:42Z"
+   "miles": 249.95,
+   "mph": 80.4,
+   "posAt": "2026-12-31T18:25:40Z"
   },
   {
    "no": "283",
@@ -890,7 +850,10 @@
    "late": 2,
    "live": true,
    "state": "enroute",
-   "arr": "2027-01-01T02:21:00Z"
+   "arr": "2027-01-01T02:21:00Z",
+   "miles": 284.96,
+   "mph": 10.6,
+   "posAt": "2026-12-31T18:28:11Z"
   },
   {
    "no": "49",
@@ -1205,6 +1168,7 @@
    }
   ],
   "news": [
+   "Massive winter storm drenches Southern California while blizzard conditions hit the mountains",
    "Trump signs aviation safety bill based on lessons from 2025 midair collision",
    "Trump signs bill banning Chinese autos from U.S. for at least 15 years, handing a win to U.S. automakers",
    "PHOTOS: World greets 2027 with spectacular fireworks and celebrations",
@@ -1213,18 +1177,15 @@
    "Staff at Epstein's New Mexico ranch saw young women but no red flags, state report says",
    "What makes this week's storms in California so powerful and dangerous",
    "Global criticism grows after U.S. strikes on Cuba as Trump doubles down on decision",
-   "Inside Cuba, reporter describes reaction to U.S. strikes",
-   "News Wrap: Ukraine and Russia swap prisoners ahead of 2nd holiday ceasefire"
+   "Inside Cuba, reporter describes reaction to U.S. strikes"
   ],
   "alerts": [],
   "newsSource": "PBS NewsHour"
  },
  "sabresScores": [],
  "weather": {
-  "temp": 37,
+  "temp": 39,
   "desc": "Mostly Cloudy",
-  "at": "2026-12-31T16:55:00Z",
-  "wind": "SW 10 mph",
-  "feels": 30
+  "at": "2026-12-31T17:55:00Z"
  }
 }
