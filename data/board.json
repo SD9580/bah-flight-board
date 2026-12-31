@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T11:14:12Z",
+ "updated": "2026-12-31T11:27:47Z",
  "source": "buffaloairport.com",
  "dep": [
   {
@@ -59,7 +59,7 @@
    "city": "New York-JFK",
    "gate": "8",
    "sched": "2026-12-31T11:00:00Z",
-   "est": "2026-12-31T11:00:00Z",
+   "est": "2026-12-31T11:40:00Z",
    "cancelled": false
   },
   {
@@ -99,7 +99,7 @@
    "city": "Chicago-O'Hare",
    "gate": "10",
    "sched": "2026-12-31T11:30:00Z",
-   "est": "2026-12-31T11:30:00Z",
+   "est": "2026-12-31T11:24:00Z",
    "cancelled": false
   },
   {
@@ -449,7 +449,7 @@
    "city": "Denver",
    "gate": "16",
    "sched": "2026-12-31T19:40:00Z",
-   "est": "2026-12-31T19:57:00Z",
+   "est": "2026-12-31T19:55:00Z",
    "cancelled": false
   },
   {
@@ -721,7 +721,7 @@
    "city": "Orlando",
    "gate": "7",
    "sched": "2026-12-31T18:04:00Z",
-   "est": "2026-12-31T18:04:00Z",
+   "est": "2026-12-31T18:36:00Z",
    "cancelled": false
   },
   {
@@ -751,7 +751,7 @@
    "city": "Tampa",
    "gate": "16",
    "sched": "2026-12-31T19:00:00Z",
-   "est": "2026-12-31T19:22:00Z",
+   "est": "2026-12-31T19:20:00Z",
    "cancelled": false
   },
   {
@@ -873,6 +873,16 @@
    "sched": "2026-12-31T23:10:00Z",
    "est": "2026-12-31T23:10:00Z",
    "cancelled": false
+  },
+  {
+   "type": "passenger",
+   "code": "AA",
+   "flight": "AA 5853",
+   "city": "Philadelphia",
+   "gate": "4",
+   "sched": "2026-12-31T23:17:00Z",
+   "est": "2026-12-31T23:17:00Z",
+   "cancelled": false
   }
  ],
  "trains": [
@@ -895,9 +905,9 @@
    "live": true,
    "state": "enroute",
    "arr": "2026-12-31T13:53:00Z",
-   "miles": 163.4,
-   "mph": 70.9,
-   "posAt": "2026-12-31T11:11:09Z"
+   "miles": 145.79,
+   "mph": 79.3,
+   "posAt": "2026-12-31T11:26:09Z"
   },
   {
    "no": "64",
@@ -1263,9 +1273,9 @@
  ],
  "weather": {
   "temp": 27,
-  "desc": "",
-  "at": "2026-12-31T10:40:00Z",
-  "wind": "SW 5 mph",
-  "feels": 21
+  "desc": "Clear",
+  "at": "2026-12-31T11:05:00Z",
+  "wind": "SW 3 mph",
+  "feels": 23
  }
 }
