@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T20:46:48Z",
+ "updated": "2026-12-31T21:00:05Z",
  "source": "buffaloairport.com",
  "dep": [
   {
@@ -34,32 +34,12 @@
   },
   {
    "type": "passenger",
-   "code": "DL",
-   "flight": "DL 5707",
-   "city": "New York-LGA",
-   "gate": "23",
-   "sched": "2026-12-31T18:50:00Z",
-   "est": "2026-12-31T18:51:00Z",
-   "cancelled": false
-  },
-  {
-   "type": "passenger",
    "code": "B6",
    "flight": "B6 1085",
    "city": "Orlando",
    "gate": "7",
    "sched": "2026-12-31T18:55:00Z",
-   "est": "2027-01-01T00:22:00Z",
-   "cancelled": false
-  },
-  {
-   "type": "passenger",
-   "code": "WN",
-   "flight": "WN 726",
-   "city": "Chicago-Midway",
-   "gate": "18",
-   "sched": "2026-12-31T19:00:00Z",
-   "est": "2026-12-31T18:55:00Z",
+   "est": "2027-01-01T00:25:00Z",
    "cancelled": false
   },
   {
@@ -251,7 +231,7 @@
    "city": "Orlando",
    "gate": "7",
    "sched": "2026-12-31T18:04:00Z",
-   "est": "2026-12-31T23:37:00Z",
+   "est": "2026-12-31T23:40:00Z",
    "cancelled": false
   },
   {
@@ -301,7 +281,7 @@
    "city": "Chicago-Midway",
    "gate": "16",
    "sched": "2026-12-31T21:00:00Z",
-   "est": "2026-12-31T20:53:00Z",
+   "est": "2026-12-31T20:50:00Z",
    "cancelled": false
   },
   {
@@ -311,7 +291,7 @@
    "city": "Newark",
    "gate": "10",
    "sched": "2026-12-31T21:04:00Z",
-   "est": "2026-12-31T22:14:00Z",
+   "est": "2026-12-31T22:34:00Z",
    "cancelled": false
   },
   {
@@ -341,7 +321,7 @@
    "city": "Detroit",
    "gate": "23",
    "sched": "2026-12-31T22:12:00Z",
-   "est": "2026-12-31T21:52:00Z",
+   "est": "2026-12-31T21:50:00Z",
    "cancelled": false
   },
   {
@@ -511,7 +491,7 @@
    "city": "Denver",
    "gate": "19",
    "sched": "2027-01-01T01:50:00Z",
-   "est": "2027-01-01T02:39:00Z",
+   "est": "2027-01-01T02:45:00Z",
    "cancelled": false
   },
   {
