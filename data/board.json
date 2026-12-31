@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T08:47:47Z",
+ "updated": "2026-12-31T09:01:03Z",
  "source": "buffaloairport.com",
  "dep": [
   {
@@ -345,9 +345,9 @@
   {
    "type": "passenger",
    "code": "AA",
-   "flight": "AA 2153",
-   "city": "Miami",
-   "gate": "6",
+   "flight": "AA 4026",
+   "city": "Boston",
+   "gate": "5",
    "sched": "2026-12-31T17:30:00Z",
    "est": "2026-12-31T17:30:00Z",
    "cancelled": false
@@ -355,9 +355,9 @@
   {
    "type": "passenger",
    "code": "AA",
-   "flight": "AA 4026",
-   "city": "Boston",
-   "gate": "5",
+   "flight": "AA 2153",
+   "city": "Miami",
+   "gate": "6",
    "sched": "2026-12-31T17:30:00Z",
    "est": "2026-12-31T17:30:00Z",
    "cancelled": false
@@ -471,6 +471,16 @@
    "sched": "2026-12-31T20:41:00Z",
    "est": "2026-12-31T20:41:00Z",
    "cancelled": false
+  },
+  {
+   "type": "passenger",
+   "code": "WN",
+   "flight": "WN 498",
+   "city": "Baltimore",
+   "gate": "18",
+   "sched": "2026-12-31T20:55:00Z",
+   "est": "2026-12-31T20:55:00Z",
+   "cancelled": false
   }
  ],
  "arr": [
@@ -501,7 +511,7 @@
    "city": "Los Angeles",
    "gate": "7",
    "sched": "2026-12-31T12:25:00Z",
-   "est": "2026-12-31T13:20:00Z",
+   "est": "2026-12-31T13:30:00Z",
    "cancelled": false
   },
   {
@@ -551,7 +561,7 @@
    "city": "Fort Lauderdale",
    "gate": "7",
    "sched": "2026-12-31T15:09:00Z",
-   "est": "2026-12-31T15:09:00Z",
+   "est": "2026-12-31T15:11:00Z",
    "cancelled": false
   },
   {
@@ -743,6 +753,16 @@
    "sched": "2026-12-31T20:15:00Z",
    "est": "2026-12-31T20:15:00Z",
    "cancelled": false
+  },
+  {
+   "type": "passenger",
+   "code": "WN",
+   "flight": "WN 1417",
+   "city": "Chicago-Midway",
+   "gate": "16",
+   "sched": "2026-12-31T21:00:00Z",
+   "est": "2026-12-31T21:00:00Z",
+   "cancelled": false
   }
  ],
  "trains": [
@@ -755,9 +775,9 @@
    "live": true,
    "state": "enroute",
    "arr": "2026-12-31T09:45:00Z",
-   "miles": 21.63,
-   "mph": 10.1,
-   "posAt": "2026-12-31T08:54:09Z"
+   "miles": 20.3,
+   "mph": 28.1,
+   "posAt": "2026-12-31T08:59:09Z"
   },
   {
    "no": "284",
@@ -776,9 +796,9 @@
    "live": true,
    "state": "enroute",
    "arr": "2026-12-31T13:53:00Z",
-   "miles": 243.56,
-   "mph": 79.3,
-   "posAt": "2026-12-31T08:56:09Z"
+   "miles": 239.99,
+   "mph": 78.9,
+   "posAt": "2026-12-31T08:59:09Z"
   },
   {
    "no": "64",
