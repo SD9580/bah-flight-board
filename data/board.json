@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T09:54:15Z",
+ "updated": "2026-12-31T10:07:33Z",
  "source": "buffaloairport.com",
  "dep": [
   {
@@ -9,7 +9,7 @@
    "city": "Miami",
    "gate": "3",
    "sched": "2026-12-31T10:00:00Z",
-   "est": "2026-12-31T10:00:00Z",
+   "est": "2026-12-31T09:59:00Z",
    "cancelled": false
   },
   {
@@ -117,7 +117,7 @@
    "code": "DL",
    "flight": "DL 4670",
    "city": "New York-LGA",
-   "gate": "20",
+   "gate": "22",
    "sched": "2026-12-31T12:00:00Z",
    "est": "2026-12-31T12:00:00Z",
    "cancelled": false
@@ -377,7 +377,7 @@
    "code": "DL",
    "flight": "DL 5296",
    "city": "New York-JFK",
-   "gate": "25",
+   "gate": "20",
    "sched": "2026-12-31T18:10:00Z",
    "est": "2026-12-31T18:10:00Z",
    "cancelled": false
@@ -490,6 +490,16 @@
    "gate": "10",
    "sched": "2026-12-31T21:47:00Z",
    "est": "2026-12-31T21:47:00Z",
+   "cancelled": false
+  },
+  {
+   "type": "passenger",
+   "code": "WN",
+   "flight": "WN 711",
+   "city": "Nashville",
+   "gate": "16",
+   "sched": "2026-12-31T22:00:00Z",
+   "est": "2026-12-31T22:00:00Z",
    "cancelled": false
   }
  ],
@@ -787,16 +797,6 @@
  ],
  "trains": [
   {
-   "no": "280",
-   "name": "Empire Service",
-   "to": "New York",
-   "sched": "2026-12-31T09:45:00Z",
-   "late": 0,
-   "live": true,
-   "state": "departed",
-   "arr": "2026-12-31T09:43:00Z"
-  },
-  {
    "no": "284",
    "name": "Empire Service",
    "to": "New York",
@@ -815,9 +815,9 @@
    "live": true,
    "state": "enroute",
    "arr": "2026-12-31T13:53:00Z",
-   "miles": 204.69,
-   "mph": 64.2,
-   "posAt": "2026-12-31T09:50:09Z"
+   "miles": 200.48,
+   "mph": 70.8,
+   "posAt": "2026-12-31T10:05:13Z"
   },
   {
    "no": "64",
