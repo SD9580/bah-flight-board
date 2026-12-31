@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T23:26:38Z",
+ "updated": "2026-12-31T23:39:53Z",
  "source": "buffaloairport.com",
  "dep": [
   {
@@ -9,7 +9,7 @@
    "city": "Orlando",
    "gate": "7",
    "sched": "2026-12-31T18:55:00Z",
-   "est": "2027-01-01T00:11:00Z",
+   "est": "2027-01-01T00:15:00Z",
    "cancelled": false
   },
   {
@@ -79,7 +79,7 @@
    "city": "Orlando",
    "gate": "3",
    "sched": "2026-12-31T23:35:00Z",
-   "est": "2026-12-31T23:35:00Z",
+   "est": "2026-12-31T23:28:00Z",
    "cancelled": false
   },
   {
@@ -89,7 +89,7 @@
    "city": "Philadelphia",
    "gate": "4",
    "sched": "2026-12-31T23:44:00Z",
-   "est": "2026-12-31T23:44:00Z",
+   "est": "2026-12-31T23:30:00Z",
    "cancelled": false
   },
   {
@@ -129,7 +129,7 @@
    "city": "New York-JFK",
    "gate": "7",
    "sched": "2027-01-01T01:00:00Z",
-   "est": "2027-01-01T01:25:00Z",
+   "est": "2027-01-01T01:37:00Z",
    "cancelled": false
   },
   {
@@ -231,6 +231,16 @@
    "sched": "2027-01-01T11:25:00Z",
    "est": "2027-01-01T11:25:00Z",
    "cancelled": false
+  },
+  {
+   "type": "passenger",
+   "code": "UA",
+   "flight": "UA 4681",
+   "city": "Chicago-O'Hare",
+   "gate": "",
+   "sched": "2027-01-01T11:30:00Z",
+   "est": "2027-01-01T11:30:00Z",
+   "cancelled": false
   }
  ],
  "arr": [
@@ -241,7 +251,7 @@
    "city": "Orlando",
    "gate": "7",
    "sched": "2026-12-31T18:04:00Z",
-   "est": "2026-12-31T23:26:00Z",
+   "est": "2026-12-31T23:25:00Z",
    "cancelled": false
   },
   {
@@ -341,7 +351,7 @@
    "city": "Charlotte",
    "gate": "5",
    "sched": "2026-12-31T23:50:00Z",
-   "est": "2026-12-31T23:31:00Z",
+   "est": "2026-12-31T23:32:00Z",
    "cancelled": false
   },
   {
@@ -371,7 +381,7 @@
    "city": "Chicago-O'Hare",
    "gate": "1",
    "sched": "2027-01-01T00:08:00Z",
-   "est": "2026-12-31T23:44:00Z",
+   "est": "2026-12-31T23:48:00Z",
    "cancelled": false
   },
   {
@@ -401,7 +411,7 @@
    "city": "Boston",
    "gate": "3",
    "sched": "2027-01-01T01:03:00Z",
-   "est": "2027-01-01T00:48:00Z",
+   "est": "2027-01-01T00:45:00Z",
    "cancelled": false
   },
   {
@@ -421,7 +431,7 @@
    "city": "Fort Lauderdale",
    "gate": "8",
    "sched": "2027-01-01T01:43:00Z",
-   "est": "2027-01-01T02:27:00Z",
+   "est": "2027-01-01T02:42:00Z",
    "cancelled": false
   },
   {
@@ -471,7 +481,7 @@
    "city": "Baltimore",
    "gate": "16",
    "sched": "2027-01-01T03:00:00Z",
-   "est": "2027-01-01T03:00:00Z",
+   "est": "2027-01-01T02:48:00Z",
    "cancelled": false
   },
   {
@@ -501,7 +511,7 @@
    "city": "Dallas/Ft Worth",
    "gate": "6",
    "sched": "2027-01-01T03:47:00Z",
-   "est": "2027-01-01T03:47:00Z",
+   "est": "2027-01-01T03:49:00Z",
    "cancelled": false
   },
   {
@@ -521,7 +531,7 @@
    "city": "Tampa",
    "gate": "18",
    "sched": "2027-01-01T03:50:00Z",
-   "est": "2027-01-01T03:37:00Z",
+   "est": "2027-01-01T03:46:00Z",
    "cancelled": false
   },
   {
@@ -967,10 +977,10 @@
  },
  "sabresScores": [],
  "weather": {
-  "temp": 36,
-  "desc": "",
-  "at": "2026-12-31T22:50:00Z",
-  "wind": "SW 6 mph",
-  "feels": 31
+  "temp": 34,
+  "desc": "Clear",
+  "at": "2026-12-31T23:05:00Z",
+  "wind": "S 7 mph",
+  "feels": 28
  }
 }
