@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T14:47:10Z",
+ "updated": "2026-12-31T15:00:27Z",
  "source": "buffaloairport.com",
  "dep": [
   {
@@ -471,7 +471,7 @@
    "city": "Chicago-O'Hare",
    "gate": "10",
    "sched": "2026-12-31T14:43:00Z",
-   "est": "2026-12-31T14:45:00Z",
+   "est": "2026-12-31T14:46:00Z",
    "cancelled": false
   },
   {
@@ -491,7 +491,7 @@
    "city": "New York-JFK",
    "gate": "8",
    "sched": "2026-12-31T14:59:00Z",
-   "est": "2026-12-31T14:56:00Z",
+   "est": "2026-12-31T14:55:00Z",
    "cancelled": false
   },
   {
@@ -511,7 +511,7 @@
    "city": "Chicago-O'Hare",
    "gate": "6",
    "sched": "2026-12-31T15:17:00Z",
-   "est": "2026-12-31T14:52:00Z",
+   "est": "2026-12-31T15:00:00Z",
    "cancelled": false
   },
   {
@@ -541,7 +541,7 @@
    "city": "Philadelphia",
    "gate": "4",
    "sched": "2026-12-31T15:56:00Z",
-   "est": "2026-12-31T15:31:00Z",
+   "est": "2026-12-31T15:29:00Z",
    "cancelled": false
   },
   {
@@ -551,7 +551,7 @@
    "city": "Boston",
    "gate": "8",
    "sched": "2026-12-31T16:15:00Z",
-   "est": "2026-12-31T16:45:00Z",
+   "est": "2026-12-31T17:15:00Z",
    "cancelled": false
   },
   {
@@ -621,7 +621,7 @@
    "city": "Chicago-O'Hare",
    "gate": "12",
    "sched": "2026-12-31T18:03:00Z",
-   "est": "2026-12-31T18:03:00Z",
+   "est": "2026-12-31T17:57:00Z",
    "cancelled": false
   },
   {
@@ -881,7 +881,7 @@
    "city": "Fort Lauderdale",
    "gate": "",
    "sched": "2027-01-01T01:43:00Z",
-   "est": "2027-01-01T01:43:00Z",
+   "est": "2027-01-01T02:04:00Z",
    "cancelled": false
   },
   {
@@ -923,6 +923,16 @@
    "sched": "2027-01-01T01:55:00Z",
    "est": "2027-01-01T01:55:00Z",
    "cancelled": false
+  },
+  {
+   "type": "passenger",
+   "code": "WN",
+   "flight": "WN 4310",
+   "city": "Baltimore",
+   "gate": "",
+   "sched": "2027-01-01T03:00:00Z",
+   "est": "2027-01-01T03:00:00Z",
+   "cancelled": false
   }
  ],
  "trains": [
@@ -935,9 +945,9 @@
    "live": true,
    "state": "enroute",
    "arr": "2026-12-31T17:36:00Z",
-   "miles": 44.15,
-   "mph": 29.9,
-   "posAt": "2026-12-31T14:44:10Z"
+   "miles": 31.73,
+   "mph": 33.6,
+   "posAt": "2026-12-31T14:59:10Z"
   },
   {
    "no": "63",
@@ -948,9 +958,9 @@
    "live": true,
    "state": "enroute",
    "arr": "2026-12-31T20:19:00Z",
-   "miles": 253.01,
-   "mph": 79.5,
-   "posAt": "2026-12-31T14:44:10Z"
+   "miles": 254.84,
+   "mph": 84.0,
+   "posAt": "2026-12-31T14:58:11Z"
   },
   {
    "no": "281",
@@ -1303,10 +1313,10 @@
   }
  ],
  "weather": {
-  "temp": 27,
-  "desc": "Clear",
-  "at": "2026-12-31T14:05:00Z",
+  "temp": 30,
+  "desc": "Mostly Clear",
+  "at": "2026-12-31T14:45:00Z",
   "wind": "S 5 mph",
-  "feels": 21
+  "feels": 25
  }
 }
