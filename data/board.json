@@ -977,16 +977,6 @@
  ],
  "trains": [
   {
-   "no": "284",
-   "name": "Empire Service",
-   "to": "New York",
-   "sched": "2026-12-31T12:39:00Z",
-   "late": 3,
-   "live": true,
-   "state": "departed",
-   "arr": "2026-12-31T12:38:00Z"
-  },
-  {
    "no": "48",
    "name": "Lake Shore Limited",
    "to": "New York",
@@ -995,9 +985,9 @@
    "live": true,
    "state": "enroute",
    "arr": "2026-12-31T13:43:00Z",
-   "miles": 57.12,
-   "mph": 75.3,
-   "posAt": "2026-12-31T12:50:40Z"
+   "miles": 54.03,
+   "mph": 74.0,
+   "posAt": "2026-12-31T12:53:10Z"
   },
   {
    "no": "64",
