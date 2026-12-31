@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T00:33:45Z",
+ "updated": "2026-12-31T00:47:03Z",
  "source": "buffaloairport.com",
  "dep": [
   {
@@ -10,16 +10,6 @@
    "gate": "12",
    "sched": "2026-12-30T22:35:00Z",
    "est": "2026-12-30T22:56:00Z",
-   "cancelled": false
-  },
-  {
-   "type": "passenger",
-   "code": "WN",
-   "flight": "WN 1481",
-   "city": "Baltimore",
-   "gate": "15",
-   "sched": "2026-12-30T22:40:00Z",
-   "est": "2026-12-30T22:40:00Z",
    "cancelled": false
   },
   {
@@ -79,7 +69,7 @@
    "city": "Tampa",
    "gate": "16",
    "sched": "2026-12-30T23:40:00Z",
-   "est": "2026-12-31T00:30:00Z",
+   "est": "2026-12-31T00:35:00Z",
    "cancelled": false
   },
   {
@@ -109,7 +99,7 @@
    "city": "Chicago-Midway",
    "gate": "18",
    "sched": "2026-12-31T00:25:00Z",
-   "est": "2026-12-31T01:07:00Z",
+   "est": "2026-12-31T01:10:00Z",
    "cancelled": false
   },
   {
@@ -149,7 +139,7 @@
    "city": "DC-Dulles",
    "gate": "12",
    "sched": "2026-12-31T00:52:00Z",
-   "est": "2026-12-31T00:52:00Z",
+   "est": "2026-12-31T00:45:00Z",
    "cancelled": false
   },
   {
@@ -347,31 +337,11 @@
   {
    "type": "passenger",
    "code": "DL",
-   "flight": "DL 4642",
-   "city": "Detroit",
-   "gate": "23",
-   "sched": "2026-12-30T22:12:00Z",
-   "est": "2026-12-30T22:38:00Z",
-   "cancelled": false
-  },
-  {
-   "type": "passenger",
-   "code": "DL",
    "flight": "DL 5113",
    "city": "New York-LGA",
    "gate": "25",
    "sched": "2026-12-30T22:19:00Z",
    "est": "2026-12-30T22:53:00Z",
-   "cancelled": false
-  },
-  {
-   "type": "passenger",
-   "code": "AA",
-   "flight": "AA 4474",
-   "city": "New York-LGA",
-   "gate": "6",
-   "sched": "2026-12-30T22:37:00Z",
-   "est": "2026-12-30T22:05:00Z",
    "cancelled": false
   },
   {
@@ -431,7 +401,7 @@
    "city": "Baltimore",
    "gate": "18",
    "sched": "2026-12-30T23:50:00Z",
-   "est": "2026-12-31T00:32:00Z",
+   "est": "2026-12-31T00:33:00Z",
    "cancelled": false
   },
   {
@@ -461,7 +431,7 @@
    "city": "Chicago-O'Hare",
    "gate": "6",
    "sched": "2026-12-31T00:12:00Z",
-   "est": "2026-12-31T00:37:00Z",
+   "est": "2026-12-31T00:38:00Z",
    "cancelled": false
   },
   {
@@ -561,7 +531,7 @@
    "city": "New York-LGA",
    "gate": "22",
    "sched": "2026-12-31T03:33:00Z",
-   "est": "2026-12-31T03:33:00Z",
+   "est": "2026-12-31T03:14:00Z",
    "cancelled": false
   },
   {
@@ -571,7 +541,7 @@
    "city": "Tampa",
    "gate": "21",
    "sched": "2026-12-31T03:35:00Z",
-   "est": "2026-12-31T03:39:00Z",
+   "est": "2026-12-31T03:38:00Z",
    "cancelled": false
   },
   {
@@ -691,7 +661,7 @@
    "city": "Orlando",
    "gate": "19",
    "sched": "2026-12-31T04:55:00Z",
-   "est": "2026-12-31T06:23:00Z",
+   "est": "2026-12-31T06:05:00Z",
    "cancelled": false
   },
   {
@@ -731,13 +701,13 @@
    "name": "Empire Service",
    "to": "Niagara Falls",
    "sched": "2026-12-31T02:21:00Z",
-   "late": 27,
+   "late": 24,
    "live": true,
    "state": "enroute",
-   "arr": "2026-12-31T02:46:00Z",
-   "miles": 135.08,
-   "mph": 38.6,
-   "posAt": "2026-12-31T00:32:11Z"
+   "arr": "2026-12-31T02:43:00Z",
+   "miles": 129.77,
+   "mph": 0.0,
+   "posAt": "2026-12-31T00:44:10Z"
   },
   {
    "no": "49",
@@ -748,9 +718,9 @@
    "live": true,
    "state": "enroute",
    "arr": "2026-12-31T05:29:00Z",
-   "miles": 241.93,
-   "mph": 19.7,
-   "posAt": "2026-12-31T00:32:10Z"
+   "miles": 242.34,
+   "mph": 0.0,
+   "posAt": "2026-12-31T00:44:10Z"
   },
   {
    "no": "280",
@@ -1071,6 +1041,7 @@
    }
   ],
   "news": [
+   "Powerful California storm forces unprecedented delay of New Year's Day Rose Parade",
    "Staff at Epstein's New Mexico ranch saw young women but no red flags, state report says",
    "What makes this week's storms in California so powerful and dangerous",
    "Global criticism grows after U.S. strikes on Cuba as Trump doubles down on decision",
@@ -1079,8 +1050,7 @@
    "Ant\u00f3nio Guterres reflects on decade leading UN and global challenges that remain",
    "Parents help create a new kind of home for adults with profound autism",
    "Why the Constitution is so difficult to amend and how that shapes America",
-   "Squinting into 2027 through the frames of those New Year's Eve glasses",
-   "Snap settles with dozens of states as social media faces growing pushback from parents and lawmakers"
+   "Squinting into 2027 through the frames of those New Year's Eve glasses"
   ],
   "alerts": [],
   "newsSource": "PBS NewsHour"
@@ -1092,7 +1062,7 @@
    "as": 3,
    "hs": 1,
    "state": "in",
-   "detail": "1:15 - 1st",
+   "detail": "0:59 - 1st",
    "k": "2026-12-31T00:00Z"
   }
  ],
