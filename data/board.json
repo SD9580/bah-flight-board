@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T20:06:51Z",
+ "updated": "2026-12-31T20:20:06Z",
  "source": "buffaloairport.com",
  "dep": [
   {
@@ -10,16 +10,6 @@
    "gate": "8",
    "sched": "2026-12-31T17:05:00Z",
    "est": "2026-12-31T19:07:00Z",
-   "cancelled": false
-  },
-  {
-   "type": "passenger",
-   "code": "DL",
-   "flight": "DL 5296",
-   "city": "New York-JFK",
-   "gate": "20",
-   "sched": "2026-12-31T18:10:00Z",
-   "est": "2026-12-31T18:02:00Z",
    "cancelled": false
   },
   {
@@ -99,7 +89,7 @@
    "city": "Denver",
    "gate": "16",
    "sched": "2026-12-31T19:40:00Z",
-   "est": "2026-12-31T20:00:00Z",
+   "est": "2026-12-31T20:18:00Z",
    "cancelled": false
   },
   {
@@ -159,7 +149,7 @@
    "city": "Orlando",
    "gate": "18",
    "sched": "2026-12-31T22:10:00Z",
-   "est": "2026-12-31T22:47:00Z",
+   "est": "2026-12-31T22:43:00Z",
    "cancelled": false
   },
   {
@@ -286,16 +276,6 @@
   },
   {
    "type": "passenger",
-   "code": "DL",
-   "flight": "DL 5707",
-   "city": "New York-LGA",
-   "gate": "23",
-   "sched": "2026-12-31T18:09:00Z",
-   "est": "2026-12-31T17:55:00Z",
-   "cancelled": false
-  },
-  {
-   "type": "passenger",
    "code": "WN",
    "flight": "WN 818",
    "city": "Tampa",
@@ -361,7 +341,7 @@
    "city": "Baltimore",
    "gate": "18",
    "sched": "2026-12-31T21:30:00Z",
-   "est": "2026-12-31T22:12:00Z",
+   "est": "2026-12-31T22:08:00Z",
    "cancelled": false
   },
   {
@@ -391,7 +371,7 @@
    "city": "Orlando",
    "gate": "3",
    "sched": "2026-12-31T22:40:00Z",
-   "est": "2026-12-31T22:22:00Z",
+   "est": "2026-12-31T22:34:00Z",
    "cancelled": false
   },
   {
@@ -401,7 +381,7 @@
    "city": "Orlando",
    "gate": "16",
    "sched": "2026-12-31T22:40:00Z",
-   "est": "2026-12-31T22:26:00Z",
+   "est": "2026-12-31T22:23:00Z",
    "cancelled": false
   },
   {
@@ -411,7 +391,7 @@
    "city": "New York-LGA",
    "gate": "2",
    "sched": "2026-12-31T22:59:00Z",
-   "est": "2026-12-31T22:59:00Z",
+   "est": "2026-12-31T22:29:00Z",
    "cancelled": false
   },
   {
@@ -621,7 +601,7 @@
    "city": "Tampa",
    "gate": "18",
    "sched": "2027-01-01T03:50:00Z",
-   "est": "2027-01-01T03:50:00Z",
+   "est": "2027-01-01T03:56:00Z",
    "cancelled": false
   },
   {
