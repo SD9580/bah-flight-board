@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T08:07:52Z",
+ "updated": "2026-12-31T08:21:10Z",
  "source": "buffaloairport.com",
  "dep": [
   {
@@ -345,9 +345,9 @@
   {
    "type": "passenger",
    "code": "AA",
-   "flight": "AA 2153",
-   "city": "Miami",
-   "gate": "6",
+   "flight": "AA 4026",
+   "city": "Boston",
+   "gate": "5",
    "sched": "2026-12-31T17:30:00Z",
    "est": "2026-12-31T17:30:00Z",
    "cancelled": false
@@ -355,9 +355,9 @@
   {
    "type": "passenger",
    "code": "AA",
-   "flight": "AA 4026",
-   "city": "Boston",
-   "gate": "5",
+   "flight": "AA 2153",
+   "city": "Miami",
+   "gate": "6",
    "sched": "2026-12-31T17:30:00Z",
    "est": "2026-12-31T17:30:00Z",
    "cancelled": false
@@ -703,6 +703,26 @@
    "sched": "2026-12-31T19:57:00Z",
    "est": "2026-12-31T19:57:00Z",
    "cancelled": false
+  },
+  {
+   "type": "passenger",
+   "code": "AA",
+   "flight": "AA 5866",
+   "city": "Philadelphia",
+   "gate": "4",
+   "sched": "2026-12-31T20:11:00Z",
+   "est": "2026-12-31T20:11:00Z",
+   "cancelled": false
+  },
+  {
+   "type": "passenger",
+   "code": "WN",
+   "flight": "WN 498",
+   "city": "Nashville",
+   "gate": "18",
+   "sched": "2026-12-31T20:15:00Z",
+   "est": "2026-12-31T20:15:00Z",
+   "cancelled": false
   }
  ],
  "trains": [
@@ -733,7 +753,7 @@
    "arr": "2026-12-31T13:53:00Z",
    "miles": 261.22,
    "mph": 0.0,
-   "posAt": "2026-12-31T08:05:09Z"
+   "posAt": "2026-12-31T08:17:09Z"
   },
   {
    "no": "64",
