@@ -693,11 +693,8 @@
    "sched": "2026-12-31T05:39:00Z",
    "late": 0,
    "live": true,
-   "state": "enroute",
-   "arr": "2026-12-31T05:33:00Z",
-   "miles": 1.62,
-   "mph": 41.5,
-   "posAt": "2026-12-31T05:32:09Z"
+   "state": "station",
+   "arr": "2026-12-31T05:34:00Z"
   },
   {
    "no": "280",
@@ -724,9 +721,9 @@
    "live": true,
    "state": "enroute",
    "arr": "2026-12-31T13:53:00Z",
-   "miles": 380.32,
-   "mph": 27.8,
-   "posAt": "2026-12-31T05:32:09Z"
+   "miles": 379.69,
+   "mph": 0.0,
+   "posAt": "2026-12-31T05:35:09Z"
   },
   {
    "no": "64",
@@ -757,6 +754,14 @@
    "name": "Empire Service",
    "to": "Niagara Falls",
    "sched": "2027-01-01T02:21:00Z",
+   "late": 0,
+   "live": false
+  },
+  {
+   "no": "49",
+   "name": "Lake Shore Limited",
+   "to": "Chicago",
+   "sched": "2027-01-01T05:39:00Z",
    "late": 0,
    "live": false
   }
