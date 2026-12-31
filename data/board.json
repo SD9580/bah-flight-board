@@ -958,9 +958,9 @@
    "away": "BUF",
    "home": "FLA",
    "as": 3,
-   "hs": 3,
-   "state": "in",
-   "detail": "In SO",
+   "hs": 4,
+   "state": "post",
+   "detail": "Final/SO",
    "k": "2026-12-31T00:00Z"
   }
  ],
