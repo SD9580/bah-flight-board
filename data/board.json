@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T03:27:22Z",
+ "updated": "2026-12-31T03:40:41Z",
  "source": "buffaloairport.com",
  "dep": [
   {
@@ -341,7 +341,7 @@
    "city": "Tampa",
    "gate": "21",
    "sched": "2026-12-31T03:35:00Z",
-   "est": "2026-12-31T03:39:00Z",
+   "est": "2026-12-31T03:40:00Z",
    "cancelled": false
   },
   {
@@ -351,7 +351,7 @@
    "city": "Denver",
    "gate": "12",
    "sched": "2026-12-31T03:45:00Z",
-   "est": "2026-12-31T03:42:00Z",
+   "est": "2026-12-31T03:43:00Z",
    "cancelled": false
   },
   {
@@ -371,7 +371,7 @@
    "city": "Philadelphia",
    "gate": "2A",
    "sched": "2026-12-31T03:59:00Z",
-   "est": "2026-12-31T03:36:00Z",
+   "est": "2026-12-31T03:38:00Z",
    "cancelled": false
   },
   {
@@ -421,7 +421,7 @@
    "city": "New York-JFK",
    "gate": "7",
    "sched": "2026-12-31T04:47:00Z",
-   "est": "2026-12-31T06:17:00Z",
+   "est": "2026-12-31T06:08:00Z",
    "cancelled": false
   },
   {
@@ -481,7 +481,7 @@
    "city": "Detroit",
    "gate": "23",
    "sched": "2026-12-31T05:01:00Z",
-   "est": "2026-12-31T04:47:00Z",
+   "est": "2026-12-31T04:44:00Z",
    "cancelled": false
   },
   {
@@ -553,6 +553,26 @@
    "sched": "2026-12-31T15:17:00Z",
    "est": "2026-12-31T15:17:00Z",
    "cancelled": false
+  },
+  {
+   "type": "passenger",
+   "code": "AA",
+   "flight": "AA 1203",
+   "city": "Charlotte",
+   "gate": "5",
+   "sched": "2026-12-31T15:40:00Z",
+   "est": "2026-12-31T15:40:00Z",
+   "cancelled": false
+  },
+  {
+   "type": "passenger",
+   "code": "WN",
+   "flight": "WN 1374",
+   "city": "Chicago-Midway",
+   "gate": "18",
+   "sched": "2026-12-31T15:40:00Z",
+   "est": "2026-12-31T15:40:00Z",
+   "cancelled": false
   }
  ],
  "trains": [
@@ -575,9 +595,9 @@
    "live": true,
    "state": "enroute",
    "arr": "2026-12-31T05:35:00Z",
-   "miles": 124.2,
-   "mph": 77.8,
-   "posAt": "2026-12-31T03:29:10Z"
+   "miles": 112.64,
+   "mph": 78.7,
+   "posAt": "2026-12-31T03:38:10Z"
   },
   {
    "no": "280",
@@ -603,7 +623,10 @@
    "late": 0,
    "live": true,
    "state": "enroute",
-   "arr": "2026-12-31T13:53:00Z"
+   "arr": "2026-12-31T13:53:00Z",
+   "miles": 460.38,
+   "mph": 16.4,
+   "posAt": "2026-12-31T03:38:10Z"
   },
   {
    "no": "64",
@@ -932,10 +955,10 @@
   }
  ],
  "weather": {
-  "temp": 32,
+  "temp": 34,
   "desc": "Clear",
-  "at": "2026-12-31T03:05:00Z",
+  "at": "2026-12-31T03:20:00Z",
   "wind": "W 6 mph",
-  "feels": 26
+  "feels": 29
  }
 }
