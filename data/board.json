@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T13:00:39Z",
+ "updated": "2026-12-31T13:14:00Z",
  "source": "buffaloairport.com",
  "dep": [
   {
@@ -20,16 +20,6 @@
    "gate": "8",
    "sched": "2026-12-31T11:00:00Z",
    "est": "2026-12-31T11:18:00Z",
-   "cancelled": false
-  },
-  {
-   "type": "passenger",
-   "code": "AA",
-   "flight": "AA 1659",
-   "city": "Charlotte",
-   "gate": "5",
-   "sched": "2026-12-31T11:01:00Z",
-   "est": "2026-12-31T10:56:00Z",
    "cancelled": false
   },
   {
@@ -139,7 +129,7 @@
    "city": "Chicago-Midway",
    "gate": "19",
    "sched": "2026-12-31T13:05:00Z",
-   "est": "2026-12-31T13:05:00Z",
+   "est": "2026-12-31T13:04:00Z",
    "cancelled": false
   },
   {
@@ -179,7 +169,7 @@
    "city": "Baltimore",
    "gate": "16",
    "sched": "2026-12-31T14:10:00Z",
-   "est": "2026-12-31T14:15:00Z",
+   "est": "2026-12-31T14:11:00Z",
    "cancelled": false
   },
   {
@@ -561,6 +551,16 @@
    "sched": "2027-01-01T01:00:00Z",
    "est": "2027-01-01T01:00:00Z",
    "cancelled": false
+  },
+  {
+   "type": "passenger",
+   "code": "B6",
+   "flight": "B6 491",
+   "city": "Los Angeles",
+   "gate": "8",
+   "sched": "2027-01-01T01:05:00Z",
+   "est": "2027-01-01T01:05:00Z",
+   "cancelled": false
   }
  ],
  "arr": [
@@ -581,7 +581,7 @@
    "city": "Baltimore",
    "gate": "16",
    "sched": "2026-12-31T13:25:00Z",
-   "est": "2026-12-31T13:35:00Z",
+   "est": "2026-12-31T13:31:00Z",
    "cancelled": false
   },
   {
@@ -973,6 +973,16 @@
    "sched": "2027-01-01T00:13:00Z",
    "est": "2027-01-01T00:13:00Z",
    "cancelled": false
+  },
+  {
+   "type": "passenger",
+   "code": "AA",
+   "flight": "AA 3897",
+   "city": "Boston",
+   "gate": "3",
+   "sched": "2027-01-01T01:03:00Z",
+   "est": "2027-01-01T01:03:00Z",
+   "cancelled": false
   }
  ],
  "trains": [
@@ -985,9 +995,9 @@
    "live": true,
    "state": "enroute",
    "arr": "2026-12-31T13:43:00Z",
-   "miles": 36.18,
-   "mph": 79.2,
-   "posAt": "2026-12-31T13:08:09Z"
+   "miles": 32.51,
+   "mph": 74.3,
+   "posAt": "2026-12-31T13:11:09Z"
   },
   {
    "no": "64",
@@ -1008,9 +1018,9 @@
    "live": true,
    "state": "enroute",
    "arr": "2026-12-31T20:19:00Z",
-   "miles": 283.22,
-   "mph": 65.2,
-   "posAt": "2026-12-31T13:08:10Z"
+   "miles": 282.88,
+   "mph": 0.0,
+   "posAt": "2026-12-31T13:11:10Z"
   },
   {
    "no": "281",
@@ -1364,7 +1374,7 @@
  ],
  "weather": {
   "temp": 27,
-  "desc": "",
+  "desc": "Mostly Cloudy",
   "at": "2026-12-31T11:54:00Z",
   "wind": "S 5 mph",
   "feels": 21
