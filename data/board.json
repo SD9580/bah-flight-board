@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T19:40:22Z",
+ "updated": "2026-12-31T19:53:37Z",
  "source": "buffaloairport.com",
  "dep": [
   {
@@ -10,16 +10,6 @@
    "gate": "8",
    "sched": "2026-12-31T17:05:00Z",
    "est": "2026-12-31T19:07:00Z",
-   "cancelled": false
-  },
-  {
-   "type": "passenger",
-   "code": "WN",
-   "flight": "WN 2381",
-   "city": "Baltimore",
-   "gate": "16",
-   "sched": "2026-12-31T17:45:00Z",
-   "est": "2026-12-31T17:46:00Z",
    "cancelled": false
   },
   {
@@ -259,7 +249,7 @@
    "city": "New York-JFK",
    "gate": "7",
    "sched": "2027-01-01T01:00:00Z",
-   "est": "2027-01-01T01:00:00Z",
+   "est": "2027-01-01T01:32:00Z",
    "cancelled": false
   },
   {
@@ -311,7 +301,7 @@
    "city": "Orlando",
    "gate": "7",
    "sched": "2026-12-31T18:04:00Z",
-   "est": "2026-12-31T23:42:00Z",
+   "est": "2026-12-31T23:38:00Z",
    "cancelled": false
   },
   {
@@ -351,7 +341,7 @@
    "city": "Charlotte",
    "gate": "5",
    "sched": "2026-12-31T19:57:00Z",
-   "est": "2026-12-31T19:48:00Z",
+   "est": "2026-12-31T19:53:00Z",
    "cancelled": false
   },
   {
@@ -361,7 +351,7 @@
    "city": "Philadelphia",
    "gate": "4",
    "sched": "2026-12-31T20:11:00Z",
-   "est": "2026-12-31T19:50:00Z",
+   "est": "2026-12-31T19:52:00Z",
    "cancelled": false
   },
   {
@@ -381,7 +371,7 @@
    "city": "Chicago-Midway",
    "gate": "16",
    "sched": "2026-12-31T21:00:00Z",
-   "est": "2026-12-31T20:44:00Z",
+   "est": "2026-12-31T20:51:00Z",
    "cancelled": false
   },
   {
@@ -421,7 +411,7 @@
    "city": "Detroit",
    "gate": "23",
    "sched": "2026-12-31T22:12:00Z",
-   "est": "2026-12-31T22:12:00Z",
+   "est": "2026-12-31T21:59:00Z",
    "cancelled": false
   },
   {
@@ -431,7 +421,7 @@
    "city": "Orlando",
    "gate": "3",
    "sched": "2026-12-31T22:40:00Z",
-   "est": "2026-12-31T22:26:00Z",
+   "est": "2026-12-31T22:22:00Z",
    "cancelled": false
   },
   {
@@ -461,7 +451,7 @@
    "city": "Baltimore",
    "gate": "18",
    "sched": "2026-12-31T23:10:00Z",
-   "est": "2026-12-31T23:10:00Z",
+   "est": "2026-12-31T23:02:00Z",
    "cancelled": false
   },
   {
@@ -491,7 +481,7 @@
    "city": "New York-JFK",
    "gate": "7",
    "sched": "2026-12-31T23:58:00Z",
-   "est": "2026-12-31T23:50:00Z",
+   "est": "2027-01-01T00:47:00Z",
    "cancelled": false
   },
   {
@@ -561,7 +551,7 @@
    "city": "Fort Lauderdale",
    "gate": "",
    "sched": "2027-01-01T01:43:00Z",
-   "est": "2027-01-01T01:58:00Z",
+   "est": "2027-01-01T02:09:00Z",
    "cancelled": false
   },
   {
@@ -731,7 +721,7 @@
    "city": "Orlando",
    "gate": "",
    "sched": "2027-01-01T04:56:00Z",
-   "est": "2027-01-01T05:56:00Z",
+   "est": "2027-01-01T07:07:00Z",
    "cancelled": false
   }
  ],
@@ -741,13 +731,13 @@
    "name": "Maple Leaf",
    "to": "Toronto",
    "sched": "2026-12-31T20:19:00Z",
-   "late": 32,
+   "late": 34,
    "live": true,
    "state": "enroute",
-   "arr": "2026-12-31T20:49:00Z",
-   "miles": 77.22,
-   "mph": 72.8,
-   "posAt": "2026-12-31T19:38:10Z"
+   "arr": "2026-12-31T20:51:00Z",
+   "miles": 64.89,
+   "mph": 77.3,
+   "posAt": "2026-12-31T19:50:10Z"
   },
   {
    "no": "281",
@@ -758,9 +748,9 @@
    "live": true,
    "state": "enroute",
    "arr": "2026-12-31T23:34:00Z",
-   "miles": 193.72,
-   "mph": 70.2,
-   "posAt": "2026-12-31T19:35:41Z"
+   "miles": 177.73,
+   "mph": 47.8,
+   "posAt": "2026-12-31T19:50:11Z"
   },
   {
    "no": "283",
@@ -771,9 +761,9 @@
    "live": true,
    "state": "enroute",
    "arr": "2027-01-01T02:21:00Z",
-   "miles": 259.73,
-   "mph": 80.7,
-   "posAt": "2026-12-31T19:38:10Z"
+   "miles": 257.3,
+   "mph": 62.6,
+   "posAt": "2026-12-31T19:50:11Z"
   },
   {
    "no": "49",
@@ -1106,8 +1096,8 @@
  "weather": {
   "temp": 39,
   "desc": "Mostly Cloudy",
-  "at": "2026-12-31T19:15:00Z",
-  "wind": "W 15 mph",
-  "feels": 31
+  "at": "2026-12-31T19:30:00Z",
+  "wind": "SW 13 mph",
+  "feels": 32
  }
 }
