@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T23:39:53Z",
+ "updated": "2026-12-31T23:53:07Z",
  "source": "buffaloairport.com",
  "dep": [
   {
@@ -129,7 +129,7 @@
    "city": "New York-JFK",
    "gate": "7",
    "sched": "2027-01-01T01:00:00Z",
-   "est": "2027-01-01T01:37:00Z",
+   "est": "2027-01-01T01:36:00Z",
    "cancelled": false
   },
   {
@@ -361,7 +361,7 @@
    "city": "New York-JFK",
    "gate": "7",
    "sched": "2026-12-31T23:58:00Z",
-   "est": "2027-01-01T00:52:00Z",
+   "est": "2027-01-01T00:51:00Z",
    "cancelled": false
   },
   {
@@ -371,7 +371,7 @@
    "city": "DC-Dulles",
    "gate": "12",
    "sched": "2027-01-01T00:05:00Z",
-   "est": "2026-12-31T23:43:00Z",
+   "est": "2026-12-31T23:44:00Z",
    "cancelled": false
   },
   {
@@ -381,7 +381,7 @@
    "city": "Chicago-O'Hare",
    "gate": "1",
    "sched": "2027-01-01T00:08:00Z",
-   "est": "2026-12-31T23:48:00Z",
+   "est": "2026-12-31T23:47:00Z",
    "cancelled": false
   },
   {
@@ -401,7 +401,7 @@
    "city": "New York-LGA",
    "gate": "22",
    "sched": "2027-01-01T00:13:00Z",
-   "est": "2026-12-31T23:45:00Z",
+   "est": "2026-12-31T23:48:00Z",
    "cancelled": false
   },
   {
@@ -431,7 +431,7 @@
    "city": "Fort Lauderdale",
    "gate": "8",
    "sched": "2027-01-01T01:43:00Z",
-   "est": "2027-01-01T02:42:00Z",
+   "est": "2027-01-01T02:36:00Z",
    "cancelled": false
   },
   {
@@ -441,7 +441,7 @@
    "city": "New York-JFK",
    "gate": "20",
    "sched": "2027-01-01T01:45:00Z",
-   "est": "2027-01-01T01:21:00Z",
+   "est": "2027-01-01T01:03:00Z",
    "cancelled": false
   },
   {
@@ -461,7 +461,7 @@
    "city": "Denver",
    "gate": "19",
    "sched": "2027-01-01T01:50:00Z",
-   "est": "2027-01-01T02:28:00Z",
+   "est": "2027-01-01T02:35:00Z",
    "cancelled": false
   },
   {
@@ -607,16 +607,6 @@
  ],
  "trains": [
   {
-   "no": "281",
-   "name": "Empire Service",
-   "to": "Niagara Falls",
-   "sched": "2026-12-31T23:34:00Z",
-   "late": 0,
-   "live": true,
-   "state": "station",
-   "arr": "2026-12-31T23:19:00Z"
-  },
-  {
    "no": "283",
    "name": "Empire Service",
    "to": "Niagara Falls",
@@ -625,9 +615,9 @@
    "live": true,
    "state": "enroute",
    "arr": "2027-01-01T02:21:00Z",
-   "miles": 144.58,
-   "mph": 76.9,
-   "posAt": "2026-12-31T23:38:10Z"
+   "miles": 133.62,
+   "mph": 43.0,
+   "posAt": "2026-12-31T23:50:11Z"
   },
   {
    "no": "49",
