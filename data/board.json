@@ -965,22 +965,22 @@
    "live": true,
    "state": "enroute",
    "arr": "2026-12-31T17:45:00Z",
-   "miles": 10.2,
-   "mph": 46.7,
-   "posAt": "2026-12-31T17:20:11Z"
+   "miles": 9.12,
+   "mph": 58.7,
+   "posAt": "2026-12-31T17:23:09Z"
   },
   {
    "no": "63",
    "name": "Maple Leaf",
    "to": "Toronto",
    "sched": "2026-12-31T20:19:00Z",
-   "late": 26,
+   "late": 23,
    "live": true,
    "state": "enroute",
-   "arr": "2026-12-31T20:43:00Z",
-   "miles": 196.76,
-   "mph": 59.5,
-   "posAt": "2026-12-31T17:20:10Z"
+   "arr": "2026-12-31T20:40:00Z",
+   "miles": 194.36,
+   "mph": 70.1,
+   "posAt": "2026-12-31T17:23:13Z"
   },
   {
    "no": "281",
