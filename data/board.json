@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T09:14:20Z",
+ "updated": "2026-12-31T09:27:38Z",
  "source": "buffaloairport.com",
  "dep": [
   {
@@ -501,7 +501,7 @@
    "city": "Los Angeles",
    "gate": "7",
    "sched": "2026-12-31T12:25:00Z",
-   "est": "2026-12-31T13:47:00Z",
+   "est": "2026-12-31T13:37:00Z",
    "cancelled": false
   },
   {
