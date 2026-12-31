@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T12:34:05Z",
+ "updated": "2026-12-31T12:47:20Z",
  "source": "buffaloairport.com",
  "dep": [
   {
@@ -199,7 +199,7 @@
    "city": "Baltimore",
    "gate": "16",
    "sched": "2026-12-31T14:10:00Z",
-   "est": "2026-12-31T14:10:00Z",
+   "est": "2026-12-31T14:15:00Z",
    "cancelled": false
   },
   {
@@ -429,7 +429,7 @@
    "city": "Denver",
    "gate": "16",
    "sched": "2026-12-31T19:40:00Z",
-   "est": "2026-12-31T19:43:00Z",
+   "est": "2026-12-31T19:45:00Z",
    "cancelled": false
   },
   {
@@ -459,7 +459,7 @@
    "city": "Baltimore",
    "gate": "18",
    "sched": "2026-12-31T20:55:00Z",
-   "est": "2026-12-31T21:00:00Z",
+   "est": "2026-12-31T20:55:00Z",
    "cancelled": false
   },
   {
@@ -551,6 +551,16 @@
    "sched": "2026-12-31T23:55:00Z",
    "est": "2026-12-31T23:55:00Z",
    "cancelled": false
+  },
+  {
+   "type": "passenger",
+   "code": "AA",
+   "flight": "AA 799",
+   "city": "Charlotte",
+   "gate": "5",
+   "sched": "2027-01-01T00:47:00Z",
+   "est": "2027-01-01T00:47:00Z",
+   "cancelled": false
   }
  ],
  "arr": [
@@ -571,7 +581,7 @@
    "city": "Baltimore",
    "gate": "16",
    "sched": "2026-12-31T13:25:00Z",
-   "est": "2026-12-31T13:19:00Z",
+   "est": "2026-12-31T13:35:00Z",
    "cancelled": false
   },
   {
@@ -611,7 +621,7 @@
    "city": "Fort Lauderdale",
    "gate": "7",
    "sched": "2026-12-31T15:09:00Z",
-   "est": "2026-12-31T15:05:00Z",
+   "est": "2026-12-31T14:58:00Z",
    "cancelled": false
   },
   {
@@ -631,7 +641,7 @@
    "city": "Charlotte",
    "gate": "5",
    "sched": "2026-12-31T15:40:00Z",
-   "est": "2026-12-31T15:40:00Z",
+   "est": "2026-12-31T15:43:00Z",
    "cancelled": false
   },
   {
@@ -751,7 +761,7 @@
    "city": "Orlando",
    "gate": "18",
    "sched": "2026-12-31T18:05:00Z",
-   "est": "2026-12-31T18:08:00Z",
+   "est": "2026-12-31T18:05:00Z",
    "cancelled": false
   },
   {
@@ -771,7 +781,7 @@
    "city": "Tampa",
    "gate": "16",
    "sched": "2026-12-31T19:00:00Z",
-   "est": "2026-12-31T19:08:00Z",
+   "est": "2026-12-31T19:10:00Z",
    "cancelled": false
   },
   {
@@ -801,7 +811,7 @@
    "city": "Nashville",
    "gate": "18",
    "sched": "2026-12-31T20:15:00Z",
-   "est": "2026-12-31T20:20:00Z",
+   "est": "2026-12-31T20:15:00Z",
    "cancelled": false
   },
   {
@@ -1361,7 +1371,7 @@
  ],
  "weather": {
   "temp": 27,
-  "desc": "",
+  "desc": "Mostly Cloudy",
   "at": "2026-12-31T11:54:00Z",
   "wind": "S 5 mph",
   "feels": 21
