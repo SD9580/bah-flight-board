@@ -1,17 +1,7 @@
 {
- "updated": "2026-12-31T12:20:52Z",
+ "updated": "2026-12-31T12:34:05Z",
  "source": "buffaloairport.com",
  "dep": [
-  {
-   "type": "passenger",
-   "code": "UA",
-   "flight": "UA 4171",
-   "city": "Newark",
-   "gate": "14",
-   "sched": "2026-12-31T10:30:00Z",
-   "est": "2026-12-31T10:27:00Z",
-   "cancelled": false
-  },
   {
    "type": "passenger",
    "code": "WN",
@@ -159,7 +149,7 @@
    "city": "Baltimore",
    "gate": "16",
    "sched": "2026-12-31T12:25:00Z",
-   "est": "2026-12-31T12:25:00Z",
+   "est": "2026-12-31T12:24:00Z",
    "cancelled": false
   },
   {
@@ -439,7 +429,7 @@
    "city": "Denver",
    "gate": "16",
    "sched": "2026-12-31T19:40:00Z",
-   "est": "2026-12-31T19:55:00Z",
+   "est": "2026-12-31T19:43:00Z",
    "cancelled": false
   },
   {
@@ -469,7 +459,7 @@
    "city": "Baltimore",
    "gate": "18",
    "sched": "2026-12-31T20:55:00Z",
-   "est": "2026-12-31T20:55:00Z",
+   "est": "2026-12-31T21:00:00Z",
    "cancelled": false
   },
   {
@@ -497,7 +487,7 @@
    "code": "WN",
    "flight": "WN 298",
    "city": "Orlando",
-   "gate": "15",
+   "gate": "18",
    "sched": "2026-12-31T22:10:00Z",
    "est": "2026-12-31T22:10:00Z",
    "cancelled": false
@@ -527,7 +517,7 @@
    "code": "WN",
    "flight": "WN 854",
    "city": "Tampa",
-   "gate": "18",
+   "gate": "16",
    "sched": "2026-12-31T23:30:00Z",
    "est": "2026-12-31T23:30:00Z",
    "cancelled": false
@@ -557,7 +547,7 @@
    "code": "WN",
    "flight": "WN 383",
    "city": "Chicago-Midway",
-   "gate": "15",
+   "gate": "18",
    "sched": "2026-12-31T23:55:00Z",
    "est": "2026-12-31T23:55:00Z",
    "cancelled": false
@@ -581,7 +571,7 @@
    "city": "Baltimore",
    "gate": "16",
    "sched": "2026-12-31T13:25:00Z",
-   "est": "2026-12-31T13:07:00Z",
+   "est": "2026-12-31T13:19:00Z",
    "cancelled": false
   },
   {
@@ -621,7 +611,7 @@
    "city": "Fort Lauderdale",
    "gate": "7",
    "sched": "2026-12-31T15:09:00Z",
-   "est": "2026-12-31T15:07:00Z",
+   "est": "2026-12-31T15:05:00Z",
    "cancelled": false
   },
   {
@@ -631,7 +621,7 @@
    "city": "Chicago-O'Hare",
    "gate": "6",
    "sched": "2026-12-31T15:17:00Z",
-   "est": "2026-12-31T15:17:00Z",
+   "est": "2026-12-31T15:07:00Z",
    "cancelled": false
   },
   {
@@ -761,7 +751,7 @@
    "city": "Orlando",
    "gate": "18",
    "sched": "2026-12-31T18:05:00Z",
-   "est": "2026-12-31T18:05:00Z",
+   "est": "2026-12-31T18:08:00Z",
    "cancelled": false
   },
   {
@@ -781,7 +771,7 @@
    "city": "Tampa",
    "gate": "16",
    "sched": "2026-12-31T19:00:00Z",
-   "est": "2026-12-31T19:20:00Z",
+   "est": "2026-12-31T19:08:00Z",
    "cancelled": false
   },
   {
@@ -811,7 +801,7 @@
    "city": "Nashville",
    "gate": "18",
    "sched": "2026-12-31T20:15:00Z",
-   "est": "2026-12-31T20:15:00Z",
+   "est": "2026-12-31T20:20:00Z",
    "cancelled": false
   },
   {
@@ -839,7 +829,7 @@
    "code": "WN",
    "flight": "WN 298",
    "city": "Baltimore",
-   "gate": "15",
+   "gate": "18",
    "sched": "2026-12-31T21:30:00Z",
    "est": "2026-12-31T21:30:00Z",
    "cancelled": false
@@ -879,7 +869,7 @@
    "code": "WN",
    "flight": "WN 2564",
    "city": "Orlando",
-   "gate": "18",
+   "gate": "16",
    "sched": "2026-12-31T22:40:00Z",
    "est": "2026-12-31T22:40:00Z",
    "cancelled": false
@@ -899,7 +889,7 @@
    "code": "WN",
    "flight": "WN 383",
    "city": "Baltimore",
-   "gate": "15",
+   "gate": "18",
    "sched": "2026-12-31T23:10:00Z",
    "est": "2026-12-31T23:10:00Z",
    "cancelled": false
@@ -985,9 +975,9 @@
    "live": true,
    "state": "enroute",
    "arr": "2026-12-31T12:39:00Z",
-   "miles": 6.52,
-   "mph": 42.0,
-   "posAt": "2026-12-31T12:29:13Z"
+   "miles": 5.0,
+   "mph": 30.9,
+   "posAt": "2026-12-31T12:32:09Z"
   },
   {
    "no": "48",
@@ -998,9 +988,9 @@
    "live": true,
    "state": "enroute",
    "arr": "2026-12-31T13:43:00Z",
-   "miles": 84.1,
-   "mph": 79.2,
-   "posAt": "2026-12-31T12:29:13Z"
+   "miles": 80.23,
+   "mph": 79.0,
+   "posAt": "2026-12-31T12:32:09Z"
   },
   {
    "no": "64",
@@ -1366,8 +1356,9 @@
  ],
  "weather": {
   "temp": 27,
-  "desc": "Clear",
-  "at": "2026-12-31T11:30:00Z",
-  "wind": "Calm"
+  "desc": "",
+  "at": "2026-12-31T11:54:00Z",
+  "wind": "S 5 mph",
+  "feels": 21
  }
 }
