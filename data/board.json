@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T04:33:51Z",
+ "updated": "2026-12-31T04:47:10Z",
  "source": "buffaloairport.com",
  "dep": [
   {
@@ -421,7 +421,7 @@
    "city": "Charlotte",
    "gate": "5",
    "sched": "2026-12-31T04:06:00Z",
-   "est": "2026-12-31T04:37:00Z",
+   "est": "2026-12-31T04:39:00Z",
    "cancelled": false
   },
   {
@@ -461,7 +461,7 @@
    "city": "New York-JFK",
    "gate": "7",
    "sched": "2026-12-31T04:47:00Z",
-   "est": "2026-12-31T06:08:00Z",
+   "est": "2026-12-31T07:20:00Z",
    "cancelled": false
   },
   {
@@ -471,7 +471,7 @@
    "city": "Miami",
    "gate": "3",
    "sched": "2026-12-31T04:49:00Z",
-   "est": "2026-12-31T05:03:00Z",
+   "est": "2026-12-31T04:54:00Z",
    "cancelled": false
   },
   {
@@ -481,7 +481,7 @@
    "city": "Baltimore",
    "gate": "18",
    "sched": "2026-12-31T04:50:00Z",
-   "est": "2026-12-31T05:17:00Z",
+   "est": "2026-12-31T05:18:00Z",
    "cancelled": false
   },
   {
@@ -642,6 +642,26 @@
    "gate": "23",
    "sched": "2026-12-31T16:27:00Z",
    "est": "2026-12-31T16:27:00Z",
+   "cancelled": false
+  },
+  {
+   "type": "passenger",
+   "code": "AA",
+   "flight": "AA 2153",
+   "city": "Miami",
+   "gate": "6",
+   "sched": "2026-12-31T16:39:00Z",
+   "est": "2026-12-31T16:39:00Z",
+   "cancelled": false
+  },
+  {
+   "type": "passenger",
+   "code": "AA",
+   "flight": "AA 5661",
+   "city": "DC-Reagan",
+   "gate": "4",
+   "sched": "2026-12-31T16:42:00Z",
+   "est": "2026-12-31T16:42:00Z",
    "cancelled": false
   }
  ],
