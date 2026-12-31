@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T03:40:41Z",
+ "updated": "2026-12-31T03:53:58Z",
  "source": "buffaloairport.com",
  "dep": [
   {
@@ -251,29 +251,39 @@
    "sched": "2026-12-31T15:20:00Z",
    "est": "2026-12-31T15:20:00Z",
    "cancelled": false
-  }
- ],
- "arr": [
-  {
-   "type": "passenger",
-   "code": "B6",
-   "flight": "B6 866",
-   "city": "Fort Lauderdale",
-   "gate": "8",
-   "sched": "2026-12-31T01:43:00Z",
-   "est": "2026-12-31T01:53:00Z",
-   "cancelled": false
   },
   {
    "type": "passenger",
    "code": "UA",
-   "flight": "UA 6043",
+   "flight": "UA 5223",
    "city": "Chicago-O'Hare",
    "gate": "10",
-   "sched": "2026-12-31T01:47:00Z",
-   "est": "2026-12-31T01:33:00Z",
+   "sched": "2026-12-31T15:42:00Z",
+   "est": "2026-12-31T15:42:00Z",
    "cancelled": false
   },
+  {
+   "type": "passenger",
+   "code": "B6",
+   "flight": "B6 716",
+   "city": "Boston",
+   "gate": "8",
+   "sched": "2026-12-31T15:50:00Z",
+   "est": "2026-12-31T15:50:00Z",
+   "cancelled": false
+  },
+  {
+   "type": "passenger",
+   "code": "AA",
+   "flight": "AA 4404",
+   "city": "New York-LGA",
+   "gate": "2",
+   "sched": "2026-12-31T15:52:00Z",
+   "est": "2026-12-31T15:52:00Z",
+   "cancelled": false
+  }
+ ],
+ "arr": [
   {
    "type": "passenger",
    "code": "WN",
@@ -311,7 +321,7 @@
    "city": "Las Vegas",
    "gate": "15",
    "sched": "2026-12-31T03:00:00Z",
-   "est": "2026-12-31T08:03:00Z",
+   "est": "2026-12-31T07:53:00Z",
    "cancelled": false
   },
   {
@@ -341,7 +351,7 @@
    "city": "Tampa",
    "gate": "21",
    "sched": "2026-12-31T03:35:00Z",
-   "est": "2026-12-31T03:40:00Z",
+   "est": "2026-12-31T03:38:00Z",
    "cancelled": false
   },
   {
@@ -371,7 +381,7 @@
    "city": "Philadelphia",
    "gate": "2A",
    "sched": "2026-12-31T03:59:00Z",
-   "est": "2026-12-31T03:38:00Z",
+   "est": "2026-12-31T03:39:00Z",
    "cancelled": false
   },
   {
@@ -391,7 +401,7 @@
    "city": "Newark",
    "gate": "14",
    "sched": "2026-12-31T04:09:00Z",
-   "est": "2026-12-31T04:01:00Z",
+   "est": "2026-12-31T03:57:00Z",
    "cancelled": false
   },
   {
@@ -411,7 +421,7 @@
    "city": "Chicago-O'Hare",
    "gate": "4",
    "sched": "2026-12-31T04:42:00Z",
-   "est": "2026-12-31T04:17:00Z",
+   "est": "2026-12-31T04:14:00Z",
    "cancelled": false
   },
   {
@@ -461,7 +471,7 @@
    "city": "Orlando",
    "gate": "19",
    "sched": "2026-12-31T04:55:00Z",
-   "est": "2026-12-31T06:13:00Z",
+   "est": "2026-12-31T06:10:00Z",
    "cancelled": false
   },
   {
@@ -481,7 +491,7 @@
    "city": "Detroit",
    "gate": "23",
    "sched": "2026-12-31T05:01:00Z",
-   "est": "2026-12-31T04:44:00Z",
+   "est": "2026-12-31T04:47:00Z",
    "cancelled": false
   },
   {
@@ -577,16 +587,6 @@
  ],
  "trains": [
   {
-   "no": "283",
-   "name": "Empire Service",
-   "to": "Niagara Falls",
-   "sched": "2026-12-31T02:21:00Z",
-   "late": 65,
-   "live": true,
-   "state": "departed",
-   "arr": "2026-12-31T03:22:00Z"
-  },
-  {
    "no": "49",
    "name": "Lake Shore Limited",
    "to": "Chicago",
@@ -595,9 +595,9 @@
    "live": true,
    "state": "enroute",
    "arr": "2026-12-31T05:35:00Z",
-   "miles": 112.64,
-   "mph": 78.7,
-   "posAt": "2026-12-31T03:38:10Z"
+   "miles": 100.97,
+   "mph": 54.6,
+   "posAt": "2026-12-31T03:50:10Z"
   },
   {
    "no": "280",
@@ -624,9 +624,9 @@
    "live": true,
    "state": "enroute",
    "arr": "2026-12-31T13:53:00Z",
-   "miles": 460.38,
-   "mph": 16.4,
-   "posAt": "2026-12-31T03:38:10Z"
+   "miles": 459.77,
+   "mph": 35.5,
+   "posAt": "2026-12-31T03:50:10Z"
   },
   {
    "no": "64",
