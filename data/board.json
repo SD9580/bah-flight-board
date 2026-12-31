@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T11:41:05Z",
+ "updated": "2026-12-31T11:54:18Z",
  "source": "buffaloairport.com",
  "dep": [
   {
@@ -29,7 +29,7 @@
    "city": "Baltimore",
    "gate": "15",
    "sched": "2026-12-31T10:55:00Z",
-   "est": "2026-12-31T11:36:00Z",
+   "est": "2026-12-31T11:44:00Z",
    "cancelled": false
   },
   {
@@ -59,7 +59,7 @@
    "city": "New York-JFK",
    "gate": "8",
    "sched": "2026-12-31T11:00:00Z",
-   "est": "2026-12-31T11:40:00Z",
+   "est": "2026-12-31T11:18:00Z",
    "cancelled": false
   },
   {
@@ -89,7 +89,7 @@
    "city": "Chicago-O'Hare",
    "gate": "1",
    "sched": "2026-12-31T11:25:00Z",
-   "est": "2026-12-31T11:35:00Z",
+   "est": "2026-12-31T11:48:00Z",
    "cancelled": false
   },
   {
@@ -345,9 +345,9 @@
   {
    "type": "passenger",
    "code": "AA",
-   "flight": "AA 4026",
-   "city": "Boston",
-   "gate": "5",
+   "flight": "AA 2153",
+   "city": "Miami",
+   "gate": "6",
    "sched": "2026-12-31T17:30:00Z",
    "est": "2026-12-31T17:30:00Z",
    "cancelled": false
@@ -355,9 +355,9 @@
   {
    "type": "passenger",
    "code": "AA",
-   "flight": "AA 2153",
-   "city": "Miami",
-   "gate": "6",
+   "flight": "AA 4026",
+   "city": "Boston",
+   "gate": "5",
    "sched": "2026-12-31T17:30:00Z",
    "est": "2026-12-31T17:30:00Z",
    "cancelled": false
@@ -550,6 +550,16 @@
    "gate": "3",
    "sched": "2026-12-31T23:35:00Z",
    "est": "2026-12-31T23:35:00Z",
+   "cancelled": false
+  },
+  {
+   "type": "passenger",
+   "code": "AA",
+   "flight": "AA 6058",
+   "city": "Philadelphia",
+   "gate": "4",
+   "sched": "2026-12-31T23:44:00Z",
+   "est": "2026-12-31T23:44:00Z",
    "cancelled": false
   }
  ],
@@ -902,6 +912,16 @@
    "gate": "4",
    "sched": "2026-12-31T23:17:00Z",
    "est": "2026-12-31T23:17:00Z",
+   "cancelled": false
+  },
+  {
+   "type": "passenger",
+   "code": "AA",
+   "flight": "AA 799",
+   "city": "Charlotte",
+   "gate": "5",
+   "sched": "2026-12-31T23:50:00Z",
+   "est": "2026-12-31T23:50:00Z",
    "cancelled": false
   }
  ],
@@ -1297,8 +1317,7 @@
  "weather": {
   "temp": 27,
   "desc": "Clear",
-  "at": "2026-12-31T11:05:00Z",
-  "wind": "SW 3 mph",
-  "feels": 23
+  "at": "2026-12-31T11:30:00Z",
+  "wind": "Calm"
  }
 }
