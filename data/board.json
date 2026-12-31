@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T22:46:37Z",
+ "updated": "2026-12-31T22:59:53Z",
  "source": "buffaloairport.com",
  "dep": [
   {
@@ -171,6 +171,16 @@
    "sched": "2027-01-01T10:30:00Z",
    "est": "2027-01-01T10:30:00Z",
    "cancelled": false
+  },
+  {
+   "type": "passenger",
+   "code": "WN",
+   "flight": "WN 1355",
+   "city": "Baltimore",
+   "gate": "15",
+   "sched": "2027-01-01T10:55:00Z",
+   "est": "2027-01-01T10:55:00Z",
+   "cancelled": false
   }
  ],
  "arr": [
@@ -281,7 +291,7 @@
    "city": "Philadelphia",
    "gate": "4",
    "sched": "2026-12-31T23:17:00Z",
-   "est": "2026-12-31T22:58:00Z",
+   "est": "2026-12-31T22:57:00Z",
    "cancelled": false
   },
   {
@@ -311,7 +321,7 @@
    "city": "DC-Dulles",
    "gate": "12",
    "sched": "2027-01-01T00:05:00Z",
-   "est": "2026-12-31T23:57:00Z",
+   "est": "2026-12-31T23:43:00Z",
    "cancelled": false
   },
   {
@@ -341,7 +351,7 @@
    "city": "New York-LGA",
    "gate": "22",
    "sched": "2027-01-01T00:13:00Z",
-   "est": "2026-12-31T23:48:00Z",
+   "est": "2026-12-31T23:45:00Z",
    "cancelled": false
   },
   {
@@ -381,7 +391,7 @@
    "city": "New York-JFK",
    "gate": "20",
    "sched": "2027-01-01T01:45:00Z",
-   "est": "2027-01-01T01:45:00Z",
+   "est": "2027-01-01T01:21:00Z",
    "cancelled": false
   },
   {
@@ -411,7 +421,7 @@
    "city": "Chicago-Midway",
    "gate": "15",
    "sched": "2027-01-01T01:55:00Z",
-   "est": "2027-01-01T01:55:00Z",
+   "est": "2027-01-01T01:35:00Z",
    "cancelled": false
   },
   {
