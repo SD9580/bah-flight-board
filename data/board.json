@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T16:07:08Z",
+ "updated": "2026-12-31T16:20:29Z",
  "source": "buffaloairport.com",
  "dep": [
   {
@@ -187,7 +187,7 @@
    "code": "B6",
    "flight": "B6 8355",
    "city": "New York-JFK",
-   "gate": "",
+   "gate": "26",
    "sched": "2026-12-31T18:20:00Z",
    "est": "2026-12-31T18:20:00Z",
    "cancelled": false
@@ -521,7 +521,7 @@
    "city": "Detroit",
    "gate": "23",
    "sched": "2026-12-31T16:27:00Z",
-   "est": "2026-12-31T16:14:00Z",
+   "est": "2026-12-31T16:13:00Z",
    "cancelled": false
   },
   {
@@ -541,7 +541,7 @@
    "city": "DC-Reagan",
    "gate": "4",
    "sched": "2026-12-31T16:42:00Z",
-   "est": "2026-12-31T16:50:00Z",
+   "est": "2026-12-31T16:48:00Z",
    "cancelled": false
   },
   {
@@ -561,7 +561,7 @@
    "city": "Baltimore",
    "gate": "16",
    "sched": "2026-12-31T17:05:00Z",
-   "est": "2026-12-31T17:03:00Z",
+   "est": "2026-12-31T17:09:00Z",
    "cancelled": false
   },
   {
@@ -571,7 +571,7 @@
    "city": "Atlanta",
    "gate": "25",
    "sched": "2026-12-31T18:03:00Z",
-   "est": "2026-12-31T17:52:00Z",
+   "est": "2026-12-31T17:50:00Z",
    "cancelled": false
   },
   {
@@ -963,6 +963,16 @@
    "sched": "2027-01-01T04:06:00Z",
    "est": "2027-01-01T04:06:00Z",
    "cancelled": false
+  },
+  {
+   "type": "passenger",
+   "code": "UA",
+   "flight": "UA 4186",
+   "city": "Newark",
+   "gate": "14",
+   "sched": "2027-01-01T04:09:00Z",
+   "est": "2027-01-01T04:09:00Z",
+   "cancelled": false
   }
  ],
  "trains": [
@@ -977,7 +987,7 @@
    "arr": "2026-12-31T17:36:00Z",
    "miles": 21.72,
    "mph": 0.0,
-   "posAt": "2026-12-31T16:05:10Z"
+   "posAt": "2026-12-31T16:17:10Z"
   },
   {
    "no": "63",
@@ -988,9 +998,9 @@
    "live": true,
    "state": "enroute",
    "arr": "2026-12-31T20:33:00Z",
-   "miles": 253.19,
-   "mph": 12.5,
-   "posAt": "2026-12-31T16:05:10Z"
+   "miles": 243.94,
+   "mph": 80.4,
+   "posAt": "2026-12-31T16:17:10Z"
   },
   {
    "no": "281",
@@ -1001,9 +1011,9 @@
    "live": true,
    "state": "enroute",
    "arr": "2026-12-31T23:34:00Z",
-   "miles": 274.2,
-   "mph": 36.1,
-   "posAt": "2026-12-31T16:05:10Z"
+   "miles": 267.52,
+   "mph": 52.6,
+   "posAt": "2026-12-31T16:15:40Z"
   },
   {
    "no": "283",
@@ -1334,22 +1344,12 @@
   "alerts": [],
   "newsSource": "PBS NewsHour"
  },
- "sabresScores": [
-  {
-   "away": "BUF",
-   "home": "FLA",
-   "as": 3,
-   "hs": 4,
-   "state": "post",
-   "detail": "Final/SO",
-   "k": "2026-12-31T00:00Z"
-  }
- ],
+ "sabresScores": [],
  "weather": {
   "temp": 34,
-  "desc": "Partly Cloudy",
-  "at": "2026-12-31T15:20:00Z",
-  "wind": "S 5 mph",
-  "feels": 30
+  "desc": "Mostly Clear",
+  "at": "2026-12-31T15:55:00Z",
+  "wind": "S 6 mph",
+  "feels": 29
  }
 }
