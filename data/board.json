@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T05:00:26Z",
+ "updated": "2026-12-31T05:13:43Z",
  "source": "buffaloairport.com",
  "dep": [
   {
@@ -311,6 +311,26 @@
    "sched": "2026-12-31T16:25:00Z",
    "est": "2026-12-31T16:25:00Z",
    "cancelled": false
+  },
+  {
+   "type": "passenger",
+   "code": "B6",
+   "flight": "B6 2901",
+   "city": "New York-JFK",
+   "gate": "8",
+   "sched": "2026-12-31T17:05:00Z",
+   "est": "2026-12-31T17:05:00Z",
+   "cancelled": false
+  },
+  {
+   "type": "passenger",
+   "code": "DL",
+   "flight": "DL 4636",
+   "city": "Detroit",
+   "gate": "23",
+   "sched": "2026-12-31T17:07:00Z",
+   "est": "2026-12-31T17:07:00Z",
+   "cancelled": false
   }
  ],
  "arr": [
@@ -341,17 +361,7 @@
    "city": "Las Vegas",
    "gate": "15",
    "sched": "2026-12-31T03:00:00Z",
-   "est": "2026-12-31T08:01:00Z",
-   "cancelled": false
-  },
-  {
-   "type": "passenger",
-   "code": "AA",
-   "flight": "AA 4772",
-   "city": "New York-LGA",
-   "gate": "2",
-   "sched": "2026-12-31T03:07:00Z",
-   "est": "2026-12-31T02:57:00Z",
+   "est": "2026-12-31T07:53:00Z",
    "cancelled": false
   },
   {
@@ -461,7 +471,7 @@
    "city": "Miami",
    "gate": "3",
    "sched": "2026-12-31T04:49:00Z",
-   "est": "2026-12-31T04:55:00Z",
+   "est": "2026-12-31T05:09:00Z",
    "cancelled": false
   },
   {
@@ -471,7 +481,7 @@
    "city": "Baltimore",
    "gate": "18",
    "sched": "2026-12-31T04:50:00Z",
-   "est": "2026-12-31T05:18:00Z",
+   "est": "2026-12-31T05:16:00Z",
    "cancelled": false
   },
   {
@@ -511,7 +521,7 @@
    "city": "Detroit",
    "gate": "23",
    "sched": "2026-12-31T05:01:00Z",
-   "est": "2026-12-31T05:05:00Z",
+   "est": "2026-12-31T05:06:00Z",
    "cancelled": false
   },
   {
@@ -663,6 +673,16 @@
    "sched": "2026-12-31T17:00:00Z",
    "est": "2026-12-31T17:00:00Z",
    "cancelled": false
+  },
+  {
+   "type": "passenger",
+   "code": "WN",
+   "flight": "WN 1655",
+   "city": "Baltimore",
+   "gate": "16",
+   "sched": "2026-12-31T17:05:00Z",
+   "est": "2026-12-31T17:05:00Z",
+   "cancelled": false
   }
  ],
  "trains": [
@@ -675,9 +695,9 @@
    "live": true,
    "state": "enroute",
    "arr": "2026-12-31T05:29:00Z",
-   "miles": 31.09,
-   "mph": 78.4,
-   "posAt": "2026-12-31T05:08:09Z"
+   "miles": 27.56,
+   "mph": 78.3,
+   "posAt": "2026-12-31T05:11:09Z"
   },
   {
    "no": "280",
@@ -704,9 +724,9 @@
    "live": true,
    "state": "enroute",
    "arr": "2026-12-31T13:53:00Z",
-   "miles": 395.49,
-   "mph": 4.3,
-   "posAt": "2026-12-31T05:08:09Z"
+   "miles": 395.47,
+   "mph": 0.0,
+   "posAt": "2026-12-31T05:11:09Z"
   },
   {
    "no": "64",
@@ -1035,10 +1055,10 @@
   }
  ],
  "weather": {
-  "temp": 34,
+  "temp": 30,
   "desc": "Clear",
-  "at": "2026-12-31T03:20:00Z",
-  "wind": "W 6 mph",
-  "feels": 29
+  "at": "2026-12-31T04:55:00Z",
+  "wind": "NW 3 mph",
+  "feels": 27
  }
 }
