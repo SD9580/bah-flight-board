@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T09:01:03Z",
+ "updated": "2026-12-31T09:14:20Z",
  "source": "buffaloairport.com",
  "dep": [
   {
@@ -345,9 +345,9 @@
   {
    "type": "passenger",
    "code": "AA",
-   "flight": "AA 4026",
-   "city": "Boston",
-   "gate": "5",
+   "flight": "AA 2153",
+   "city": "Miami",
+   "gate": "6",
    "sched": "2026-12-31T17:30:00Z",
    "est": "2026-12-31T17:30:00Z",
    "cancelled": false
@@ -355,9 +355,9 @@
   {
    "type": "passenger",
    "code": "AA",
-   "flight": "AA 2153",
-   "city": "Miami",
-   "gate": "6",
+   "flight": "AA 4026",
+   "city": "Boston",
+   "gate": "5",
    "sched": "2026-12-31T17:30:00Z",
    "est": "2026-12-31T17:30:00Z",
    "cancelled": false
@@ -497,21 +497,11 @@
   {
    "type": "passenger",
    "code": "B6",
-   "flight": "B6 1602",
-   "city": "New York-JFK",
-   "gate": "7",
-   "sched": "2026-12-31T04:47:00Z",
-   "est": "2026-12-31T07:12:00Z",
-   "cancelled": false
-  },
-  {
-   "type": "passenger",
-   "code": "B6",
    "flight": "B6 492",
    "city": "Los Angeles",
    "gate": "7",
    "sched": "2026-12-31T12:25:00Z",
-   "est": "2026-12-31T13:30:00Z",
+   "est": "2026-12-31T13:47:00Z",
    "cancelled": false
   },
   {
@@ -521,7 +511,7 @@
    "city": "Baltimore",
    "gate": "16",
    "sched": "2026-12-31T13:25:00Z",
-   "est": "2026-12-31T13:25:00Z",
+   "est": "2026-12-31T13:16:00Z",
    "cancelled": false
   },
   {
@@ -762,6 +752,16 @@
    "gate": "16",
    "sched": "2026-12-31T21:00:00Z",
    "est": "2026-12-31T21:00:00Z",
+   "cancelled": false
+  },
+  {
+   "type": "passenger",
+   "code": "UA",
+   "flight": "UA 4459",
+   "city": "Newark",
+   "gate": "10",
+   "sched": "2026-12-31T21:04:00Z",
+   "est": "2026-12-31T21:04:00Z",
    "cancelled": false
   }
  ],
