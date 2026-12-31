@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T05:40:36Z",
+ "updated": "2026-12-31T05:54:02Z",
  "source": "buffaloairport.com",
  "dep": [
   {
@@ -361,6 +361,16 @@
    "sched": "2026-12-31T17:30:00Z",
    "est": "2026-12-31T17:30:00Z",
    "cancelled": false
+  },
+  {
+   "type": "passenger",
+   "code": "WN",
+   "flight": "WN 2381",
+   "city": "Baltimore",
+   "gate": "16",
+   "sched": "2026-12-31T17:45:00Z",
+   "est": "2026-12-31T17:45:00Z",
+   "cancelled": false
   }
  ],
  "arr": [
@@ -382,16 +392,6 @@
    "gate": "15",
    "sched": "2026-12-31T03:00:00Z",
    "est": "2026-12-31T07:53:00Z",
-   "cancelled": false
-  },
-  {
-   "type": "passenger",
-   "code": "UA",
-   "flight": "UA 310",
-   "city": "Denver",
-   "gate": "12",
-   "sched": "2026-12-31T03:45:00Z",
-   "est": "2026-12-31T03:43:00Z",
    "cancelled": false
   },
   {
@@ -501,7 +501,7 @@
    "city": "Orlando",
    "gate": "19",
    "sched": "2026-12-31T04:55:00Z",
-   "est": "2026-12-31T06:05:00Z",
+   "est": "2026-12-31T06:07:00Z",
    "cancelled": false
   },
   {
@@ -531,7 +531,7 @@
    "city": "Los Angeles",
    "gate": "7",
    "sched": "2026-12-31T12:25:00Z",
-   "est": "2026-12-31T13:13:00Z",
+   "est": "2026-12-31T13:02:00Z",
    "cancelled": false
   },
   {
@@ -691,7 +691,7 @@
    "name": "Lake Shore Limited",
    "to": "Chicago",
    "sched": "2026-12-31T05:39:00Z",
-   "late": 0,
+   "late": 10,
    "live": true,
    "state": "departed",
    "arr": "2026-12-31T05:34:00Z"
@@ -721,9 +721,9 @@
    "live": true,
    "state": "enroute",
    "arr": "2026-12-31T13:53:00Z",
-   "miles": 379.38,
-   "mph": 27.4,
-   "posAt": "2026-12-31T05:41:11Z"
+   "miles": 373.49,
+   "mph": 77.9,
+   "posAt": "2026-12-31T05:53:09Z"
   },
   {
    "no": "64",
