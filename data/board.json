@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T11:27:47Z",
+ "updated": "2026-12-31T11:41:05Z",
  "source": "buffaloairport.com",
  "dep": [
   {
@@ -29,7 +29,7 @@
    "city": "Baltimore",
    "gate": "15",
    "sched": "2026-12-31T10:55:00Z",
-   "est": "2026-12-31T11:25:00Z",
+   "est": "2026-12-31T11:36:00Z",
    "cancelled": false
   },
   {
@@ -89,7 +89,7 @@
    "city": "Chicago-O'Hare",
    "gate": "1",
    "sched": "2026-12-31T11:25:00Z",
-   "est": "2026-12-31T11:25:00Z",
+   "est": "2026-12-31T11:35:00Z",
    "cancelled": false
   },
   {
@@ -345,9 +345,9 @@
   {
    "type": "passenger",
    "code": "AA",
-   "flight": "AA 2153",
-   "city": "Miami",
-   "gate": "6",
+   "flight": "AA 4026",
+   "city": "Boston",
+   "gate": "5",
    "sched": "2026-12-31T17:30:00Z",
    "est": "2026-12-31T17:30:00Z",
    "cancelled": false
@@ -355,9 +355,9 @@
   {
    "type": "passenger",
    "code": "AA",
-   "flight": "AA 4026",
-   "city": "Boston",
-   "gate": "5",
+   "flight": "AA 2153",
+   "city": "Miami",
+   "gate": "6",
    "sched": "2026-12-31T17:30:00Z",
    "est": "2026-12-31T17:30:00Z",
    "cancelled": false
@@ -530,6 +530,26 @@
    "gate": "23",
    "sched": "2026-12-31T22:52:00Z",
    "est": "2026-12-31T22:52:00Z",
+   "cancelled": false
+  },
+  {
+   "type": "passenger",
+   "code": "WN",
+   "flight": "WN 854",
+   "city": "Tampa",
+   "gate": "18",
+   "sched": "2026-12-31T23:30:00Z",
+   "est": "2026-12-31T23:30:00Z",
+   "cancelled": false
+  },
+  {
+   "type": "passenger",
+   "code": "F9",
+   "flight": "F9 1691",
+   "city": "Orlando",
+   "gate": "3",
+   "sched": "2026-12-31T23:35:00Z",
+   "est": "2026-12-31T23:35:00Z",
    "cancelled": false
   }
  ],
@@ -905,9 +925,9 @@
    "live": true,
    "state": "enroute",
    "arr": "2026-12-31T13:53:00Z",
-   "miles": 145.79,
-   "mph": 79.3,
-   "posAt": "2026-12-31T11:26:09Z"
+   "miles": 130.34,
+   "mph": 79.0,
+   "posAt": "2026-12-31T11:38:09Z"
   },
   {
    "no": "64",
