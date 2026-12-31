@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T09:27:38Z",
+ "updated": "2026-12-31T09:40:55Z",
  "source": "buffaloairport.com",
  "dep": [
   {
@@ -763,6 +763,16 @@
    "sched": "2026-12-31T21:04:00Z",
    "est": "2026-12-31T21:04:00Z",
    "cancelled": false
+  },
+  {
+   "type": "passenger",
+   "code": "WN",
+   "flight": "WN 298",
+   "city": "Baltimore",
+   "gate": "15",
+   "sched": "2026-12-31T21:30:00Z",
+   "est": "2026-12-31T21:30:00Z",
+   "cancelled": false
   }
  ],
  "trains": [
@@ -1157,9 +1167,10 @@
   }
  ],
  "weather": {
-  "temp": 28,
+  "temp": 27,
   "desc": "Clear",
-  "at": "2026-12-31T08:30:00Z",
-  "wind": "Calm"
+  "at": "2026-12-31T09:20:00Z",
+  "wind": "SW 3 mph",
+  "feels": 23
  }
 }
