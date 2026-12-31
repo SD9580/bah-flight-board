@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T21:26:42Z",
+ "updated": "2026-12-31T21:40:17Z",
  "source": "buffaloairport.com",
  "dep": [
   {
@@ -9,7 +9,7 @@
    "city": "Orlando",
    "gate": "7",
    "sched": "2026-12-31T18:55:00Z",
-   "est": "2027-01-01T00:18:00Z",
+   "est": "2027-01-01T00:11:00Z",
    "cancelled": false
   },
   {
@@ -49,7 +49,7 @@
    "city": "Baltimore",
    "gate": "18",
    "sched": "2026-12-31T20:55:00Z",
-   "est": "2026-12-31T21:24:00Z",
+   "est": "2026-12-31T21:30:00Z",
    "cancelled": false
   },
   {
@@ -191,7 +191,7 @@
    "city": "Orlando",
    "gate": "7",
    "sched": "2026-12-31T18:04:00Z",
-   "est": "2026-12-31T23:33:00Z",
+   "est": "2026-12-31T23:26:00Z",
    "cancelled": false
   },
   {
@@ -241,7 +241,7 @@
    "city": "Newark",
    "gate": "12",
    "sched": "2026-12-31T21:04:00Z",
-   "est": "2026-12-31T22:43:00Z",
+   "est": "2026-12-31T22:23:00Z",
    "cancelled": false
   },
   {
@@ -261,7 +261,7 @@
    "city": "Chicago-O'Hare",
    "gate": "12",
    "sched": "2026-12-31T21:54:00Z",
-   "est": "2026-12-31T21:34:00Z",
+   "est": "2026-12-31T21:30:00Z",
    "cancelled": false
   },
   {
@@ -291,7 +291,7 @@
    "city": "Orlando",
    "gate": "16",
    "sched": "2026-12-31T22:40:00Z",
-   "est": "2026-12-31T22:23:00Z",
+   "est": "2026-12-31T22:25:00Z",
    "cancelled": false
   },
   {
@@ -381,7 +381,7 @@
    "city": "New York-LGA",
    "gate": "22",
    "sched": "2027-01-01T00:13:00Z",
-   "est": "2027-01-01T00:13:00Z",
+   "est": "2027-01-01T00:01:00Z",
    "cancelled": false
   },
   {
@@ -595,9 +595,9 @@
    "live": true,
    "state": "enroute",
    "arr": "2026-12-31T23:34:00Z",
-   "miles": 254.73,
-   "mph": 0.0,
-   "posAt": "2026-12-31T21:23:11Z"
+   "miles": 94.37,
+   "mph": 70.9,
+   "posAt": "2026-12-31T21:35:41Z"
   },
   {
    "no": "283",
@@ -608,9 +608,9 @@
    "live": true,
    "state": "enroute",
    "arr": "2027-01-01T02:21:00Z",
-   "miles": 253.5,
-   "mph": 15.0,
-   "posAt": "2026-12-31T21:23:10Z"
+   "miles": 243.93,
+   "mph": 94.1,
+   "posAt": "2026-12-31T21:38:11Z"
   },
   {
    "no": "49",
@@ -621,9 +621,9 @@
    "live": true,
    "state": "enroute",
    "arr": "2027-01-01T05:29:00Z",
-   "miles": 275.31,
-   "mph": 0.2,
-   "posAt": "2026-12-31T21:23:10Z"
+   "miles": 267.95,
+   "mph": 53.8,
+   "posAt": "2026-12-31T21:38:10Z"
   },
   {
    "no": "280",
@@ -954,8 +954,8 @@
  "weather": {
   "temp": 39,
   "desc": "Mostly Cloudy",
-  "at": "2026-12-31T21:05:00Z",
-  "wind": "SW 15 mph",
-  "feels": 31
+  "at": "2026-12-31T21:15:00Z",
+  "wind": "SW 13 mph",
+  "feels": 32
  }
 }
