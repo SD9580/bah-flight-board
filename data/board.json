@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T06:07:22Z",
+ "updated": "2026-12-31T06:20:39Z",
  "source": "buffaloairport.com",
  "dep": [
   {
@@ -371,6 +371,16 @@
    "sched": "2026-12-31T17:45:00Z",
    "est": "2026-12-31T17:45:00Z",
    "cancelled": false
+  },
+  {
+   "type": "passenger",
+   "code": "DL",
+   "flight": "DL 5296",
+   "city": "New York-JFK",
+   "gate": "25",
+   "sched": "2026-12-31T18:10:00Z",
+   "est": "2026-12-31T18:10:00Z",
+   "cancelled": false
   }
  ],
  "arr": [
@@ -406,26 +416,6 @@
   },
   {
    "type": "passenger",
-   "code": "UA",
-   "flight": "UA 4186",
-   "city": "Newark",
-   "gate": "14",
-   "sched": "2026-12-31T04:09:00Z",
-   "est": "2026-12-31T04:04:00Z",
-   "cancelled": false
-  },
-  {
-   "type": "passenger",
-   "code": "DL",
-   "flight": "DL 5264",
-   "city": "New York-JFK",
-   "gate": "20",
-   "sched": "2026-12-31T04:10:00Z",
-   "est": "2026-12-31T04:05:00Z",
-   "cancelled": false
-  },
-  {
-   "type": "passenger",
    "code": "AA",
    "flight": "AA 4408",
    "city": "Chicago-O'Hare",
@@ -441,7 +431,7 @@
    "city": "New York-JFK",
    "gate": "7",
    "sched": "2026-12-31T04:47:00Z",
-   "est": "2026-12-31T07:34:00Z",
+   "est": "2026-12-31T07:29:00Z",
    "cancelled": false
   },
   {
@@ -481,7 +471,7 @@
    "city": "Orlando",
    "gate": "19",
    "sched": "2026-12-31T04:55:00Z",
-   "est": "2026-12-31T06:06:00Z",
+   "est": "2026-12-31T06:05:00Z",
    "cancelled": false
   },
   {
@@ -703,6 +693,16 @@
    "sched": "2026-12-31T18:05:00Z",
    "est": "2026-12-31T18:05:00Z",
    "cancelled": false
+  },
+  {
+   "type": "passenger",
+   "code": "DL",
+   "flight": "DL 5707",
+   "city": "New York-LGA",
+   "gate": "",
+   "sched": "2026-12-31T18:09:00Z",
+   "est": "2026-12-31T18:06:00Z",
+   "cancelled": false
   }
  ],
  "trains": [
@@ -731,9 +731,9 @@
    "live": true,
    "state": "enroute",
    "arr": "2026-12-31T13:53:00Z",
-   "miles": 363.13,
-   "mph": 78.3,
-   "posAt": "2026-12-31T06:05:09Z"
+   "miles": 348.82,
+   "mph": 78.5,
+   "posAt": "2026-12-31T06:17:09Z"
   },
   {
    "no": "64",
@@ -1070,9 +1070,9 @@
   }
  ],
  "weather": {
-  "temp": 30,
+  "temp": 28,
   "desc": "Clear",
-  "at": "2026-12-31T05:10:00Z",
+  "at": "2026-12-31T06:00:00Z",
   "wind": "Calm"
  }
 }
