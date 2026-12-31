@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T07:14:18Z",
+ "updated": "2026-12-31T07:27:39Z",
  "source": "buffaloairport.com",
  "dep": [
   {
@@ -431,6 +431,16 @@
    "sched": "2026-12-31T19:00:00Z",
    "est": "2026-12-31T19:00:00Z",
    "cancelled": false
+  },
+  {
+   "type": "passenger",
+   "code": "DL",
+   "flight": "DL 1384",
+   "city": "Atlanta",
+   "gate": "25",
+   "sched": "2026-12-31T19:20:00Z",
+   "est": "2026-12-31T19:20:00Z",
+   "cancelled": false
   }
  ],
  "arr": [
@@ -451,17 +461,7 @@
    "city": "New York-JFK",
    "gate": "7",
    "sched": "2026-12-31T04:47:00Z",
-   "est": "2026-12-31T07:15:00Z",
-   "cancelled": false
-  },
-  {
-   "type": "passenger",
-   "code": "WN",
-   "flight": "WN 4310",
-   "city": "Baltimore",
-   "gate": "18",
-   "sched": "2026-12-31T04:50:00Z",
-   "est": "2026-12-31T05:16:00Z",
+   "est": "2026-12-31T07:12:00Z",
    "cancelled": false
   },
   {
@@ -721,9 +721,9 @@
    "live": true,
    "state": "enroute",
    "arr": "2026-12-31T13:53:00Z",
-   "miles": 302.98,
-   "mph": 78.3,
-   "posAt": "2026-12-31T07:11:09Z"
+   "miles": 287.49,
+   "mph": 78.7,
+   "posAt": "2026-12-31T07:23:09Z"
   },
   {
    "no": "64",
