@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T15:53:52Z",
+ "updated": "2026-12-31T16:07:08Z",
  "source": "buffaloairport.com",
  "dep": [
   {
@@ -59,7 +59,7 @@
    "city": "New York-LGA",
    "gate": "2",
    "sched": "2026-12-31T15:52:00Z",
-   "est": "2026-12-31T15:52:00Z",
+   "est": "2026-12-31T15:59:00Z",
    "cancelled": false
   },
   {
@@ -79,7 +79,7 @@
    "city": "Chicago-O'Hare",
    "gate": "6",
    "sched": "2026-12-31T16:10:00Z",
-   "est": "2026-12-31T16:10:00Z",
+   "est": "2026-12-31T16:02:00Z",
    "cancelled": false
   },
   {
@@ -185,6 +185,16 @@
   {
    "type": "passenger",
    "code": "B6",
+   "flight": "B6 8355",
+   "city": "New York-JFK",
+   "gate": "",
+   "sched": "2026-12-31T18:20:00Z",
+   "est": "2026-12-31T18:20:00Z",
+   "cancelled": false
+  },
+  {
+   "type": "passenger",
+   "code": "B6",
    "flight": "B6 2049",
    "city": "Fort Myers",
    "gate": "9",
@@ -249,7 +259,7 @@
    "city": "Denver",
    "gate": "16",
    "sched": "2026-12-31T19:40:00Z",
-   "est": "2026-12-31T19:48:00Z",
+   "est": "2026-12-31T19:47:00Z",
    "cancelled": false
   },
   {
@@ -309,7 +319,7 @@
    "city": "Orlando",
    "gate": "18",
    "sched": "2026-12-31T22:10:00Z",
-   "est": "2026-12-31T22:41:00Z",
+   "est": "2026-12-31T22:55:00Z",
    "cancelled": false
   },
   {
@@ -491,7 +501,7 @@
    "city": "Philadelphia",
    "gate": "4",
    "sched": "2026-12-31T15:56:00Z",
-   "est": "2026-12-31T15:29:00Z",
+   "est": "2026-12-31T15:51:00Z",
    "cancelled": false
   },
   {
@@ -521,7 +531,7 @@
    "city": "Miami",
    "gate": "6",
    "sched": "2026-12-31T16:39:00Z",
-   "est": "2026-12-31T16:49:00Z",
+   "est": "2026-12-31T16:42:00Z",
    "cancelled": false
   },
   {
@@ -531,7 +541,7 @@
    "city": "DC-Reagan",
    "gate": "4",
    "sched": "2026-12-31T16:42:00Z",
-   "est": "2026-12-31T16:48:00Z",
+   "est": "2026-12-31T16:50:00Z",
    "cancelled": false
   },
   {
@@ -541,7 +551,7 @@
    "city": "Boston",
    "gate": "5",
    "sched": "2026-12-31T17:00:00Z",
-   "est": "2026-12-31T16:38:00Z",
+   "est": "2026-12-31T16:43:00Z",
    "cancelled": false
   },
   {
@@ -551,7 +561,7 @@
    "city": "Baltimore",
    "gate": "16",
    "sched": "2026-12-31T17:05:00Z",
-   "est": "2026-12-31T16:57:00Z",
+   "est": "2026-12-31T17:03:00Z",
    "cancelled": false
   },
   {
@@ -561,7 +571,7 @@
    "city": "Atlanta",
    "gate": "25",
    "sched": "2026-12-31T18:03:00Z",
-   "est": "2026-12-31T17:51:00Z",
+   "est": "2026-12-31T17:52:00Z",
    "cancelled": false
   },
   {
@@ -571,7 +581,7 @@
    "city": "Chicago-O'Hare",
    "gate": "12",
    "sched": "2026-12-31T18:03:00Z",
-   "est": "2026-12-31T18:03:00Z",
+   "est": "2026-12-31T18:20:00Z",
    "cancelled": false
   },
   {
@@ -591,7 +601,7 @@
    "city": "Orlando",
    "gate": "18",
    "sched": "2026-12-31T18:05:00Z",
-   "est": "2026-12-31T18:04:00Z",
+   "est": "2026-12-31T18:02:00Z",
    "cancelled": false
   },
   {
@@ -601,7 +611,7 @@
    "city": "New York-LGA",
    "gate": "23",
    "sched": "2026-12-31T18:09:00Z",
-   "est": "2026-12-31T17:48:00Z",
+   "est": "2026-12-31T17:57:00Z",
    "cancelled": false
   },
   {
@@ -611,7 +621,7 @@
    "city": "Tampa",
    "gate": "16",
    "sched": "2026-12-31T19:00:00Z",
-   "est": "2026-12-31T19:13:00Z",
+   "est": "2026-12-31T19:12:00Z",
    "cancelled": false
   },
   {
@@ -671,7 +681,7 @@
    "city": "Baltimore",
    "gate": "18",
    "sched": "2026-12-31T21:30:00Z",
-   "est": "2026-12-31T22:06:00Z",
+   "est": "2026-12-31T22:20:00Z",
    "cancelled": false
   },
   {
@@ -861,7 +871,7 @@
    "city": "Denver",
    "gate": "",
    "sched": "2027-01-01T01:50:00Z",
-   "est": "2027-01-01T01:51:00Z",
+   "est": "2027-01-01T02:05:00Z",
    "cancelled": false
   },
   {
@@ -933,6 +943,26 @@
    "sched": "2027-01-01T03:50:00Z",
    "est": "2027-01-01T03:50:00Z",
    "cancelled": false
+  },
+  {
+   "type": "passenger",
+   "code": "AA",
+   "flight": "AA 5298",
+   "city": "Philadelphia",
+   "gate": "2A",
+   "sched": "2027-01-01T03:59:00Z",
+   "est": "2027-01-01T03:59:00Z",
+   "cancelled": false
+  },
+  {
+   "type": "passenger",
+   "code": "AA",
+   "flight": "AA 2429",
+   "city": "Charlotte",
+   "gate": "5",
+   "sched": "2027-01-01T04:06:00Z",
+   "est": "2027-01-01T04:06:00Z",
+   "cancelled": false
   }
  ],
  "trains": [
@@ -945,22 +975,22 @@
    "live": true,
    "state": "enroute",
    "arr": "2026-12-31T17:36:00Z",
-   "miles": 22.03,
+   "miles": 21.72,
    "mph": 0.0,
-   "posAt": "2026-12-31T15:50:10Z"
+   "posAt": "2026-12-31T16:05:10Z"
   },
   {
    "no": "63",
    "name": "Maple Leaf",
    "to": "Toronto",
    "sched": "2026-12-31T20:19:00Z",
-   "late": 2,
+   "late": 16,
    "live": true,
    "state": "enroute",
-   "arr": "2026-12-31T20:19:00Z",
-   "miles": 253.46,
-   "mph": 0.0,
-   "posAt": "2026-12-31T15:50:10Z"
+   "arr": "2026-12-31T20:33:00Z",
+   "miles": 253.19,
+   "mph": 12.5,
+   "posAt": "2026-12-31T16:05:10Z"
   },
   {
    "no": "281",
@@ -971,9 +1001,9 @@
    "live": true,
    "state": "enroute",
    "arr": "2026-12-31T23:34:00Z",
-   "miles": 282.42,
-   "mph": 69.3,
-   "posAt": "2026-12-31T15:50:10Z"
+   "miles": 274.2,
+   "mph": 36.1,
+   "posAt": "2026-12-31T16:05:10Z"
   },
   {
    "no": "283",
@@ -1290,6 +1320,7 @@
    }
   ],
   "news": [
+   "PHOTOS: World greets 2027 with spectacular fireworks and celebrations",
    "Trump calls Cuba strikes 'limited, measured, planned' in formal notification to Congress",
    "Powerful California storm forces unprecedented delay of New Year's Day Rose Parade",
    "Staff at Epstein's New Mexico ranch saw young women but no red flags, state report says",
@@ -1298,8 +1329,7 @@
    "Inside Cuba, reporter describes reaction to U.S. strikes",
    "News Wrap: Ukraine and Russia swap prisoners ahead of 2nd holiday ceasefire",
    "Ant\u00f3nio Guterres reflects on decade leading UN and global challenges that remain",
-   "Parents help create a new kind of home for adults with profound autism",
-   "Why the Constitution is so difficult to amend and how that shapes America"
+   "Parents help create a new kind of home for adults with profound autism"
   ],
   "alerts": [],
   "newsSource": "PBS NewsHour"
