@@ -1,27 +1,7 @@
 {
- "updated": "2026-12-31T17:40:42Z",
+ "updated": "2026-12-31T17:53:55Z",
  "source": "buffaloairport.com",
  "dep": [
-  {
-   "type": "passenger",
-   "code": "UA",
-   "flight": "UA 5223",
-   "city": "Chicago-O'Hare",
-   "gate": "10",
-   "sched": "2026-12-31T15:42:00Z",
-   "est": "2026-12-31T15:37:00Z",
-   "cancelled": false
-  },
-  {
-   "type": "passenger",
-   "code": "B6",
-   "flight": "B6 716",
-   "city": "Boston",
-   "gate": "8",
-   "sched": "2026-12-31T15:50:00Z",
-   "est": "2026-12-31T15:44:00Z",
-   "cancelled": false
-  },
   {
    "type": "passenger",
    "code": "AA",
@@ -139,7 +119,7 @@
    "city": "Baltimore",
    "gate": "16",
    "sched": "2026-12-31T17:45:00Z",
-   "est": "2026-12-31T17:45:00Z",
+   "est": "2026-12-31T17:46:00Z",
    "cancelled": false
   },
   {
@@ -259,7 +239,7 @@
    "city": "Baltimore",
    "gate": "18",
    "sched": "2026-12-31T20:55:00Z",
-   "est": "2026-12-31T20:55:00Z",
+   "est": "2026-12-31T21:09:00Z",
    "cancelled": false
   },
   {
@@ -501,7 +481,7 @@
    "city": "Orlando",
    "gate": "18",
    "sched": "2026-12-31T18:05:00Z",
-   "est": "2026-12-31T18:07:00Z",
+   "est": "2026-12-31T18:08:00Z",
    "cancelled": false
   },
   {
@@ -511,7 +491,7 @@
    "city": "New York-LGA",
    "gate": "23",
    "sched": "2026-12-31T18:09:00Z",
-   "est": "2026-12-31T17:47:00Z",
+   "est": "2026-12-31T17:52:00Z",
    "cancelled": false
   },
   {
@@ -551,7 +531,7 @@
    "city": "Nashville",
    "gate": "18",
    "sched": "2026-12-31T20:15:00Z",
-   "est": "2026-12-31T20:12:00Z",
+   "est": "2026-12-31T20:29:00Z",
    "cancelled": false
   },
   {
@@ -621,7 +601,7 @@
    "city": "Orlando",
    "gate": "16",
    "sched": "2026-12-31T22:40:00Z",
-   "est": "2026-12-31T22:40:00Z",
+   "est": "2026-12-31T22:28:00Z",
    "cancelled": false
   },
   {
@@ -791,7 +771,7 @@
    "city": "Baltimore",
    "gate": "",
    "sched": "2027-01-01T03:00:00Z",
-   "est": "2027-01-01T03:01:00Z",
+   "est": "2027-01-01T03:09:00Z",
    "cancelled": false
   },
   {
@@ -801,7 +781,7 @@
    "city": "Orlando",
    "gate": "",
    "sched": "2027-01-01T03:25:00Z",
-   "est": "2027-01-01T03:25:00Z",
+   "est": "2027-01-01T03:33:00Z",
    "cancelled": false
   },
   {
