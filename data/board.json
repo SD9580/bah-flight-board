@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T08:21:10Z",
+ "updated": "2026-12-31T08:34:28Z",
  "source": "buffaloairport.com",
  "dep": [
   {
@@ -345,9 +345,9 @@
   {
    "type": "passenger",
    "code": "AA",
-   "flight": "AA 4026",
-   "city": "Boston",
-   "gate": "5",
+   "flight": "AA 2153",
+   "city": "Miami",
+   "gate": "6",
    "sched": "2026-12-31T17:30:00Z",
    "est": "2026-12-31T17:30:00Z",
    "cancelled": false
@@ -355,9 +355,9 @@
   {
    "type": "passenger",
    "code": "AA",
-   "flight": "AA 2153",
-   "city": "Miami",
-   "gate": "6",
+   "flight": "AA 4026",
+   "city": "Boston",
+   "gate": "5",
    "sched": "2026-12-31T17:30:00Z",
    "est": "2026-12-31T17:30:00Z",
    "cancelled": false
@@ -450,6 +450,16 @@
    "gate": "16",
    "sched": "2026-12-31T19:40:00Z",
    "est": "2026-12-31T19:40:00Z",
+   "cancelled": false
+  },
+  {
+   "type": "passenger",
+   "code": "AA",
+   "flight": "AA 3962",
+   "city": "Charlotte",
+   "gate": "5",
+   "sched": "2026-12-31T20:27:00Z",
+   "est": "2026-12-31T20:27:00Z",
    "cancelled": false
   }
  ],
@@ -732,7 +742,8 @@
    "to": "New York",
    "sched": "2026-12-31T09:45:00Z",
    "late": 0,
-   "live": false
+   "live": true,
+   "state": "enroute"
   },
   {
    "no": "284",
@@ -753,7 +764,7 @@
    "arr": "2026-12-31T13:53:00Z",
    "miles": 261.22,
    "mph": 0.0,
-   "posAt": "2026-12-31T08:17:09Z"
+   "posAt": "2026-12-31T08:30:09Z"
   },
   {
    "no": "64",
@@ -1090,10 +1101,10 @@
   }
  ],
  "weather": {
-  "temp": 28,
+  "temp": 27,
   "desc": "Clear",
-  "at": "2026-12-31T07:20:00Z",
-  "wind": "S 3 mph",
-  "feels": 25
+  "at": "2026-12-31T07:55:00Z",
+  "wind": "SW 5 mph",
+  "feels": 21
  }
 }
