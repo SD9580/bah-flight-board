@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T00:20:26Z",
+ "updated": "2026-12-31T00:33:45Z",
  "source": "buffaloairport.com",
  "dep": [
   {
@@ -69,7 +69,7 @@
    "city": "Orlando",
    "gate": "18",
    "sched": "2026-12-30T23:30:00Z",
-   "est": "2026-12-31T00:19:00Z",
+   "est": "2026-12-31T00:26:00Z",
    "cancelled": false
   },
   {
@@ -79,7 +79,7 @@
    "city": "Tampa",
    "gate": "16",
    "sched": "2026-12-30T23:40:00Z",
-   "est": "2026-12-31T00:25:00Z",
+   "est": "2026-12-31T00:30:00Z",
    "cancelled": false
   },
   {
@@ -109,7 +109,7 @@
    "city": "Chicago-Midway",
    "gate": "18",
    "sched": "2026-12-31T00:25:00Z",
-   "est": "2026-12-31T01:04:00Z",
+   "est": "2026-12-31T01:07:00Z",
    "cancelled": false
   },
   {
@@ -129,7 +129,7 @@
    "city": "Charlotte",
    "gate": "5",
    "sched": "2026-12-31T00:47:00Z",
-   "est": "2026-12-31T00:47:00Z",
+   "est": "2026-12-31T01:00:00Z",
    "cancelled": false
   },
   {
@@ -159,7 +159,7 @@
    "city": "New York-JFK",
    "gate": "8",
    "sched": "2026-12-31T01:00:00Z",
-   "est": "2026-12-31T01:12:00Z",
+   "est": "2026-12-31T01:15:00Z",
    "cancelled": false
   },
   {
@@ -331,6 +331,16 @@
    "sched": "2026-12-31T12:05:00Z",
    "est": "2026-12-31T12:05:00Z",
    "cancelled": false
+  },
+  {
+   "type": "passenger",
+   "code": "WN",
+   "flight": "WN 2165",
+   "city": "Baltimore",
+   "gate": "16",
+   "sched": "2026-12-31T12:25:00Z",
+   "est": "2026-12-31T12:25:00Z",
+   "cancelled": false
   }
  ],
  "arr": [
@@ -352,16 +362,6 @@
    "gate": "25",
    "sched": "2026-12-30T22:19:00Z",
    "est": "2026-12-30T22:53:00Z",
-   "cancelled": false
-  },
-  {
-   "type": "passenger",
-   "code": "F9",
-   "flight": "F9 1692",
-   "city": "Orlando",
-   "gate": "3",
-   "sched": "2026-12-30T22:29:00Z",
-   "est": "2026-12-30T22:16:00Z",
    "cancelled": false
   },
   {
@@ -431,7 +431,7 @@
    "city": "Baltimore",
    "gate": "18",
    "sched": "2026-12-30T23:50:00Z",
-   "est": "2026-12-31T00:29:00Z",
+   "est": "2026-12-31T00:32:00Z",
    "cancelled": false
   },
   {
@@ -461,7 +461,7 @@
    "city": "Chicago-O'Hare",
    "gate": "6",
    "sched": "2026-12-31T00:12:00Z",
-   "est": "2026-12-31T00:33:00Z",
+   "est": "2026-12-31T00:37:00Z",
    "cancelled": false
   },
   {
@@ -481,7 +481,7 @@
    "city": "DC-Reagan",
    "gate": "4",
    "sched": "2026-12-31T00:22:00Z",
-   "est": "2026-12-31T00:33:00Z",
+   "est": "2026-12-31T00:29:00Z",
    "cancelled": false
   },
   {
@@ -491,7 +491,7 @@
    "city": "Fort Lauderdale",
    "gate": "8",
    "sched": "2026-12-31T01:43:00Z",
-   "est": "2026-12-31T01:55:00Z",
+   "est": "2026-12-31T01:56:00Z",
    "cancelled": false
   },
   {
@@ -501,7 +501,7 @@
    "city": "Chicago-O'Hare",
    "gate": "10",
    "sched": "2026-12-31T01:47:00Z",
-   "est": "2026-12-31T01:42:00Z",
+   "est": "2026-12-31T01:33:00Z",
    "cancelled": false
   },
   {
@@ -541,7 +541,7 @@
    "city": "Las Vegas",
    "gate": "15",
    "sched": "2026-12-31T03:00:00Z",
-   "est": "2026-12-31T08:22:00Z",
+   "est": "2026-12-31T08:14:00Z",
    "cancelled": false
   },
   {
@@ -551,7 +551,7 @@
    "city": "New York-LGA",
    "gate": "2",
    "sched": "2026-12-31T03:07:00Z",
-   "est": "2026-12-31T03:07:00Z",
+   "est": "2026-12-31T02:35:00Z",
    "cancelled": false
   },
   {
@@ -571,7 +571,7 @@
    "city": "Tampa",
    "gate": "21",
    "sched": "2026-12-31T03:35:00Z",
-   "est": "2026-12-31T03:33:00Z",
+   "est": "2026-12-31T03:39:00Z",
    "cancelled": false
   },
   {
@@ -581,7 +581,7 @@
    "city": "Denver",
    "gate": "12",
    "sched": "2026-12-31T03:45:00Z",
-   "est": "2026-12-31T03:28:00Z",
+   "est": "2026-12-31T03:41:00Z",
    "cancelled": false
   },
   {
@@ -671,7 +671,7 @@
    "city": "Baltimore",
    "gate": "18",
    "sched": "2026-12-31T04:50:00Z",
-   "est": "2026-12-31T04:52:00Z",
+   "est": "2026-12-31T04:55:00Z",
    "cancelled": false
   },
   {
@@ -713,6 +713,16 @@
    "sched": "2026-12-31T05:01:00Z",
    "est": "2026-12-31T04:55:00Z",
    "cancelled": false
+  },
+  {
+   "type": "passenger",
+   "code": "B6",
+   "flight": "B6 492",
+   "city": "Los Angeles",
+   "gate": "7",
+   "sched": "2026-12-31T12:25:00Z",
+   "est": "2026-12-31T13:55:00Z",
+   "cancelled": false
   }
  ],
  "trains": [
@@ -721,13 +731,13 @@
    "name": "Empire Service",
    "to": "Niagara Falls",
    "sched": "2026-12-31T02:21:00Z",
-   "late": 30,
+   "late": 27,
    "live": true,
    "state": "enroute",
-   "arr": "2026-12-31T02:49:00Z",
-   "miles": 150.2,
-   "mph": 37.6,
-   "posAt": "2026-12-31T00:17:11Z"
+   "arr": "2026-12-31T02:46:00Z",
+   "miles": 135.08,
+   "mph": 38.6,
+   "posAt": "2026-12-31T00:32:11Z"
   },
   {
    "no": "49",
@@ -738,9 +748,9 @@
    "live": true,
    "state": "enroute",
    "arr": "2026-12-31T05:29:00Z",
-   "miles": 253.14,
-   "mph": 15.4,
-   "posAt": "2026-12-31T00:17:10Z"
+   "miles": 241.93,
+   "mph": 19.7,
+   "posAt": "2026-12-31T00:32:10Z"
   },
   {
    "no": "280",
@@ -1061,16 +1071,16 @@
    }
   ],
   "news": [
+   "Staff at Epstein's New Mexico ranch saw young women but no red flags, state report says",
    "What makes this week's storms in California so powerful and dangerous",
    "Global criticism grows after U.S. strikes on Cuba as Trump doubles down on decision",
    "Inside Cuba, reporter describes reaction to U.S. strikes",
    "News Wrap: Ukraine and Russia swap prisoners ahead of 2nd holiday ceasefire",
    "Ant\u00f3nio Guterres reflects on decade leading UN and global challenges that remain",
    "Parents help create a new kind of home for adults with profound autism",
+   "Why the Constitution is so difficult to amend and how that shapes America",
    "Squinting into 2027 through the frames of those New Year's Eve glasses",
-   "Snap settles with dozens of states as social media faces growing pushback from parents and lawmakers",
-   "Blizzard conditions and flooding hit California while southern areas prepare for heavy rain",
-   "Democrats' promises to get tough on data centers face a big test in booming Texas"
+   "Snap settles with dozens of states as social media faces growing pushback from parents and lawmakers"
   ],
   "alerts": [],
   "newsSource": "PBS NewsHour"
@@ -1082,7 +1092,7 @@
    "as": 2,
    "hs": 1,
    "state": "in",
-   "detail": "7:41 - 1st",
+   "detail": "7:04 - 1st",
    "k": "2026-12-31T00:00Z"
   }
  ],
