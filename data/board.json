@@ -1,17 +1,7 @@
 {
- "updated": "2026-12-31T17:53:55Z",
+ "updated": "2026-12-31T18:07:11Z",
  "source": "buffaloairport.com",
  "dep": [
-  {
-   "type": "passenger",
-   "code": "AA",
-   "flight": "AA 4404",
-   "city": "New York-LGA",
-   "gate": "2",
-   "sched": "2026-12-31T15:52:00Z",
-   "est": "2026-12-31T15:59:00Z",
-   "cancelled": false
-  },
   {
    "type": "passenger",
    "code": "B6",
@@ -69,7 +59,7 @@
    "city": "New York-JFK",
    "gate": "8",
    "sched": "2026-12-31T17:05:00Z",
-   "est": "2026-12-31T18:46:00Z",
+   "est": "2026-12-31T18:49:00Z",
    "cancelled": false
   },
   {
@@ -129,7 +119,7 @@
    "city": "New York-JFK",
    "gate": "20",
    "sched": "2026-12-31T18:10:00Z",
-   "est": "2026-12-31T18:10:00Z",
+   "est": "2026-12-31T18:02:00Z",
    "cancelled": false
   },
   {
@@ -239,7 +229,7 @@
    "city": "Baltimore",
    "gate": "18",
    "sched": "2026-12-31T20:55:00Z",
-   "est": "2026-12-31T21:09:00Z",
+   "est": "2026-12-31T20:59:00Z",
    "cancelled": false
   },
   {
@@ -269,7 +259,7 @@
    "city": "Orlando",
    "gate": "18",
    "sched": "2026-12-31T22:10:00Z",
-   "est": "2026-12-31T22:57:00Z",
+   "est": "2026-12-31T23:00:00Z",
    "cancelled": false
   },
   {
@@ -376,22 +366,12 @@
  "arr": [
   {
    "type": "passenger",
-   "code": "AA",
-   "flight": "AA 5868",
-   "city": "Philadelphia",
-   "gate": "4",
-   "sched": "2026-12-31T15:56:00Z",
-   "est": "2026-12-31T15:51:00Z",
-   "cancelled": false
-  },
-  {
-   "type": "passenger",
    "code": "B6",
    "flight": "B6 715",
    "city": "Boston",
    "gate": "8",
    "sched": "2026-12-31T16:15:00Z",
-   "est": "2026-12-31T18:01:00Z",
+   "est": "2026-12-31T17:59:00Z",
    "cancelled": false
   },
   {
@@ -481,7 +461,7 @@
    "city": "Orlando",
    "gate": "18",
    "sched": "2026-12-31T18:05:00Z",
-   "est": "2026-12-31T18:08:00Z",
+   "est": "2026-12-31T18:09:00Z",
    "cancelled": false
   },
   {
@@ -561,7 +541,7 @@
    "city": "Baltimore",
    "gate": "18",
    "sched": "2026-12-31T21:30:00Z",
-   "est": "2026-12-31T22:22:00Z",
+   "est": "2026-12-31T22:25:00Z",
    "cancelled": false
   },
   {
@@ -591,7 +571,7 @@
    "city": "Orlando",
    "gate": "3",
    "sched": "2026-12-31T22:40:00Z",
-   "est": "2026-12-31T22:40:00Z",
+   "est": "2026-12-31T22:26:00Z",
    "cancelled": false
   },
   {
@@ -749,7 +729,7 @@
    "code": "WN",
    "flight": "WN 988",
    "city": "Denver",
-   "gate": "",
+   "gate": "19",
    "sched": "2027-01-01T01:50:00Z",
    "est": "2027-01-01T02:26:00Z",
    "cancelled": false
@@ -759,7 +739,7 @@
    "code": "WN",
    "flight": "WN 2042",
    "city": "Chicago-Midway",
-   "gate": "",
+   "gate": "15",
    "sched": "2027-01-01T01:55:00Z",
    "est": "2027-01-01T01:55:00Z",
    "cancelled": false
@@ -769,9 +749,9 @@
    "code": "WN",
    "flight": "WN 4310",
    "city": "Baltimore",
-   "gate": "",
+   "gate": "16",
    "sched": "2027-01-01T03:00:00Z",
-   "est": "2027-01-01T03:09:00Z",
+   "est": "2027-01-01T03:02:00Z",
    "cancelled": false
   },
   {
@@ -779,7 +759,7 @@
    "code": "WN",
    "flight": "WN 4611",
    "city": "Orlando",
-   "gate": "",
+   "gate": "21",
    "sched": "2027-01-01T03:25:00Z",
    "est": "2027-01-01T03:33:00Z",
    "cancelled": false
@@ -819,7 +799,7 @@
    "code": "WN",
    "flight": "WN 4229",
    "city": "Tampa",
-   "gate": "",
+   "gate": "18",
    "sched": "2027-01-01T03:50:00Z",
    "est": "2027-01-01T03:50:00Z",
    "cancelled": false
@@ -897,16 +877,6 @@
  ],
  "trains": [
   {
-   "no": "64",
-   "name": "Maple Leaf",
-   "to": "New York",
-   "sched": "2026-12-31T17:40:00Z",
-   "late": 11,
-   "live": true,
-   "state": "departed",
-   "arr": "2026-12-31T17:46:00Z"
-  },
-  {
    "no": "63",
    "name": "Maple Leaf",
    "to": "Toronto",
@@ -915,9 +885,9 @@
    "live": true,
    "state": "enroute",
    "arr": "2026-12-31T20:42:00Z",
-   "miles": 171.11,
-   "mph": 74.6,
-   "posAt": "2026-12-31T17:53:11Z"
+   "miles": 164.66,
+   "mph": 47.4,
+   "posAt": "2026-12-31T18:02:10Z"
   },
   {
    "no": "281",
@@ -928,9 +898,9 @@
    "live": true,
    "state": "enroute",
    "arr": "2026-12-31T23:34:00Z",
-   "miles": 253.33,
-   "mph": 62.5,
-   "posAt": "2026-12-31T17:50:41Z"
+   "miles": 253.46,
+   "mph": 0.0,
+   "posAt": "2026-12-31T18:00:40Z"
   },
   {
    "no": "283",
@@ -1255,6 +1225,7 @@
    }
   ],
   "news": [
+   "Trump signs bill banning Chinese autos from U.S. for at least 15 years, handing a win to U.S. automakers",
    "PHOTOS: World greets 2027 with spectacular fireworks and celebrations",
    "Trump calls Cuba strikes 'limited, measured, planned' in formal notification to Congress",
    "Powerful California storm forces unprecedented delay of New Year's Day Rose Parade",
@@ -1263,8 +1234,7 @@
    "Global criticism grows after U.S. strikes on Cuba as Trump doubles down on decision",
    "Inside Cuba, reporter describes reaction to U.S. strikes",
    "News Wrap: Ukraine and Russia swap prisoners ahead of 2nd holiday ceasefire",
-   "Ant\u00f3nio Guterres reflects on decade leading UN and global challenges that remain",
-   "Parents help create a new kind of home for adults with profound autism"
+   "Ant\u00f3nio Guterres reflects on decade leading UN and global challenges that remain"
   ],
   "alerts": [],
   "newsSource": "PBS NewsHour"
