@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T04:20:37Z",
+ "updated": "2026-12-31T04:33:51Z",
  "source": "buffaloairport.com",
  "dep": [
   {
@@ -291,6 +291,26 @@
    "sched": "2026-12-31T16:20:00Z",
    "est": "2026-12-31T16:20:00Z",
    "cancelled": false
+  },
+  {
+   "type": "passenger",
+   "code": "AA",
+   "flight": "AA 5868",
+   "city": "Philadelphia",
+   "gate": "4",
+   "sched": "2026-12-31T16:24:00Z",
+   "est": "2026-12-31T16:24:00Z",
+   "cancelled": false
+  },
+  {
+   "type": "passenger",
+   "code": "AA",
+   "flight": "AA 1203",
+   "city": "Charlotte",
+   "gate": "5",
+   "sched": "2026-12-31T16:25:00Z",
+   "est": "2026-12-31T16:25:00Z",
+   "cancelled": false
   }
  ],
  "arr": [
@@ -381,7 +401,7 @@
    "city": "Dallas/Ft Worth",
    "gate": "6",
    "sched": "2026-12-31T03:47:00Z",
-   "est": "2026-12-31T04:31:00Z",
+   "est": "2026-12-31T04:30:00Z",
    "cancelled": false
   },
   {
@@ -401,7 +421,7 @@
    "city": "Charlotte",
    "gate": "5",
    "sched": "2026-12-31T04:06:00Z",
-   "est": "2026-12-31T04:36:00Z",
+   "est": "2026-12-31T04:37:00Z",
    "cancelled": false
   },
   {
@@ -431,7 +451,7 @@
    "city": "Chicago-O'Hare",
    "gate": "4",
    "sched": "2026-12-31T04:42:00Z",
-   "est": "2026-12-31T04:18:00Z",
+   "est": "2026-12-31T04:21:00Z",
    "cancelled": false
   },
   {
@@ -461,7 +481,7 @@
    "city": "Baltimore",
    "gate": "18",
    "sched": "2026-12-31T04:50:00Z",
-   "est": "2026-12-31T05:19:00Z",
+   "est": "2026-12-31T05:17:00Z",
    "cancelled": false
   },
   {
@@ -613,6 +633,16 @@
    "sched": "2026-12-31T16:15:00Z",
    "est": "2026-12-31T16:15:00Z",
    "cancelled": false
+  },
+  {
+   "type": "passenger",
+   "code": "DL",
+   "flight": "DL 4636",
+   "city": "Detroit",
+   "gate": "23",
+   "sched": "2026-12-31T16:27:00Z",
+   "est": "2026-12-31T16:27:00Z",
+   "cancelled": false
   }
  ],
  "trains": [
@@ -625,9 +655,9 @@
    "live": true,
    "state": "enroute",
    "arr": "2026-12-31T05:30:00Z",
-   "miles": 76.11,
-   "mph": 64.2,
-   "posAt": "2026-12-31T04:17:10Z"
+   "miles": 61.37,
+   "mph": 49.2,
+   "posAt": "2026-12-31T04:32:10Z"
   },
   {
    "no": "280",
@@ -654,9 +684,9 @@
    "live": true,
    "state": "enroute",
    "arr": "2026-12-31T13:53:00Z",
-   "miles": 451.6,
-   "mph": 73.3,
-   "posAt": "2026-12-31T04:17:10Z"
+   "miles": 436.0,
+   "mph": 69.2,
+   "posAt": "2026-12-31T04:32:11Z"
   },
   {
    "no": "64",
