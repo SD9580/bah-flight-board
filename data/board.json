@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T13:27:16Z",
+ "updated": "2026-12-31T13:40:38Z",
  "source": "buffaloairport.com",
  "dep": [
   {
@@ -20,16 +20,6 @@
    "gate": "1",
    "sched": "2026-12-31T11:25:00Z",
    "est": "2026-12-31T11:48:00Z",
-   "cancelled": false
-  },
-  {
-   "type": "passenger",
-   "code": "UA",
-   "flight": "UA 4681",
-   "city": "Chicago-O'Hare",
-   "gate": "10",
-   "sched": "2026-12-31T11:30:00Z",
-   "est": "2026-12-31T11:24:00Z",
    "cancelled": false
   },
   {
@@ -129,7 +119,7 @@
    "city": "Tampa",
    "gate": "18",
    "sched": "2026-12-31T13:25:00Z",
-   "est": "2026-12-31T13:25:00Z",
+   "est": "2026-12-31T13:26:00Z",
    "cancelled": false
   },
   {
@@ -139,7 +129,7 @@
    "city": "Boston",
    "gate": "7",
    "sched": "2026-12-31T14:00:00Z",
-   "est": "2026-12-31T14:22:00Z",
+   "est": "2026-12-31T14:32:00Z",
    "cancelled": false
   },
   {
@@ -149,7 +139,7 @@
    "city": "Baltimore",
    "gate": "16",
    "sched": "2026-12-31T14:10:00Z",
-   "est": "2026-12-31T14:11:00Z",
+   "est": "2026-12-31T14:19:00Z",
    "cancelled": false
   },
   {
@@ -379,7 +369,7 @@
    "city": "Denver",
    "gate": "16",
    "sched": "2026-12-31T19:40:00Z",
-   "est": "2026-12-31T19:47:00Z",
+   "est": "2026-12-31T19:46:00Z",
    "cancelled": false
   },
   {
@@ -551,7 +541,7 @@
    "city": "Los Angeles",
    "gate": "7",
    "sched": "2026-12-31T12:25:00Z",
-   "est": "2026-12-31T13:37:00Z",
+   "est": "2026-12-31T13:32:00Z",
    "cancelled": false
   },
   {
@@ -561,7 +551,7 @@
    "city": "Baltimore",
    "gate": "16",
    "sched": "2026-12-31T13:25:00Z",
-   "est": "2026-12-31T13:31:00Z",
+   "est": "2026-12-31T13:39:00Z",
    "cancelled": false
   },
   {
@@ -571,7 +561,7 @@
    "city": "Chicago-O'Hare",
    "gate": "10",
    "sched": "2026-12-31T14:43:00Z",
-   "est": "2026-12-31T14:56:00Z",
+   "est": "2026-12-31T14:40:00Z",
    "cancelled": false
   },
   {
@@ -581,7 +571,7 @@
    "city": "DC-Dulles",
    "gate": "12",
    "sched": "2026-12-31T14:45:00Z",
-   "est": "2026-12-31T14:29:00Z",
+   "est": "2026-12-31T14:44:00Z",
    "cancelled": false
   },
   {
@@ -591,7 +581,7 @@
    "city": "New York-JFK",
    "gate": "8",
    "sched": "2026-12-31T14:59:00Z",
-   "est": "2026-12-31T14:48:00Z",
+   "est": "2026-12-31T14:59:00Z",
    "cancelled": false
   },
   {
@@ -761,7 +751,7 @@
    "city": "Tampa",
    "gate": "16",
    "sched": "2026-12-31T19:00:00Z",
-   "est": "2026-12-31T19:12:00Z",
+   "est": "2026-12-31T19:11:00Z",
    "cancelled": false
   },
   {
@@ -985,9 +975,9 @@
    "live": true,
    "state": "enroute",
    "arr": "2026-12-31T13:46:00Z",
-   "miles": 6.82,
-   "mph": 31.1,
-   "posAt": "2026-12-31T13:35:09Z"
+   "miles": 5.92,
+   "mph": 30.6,
+   "posAt": "2026-12-31T13:38:10Z"
   },
   {
    "no": "64",
@@ -998,9 +988,9 @@
    "live": true,
    "state": "enroute",
    "arr": "2026-12-31T17:36:00Z",
-   "miles": 62.73,
-   "mph": 26.0,
-   "posAt": "2026-12-31T13:34:10Z"
+   "miles": 62.47,
+   "mph": 56.9,
+   "posAt": "2026-12-31T13:38:10Z"
   },
   {
    "no": "63",
@@ -1011,9 +1001,9 @@
    "live": true,
    "state": "enroute",
    "arr": "2026-12-31T20:19:00Z",
-   "miles": 272.43,
-   "mph": 51.9,
-   "posAt": "2026-12-31T13:35:10Z"
+   "miles": 271.28,
+   "mph": 43.5,
+   "posAt": "2026-12-31T13:38:10Z"
   },
   {
    "no": "281",
