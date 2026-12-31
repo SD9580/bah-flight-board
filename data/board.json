@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T10:47:31Z",
+ "updated": "2026-12-31T11:00:53Z",
  "source": "buffaloairport.com",
  "dep": [
   {
@@ -29,7 +29,7 @@
    "city": "Baltimore",
    "gate": "15",
    "sched": "2026-12-31T10:55:00Z",
-   "est": "2026-12-31T10:55:00Z",
+   "est": "2026-12-31T11:25:00Z",
    "cancelled": false
   },
   {
@@ -39,7 +39,7 @@
    "city": "Detroit",
    "gate": "23",
    "sched": "2026-12-31T11:00:00Z",
-   "est": "2026-12-31T10:55:00Z",
+   "est": "2026-12-31T10:53:00Z",
    "cancelled": false
   },
   {
@@ -69,7 +69,7 @@
    "city": "Charlotte",
    "gate": "5",
    "sched": "2026-12-31T11:01:00Z",
-   "est": "2026-12-31T11:01:00Z",
+   "est": "2026-12-31T10:56:00Z",
    "cancelled": false
   },
   {
@@ -521,6 +521,16 @@
    "sched": "2026-12-31T22:35:00Z",
    "est": "2026-12-31T22:35:00Z",
    "cancelled": false
+  },
+  {
+   "type": "passenger",
+   "code": "DL",
+   "flight": "DL 4642",
+   "city": "Detroit",
+   "gate": "23",
+   "sched": "2026-12-31T22:52:00Z",
+   "est": "2026-12-31T22:52:00Z",
+   "cancelled": false
   }
  ],
  "arr": [
@@ -843,6 +853,16 @@
    "sched": "2026-12-31T22:40:00Z",
    "est": "2026-12-31T22:40:00Z",
    "cancelled": false
+  },
+  {
+   "type": "passenger",
+   "code": "AA",
+   "flight": "AA 4474",
+   "city": "New York-LGA",
+   "gate": "2",
+   "sched": "2026-12-31T22:59:00Z",
+   "est": "2026-12-31T22:59:00Z",
+   "cancelled": false
   }
  ],
  "trains": [
@@ -865,9 +885,9 @@
    "live": true,
    "state": "enroute",
    "arr": "2026-12-31T13:53:00Z",
-   "miles": 180.12,
-   "mph": 0.0,
-   "posAt": "2026-12-31T10:44:09Z"
+   "miles": 175.49,
+   "mph": 69.9,
+   "posAt": "2026-12-31T10:59:09Z"
   },
   {
    "no": "64",
@@ -1233,8 +1253,8 @@
  ],
  "weather": {
   "temp": 27,
-  "desc": "Clear",
-  "at": "2026-12-31T10:20:00Z",
+  "desc": "",
+  "at": "2026-12-31T10:40:00Z",
   "wind": "SW 5 mph",
   "feels": 21
  }
