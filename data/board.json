@@ -1100,9 +1100,9 @@
    "away": "BUF",
    "home": "FLA",
    "as": 0,
-   "hs": 0,
+   "hs": 1,
    "state": "in",
-   "detail": "19:37 - 1st",
+   "detail": "18:51 - 1st",
    "k": "2026-12-31T00:00Z"
   }
  ],
