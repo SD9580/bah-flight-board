@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T07:41:16Z",
+ "updated": "2026-12-31T07:54:32Z",
  "source": "buffaloairport.com",
  "dep": [
   {
@@ -461,7 +461,7 @@
    "city": "Las Vegas",
    "gate": "15",
    "sched": "2026-12-31T03:00:00Z",
-   "est": "2026-12-31T07:52:00Z",
+   "est": "2026-12-31T07:50:00Z",
    "cancelled": false
   },
   {
@@ -491,7 +491,7 @@
    "city": "Los Angeles",
    "gate": "7",
    "sched": "2026-12-31T12:25:00Z",
-   "est": "2026-12-31T13:02:00Z",
+   "est": "2026-12-31T13:10:00Z",
    "cancelled": false
   },
   {
@@ -731,9 +731,9 @@
    "live": true,
    "state": "enroute",
    "arr": "2026-12-31T13:53:00Z",
-   "miles": 268.35,
-   "mph": 40.4,
-   "posAt": "2026-12-31T07:38:09Z"
+   "miles": 261.22,
+   "mph": 0.0,
+   "posAt": "2026-12-31T07:53:09Z"
   },
   {
    "no": "64",
