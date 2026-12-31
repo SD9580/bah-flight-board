@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T22:06:49Z",
+ "updated": "2026-12-31T22:20:08Z",
  "source": "buffaloairport.com",
  "dep": [
   {
@@ -79,7 +79,7 @@
    "city": "Orlando",
    "gate": "15",
    "sched": "2026-12-31T22:10:00Z",
-   "est": "2026-12-31T22:36:00Z",
+   "est": "2026-12-31T22:53:00Z",
    "cancelled": false
   },
   {
@@ -206,26 +206,6 @@
   },
   {
    "type": "passenger",
-   "code": "AA",
-   "flight": "AA 5866",
-   "city": "Philadelphia",
-   "gate": "4",
-   "sched": "2026-12-31T20:11:00Z",
-   "est": "2026-12-31T19:53:00Z",
-   "cancelled": false
-  },
-  {
-   "type": "passenger",
-   "code": "WN",
-   "flight": "WN 498",
-   "city": "Nashville",
-   "gate": "18",
-   "sched": "2026-12-31T20:15:00Z",
-   "est": "2026-12-31T20:20:00Z",
-   "cancelled": false
-  },
-  {
-   "type": "passenger",
    "code": "WN",
    "flight": "WN 1417",
    "city": "Chicago-Midway",
@@ -241,7 +221,7 @@
    "city": "Newark",
    "gate": "10",
    "sched": "2026-12-31T21:04:00Z",
-   "est": "2026-12-31T22:23:00Z",
+   "est": "2026-12-31T22:26:00Z",
    "cancelled": false
   },
   {
@@ -251,7 +231,7 @@
    "city": "Baltimore",
    "gate": "15",
    "sched": "2026-12-31T21:30:00Z",
-   "est": "2026-12-31T22:01:00Z",
+   "est": "2026-12-31T22:18:00Z",
    "cancelled": false
   },
   {
@@ -291,7 +271,7 @@
    "city": "Orlando",
    "gate": "16",
    "sched": "2026-12-31T22:40:00Z",
-   "est": "2026-12-31T22:25:00Z",
+   "est": "2026-12-31T22:28:00Z",
    "cancelled": false
   },
   {
@@ -301,7 +281,7 @@
    "city": "New York-LGA",
    "gate": "2",
    "sched": "2026-12-31T22:59:00Z",
-   "est": "2026-12-31T22:31:00Z",
+   "est": "2026-12-31T22:30:00Z",
    "cancelled": false
   },
   {
@@ -321,7 +301,7 @@
    "city": "Philadelphia",
    "gate": "4",
    "sched": "2026-12-31T23:17:00Z",
-   "est": "2026-12-31T22:49:00Z",
+   "est": "2026-12-31T22:58:00Z",
    "cancelled": false
   },
   {
@@ -331,7 +311,7 @@
    "city": "Charlotte",
    "gate": "5",
    "sched": "2026-12-31T23:50:00Z",
-   "est": "2026-12-31T23:44:00Z",
+   "est": "2026-12-31T23:31:00Z",
    "cancelled": false
   },
   {
@@ -361,7 +341,7 @@
    "city": "Chicago-O'Hare",
    "gate": "1",
    "sched": "2027-01-01T00:08:00Z",
-   "est": "2026-12-31T23:42:00Z",
+   "est": "2026-12-31T23:39:00Z",
    "cancelled": false
   },
   {
@@ -371,7 +351,7 @@
    "city": "Boston",
    "gate": "8",
    "sched": "2027-01-01T00:12:00Z",
-   "est": "2027-01-01T00:00:00Z",
+   "est": "2026-12-31T23:46:00Z",
    "cancelled": false
   },
   {
@@ -411,7 +391,7 @@
    "city": "Fort Lauderdale",
    "gate": "8",
    "sched": "2027-01-01T01:43:00Z",
-   "est": "2027-01-01T02:14:00Z",
+   "est": "2027-01-01T02:18:00Z",
    "cancelled": false
   },
   {
@@ -441,7 +421,7 @@
    "city": "Denver",
    "gate": "19",
    "sched": "2027-01-01T01:50:00Z",
-   "est": "2027-01-01T02:45:00Z",
+   "est": "2027-01-01T02:33:00Z",
    "cancelled": false
   },
   {
@@ -595,9 +575,9 @@
    "live": true,
    "state": "enroute",
    "arr": "2026-12-31T23:34:00Z",
-   "miles": 68.59,
-   "mph": 77.8,
-   "posAt": "2026-12-31T22:02:13Z"
+   "miles": 59.12,
+   "mph": 0.0,
+   "posAt": "2026-12-31T22:15:40Z"
   },
   {
    "no": "283",
@@ -608,9 +588,9 @@
    "live": true,
    "state": "enroute",
    "arr": "2027-01-01T02:21:00Z",
-   "miles": 228.04,
-   "mph": 13.6,
-   "posAt": "2026-12-31T22:02:10Z"
+   "miles": 216.49,
+   "mph": 77.5,
+   "posAt": "2026-12-31T22:17:11Z"
   },
   {
    "no": "49",
@@ -621,9 +601,9 @@
    "live": true,
    "state": "enroute",
    "arr": "2027-01-01T05:29:00Z",
-   "miles": 258.88,
-   "mph": 64.0,
-   "posAt": "2026-12-31T22:02:13Z"
+   "miles": 255.45,
+   "mph": 95.6,
+   "posAt": "2026-12-31T22:17:10Z"
   },
   {
    "no": "280",
@@ -936,6 +916,7 @@
    }
   ],
   "news": [
+   "Avalanche hits Himalayan village in Kashmir after heavy snowfall, killing at least 65 people",
    "Unemployment benefit applications rise slightly but stay near historic lows",
    "Massive winter storm drenches Southern California while blizzard conditions hit the mountains",
    "Trump signs aviation safety bill based on lessons from 2025 midair collision",
@@ -944,8 +925,7 @@
    "Trump calls Cuba strikes 'limited, measured, planned' in formal notification to Congress",
    "Powerful California storm forces unprecedented delay of New Year's Day Rose Parade",
    "Staff at Epstein's New Mexico ranch saw young women but no red flags, state report says",
-   "What makes this week's storms in California so powerful and dangerous",
-   "Global criticism grows after U.S. strikes on Cuba as Trump doubles down on decision"
+   "What makes this week's storms in California so powerful and dangerous"
   ],
   "alerts": [],
   "newsSource": "PBS NewsHour"
