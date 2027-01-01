@@ -1,17 +1,7 @@
 {
- "updated": "2027-01-01T23:34:08Z",
+ "updated": "2027-01-01T23:47:25Z",
  "source": "buffaloairport.com",
  "dep": [
-  {
-   "type": "passenger",
-   "code": "UA",
-   "flight": "UA 4418",
-   "city": "Newark",
-   "gate": "12",
-   "sched": "2027-01-01T21:47:00Z",
-   "est": "2027-01-01T21:41:00Z",
-   "cancelled": false
-  },
   {
    "type": "passenger",
    "code": "WN",
@@ -69,7 +59,7 @@
    "city": "Tampa",
    "gate": "18",
    "sched": "2027-01-01T23:30:00Z",
-   "est": "2027-01-01T23:37:00Z",
+   "est": "2027-01-01T23:38:00Z",
    "cancelled": false
   },
   {
@@ -89,7 +79,7 @@
    "city": "Philadelphia",
    "gate": "4",
    "sched": "2027-01-01T23:44:00Z",
-   "est": "2027-01-01T23:44:00Z",
+   "est": "2027-01-01T23:34:00Z",
    "cancelled": false
   },
   {
@@ -119,7 +109,7 @@
    "city": "Charlotte",
    "gate": "5",
    "sched": "2027-01-02T00:47:00Z",
-   "est": "2027-01-02T02:05:00Z",
+   "est": "2027-01-02T02:25:00Z",
    "cancelled": false
   },
   {
@@ -381,7 +371,7 @@
    "city": "Charlotte",
    "gate": "5",
    "sched": "2027-01-01T23:50:00Z",
-   "est": "2027-01-02T01:35:00Z",
+   "est": "2027-01-02T01:50:00Z",
    "cancelled": false
   },
   {
@@ -421,7 +411,7 @@
    "city": "Chicago-O'Hare",
    "gate": "4",
    "sched": "2027-01-02T00:12:00Z",
-   "est": "2027-01-01T23:50:00Z",
+   "est": "2027-01-01T23:49:00Z",
    "cancelled": false
   },
   {
@@ -441,7 +431,7 @@
    "city": "New York-LGA",
    "gate": "20",
    "sched": "2027-01-02T00:13:00Z",
-   "est": "2027-01-01T23:46:00Z",
+   "est": "2027-01-01T23:47:00Z",
    "cancelled": false
   },
   {
@@ -451,7 +441,7 @@
    "city": "DC-Reagan",
    "gate": "6",
    "sched": "2027-01-02T00:22:00Z",
-   "est": "2027-01-02T00:04:00Z",
+   "est": "2027-01-02T00:05:00Z",
    "cancelled": false
   },
   {
@@ -531,7 +521,7 @@
    "city": "Baltimore",
    "gate": "21",
    "sched": "2027-01-02T03:00:00Z",
-   "est": "2027-01-02T02:48:00Z",
+   "est": "2027-01-02T02:49:00Z",
    "cancelled": false
   },
   {
@@ -571,7 +561,7 @@
    "city": "Dallas/Ft Worth",
    "gate": "6",
    "sched": "2027-01-02T03:47:00Z",
-   "est": "2027-01-02T03:47:00Z",
+   "est": "2027-01-02T03:48:00Z",
    "cancelled": false
   },
   {
@@ -591,7 +581,7 @@
    "city": "Tampa",
    "gate": "15",
    "sched": "2027-01-02T03:50:00Z",
-   "est": "2027-01-02T03:52:00Z",
+   "est": "2027-01-02T03:54:00Z",
    "cancelled": false
   },
   {
@@ -691,13 +681,13 @@
    "name": "Empire Service",
    "to": "Niagara Falls",
    "sched": "2027-01-02T02:21:00Z",
-   "late": 9,
+   "late": 6,
    "live": true,
    "state": "enroute",
-   "arr": "2027-01-02T02:28:00Z",
-   "miles": 162.01,
-   "mph": 77.5,
-   "posAt": "2027-01-01T23:41:10Z"
+   "arr": "2027-01-02T02:25:00Z",
+   "miles": 159.27,
+   "mph": 75.8,
+   "posAt": "2027-01-01T23:44:11Z"
   },
   {
    "no": "49",
@@ -1031,7 +1021,7 @@
    }
   ],
   "news": [
-   "Iranian state media reports explosions in Tehran and other cities as U.S.-Iran tensions ratchet up",
+   "U.S., Israel launch heavy strikes on Iran as Trump says its Revolutionary Guard is a 'cancer' and 'must be eradicated'",
    "Britain enacts groundbreaking law to create a smoke-free generation",
    "Newsom opts California into federal school choice program dividing Democrats",
    "Trump signs a bill to tackle the repair backlog at national parks and forests",
@@ -1049,8 +1039,8 @@
  "weather": {
   "temp": 34,
   "desc": "Light Snow and Fog/Mist",
-  "at": "2027-01-01T23:05:00Z",
-  "wind": "NE 9 mph",
-  "feels": 26
+  "at": "2027-01-01T23:30:00Z",
+  "wind": "E 7 mph",
+  "feels": 28
  }
 }
