@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T07:37:28Z",
+ "updated": "2027-01-01T07:50:40Z",
  "source": "buffaloairport.com",
  "dep": [
   {
@@ -421,6 +421,26 @@
    "sched": "2027-01-01T19:20:00Z",
    "est": "2027-01-01T19:20:00Z",
    "cancelled": false
+  },
+  {
+   "type": "passenger",
+   "code": "WN",
+   "flight": "WN 818",
+   "city": "Denver",
+   "gate": "16",
+   "sched": "2027-01-01T19:45:00Z",
+   "est": "2027-01-01T19:45:00Z",
+   "cancelled": false
+  },
+  {
+   "type": "passenger",
+   "code": "UA",
+   "flight": "UA 4291",
+   "city": "DC-Dulles",
+   "gate": "",
+   "sched": "2027-01-01T19:50:00Z",
+   "est": "2027-01-01T19:50:00Z",
+   "cancelled": false
   }
  ],
  "arr": [
@@ -441,7 +461,7 @@
    "city": "Los Angeles",
    "gate": "8",
    "sched": "2027-01-01T12:25:00Z",
-   "est": "2027-01-01T12:19:00Z",
+   "est": "2027-01-01T12:34:00Z",
    "cancelled": false
   },
   {
@@ -671,9 +691,9 @@
    "live": true,
    "state": "enroute",
    "arr": "2027-01-01T13:53:00Z",
-   "miles": 278.91,
-   "mph": 78.5,
-   "posAt": "2027-01-01T07:35:09Z"
+   "miles": 262.69,
+   "mph": 26.8,
+   "posAt": "2027-01-01T07:50:09Z"
   },
   {
    "no": "64",
@@ -1000,10 +1020,10 @@
  },
  "sabresScores": [],
  "weather": {
-  "temp": 28,
+  "temp": 30,
   "desc": "Cloudy",
-  "at": "2027-01-01T06:55:00Z",
+  "at": "2027-01-01T07:25:00Z",
   "wind": "S 6 mph",
-  "feels": 22
+  "feels": 24
  }
 }
