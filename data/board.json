@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T09:50:33Z",
+ "updated": "2027-01-01T10:04:06Z",
  "source": "buffaloairport.com",
  "dep": [
   {
@@ -9,7 +9,7 @@
    "city": "Miami",
    "gate": "3",
    "sched": "2027-01-01T10:00:00Z",
-   "est": "2027-01-01T10:00:00Z",
+   "est": "2027-01-01T09:52:00Z",
    "cancelled": false
   },
   {
@@ -471,6 +471,16 @@
    "sched": "2027-01-01T21:47:00Z",
    "est": "2027-01-01T21:47:00Z",
    "cancelled": false
+  },
+  {
+   "type": "passenger",
+   "code": "WN",
+   "flight": "WN 711",
+   "city": "Nashville",
+   "gate": "16",
+   "sched": "2027-01-01T22:00:00Z",
+   "est": "2027-01-01T22:00:00Z",
+   "cancelled": false
   }
  ],
  "arr": [
@@ -733,19 +743,19 @@
    "sched": "2027-01-01T21:30:00Z",
    "est": "2027-01-01T21:30:00Z",
    "cancelled": false
+  },
+  {
+   "type": "passenger",
+   "code": "UA",
+   "flight": "UA 4590",
+   "city": "Chicago-O'Hare",
+   "gate": "",
+   "sched": "2027-01-01T21:52:00Z",
+   "est": "2027-01-01T21:52:00Z",
+   "cancelled": false
   }
  ],
  "trains": [
-  {
-   "no": "280",
-   "name": "Empire Service",
-   "to": "New York",
-   "sched": "2027-01-01T09:45:00Z",
-   "late": 2,
-   "live": true,
-   "state": "departed",
-   "arr": "2027-01-01T09:44:00Z"
-  },
   {
    "no": "284",
    "name": "Empire Service",
@@ -765,9 +775,9 @@
    "live": true,
    "state": "enroute",
    "arr": "2027-01-01T13:53:00Z",
-   "miles": 217.33,
-   "mph": 75.6,
-   "posAt": "2027-01-01T09:50:09Z"
+   "miles": 206.24,
+   "mph": 65.8,
+   "posAt": "2027-01-01T10:02:09Z"
   },
   {
    "no": "64",
