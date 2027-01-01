@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T10:30:36Z",
+ "updated": "2027-01-01T10:43:53Z",
  "source": "buffaloairport.com",
  "dep": [
   {
@@ -491,6 +491,16 @@
    "sched": "2027-01-01T22:10:00Z",
    "est": "2027-01-01T22:10:00Z",
    "cancelled": false
+  },
+  {
+   "type": "passenger",
+   "code": "UA",
+   "flight": "UA 4494",
+   "city": "Chicago-O'Hare",
+   "gate": "12",
+   "sched": "2027-01-01T22:35:00Z",
+   "est": "2027-01-01T22:35:00Z",
+   "cancelled": false
   }
  ],
  "arr": [
@@ -773,6 +783,26 @@
    "sched": "2027-01-01T22:12:00Z",
    "est": "2027-01-01T22:12:00Z",
    "cancelled": false
+  },
+  {
+   "type": "passenger",
+   "code": "AA",
+   "flight": "AA 4474",
+   "city": "New York-LGA",
+   "gate": "5",
+   "sched": "2027-01-01T22:37:00Z",
+   "est": "2027-01-01T22:37:00Z",
+   "cancelled": false
+  },
+  {
+   "type": "passenger",
+   "code": "WN",
+   "flight": "WN 2564",
+   "city": "Orlando",
+   "gate": "18",
+   "sched": "2027-01-01T22:40:00Z",
+   "est": "2027-01-01T22:50:00Z",
+   "cancelled": false
   }
  ],
  "trains": [
@@ -795,9 +825,9 @@
    "live": true,
    "state": "enroute",
    "arr": "2027-01-01T13:53:00Z",
-   "miles": 187.29,
-   "mph": 78.4,
-   "posAt": "2027-01-01T10:26:09Z"
+   "miles": 180.23,
+   "mph": 0.0,
+   "posAt": "2027-01-01T10:41:09Z"
   },
   {
    "no": "64",
@@ -1154,7 +1184,7 @@
  "weather": {
   "temp": 32,
   "desc": "Cloudy",
-  "at": "2027-01-01T09:55:00Z",
+  "at": "2027-01-01T10:30:00Z",
   "wind": "S 7 mph",
   "feels": 26
  }
