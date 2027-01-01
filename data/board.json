@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T22:00:58Z",
+ "updated": "2027-01-01T22:14:35Z",
  "source": "buffaloairport.com",
  "dep": [
   {
@@ -49,7 +49,7 @@
    "city": "Orlando",
    "gate": "15",
    "sched": "2027-01-01T22:10:00Z",
-   "est": "2027-01-01T22:10:00Z",
+   "est": "2027-01-01T22:02:00Z",
    "cancelled": false
   },
   {
@@ -89,7 +89,7 @@
    "city": "Tampa",
    "gate": "18",
    "sched": "2027-01-01T23:30:00Z",
-   "est": "2027-01-01T23:34:00Z",
+   "est": "2027-01-01T23:31:00Z",
    "cancelled": false
   },
   {
@@ -201,6 +201,16 @@
    "sched": "2027-01-02T10:00:00Z",
    "est": "2027-01-02T10:00:00Z",
    "cancelled": false
+  },
+  {
+   "type": "passenger",
+   "code": "WN",
+   "flight": "WN 1316",
+   "city": "Denver",
+   "gate": "15",
+   "sched": "2027-01-02T10:10:00Z",
+   "est": "2027-01-02T10:10:00Z",
+   "cancelled": false
   }
  ],
  "arr": [
@@ -281,7 +291,7 @@
    "city": "New York-LGA",
    "gate": "5",
    "sched": "2027-01-01T22:37:00Z",
-   "est": "2027-01-01T22:01:00Z",
+   "est": "2027-01-01T22:00:00Z",
    "cancelled": false
   },
   {
@@ -291,7 +301,7 @@
    "city": "Orlando",
    "gate": "18",
    "sched": "2027-01-01T22:40:00Z",
-   "est": "2027-01-01T22:59:00Z",
+   "est": "2027-01-01T22:56:00Z",
    "cancelled": false
   },
   {
@@ -311,7 +321,7 @@
    "city": "Baltimore",
    "gate": "15",
    "sched": "2027-01-01T23:10:00Z",
-   "est": "2027-01-01T22:58:00Z",
+   "est": "2027-01-01T22:54:00Z",
    "cancelled": false
   },
   {
@@ -321,7 +331,7 @@
    "city": "Philadelphia",
    "gate": "4",
    "sched": "2027-01-01T23:17:00Z",
-   "est": "2027-01-01T23:07:00Z",
+   "est": "2027-01-01T23:01:00Z",
    "cancelled": false
   },
   {
@@ -361,7 +371,7 @@
    "city": "DC-Dulles",
    "gate": "12",
    "sched": "2027-01-02T00:05:00Z",
-   "est": "2027-01-02T00:05:00Z",
+   "est": "2027-01-02T02:05:00Z",
    "cancelled": false
   },
   {
@@ -371,7 +381,7 @@
    "city": "Chicago-O'Hare",
    "gate": "4",
    "sched": "2027-01-02T00:12:00Z",
-   "est": "2027-01-02T00:06:00Z",
+   "est": "2027-01-02T00:01:00Z",
    "cancelled": false
   },
   {
@@ -441,7 +451,7 @@
    "city": "Denver",
    "gate": "16",
    "sched": "2027-01-02T01:50:00Z",
-   "est": "2027-01-02T01:49:00Z",
+   "est": "2027-01-02T01:46:00Z",
    "cancelled": false
   },
   {
@@ -635,9 +645,9 @@
    "live": true,
    "state": "enroute",
    "arr": "2027-01-01T23:34:00Z",
-   "miles": 78.1,
-   "mph": 70.0,
-   "posAt": "2027-01-01T21:56:11Z"
+   "miles": 62.76,
+   "mph": 76.0,
+   "posAt": "2027-01-01T22:11:11Z"
   },
   {
    "no": "283",
@@ -648,9 +658,9 @@
    "live": true,
    "state": "enroute",
    "arr": "2027-01-02T02:21:00Z",
-   "miles": 241.67,
-   "mph": 56.2,
-   "posAt": "2027-01-01T21:56:11Z"
+   "miles": 233.2,
+   "mph": 69.3,
+   "posAt": "2027-01-01T22:11:10Z"
   },
   {
    "no": "49",
@@ -661,9 +671,9 @@
    "live": true,
    "state": "enroute",
    "arr": "2027-01-02T05:29:00Z",
-   "miles": 260.8,
-   "mph": 78.5,
-   "posAt": "2027-01-01T21:55:40Z"
+   "miles": 257.57,
+   "mph": 57.9,
+   "posAt": "2027-01-01T22:10:40Z"
   },
   {
    "no": "280",
