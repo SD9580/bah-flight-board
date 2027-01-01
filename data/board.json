@@ -1,17 +1,7 @@
 {
- "updated": "2027-01-01T17:21:56Z",
+ "updated": "2027-01-01T17:35:12Z",
  "source": "buffaloairport.com",
  "dep": [
-  {
-   "type": "passenger",
-   "code": "UA",
-   "flight": "UA 4935",
-   "city": "DC-Dulles",
-   "gate": "10",
-   "sched": "2027-01-01T15:20:00Z",
-   "est": "2027-01-01T15:23:00Z",
-   "cancelled": false
-  },
   {
    "type": "passenger",
    "code": "UA",
@@ -319,7 +309,7 @@
    "city": "Tampa",
    "gate": "18",
    "sched": "2027-01-01T23:30:00Z",
-   "est": "2027-01-01T23:30:00Z",
+   "est": "2027-01-01T23:37:00Z",
    "cancelled": false
   },
   {
@@ -369,7 +359,7 @@
    "city": "Charlotte",
    "gate": "5",
    "sched": "2027-01-02T00:47:00Z",
-   "est": "2027-01-02T00:47:00Z",
+   "est": "2027-01-02T01:05:00Z",
    "cancelled": false
   },
   {
@@ -424,16 +414,6 @@
   }
  ],
  "arr": [
-  {
-   "type": "passenger",
-   "code": "B6",
-   "flight": "B6 2902",
-   "city": "New York-JFK",
-   "gate": "8",
-   "sched": "2027-01-01T14:59:00Z",
-   "est": "2027-01-01T15:29:00Z",
-   "cancelled": false
-  },
   {
    "type": "passenger",
    "code": "AA",
@@ -501,7 +481,7 @@
    "city": "Chicago-O'Hare",
    "gate": "12",
    "sched": "2027-01-01T18:03:00Z",
-   "est": "2027-01-01T17:31:00Z",
+   "est": "2027-01-01T17:27:00Z",
    "cancelled": false
   },
   {
@@ -521,7 +501,7 @@
    "city": "Orlando",
    "gate": "18",
    "sched": "2027-01-01T18:05:00Z",
-   "est": "2027-01-01T17:41:00Z",
+   "est": "2027-01-01T17:42:00Z",
    "cancelled": false
   },
   {
@@ -541,7 +521,7 @@
    "city": "Philadelphia",
    "gate": "4",
    "sched": "2027-01-01T18:17:00Z",
-   "est": "2027-01-01T17:33:00Z",
+   "est": "2027-01-01T17:34:00Z",
    "cancelled": false
   },
   {
@@ -571,7 +551,7 @@
    "city": "Charlotte",
    "gate": "5",
    "sched": "2027-01-01T19:57:00Z",
-   "est": "2027-01-01T20:32:00Z",
+   "est": "2027-01-01T20:38:00Z",
    "cancelled": false
   },
   {
@@ -591,7 +571,7 @@
    "city": "Chicago-Midway",
    "gate": "16",
    "sched": "2027-01-01T21:00:00Z",
-   "est": "2027-01-01T21:00:00Z",
+   "est": "2027-01-01T20:46:00Z",
    "cancelled": false
   },
   {
@@ -651,7 +631,7 @@
    "city": "Orlando",
    "gate": "18",
    "sched": "2027-01-01T22:40:00Z",
-   "est": "2027-01-01T22:45:00Z",
+   "est": "2027-01-01T23:02:00Z",
    "cancelled": false
   },
   {
@@ -691,7 +671,7 @@
    "city": "Charlotte",
    "gate": "5",
    "sched": "2027-01-01T23:50:00Z",
-   "est": "2027-01-01T23:50:00Z",
+   "est": "2027-01-02T00:39:00Z",
    "cancelled": false
   },
   {
@@ -1340,6 +1320,7 @@
    }
   ],
   "news": [
+   "Ukraine says Russian attacks kill 6 as both sides trade accusations of ceasefire violations",
    "Multiple people killed and injured by gunfire during New Year's celebrations",
    "Intel agencies brief Congress on Cuba drone program but didn't assess imminent threat before strike",
    "Number of migrants arriving in UK after crossing English Channel fell to 6-year low in 2026",
@@ -1348,8 +1329,7 @@
    "Trump boosts tariff on autos from Canada to 35% in latest protectionist move",
    "Cuba signals potential for dialogue after U.S. strikes as Havana sees increased military presence",
    "Trump invokes 1950s anti-communist law after U.S. strikes on Cuba draw criticism",
-   "Macron says 'history will judge' his 10 years as president in last New Year's Eve address",
-   "Exercising to your own playlist is sound advice, research shows. Here's what works best"
+   "Macron says 'history will judge' his 10 years as president in last New Year's Eve address"
   ],
   "alerts": [],
   "newsSource": "PBS NewsHour"
