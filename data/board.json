@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T05:51:12Z",
+ "updated": "2027-01-01T06:04:28Z",
  "source": "buffaloairport.com",
  "dep": [
   {
@@ -357,16 +357,6 @@
   {
    "type": "passenger",
    "code": "AA",
-   "flight": "AA 5298",
-   "city": "Philadelphia",
-   "gate": "2A",
-   "sched": "2027-01-01T03:59:00Z",
-   "est": "2027-01-01T03:40:00Z",
-   "cancelled": false
-  },
-  {
-   "type": "passenger",
-   "code": "AA",
    "flight": "AA 2429",
    "city": "Charlotte",
    "gate": "5",
@@ -553,19 +543,39 @@
    "sched": "2027-01-01T17:05:00Z",
    "est": "2027-01-01T17:05:00Z",
    "cancelled": false
+  },
+  {
+   "type": "passenger",
+   "code": "DL",
+   "flight": "DL 1384",
+   "city": "Atlanta",
+   "gate": "25",
+   "sched": "2027-01-01T18:03:00Z",
+   "est": "2027-01-01T17:56:00Z",
+   "cancelled": false
+  },
+  {
+   "type": "passenger",
+   "code": "UA",
+   "flight": "UA 6047",
+   "city": "Chicago-O'Hare",
+   "gate": "",
+   "sched": "2027-01-01T18:03:00Z",
+   "est": "2027-01-01T18:03:00Z",
+   "cancelled": false
+  },
+  {
+   "type": "passenger",
+   "code": "B6",
+   "flight": "B6 1086",
+   "city": "Orlando",
+   "gate": "7",
+   "sched": "2027-01-01T18:04:00Z",
+   "est": "2027-01-01T18:04:00Z",
+   "cancelled": false
   }
  ],
  "trains": [
-  {
-   "no": "49",
-   "name": "Lake Shore Limited",
-   "to": "Chicago",
-   "sched": "2027-01-01T05:39:00Z",
-   "late": 0,
-   "live": true,
-   "state": "departed",
-   "arr": "2027-01-01T05:22:00Z"
-  },
   {
    "no": "280",
    "name": "Empire Service",
@@ -591,9 +601,9 @@
    "live": true,
    "state": "enroute",
    "arr": "2027-01-01T13:53:00Z",
-   "miles": 382.7,
-   "mph": 76.7,
-   "posAt": "2027-01-01T05:47:09Z"
+   "miles": 374.61,
+   "mph": 78.1,
+   "posAt": "2027-01-01T06:02:09Z"
   },
   {
    "no": "64",
@@ -920,10 +930,10 @@
  },
  "sabresScores": [],
  "weather": {
-  "temp": 28,
+  "temp": 27,
   "desc": "Clear",
-  "at": "2027-01-01T05:05:00Z",
+  "at": "2027-01-01T05:35:00Z",
   "wind": "S 5 mph",
-  "feels": 23
+  "feels": 21
  }
 }
