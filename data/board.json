@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T08:31:10Z",
+ "updated": "2027-01-01T08:44:24Z",
  "source": "buffaloairport.com",
  "dep": [
   {
@@ -471,7 +471,7 @@
    "city": "Los Angeles",
    "gate": "8",
    "sched": "2027-01-01T12:25:00Z",
-   "est": "2027-01-01T12:34:00Z",
+   "est": "2027-01-01T12:19:00Z",
    "cancelled": false
   },
   {
@@ -702,7 +702,8 @@
    "to": "New York",
    "sched": "2027-01-01T09:45:00Z",
    "late": 0,
-   "live": false
+   "live": true,
+   "state": "enroute"
   },
   {
    "no": "284",
@@ -721,9 +722,9 @@
    "live": true,
    "state": "enroute",
    "arr": "2027-01-01T13:53:00Z",
-   "miles": 261.23,
-   "mph": 0.0,
-   "posAt": "2027-01-01T08:29:09Z"
+   "miles": 259.93,
+   "mph": 7.7,
+   "posAt": "2027-01-01T08:41:11Z"
   },
   {
    "no": "64",
