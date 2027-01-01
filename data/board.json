@@ -1,17 +1,7 @@
 {
- "updated": "2027-01-01T15:22:26Z",
+ "updated": "2027-01-01T15:35:42Z",
  "source": "buffaloairport.com",
  "dep": [
-  {
-   "type": "passenger",
-   "code": "WN",
-   "flight": "WN 852",
-   "city": "Tampa",
-   "gate": "18",
-   "sched": "2027-01-01T13:25:00Z",
-   "est": "2027-01-01T13:32:00Z",
-   "cancelled": false
-  },
   {
    "type": "passenger",
    "code": "WN",
@@ -39,7 +29,7 @@
    "city": "DC-Dulles",
    "gate": "10",
    "sched": "2027-01-01T15:20:00Z",
-   "est": "2027-01-01T15:25:00Z",
+   "est": "2027-01-01T15:23:00Z",
    "cancelled": false
   },
   {
@@ -59,7 +49,7 @@
    "city": "Boston",
    "gate": "8",
    "sched": "2027-01-01T15:50:00Z",
-   "est": "2027-01-01T16:17:00Z",
+   "est": "2027-01-01T16:14:00Z",
    "cancelled": false
   },
   {
@@ -456,16 +446,6 @@
  "arr": [
   {
    "type": "passenger",
-   "code": "WN",
-   "flight": "WN 3865",
-   "city": "Baltimore",
-   "gate": "16",
-   "sched": "2027-01-01T13:25:00Z",
-   "est": "2027-01-01T13:24:00Z",
-   "cancelled": false
-  },
-  {
-   "type": "passenger",
    "code": "F9",
    "flight": "F9 1244",
    "city": "Tampa",
@@ -501,7 +481,7 @@
    "city": "New York-JFK",
    "gate": "8",
    "sched": "2027-01-01T14:59:00Z",
-   "est": "2027-01-01T15:32:00Z",
+   "est": "2027-01-01T15:29:00Z",
    "cancelled": false
   },
   {
@@ -531,7 +511,7 @@
    "city": "Charlotte",
    "gate": "5",
    "sched": "2027-01-01T15:40:00Z",
-   "est": "2027-01-01T15:22:00Z",
+   "est": "2027-01-01T15:26:00Z",
    "cancelled": false
   },
   {
@@ -541,7 +521,7 @@
    "city": "Chicago-Midway",
    "gate": "18",
    "sched": "2027-01-01T15:40:00Z",
-   "est": "2027-01-01T15:24:00Z",
+   "est": "2027-01-01T15:22:00Z",
    "cancelled": false
   },
   {
@@ -551,7 +531,7 @@
    "city": "Detroit",
    "gate": "23",
    "sched": "2027-01-01T16:27:00Z",
-   "est": "2027-01-01T15:56:00Z",
+   "est": "2027-01-01T16:06:00Z",
    "cancelled": false
   },
   {
@@ -581,7 +561,7 @@
    "city": "Atlanta",
    "gate": "25",
    "sched": "2027-01-01T18:03:00Z",
-   "est": "2027-01-01T17:58:00Z",
+   "est": "2027-01-01T17:52:00Z",
    "cancelled": false
   },
   {
@@ -943,6 +923,16 @@
    "sched": "2027-01-02T03:07:00Z",
    "est": "2027-01-02T03:07:00Z",
    "cancelled": false
+  },
+  {
+   "type": "passenger",
+   "code": "WN",
+   "flight": "WN 4611",
+   "city": "Orlando",
+   "gate": "",
+   "sched": "2027-01-02T03:25:00Z",
+   "est": "2027-01-02T03:25:00Z",
+   "cancelled": false
   }
  ],
  "trains": [
@@ -955,9 +945,9 @@
    "live": true,
    "state": "enroute",
    "arr": "2027-01-01T17:36:00Z",
-   "miles": 26.08,
-   "mph": 59.8,
-   "posAt": "2027-01-01T15:20:10Z"
+   "miles": 22.69,
+   "mph": 9.4,
+   "posAt": "2027-01-01T15:30:40Z"
   },
   {
    "no": "63",
@@ -968,9 +958,9 @@
    "live": true,
    "state": "enroute",
    "arr": "2027-01-01T20:19:00Z",
-   "miles": 253.46,
-   "mph": 8.6,
-   "posAt": "2027-01-01T15:19:11Z"
+   "miles": 248.62,
+   "mph": 78.5,
+   "posAt": "2027-01-01T15:32:10Z"
   },
   {
    "no": "281",
@@ -980,7 +970,10 @@
    "late": 2,
    "live": true,
    "state": "enroute",
-   "arr": "2027-01-01T23:34:00Z"
+   "arr": "2027-01-01T23:34:00Z",
+   "miles": 284.57,
+   "mph": 55.2,
+   "posAt": "2027-01-01T15:30:41Z"
   },
   {
    "no": "283",
@@ -1297,6 +1290,7 @@
    }
   ],
   "news": [
+   "China calls for strict controls on AI to curb 'extreme risks' in new draft law",
    "A stark beginning for Palestinians in Gaza as Israeli strikes kill at least 14",
    "Trump boosts tariff on autos from Canada to 35% in latest protectionist move",
    "Cuba signals potential for dialogue after U.S. strikes as Havana sees increased military presence",
@@ -1305,8 +1299,7 @@
    "Exercising to your own playlist is sound advice, research shows. Here's what works best",
    "Russia and Ukraine enter 48-hour New Year's ceasefire, swap hundreds more prisoners",
    "Cuba releases opposition activist detained after U.S. strike, placing him under house arrest",
-   "Xi calls on more people in Taiwan to join 'reunification' cause in New Year message",
-   "NSA issues rare public warning on AI's threat to digital security"
+   "Xi calls on more people in Taiwan to join 'reunification' cause in New Year message"
   ],
   "alerts": [],
   "newsSource": "PBS NewsHour"
