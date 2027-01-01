@@ -1,17 +1,7 @@
 {
- "updated": "2027-01-01T12:29:49Z",
+ "updated": "2027-01-01T12:43:06Z",
  "source": "buffaloairport.com",
  "dep": [
-  {
-   "type": "passenger",
-   "code": "UA",
-   "flight": "UA 4171",
-   "city": "Newark",
-   "gate": "14",
-   "sched": "2027-01-01T10:30:00Z",
-   "est": "2027-01-01T10:21:00Z",
-   "cancelled": false
-  },
   {
    "type": "passenger",
    "code": "WN",
@@ -259,7 +249,7 @@
    "city": "Fort Lauderdale",
    "gate": "7",
    "sched": "2027-01-01T16:00:00Z",
-   "est": "2027-01-01T16:00:00Z",
+   "est": "2027-01-01T16:01:00Z",
    "cancelled": false
   },
   {
@@ -551,6 +541,16 @@
    "sched": "2027-01-01T23:55:00Z",
    "est": "2027-01-01T23:55:00Z",
    "cancelled": false
+  },
+  {
+   "type": "passenger",
+   "code": "AA",
+   "flight": "AA 6308",
+   "city": "Chicago-O'Hare",
+   "gate": "4",
+   "sched": "2027-01-02T00:43:00Z",
+   "est": "2027-01-02T00:43:00Z",
+   "cancelled": false
   }
  ],
  "arr": [
@@ -571,7 +571,7 @@
    "city": "Baltimore",
    "gate": "16",
    "sched": "2027-01-01T13:25:00Z",
-   "est": "2027-01-01T13:16:00Z",
+   "est": "2027-01-01T13:26:00Z",
    "cancelled": false
   },
   {
@@ -641,7 +641,7 @@
    "city": "Charlotte",
    "gate": "5",
    "sched": "2027-01-01T15:40:00Z",
-   "est": "2027-01-01T15:40:00Z",
+   "est": "2027-01-01T15:45:00Z",
    "cancelled": false
   },
   {
@@ -1355,8 +1355,8 @@
  "weather": {
   "temp": 32,
   "desc": "Cloudy",
-  "at": "2027-01-01T12:05:00Z",
-  "wind": "SE 9 mph",
-  "feels": 24
+  "at": "2027-01-01T12:20:00Z",
+  "wind": "SE 7 mph",
+  "feels": 26
  }
 }
