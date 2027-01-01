@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T11:23:40Z",
+ "updated": "2027-01-01T11:36:53Z",
  "source": "buffaloairport.com",
  "dep": [
   {
@@ -99,7 +99,7 @@
    "city": "Chicago-O'Hare",
    "gate": "12",
    "sched": "2027-01-01T11:30:00Z",
-   "est": "2027-01-01T11:30:00Z",
+   "est": "2027-01-01T11:26:00Z",
    "cancelled": false
   },
   {
@@ -521,6 +521,26 @@
    "sched": "2027-01-01T23:23:00Z",
    "est": "2027-01-01T23:23:00Z",
    "cancelled": false
+  },
+  {
+   "type": "passenger",
+   "code": "WN",
+   "flight": "WN 854",
+   "city": "Tampa",
+   "gate": "18",
+   "sched": "2027-01-01T23:30:00Z",
+   "est": "2027-01-01T23:30:00Z",
+   "cancelled": false
+  },
+  {
+   "type": "passenger",
+   "code": "F9",
+   "flight": "F9 1407",
+   "city": "Atlanta",
+   "gate": "3",
+   "sched": "2027-01-01T23:33:00Z",
+   "est": "2027-01-01T23:33:00Z",
+   "cancelled": false
   }
  ],
  "arr": [
@@ -561,7 +581,7 @@
    "city": "Chicago-O'Hare",
    "gate": "12",
    "sched": "2027-01-01T14:43:00Z",
-   "est": "2027-01-01T14:43:00Z",
+   "est": "2027-01-01T14:40:00Z",
    "cancelled": false
   },
   {
@@ -875,9 +895,9 @@
    "live": true,
    "state": "enroute",
    "arr": "2027-01-01T13:53:00Z",
-   "miles": 151.35,
-   "mph": 68.2,
-   "posAt": "2027-01-01T11:20:09Z"
+   "miles": 136.47,
+   "mph": 78.2,
+   "posAt": "2027-01-01T11:32:09Z"
   },
   {
    "no": "64",
@@ -1232,10 +1252,10 @@
  },
  "sabresScores": [],
  "weather": {
-  "temp": 32,
-  "desc": "Cloudy",
-  "at": "2027-01-01T10:30:00Z",
-  "wind": "S 7 mph",
-  "feels": 26
+  "temp": 31,
+  "desc": "",
+  "at": "2027-01-01T10:54:00Z",
+  "wind": "S 6 mph",
+  "feels": 25
  }
 }
