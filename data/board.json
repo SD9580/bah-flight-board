@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T09:24:06Z",
+ "updated": "2027-01-01T09:37:21Z",
  "source": "buffaloairport.com",
  "dep": [
   {
@@ -713,6 +713,16 @@
    "sched": "2027-01-01T21:04:00Z",
    "est": "2027-01-01T21:04:00Z",
    "cancelled": false
+  },
+  {
+   "type": "passenger",
+   "code": "WN",
+   "flight": "WN 298",
+   "city": "Baltimore",
+   "gate": "15",
+   "sched": "2027-01-01T21:30:00Z",
+   "est": "2027-01-01T21:30:00Z",
+   "cancelled": false
   }
  ],
  "trains": [
@@ -721,13 +731,13 @@
    "name": "Empire Service",
    "to": "New York",
    "sched": "2027-01-01T09:45:00Z",
-   "late": 2,
+   "late": 0,
    "live": true,
    "state": "enroute",
    "arr": "2027-01-01T09:45:00Z",
-   "miles": 7.66,
-   "mph": 0.0,
-   "posAt": "2027-01-01T09:30:39Z"
+   "miles": 7.56,
+   "mph": 20.9,
+   "posAt": "2027-01-01T09:32:43Z"
   },
   {
    "no": "284",
@@ -748,9 +758,9 @@
    "live": true,
    "state": "enroute",
    "arr": "2027-01-01T13:53:00Z",
-   "miles": 228.25,
-   "mph": 37.3,
-   "posAt": "2027-01-01T09:32:09Z"
+   "miles": 228.14,
+   "mph": 0.0,
+   "posAt": "2027-01-01T09:35:09Z"
   },
   {
    "no": "64",
@@ -1097,10 +1107,10 @@
  },
  "sabresScores": [],
  "weather": {
-  "temp": 30,
-  "desc": "",
-  "at": "2027-01-01T07:54:00Z",
-  "wind": "S 5 mph",
-  "feels": 25
+  "temp": 32,
+  "desc": "Cloudy",
+  "at": "2027-01-01T09:15:00Z",
+  "wind": "S 6 mph",
+  "feels": 26
  }
 }
