@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T00:32:48Z",
+ "updated": "2027-01-01T00:46:04Z",
  "source": "buffaloairport.com",
  "dep": [
   {
@@ -20,26 +20,6 @@
    "gate": "10",
    "sched": "2026-12-31T21:47:00Z",
    "est": "2026-12-31T23:07:00Z",
-   "cancelled": false
-  },
-  {
-   "type": "passenger",
-   "code": "WN",
-   "flight": "WN 298",
-   "city": "Orlando",
-   "gate": "15",
-   "sched": "2026-12-31T22:10:00Z",
-   "est": "2026-12-31T22:38:00Z",
-   "cancelled": false
-  },
-  {
-   "type": "passenger",
-   "code": "UA",
-   "flight": "UA 4683",
-   "city": "Chicago-O'Hare",
-   "gate": "12",
-   "sched": "2026-12-31T22:35:00Z",
-   "est": "2026-12-31T22:26:00Z",
    "cancelled": false
   },
   {
@@ -99,7 +79,7 @@
    "city": "Charlotte",
    "gate": "5",
    "sched": "2027-01-01T00:47:00Z",
-   "est": "2027-01-01T00:47:00Z",
+   "est": "2027-01-01T00:32:00Z",
    "cancelled": false
   },
   {
@@ -109,7 +89,7 @@
    "city": "DC-Dulles",
    "gate": "12",
    "sched": "2027-01-01T00:52:00Z",
-   "est": "2027-01-01T00:52:00Z",
+   "est": "2027-01-01T00:42:00Z",
    "cancelled": false
   },
   {
@@ -306,36 +286,6 @@
   },
   {
    "type": "passenger",
-   "code": "UA",
-   "flight": "UA 4459",
-   "city": "Newark",
-   "gate": "10",
-   "sched": "2026-12-31T21:04:00Z",
-   "est": "2026-12-31T22:36:00Z",
-   "cancelled": false
-  },
-  {
-   "type": "passenger",
-   "code": "F9",
-   "flight": "F9 1692",
-   "city": "Orlando",
-   "gate": "3",
-   "sched": "2026-12-31T22:40:00Z",
-   "est": "2026-12-31T22:40:00Z",
-   "cancelled": false
-  },
-  {
-   "type": "passenger",
-   "code": "WN",
-   "flight": "WN 2564",
-   "city": "Orlando",
-   "gate": "16",
-   "sched": "2026-12-31T22:40:00Z",
-   "est": "2026-12-31T22:27:00Z",
-   "cancelled": false
-  },
-  {
-   "type": "passenger",
    "code": "AA",
    "flight": "AA 4474",
    "city": "New York-LGA",
@@ -431,7 +381,7 @@
    "city": "Boston",
    "gate": "3",
    "sched": "2027-01-01T01:03:00Z",
-   "est": "2027-01-01T00:40:00Z",
+   "est": "2027-01-01T00:43:00Z",
    "cancelled": false
   },
   {
@@ -491,7 +441,7 @@
    "city": "Chicago-Midway",
    "gate": "15",
    "sched": "2027-01-01T01:55:00Z",
-   "est": "2027-01-01T01:30:00Z",
+   "est": "2027-01-01T01:34:00Z",
    "cancelled": false
   },
   {
@@ -521,7 +471,7 @@
    "city": "Denver",
    "gate": "10",
    "sched": "2027-01-01T03:45:00Z",
-   "est": "2027-01-01T03:42:00Z",
+   "est": "2027-01-01T03:37:00Z",
    "cancelled": false
   },
   {
@@ -645,9 +595,9 @@
    "live": true,
    "state": "enroute",
    "arr": "2027-01-01T02:21:00Z",
-   "miles": 102.61,
-   "mph": 24.3,
-   "posAt": "2027-01-01T00:29:11Z"
+   "miles": 91.48,
+   "mph": 63.9,
+   "posAt": "2027-01-01T00:41:11Z"
   },
   {
    "no": "49",
@@ -658,9 +608,9 @@
    "live": true,
    "state": "enroute",
    "arr": "2027-01-01T05:29:00Z",
-   "miles": 242.35,
-   "mph": 0.0,
-   "posAt": "2027-01-01T00:29:10Z"
+   "miles": 236.07,
+   "mph": 59.6,
+   "posAt": "2027-01-01T00:41:10Z"
   },
   {
    "no": "280",
@@ -986,7 +936,7 @@
    "Xi calls on more people in Taiwan to join 'reunification' cause in New Year message",
    "NSA issues rare public warning on AI's threat to digital security",
    "News Wrap: Torrential rains cause flooding in California",
-   "Federal funding cuts threaten groups fighting housing discrimination",
+   "Federal funding changes threaten groups fighting housing discrimination",
    "The growing problem of fabricated scientific research",
    "Brown student finds healing in little paintings after campus shooting",
    "Tony Plohetski and Geoff Bennett discuss making peace with parents on 'Settle In'",
@@ -997,10 +947,10 @@
  },
  "sabresScores": [],
  "weather": {
-  "temp": 34,
+  "temp": 30,
   "desc": "Clear",
-  "at": "2026-12-31T23:05:00Z",
-  "wind": "S 7 mph",
-  "feels": 28
+  "at": "2027-01-01T00:35:00Z",
+  "wind": "S 8 mph",
+  "feels": 23
  }
 }
