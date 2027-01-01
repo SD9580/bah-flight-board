@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T04:44:59Z",
+ "updated": "2027-01-01T04:58:14Z",
  "source": "buffaloairport.com",
  "dep": [
   {
@@ -301,6 +301,16 @@
    "sched": "2027-01-01T16:25:00Z",
    "est": "2027-01-01T16:25:00Z",
    "cancelled": false
+  },
+  {
+   "type": "passenger",
+   "code": "AA",
+   "flight": "AA 4404",
+   "city": "New York-LGA",
+   "gate": "2",
+   "sched": "2027-01-01T16:56:00Z",
+   "est": "2027-01-01T16:56:00Z",
+   "cancelled": false
   }
  ],
  "arr": [
@@ -421,7 +431,7 @@
    "city": "Atlanta",
    "gate": "25",
    "sched": "2027-01-01T04:55:00Z",
-   "est": "2027-01-01T04:45:00Z",
+   "est": "2027-01-01T04:47:00Z",
    "cancelled": false
   },
   {
@@ -565,9 +575,9 @@
    "live": true,
    "state": "enroute",
    "arr": "2027-01-01T05:18:00Z",
-   "miles": 35.21,
-   "mph": 55.3,
-   "posAt": "2027-01-01T04:53:10Z"
+   "miles": 31.85,
+   "mph": 78.0,
+   "posAt": "2027-01-01T04:56:10Z"
   },
   {
    "no": "280",
@@ -594,9 +604,9 @@
    "live": true,
    "state": "enroute",
    "arr": "2027-01-01T13:53:00Z",
-   "miles": 425.46,
-   "mph": 19.4,
-   "posAt": "2027-01-01T04:53:10Z"
+   "miles": 424.67,
+   "mph": 16.3,
+   "posAt": "2027-01-01T04:56:10Z"
   },
   {
    "no": "64",
@@ -915,10 +925,10 @@
  },
  "sabresScores": [],
  "weather": {
-  "temp": 30,
+  "temp": 28,
   "desc": "Clear",
-  "at": "2027-01-01T03:40:00Z",
-  "wind": "S 7 mph",
-  "feels": 23
+  "at": "2027-01-01T04:20:00Z",
+  "wind": "S 6 mph",
+  "feels": 22
  }
 }
