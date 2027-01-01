@@ -1,17 +1,7 @@
 {
- "updated": "2027-01-01T19:08:12Z",
+ "updated": "2027-01-01T19:21:25Z",
  "source": "buffaloairport.com",
  "dep": [
-  {
-   "type": "passenger",
-   "code": "AA",
-   "flight": "AA 5661",
-   "city": "DC-Reagan",
-   "gate": "6",
-   "sched": "2027-01-01T17:19:00Z",
-   "est": "2027-01-01T17:12:00Z",
-   "cancelled": false
-  },
   {
    "type": "passenger",
    "code": "WN",
@@ -59,7 +49,7 @@
    "city": "Orlando",
    "gate": "7",
    "sched": "2027-01-01T18:55:00Z",
-   "est": "2027-01-01T18:55:00Z",
+   "est": "2027-01-01T19:06:00Z",
    "cancelled": false
   },
   {
@@ -89,7 +79,7 @@
    "city": "Atlanta",
    "gate": "25",
    "sched": "2027-01-01T19:20:00Z",
-   "est": "2027-01-01T19:06:00Z",
+   "est": "2027-01-01T19:10:00Z",
    "cancelled": false
   },
   {
@@ -381,7 +371,7 @@
    "city": "DC-Dulles",
    "gate": "10",
    "sched": "2027-01-01T19:15:00Z",
-   "est": "2027-01-01T19:07:00Z",
+   "est": "2027-01-01T19:05:00Z",
    "cancelled": false
   },
   {
@@ -391,7 +381,7 @@
    "city": "Charlotte",
    "gate": "5",
    "sched": "2027-01-01T19:57:00Z",
-   "est": "2027-01-01T20:32:00Z",
+   "est": "2027-01-01T20:23:00Z",
    "cancelled": false
   },
   {
@@ -531,7 +521,7 @@
    "city": "Orlando",
    "gate": "3",
    "sched": "2027-01-02T00:02:00Z",
-   "est": "2027-01-02T00:02:00Z",
+   "est": "2027-01-01T23:54:00Z",
    "cancelled": false
   },
   {
@@ -731,7 +721,7 @@
    "city": "Philadelphia",
    "gate": "2A",
    "sched": "2027-01-02T03:59:00Z",
-   "est": "2027-01-02T03:59:00Z",
+   "est": "2027-01-02T04:25:00Z",
    "cancelled": false
   },
   {
@@ -815,9 +805,9 @@
    "live": true,
    "state": "enroute",
    "arr": "2027-01-01T20:19:00Z",
-   "miles": 62.62,
-   "mph": 78.0,
-   "posAt": "2027-01-01T19:05:10Z"
+   "miles": 59.19,
+   "mph": 0.0,
+   "posAt": "2027-01-01T19:17:10Z"
   },
   {
    "no": "281",
@@ -828,9 +818,9 @@
    "live": true,
    "state": "enroute",
    "arr": "2027-01-01T23:34:00Z",
-   "miles": 224.39,
-   "mph": 49.3,
-   "posAt": "2027-01-01T19:05:10Z"
+   "miles": 214.05,
+   "mph": 61.6,
+   "posAt": "2027-01-01T19:17:11Z"
   },
   {
    "no": "283",
@@ -841,9 +831,9 @@
    "live": true,
    "state": "enroute",
    "arr": "2027-01-02T02:21:00Z",
-   "miles": 275.39,
-   "mph": 0.5,
-   "posAt": "2027-01-01T19:05:13Z"
+   "miles": 270.09,
+   "mph": 35.0,
+   "posAt": "2027-01-01T19:17:10Z"
   },
   {
    "no": "49",
@@ -1158,6 +1148,7 @@
    }
   ],
   "news": [
+   "Wisconsin governor shortens prison sentence of 'Making a Murderer' subject Brendan Dassey",
    "Small-truck explosion on New York street injures 8, FDNY says",
    "Read what intelligence agencies told Congress about Cuba after U.S. strikes",
    "New Year's storm batters California with more drenching rains and a blizzard in the mountains",
@@ -1166,8 +1157,7 @@
    "Intel agencies brief Congress on Cuba drone program but didn't assess imminent threat before strike",
    "Number of migrants arriving in UK after crossing English Channel fell to 6-year low in 2026",
    "China calls for strict controls on AI to curb 'extreme risks' in new draft law",
-   "A stark beginning for Palestinians in Gaza as Israeli strikes kill at least 14",
-   "Trump boosts tariff on autos from Canada to 35% in latest protectionist move"
+   "A stark beginning for Palestinians in Gaza as Israeli strikes kill at least 14"
   ],
   "alerts": [],
   "newsSource": "PBS NewsHour"
