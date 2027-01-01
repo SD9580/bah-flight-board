@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T01:26:30Z",
+ "updated": "2027-01-01T01:39:44Z",
  "source": "buffaloairport.com",
  "dep": [
   {
@@ -10,26 +10,6 @@
    "gate": "7",
    "sched": "2026-12-31T18:55:00Z",
    "est": "2027-01-01T00:14:00Z",
-   "cancelled": false
-  },
-  {
-   "type": "passenger",
-   "code": "WN",
-   "flight": "WN 854",
-   "city": "Tampa",
-   "gate": "16",
-   "sched": "2026-12-31T23:30:00Z",
-   "est": "2026-12-31T23:22:00Z",
-   "cancelled": false
-  },
-  {
-   "type": "passenger",
-   "code": "F9",
-   "flight": "F9 1691",
-   "city": "Orlando",
-   "gate": "3",
-   "sched": "2026-12-31T23:35:00Z",
-   "est": "2026-12-31T23:28:00Z",
    "cancelled": false
   },
   {
@@ -361,7 +341,7 @@
    "city": "Fort Myers",
    "gate": "9",
    "sched": "2027-01-01T01:22:00Z",
-   "est": "2027-01-01T01:20:00Z",
+   "est": "2027-01-01T01:26:00Z",
    "cancelled": false
   },
   {
@@ -381,7 +361,7 @@
    "city": "New York-JFK",
    "gate": "20",
    "sched": "2027-01-01T01:45:00Z",
-   "est": "2027-01-01T01:27:00Z",
+   "est": "2027-01-01T01:29:00Z",
    "cancelled": false
   },
   {
@@ -391,7 +371,7 @@
    "city": "Chicago-O'Hare",
    "gate": "12",
    "sched": "2027-01-01T01:47:00Z",
-   "est": "2027-01-01T01:30:00Z",
+   "est": "2027-01-01T01:29:00Z",
    "cancelled": false
   },
   {
@@ -431,7 +411,7 @@
    "city": "Orlando",
    "gate": "21",
    "sched": "2027-01-01T03:25:00Z",
-   "est": "2027-01-01T03:40:00Z",
+   "est": "2027-01-01T03:37:00Z",
    "cancelled": false
   },
   {
@@ -575,9 +555,9 @@
    "live": true,
    "state": "enroute",
    "arr": "2027-01-01T02:17:00Z",
-   "miles": 41.1,
-   "mph": 77.8,
-   "posAt": "2027-01-01T01:35:11Z"
+   "miles": 37.62,
+   "mph": 68.7,
+   "posAt": "2027-01-01T01:38:11Z"
   },
   {
    "no": "49",
@@ -588,9 +568,9 @@
    "live": true,
    "state": "enroute",
    "arr": "2027-01-01T05:29:00Z",
-   "miles": 185.95,
-   "mph": 78.4,
-   "posAt": "2027-01-01T01:35:10Z"
+   "miles": 183.13,
+   "mph": 78.9,
+   "posAt": "2027-01-01T01:38:10Z"
   },
   {
    "no": "280",
