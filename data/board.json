@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T22:14:35Z",
+ "updated": "2027-01-01T22:27:53Z",
  "source": "buffaloairport.com",
  "dep": [
   {
@@ -216,26 +216,6 @@
  "arr": [
   {
    "type": "passenger",
-   "code": "AA",
-   "flight": "AA 3962",
-   "city": "Charlotte",
-   "gate": "5",
-   "sched": "2027-01-01T19:57:00Z",
-   "est": "2027-01-01T20:27:00Z",
-   "cancelled": false
-  },
-  {
-   "type": "passenger",
-   "code": "WN",
-   "flight": "WN 498",
-   "city": "Nashville",
-   "gate": "18",
-   "sched": "2027-01-01T20:15:00Z",
-   "est": "2027-01-01T20:10:00Z",
-   "cancelled": false
-  },
-  {
-   "type": "passenger",
    "code": "WN",
    "flight": "WN 1417",
    "city": "Chicago-Midway",
@@ -331,7 +311,7 @@
    "city": "Philadelphia",
    "gate": "4",
    "sched": "2027-01-01T23:17:00Z",
-   "est": "2027-01-01T23:01:00Z",
+   "est": "2027-01-01T23:00:00Z",
    "cancelled": false
   },
   {
@@ -341,7 +321,7 @@
    "city": "Charlotte",
    "gate": "5",
    "sched": "2027-01-01T23:50:00Z",
-   "est": "2027-01-02T00:57:00Z",
+   "est": "2027-01-02T01:06:00Z",
    "cancelled": false
   },
   {
@@ -351,7 +331,7 @@
    "city": "New York-JFK",
    "gate": "8",
    "sched": "2027-01-01T23:58:00Z",
-   "est": "2027-01-01T23:49:00Z",
+   "est": "2027-01-01T23:41:00Z",
    "cancelled": false
   },
   {
@@ -381,7 +361,7 @@
    "city": "Chicago-O'Hare",
    "gate": "4",
    "sched": "2027-01-02T00:12:00Z",
-   "est": "2027-01-02T00:01:00Z",
+   "est": "2027-01-01T23:55:00Z",
    "cancelled": false
   },
   {
@@ -399,9 +379,9 @@
    "code": "DL",
    "flight": "DL 5397",
    "city": "New York-LGA",
-   "gate": "22",
+   "gate": "20",
    "sched": "2027-01-02T00:13:00Z",
-   "est": "2027-01-02T00:02:00Z",
+   "est": "2027-01-01T23:49:00Z",
    "cancelled": false
   },
   {
@@ -471,7 +451,7 @@
    "city": "San Juan",
    "gate": "9",
    "sched": "2027-01-02T02:47:00Z",
-   "est": "2027-01-02T02:52:00Z",
+   "est": "2027-01-02T02:46:00Z",
    "cancelled": false
   },
   {
@@ -561,7 +541,7 @@
    "city": "Philadelphia",
    "gate": "2A",
    "sched": "2027-01-02T03:59:00Z",
-   "est": "2027-01-02T04:21:00Z",
+   "est": "2027-01-02T04:00:00Z",
    "cancelled": false
   },
   {
@@ -619,7 +599,7 @@
    "code": "DL",
    "flight": "DL 2334",
    "city": "Atlanta",
-   "gate": "25",
+   "gate": "22",
    "sched": "2027-01-02T04:55:00Z",
    "est": "2027-01-02T04:44:00Z",
    "cancelled": false
@@ -645,9 +625,9 @@
    "live": true,
    "state": "enroute",
    "arr": "2027-01-01T23:34:00Z",
-   "miles": 62.76,
-   "mph": 76.0,
-   "posAt": "2027-01-01T22:11:11Z"
+   "miles": 59.2,
+   "mph": 0.0,
+   "posAt": "2027-01-01T22:26:10Z"
   },
   {
    "no": "283",
@@ -658,9 +638,9 @@
    "live": true,
    "state": "enroute",
    "arr": "2027-01-02T02:21:00Z",
-   "miles": 233.2,
-   "mph": 69.3,
-   "posAt": "2027-01-01T22:11:10Z"
+   "miles": 222.59,
+   "mph": 59.4,
+   "posAt": "2027-01-01T22:26:10Z"
   },
   {
    "no": "49",
@@ -671,9 +651,9 @@
    "live": true,
    "state": "enroute",
    "arr": "2027-01-02T05:29:00Z",
-   "miles": 257.57,
-   "mph": 57.9,
-   "posAt": "2027-01-01T22:10:40Z"
+   "miles": 252.88,
+   "mph": 0.0,
+   "posAt": "2027-01-01T22:25:40Z"
   },
   {
    "no": "280",
