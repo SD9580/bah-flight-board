@@ -1,27 +1,7 @@
 {
- "updated": "2027-01-01T21:47:43Z",
+ "updated": "2027-01-01T22:00:58Z",
  "source": "buffaloairport.com",
  "dep": [
-  {
-   "type": "passenger",
-   "code": "WN",
-   "flight": "WN 818",
-   "city": "Denver",
-   "gate": "16",
-   "sched": "2027-01-01T19:45:00Z",
-   "est": "2027-01-01T19:49:00Z",
-   "cancelled": false
-  },
-  {
-   "type": "passenger",
-   "code": "UA",
-   "flight": "UA 4291",
-   "city": "DC-Dulles",
-   "gate": "10",
-   "sched": "2027-01-01T19:50:00Z",
-   "est": "2027-01-01T19:45:00Z",
-   "cancelled": false
-  },
   {
    "type": "passenger",
    "code": "AA",
@@ -59,7 +39,7 @@
    "city": "Nashville",
    "gate": "16",
    "sched": "2027-01-01T22:00:00Z",
-   "est": "2027-01-01T22:00:00Z",
+   "est": "2027-01-01T21:58:00Z",
    "cancelled": false
   },
   {
@@ -211,6 +191,16 @@
    "sched": "2027-01-02T01:05:00Z",
    "est": "2027-01-02T01:05:00Z",
    "cancelled": false
+  },
+  {
+   "type": "passenger",
+   "code": "AA",
+   "flight": "AA 3733",
+   "city": "Miami",
+   "gate": "3",
+   "sched": "2027-01-02T10:00:00Z",
+   "est": "2027-01-02T10:00:00Z",
+   "cancelled": false
   }
  ],
  "arr": [
@@ -281,7 +271,7 @@
    "city": "Detroit",
    "gate": "23",
    "sched": "2027-01-01T22:12:00Z",
-   "est": "2027-01-01T21:55:00Z",
+   "est": "2027-01-01T21:57:00Z",
    "cancelled": false
   },
   {
@@ -291,7 +281,7 @@
    "city": "New York-LGA",
    "gate": "5",
    "sched": "2027-01-01T22:37:00Z",
-   "est": "2027-01-01T21:59:00Z",
+   "est": "2027-01-01T22:01:00Z",
    "cancelled": false
   },
   {
@@ -321,7 +311,7 @@
    "city": "Baltimore",
    "gate": "15",
    "sched": "2027-01-01T23:10:00Z",
-   "est": "2027-01-01T23:03:00Z",
+   "est": "2027-01-01T22:58:00Z",
    "cancelled": false
   },
   {
@@ -645,9 +635,9 @@
    "live": true,
    "state": "enroute",
    "arr": "2027-01-01T23:34:00Z",
-   "miles": 90.1,
-   "mph": 55.0,
-   "posAt": "2027-01-01T21:44:10Z"
+   "miles": 78.1,
+   "mph": 70.0,
+   "posAt": "2027-01-01T21:56:11Z"
   },
   {
    "no": "283",
@@ -658,9 +648,9 @@
    "live": true,
    "state": "enroute",
    "arr": "2027-01-02T02:21:00Z",
-   "miles": 252.99,
-   "mph": 32.5,
-   "posAt": "2027-01-01T21:44:10Z"
+   "miles": 241.67,
+   "mph": 56.2,
+   "posAt": "2027-01-01T21:56:11Z"
   },
   {
    "no": "49",
@@ -671,9 +661,9 @@
    "live": true,
    "state": "enroute",
    "arr": "2027-01-02T05:29:00Z",
-   "miles": 267.08,
-   "mph": 60.5,
-   "posAt": "2027-01-01T21:40:40Z"
+   "miles": 260.8,
+   "mph": 78.5,
+   "posAt": "2027-01-01T21:55:40Z"
   },
   {
    "no": "280",
@@ -986,6 +976,7 @@
    }
   ],
   "news": [
+   "Britain enacts groundbreaking law to create a smoke-free generation",
    "Newsom opts California into federal school choice program dividing Democrats",
    "Trump signs a bill to tackle the repair backlog at national parks and forests",
    "Los Lobos co-founder Louie P\u00e9rez dies at 73 after a stroke",
@@ -993,19 +984,17 @@
    "Mike Waltz becomes White House press secretary as Trump weighs escalation in Cuba, Iran",
    "Rose Bowl postponed until Saturday due to Southern California storms and flooding",
    "Wisconsin governor shortens prison sentence of 'Making a Murderer' subject Brendan Dassey",
-   "Small-truck explosion on New York street injures 8, FDNY says",
-   "Read what intelligence agencies told Congress about Cuba after U.S. strikes",
-   "New Year's storm batters California with more drenching rains and a blizzard in the mountains"
+   "Propane tank on truck's makeshift stove blamed for NYC explosion that injured 8",
+   "Read what intelligence agencies told Congress about Cuba after U.S. strikes"
   ],
   "alerts": [],
   "newsSource": "PBS NewsHour"
  },
  "sabresScores": [],
  "weather": {
-  "temp": 39,
-  "desc": "Cloudy",
-  "at": "2027-01-01T21:05:00Z",
-  "wind": "W 8 mph",
-  "feels": 34
+  "temp": 36,
+  "desc": "Light Rain",
+  "at": "2027-01-01T21:30:00Z",
+  "wind": "Calm"
  }
 }
