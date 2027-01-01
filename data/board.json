@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T05:24:43Z",
+ "updated": "2027-01-01T05:37:57Z",
  "source": "buffaloairport.com",
  "dep": [
   {
@@ -953,9 +953,9 @@
  "sabresScores": [],
  "weather": {
   "temp": 28,
-  "desc": "Mostly Clear",
-  "at": "2027-01-01T04:50:00Z",
-  "wind": "SE 6 mph",
-  "feels": 22
+  "desc": "Clear",
+  "at": "2027-01-01T05:05:00Z",
+  "wind": "S 5 mph",
+  "feels": 23
  }
 }
