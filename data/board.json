@@ -1,27 +1,7 @@
 {
- "updated": "2027-01-01T14:02:58Z",
+ "updated": "2027-01-01T14:16:16Z",
  "source": "buffaloairport.com",
  "dep": [
-  {
-   "type": "passenger",
-   "code": "AA",
-   "flight": "AA 2405",
-   "city": "Dallas/Ft Worth",
-   "gate": "6",
-   "sched": "2027-01-01T12:03:00Z",
-   "est": "2027-01-01T11:56:00Z",
-   "cancelled": false
-  },
-  {
-   "type": "passenger",
-   "code": "WN",
-   "flight": "WN 2912",
-   "city": "Orlando",
-   "gate": "19",
-   "sched": "2027-01-01T12:05:00Z",
-   "est": "2027-01-01T12:04:00Z",
-   "cancelled": false
-  },
   {
    "type": "passenger",
    "code": "WN",
@@ -551,7 +531,7 @@
    "city": "DC-Dulles",
    "gate": "10",
    "sched": "2027-01-01T14:45:00Z",
-   "est": "2027-01-01T15:12:00Z",
+   "est": "2027-01-01T14:52:00Z",
    "cancelled": false
   },
   {
@@ -581,7 +561,7 @@
    "city": "Chicago-O'Hare",
    "gate": "6",
    "sched": "2027-01-01T15:17:00Z",
-   "est": "2027-01-01T14:42:00Z",
+   "est": "2027-01-01T14:40:00Z",
    "cancelled": false
   },
   {
@@ -591,7 +571,7 @@
    "city": "Charlotte",
    "gate": "5",
    "sched": "2027-01-01T15:40:00Z",
-   "est": "2027-01-01T15:29:00Z",
+   "est": "2027-01-01T15:22:00Z",
    "cancelled": false
   },
   {
@@ -601,7 +581,7 @@
    "city": "Chicago-Midway",
    "gate": "18",
    "sched": "2027-01-01T15:40:00Z",
-   "est": "2027-01-01T15:30:00Z",
+   "est": "2027-01-01T15:24:00Z",
    "cancelled": false
   },
   {
@@ -611,7 +591,7 @@
    "city": "Detroit",
    "gate": "23",
    "sched": "2027-01-01T16:27:00Z",
-   "est": "2027-01-01T16:27:00Z",
+   "est": "2027-01-01T16:05:00Z",
    "cancelled": false
   },
   {
@@ -701,7 +681,7 @@
    "city": "Tampa",
    "gate": "16",
    "sched": "2027-01-01T19:00:00Z",
-   "est": "2027-01-01T19:00:00Z",
+   "est": "2027-01-01T19:01:00Z",
    "cancelled": false
   },
   {
@@ -985,9 +965,9 @@
    "live": true,
    "state": "enroute",
    "arr": "2027-01-01T17:36:00Z",
-   "miles": 63.9,
-   "mph": 38.9,
-   "posAt": "2027-01-01T14:08:10Z"
+   "miles": 64.3,
+   "mph": 29.2,
+   "posAt": "2027-01-01T14:11:10Z"
   },
   {
    "no": "63",
@@ -998,9 +978,9 @@
    "live": true,
    "state": "enroute",
    "arr": "2027-01-01T20:19:00Z",
-   "miles": 252.88,
-   "mph": 25.7,
-   "posAt": "2027-01-01T14:06:11Z"
+   "miles": 252.32,
+   "mph": 89.5,
+   "posAt": "2027-01-01T14:11:10Z"
   },
   {
    "no": "281",
@@ -1327,6 +1307,7 @@
    }
   ],
   "news": [
+   "Cuba signals potential for dialogue after U.S. strikes as Havana sees increased military presence",
    "Trump invokes 1950s anti-communist law after U.S. strikes on Cuba draw criticism",
    "Macron says 'history will judge' his 10 years as president in last New Year's Eve address",
    "Exercising to your own playlist is sound advice, research shows. Here's what works best",
@@ -1335,8 +1316,7 @@
    "Xi calls on more people in Taiwan to join 'reunification' cause in New Year message",
    "NSA issues rare public warning on AI's threat to digital security",
    "News Wrap: Torrential rains cause flooding in California",
-   "Federal funding changes threaten groups fighting housing discrimination",
-   "The growing problem of fabricated scientific research"
+   "Federal funding changes threaten groups fighting housing discrimination"
   ],
   "alerts": [],
   "newsSource": "PBS NewsHour"
