@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T11:36:53Z",
+ "updated": "2027-01-01T11:50:04Z",
  "source": "buffaloairport.com",
  "dep": [
   {
@@ -541,6 +541,16 @@
    "sched": "2027-01-01T23:33:00Z",
    "est": "2027-01-01T23:33:00Z",
    "cancelled": false
+  },
+  {
+   "type": "passenger",
+   "code": "AA",
+   "flight": "AA 6058",
+   "city": "Philadelphia",
+   "gate": "4",
+   "sched": "2027-01-01T23:44:00Z",
+   "est": "2027-01-01T23:44:00Z",
+   "cancelled": false
   }
  ],
  "arr": [
@@ -873,6 +883,16 @@
    "sched": "2027-01-01T23:17:00Z",
    "est": "2027-01-01T23:17:00Z",
    "cancelled": false
+  },
+  {
+   "type": "passenger",
+   "code": "AA",
+   "flight": "AA 799",
+   "city": "Charlotte",
+   "gate": "5",
+   "sched": "2027-01-01T23:50:00Z",
+   "est": "2027-01-01T23:50:00Z",
+   "cancelled": false
   }
  ],
  "trains": [
@@ -895,9 +915,9 @@
    "live": true,
    "state": "enroute",
    "arr": "2027-01-01T13:53:00Z",
-   "miles": 136.47,
-   "mph": 78.2,
-   "posAt": "2027-01-01T11:32:09Z"
+   "miles": 119.75,
+   "mph": 78.4,
+   "posAt": "2027-01-01T11:47:09Z"
   },
   {
    "no": "64",
@@ -1252,10 +1272,10 @@
  },
  "sabresScores": [],
  "weather": {
-  "temp": 31,
-  "desc": "",
-  "at": "2027-01-01T10:54:00Z",
-  "wind": "S 6 mph",
-  "feels": 25
+  "temp": 32,
+  "desc": "Cloudy",
+  "at": "2027-01-01T11:35:00Z",
+  "wind": "SE 7 mph",
+  "feels": 26
  }
 }
