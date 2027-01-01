@@ -1,17 +1,7 @@
 {
- "updated": "2027-01-01T17:35:12Z",
+ "updated": "2027-01-01T17:48:26Z",
  "source": "buffaloairport.com",
  "dep": [
-  {
-   "type": "passenger",
-   "code": "UA",
-   "flight": "UA 5223",
-   "city": "Chicago-O'Hare",
-   "gate": "12",
-   "sched": "2027-01-01T15:42:00Z",
-   "est": "2027-01-01T15:39:00Z",
-   "cancelled": false
-  },
   {
    "type": "passenger",
    "code": "B6",
@@ -129,7 +119,7 @@
    "city": "Baltimore",
    "gate": "16",
    "sched": "2027-01-01T17:45:00Z",
-   "est": "2027-01-01T17:45:00Z",
+   "est": "2027-01-01T17:40:00Z",
    "cancelled": false
   },
   {
@@ -309,7 +299,7 @@
    "city": "Tampa",
    "gate": "18",
    "sched": "2027-01-01T23:30:00Z",
-   "est": "2027-01-01T23:37:00Z",
+   "est": "2027-01-01T23:43:00Z",
    "cancelled": false
   },
   {
@@ -416,26 +406,6 @@
  "arr": [
   {
    "type": "passenger",
-   "code": "AA",
-   "flight": "AA 1203",
-   "city": "Charlotte",
-   "gate": "5",
-   "sched": "2027-01-01T15:40:00Z",
-   "est": "2027-01-01T15:26:00Z",
-   "cancelled": false
-  },
-  {
-   "type": "passenger",
-   "code": "WN",
-   "flight": "WN 1374",
-   "city": "Chicago-Midway",
-   "gate": "18",
-   "sched": "2027-01-01T15:40:00Z",
-   "est": "2027-01-01T15:22:00Z",
-   "cancelled": false
-  },
-  {
-   "type": "passenger",
    "code": "DL",
    "flight": "DL 4636",
    "city": "Detroit",
@@ -501,7 +471,7 @@
    "city": "Orlando",
    "gate": "18",
    "sched": "2027-01-01T18:05:00Z",
-   "est": "2027-01-01T17:42:00Z",
+   "est": "2027-01-01T17:39:00Z",
    "cancelled": false
   },
   {
@@ -511,7 +481,7 @@
    "city": "New York-LGA",
    "gate": "22",
    "sched": "2027-01-01T18:09:00Z",
-   "est": "2027-01-01T17:38:00Z",
+   "est": "2027-01-01T17:39:00Z",
    "cancelled": false
   },
   {
@@ -521,7 +491,7 @@
    "city": "Philadelphia",
    "gate": "4",
    "sched": "2027-01-01T18:17:00Z",
-   "est": "2027-01-01T17:34:00Z",
+   "est": "2027-01-01T17:36:00Z",
    "cancelled": false
   },
   {
@@ -541,7 +511,7 @@
    "city": "DC-Dulles",
    "gate": "10",
    "sched": "2027-01-01T19:15:00Z",
-   "est": "2027-01-01T19:15:00Z",
+   "est": "2027-01-01T19:01:00Z",
    "cancelled": false
   },
   {
@@ -631,7 +601,7 @@
    "city": "Orlando",
    "gate": "18",
    "sched": "2027-01-01T22:40:00Z",
-   "est": "2027-01-01T23:02:00Z",
+   "est": "2027-01-01T23:08:00Z",
    "cancelled": false
   },
   {
@@ -1325,6 +1295,7 @@
    }
   ],
   "news": [
+   "New Year's storm batters California with more drenching rains and a blizzard in the mountains",
    "Ukraine says Russian attacks kill 6 as both sides trade accusations of ceasefire violations",
    "Multiple people killed and injured by gunfire during New Year's celebrations",
    "Intel agencies brief Congress on Cuba drone program but didn't assess imminent threat before strike",
@@ -1333,8 +1304,7 @@
    "A stark beginning for Palestinians in Gaza as Israeli strikes kill at least 14",
    "Trump boosts tariff on autos from Canada to 35% in latest protectionist move",
    "Cuba signals potential for dialogue after U.S. strikes as Havana sees increased military presence",
-   "Trump invokes 1950s anti-communist law after U.S. strikes on Cuba draw criticism",
-   "Macron says 'history will judge' his 10 years as president in last New Year's Eve address"
+   "Trump invokes 1950s anti-communist law after U.S. strikes on Cuba draw criticism"
   ],
   "alerts": [],
   "newsSource": "PBS NewsHour"
