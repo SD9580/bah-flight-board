@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T22:41:09Z",
+ "updated": "2027-01-01T22:54:24Z",
  "source": "buffaloairport.com",
  "dep": [
   {
@@ -69,7 +69,7 @@
    "city": "Detroit",
    "gate": "23",
    "sched": "2027-01-01T22:52:00Z",
-   "est": "2027-01-01T22:52:00Z",
+   "est": "2027-01-01T22:42:00Z",
    "cancelled": false
   },
   {
@@ -89,7 +89,7 @@
    "city": "Tampa",
    "gate": "18",
    "sched": "2027-01-01T23:30:00Z",
-   "est": "2027-01-01T23:31:00Z",
+   "est": "2027-01-01T23:36:00Z",
    "cancelled": false
   },
   {
@@ -157,9 +157,9 @@
    "code": "UA",
    "flight": "UA 4270",
    "city": "DC-Dulles",
-   "gate": "12",
+   "gate": "10",
    "sched": "2027-01-02T00:52:00Z",
-   "est": "2027-01-02T00:52:00Z",
+   "est": "2027-01-02T02:15:00Z",
    "cancelled": false
   },
   {
@@ -220,6 +220,16 @@
    "gate": "",
    "sched": "2027-01-02T10:30:00Z",
    "est": "2027-01-02T10:30:00Z",
+   "cancelled": false
+  },
+  {
+   "type": "passenger",
+   "code": "WN",
+   "flight": "WN 1355",
+   "city": "Baltimore",
+   "gate": "19",
+   "sched": "2027-01-02T10:45:00Z",
+   "est": "2027-01-02T10:45:00Z",
    "cancelled": false
   }
  ],
@@ -291,7 +301,7 @@
    "city": "Orlando",
    "gate": "18",
    "sched": "2027-01-01T22:40:00Z",
-   "est": "2027-01-01T22:56:00Z",
+   "est": "2027-01-01T23:01:00Z",
    "cancelled": false
   },
   {
@@ -321,7 +331,7 @@
    "city": "Philadelphia",
    "gate": "4",
    "sched": "2027-01-01T23:17:00Z",
-   "est": "2027-01-01T23:01:00Z",
+   "est": "2027-01-01T23:02:00Z",
    "cancelled": false
   },
   {
@@ -359,7 +369,7 @@
    "code": "UA",
    "flight": "UA 4823",
    "city": "DC-Dulles",
-   "gate": "12",
+   "gate": "10",
    "sched": "2027-01-02T00:05:00Z",
    "est": "2027-01-02T02:05:00Z",
    "cancelled": false
@@ -371,7 +381,7 @@
    "city": "Chicago-O'Hare",
    "gate": "4",
    "sched": "2027-01-02T00:12:00Z",
-   "est": "2027-01-01T23:49:00Z",
+   "est": "2027-01-01T23:54:00Z",
    "cancelled": false
   },
   {
@@ -381,7 +391,7 @@
    "city": "Boston",
    "gate": "7",
    "sched": "2027-01-02T00:12:00Z",
-   "est": "2027-01-01T23:57:00Z",
+   "est": "2027-01-01T23:53:00Z",
    "cancelled": false
   },
   {
@@ -391,7 +401,7 @@
    "city": "New York-LGA",
    "gate": "20",
    "sched": "2027-01-02T00:13:00Z",
-   "est": "2027-01-01T23:41:00Z",
+   "est": "2027-01-01T23:46:00Z",
    "cancelled": false
   },
   {
@@ -401,7 +411,7 @@
    "city": "DC-Reagan",
    "gate": "6",
    "sched": "2027-01-02T00:22:00Z",
-   "est": "2027-01-02T00:17:00Z",
+   "est": "2027-01-02T00:13:00Z",
    "cancelled": false
   },
   {
@@ -421,7 +431,7 @@
    "city": "New York-JFK",
    "gate": "25",
    "sched": "2027-01-02T01:45:00Z",
-   "est": "2027-01-02T01:45:00Z",
+   "est": "2027-01-02T01:22:00Z",
    "cancelled": false
   },
   {
@@ -461,7 +471,7 @@
    "city": "San Juan",
    "gate": "9",
    "sched": "2027-01-02T02:47:00Z",
-   "est": "2027-01-02T02:51:00Z",
+   "est": "2027-01-02T03:00:00Z",
    "cancelled": false
   },
   {
@@ -481,7 +491,7 @@
    "city": "Baltimore",
    "gate": "21",
    "sched": "2027-01-02T03:00:00Z",
-   "est": "2027-01-02T03:04:00Z",
+   "est": "2027-01-02T02:52:00Z",
    "cancelled": false
   },
   {
@@ -635,9 +645,9 @@
    "live": true,
    "state": "enroute",
    "arr": "2027-01-01T23:25:00Z",
-   "miles": 35.1,
-   "mph": 77.4,
-   "posAt": "2027-01-01T22:50:10Z"
+   "miles": 31.63,
+   "mph": 72.1,
+   "posAt": "2027-01-01T22:53:10Z"
   },
   {
    "no": "283",
@@ -648,9 +658,9 @@
    "live": true,
    "state": "enroute",
    "arr": "2027-01-02T02:21:00Z",
-   "miles": 199.82,
-   "mph": 68.4,
-   "posAt": "2027-01-01T22:50:11Z"
+   "miles": 196.82,
+   "mph": 70.8,
+   "posAt": "2027-01-01T22:53:10Z"
   },
   {
    "no": "49",
@@ -661,9 +671,9 @@
    "live": true,
    "state": "enroute",
    "arr": "2027-01-02T05:29:00Z",
-   "miles": 254.37,
-   "mph": 42.7,
-   "posAt": "2027-01-01T22:46:10Z"
+   "miles": 255.52,
+   "mph": 74.7,
+   "posAt": "2027-01-01T22:50:40Z"
   },
   {
    "no": "280",
@@ -992,8 +1002,10 @@
  },
  "sabresScores": [],
  "weather": {
-  "temp": 36,
-  "desc": "Light Rain",
-  "at": "2027-01-01T22:15:00Z"
+  "temp": 34,
+  "desc": "Light Rain and Light Snow",
+  "at": "2027-01-01T22:35:00Z",
+  "wind": "NE 10 mph",
+  "feels": 26
  }
 }
