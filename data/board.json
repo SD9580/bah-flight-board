@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T08:57:36Z",
+ "updated": "2027-01-01T09:10:50Z",
  "source": "buffaloairport.com",
  "dep": [
   {
@@ -217,7 +217,7 @@
    "code": "UA",
    "flight": "UA 4935",
    "city": "DC-Dulles",
-   "gate": "",
+   "gate": "10",
    "sched": "2027-01-01T15:20:00Z",
    "est": "2027-01-01T15:20:00Z",
    "cancelled": false
@@ -227,7 +227,7 @@
    "code": "UA",
    "flight": "UA 5223",
    "city": "Chicago-O'Hare",
-   "gate": "",
+   "gate": "12",
    "sched": "2027-01-01T15:42:00Z",
    "est": "2027-01-01T15:42:00Z",
    "cancelled": false
@@ -367,7 +367,7 @@
    "code": "UA",
    "flight": "UA 4735",
    "city": "Chicago-O'Hare",
-   "gate": "",
+   "gate": "12",
    "sched": "2027-01-01T18:38:00Z",
    "est": "2027-01-01T18:38:00Z",
    "cancelled": false
@@ -437,7 +437,7 @@
    "code": "UA",
    "flight": "UA 4291",
    "city": "DC-Dulles",
-   "gate": "",
+   "gate": "10",
    "sched": "2027-01-01T19:50:00Z",
    "est": "2027-01-01T19:50:00Z",
    "cancelled": false
@@ -471,7 +471,7 @@
    "city": "Los Angeles",
    "gate": "8",
    "sched": "2027-01-01T12:25:00Z",
-   "est": "2027-01-01T12:19:00Z",
+   "est": "2027-01-01T12:14:00Z",
    "cancelled": false
   },
   {
@@ -491,7 +491,7 @@
    "city": "Tampa",
    "gate": "3",
    "sched": "2027-01-01T13:52:00Z",
-   "est": "2027-01-01T13:52:00Z",
+   "est": "2027-01-01T13:43:00Z",
    "cancelled": false
   },
   {
@@ -531,7 +531,7 @@
    "city": "Fort Lauderdale",
    "gate": "7",
    "sched": "2027-01-01T15:09:00Z",
-   "est": "2027-01-01T15:09:00Z",
+   "est": "2027-01-01T15:21:00Z",
    "cancelled": false
   },
   {
@@ -692,6 +692,26 @@
    "gate": "18",
    "sched": "2027-01-01T20:15:00Z",
    "est": "2027-01-01T20:15:00Z",
+   "cancelled": false
+  },
+  {
+   "type": "passenger",
+   "code": "WN",
+   "flight": "WN 1417",
+   "city": "Chicago-Midway",
+   "gate": "16",
+   "sched": "2027-01-01T21:00:00Z",
+   "est": "2027-01-01T21:00:00Z",
+   "cancelled": false
+  },
+  {
+   "type": "passenger",
+   "code": "UA",
+   "flight": "UA 4459",
+   "city": "Newark",
+   "gate": "",
+   "sched": "2027-01-01T21:04:00Z",
+   "est": "2027-01-01T21:04:00Z",
    "cancelled": false
   }
  ],
