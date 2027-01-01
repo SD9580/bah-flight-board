@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T06:57:22Z",
+ "updated": "2027-01-01T07:10:33Z",
  "source": "buffaloairport.com",
  "dep": [
   {
@@ -207,7 +207,7 @@
    "code": "F9",
    "flight": "F9 1243",
    "city": "Tampa",
-   "gate": "",
+   "gate": "3",
    "sched": "2027-01-01T14:47:00Z",
    "est": "2027-01-01T14:47:00Z",
    "cancelled": false
@@ -391,6 +391,26 @@
    "sched": "2027-01-01T18:55:00Z",
    "est": "2027-01-01T18:55:00Z",
    "cancelled": false
+  },
+  {
+   "type": "passenger",
+   "code": "WN",
+   "flight": "WN 726",
+   "city": "Chicago-Midway",
+   "gate": "18",
+   "sched": "2027-01-01T19:00:00Z",
+   "est": "2027-01-01T19:00:00Z",
+   "cancelled": false
+  },
+  {
+   "type": "passenger",
+   "code": "AA",
+   "flight": "AA 5866",
+   "city": "Philadelphia",
+   "gate": "4",
+   "sched": "2027-01-01T19:03:00Z",
+   "est": "2027-01-01T19:03:00Z",
+   "cancelled": false
   }
  ],
  "arr": [
@@ -401,7 +421,7 @@
    "city": "Orlando",
    "gate": "11",
    "sched": "2027-01-01T04:56:00Z",
-   "est": "2027-01-01T06:55:00Z",
+   "est": "2027-01-01T06:53:00Z",
    "cancelled": false
   },
   {
@@ -429,7 +449,7 @@
    "code": "F9",
    "flight": "F9 1244",
    "city": "Tampa",
-   "gate": "",
+   "gate": "3",
    "sched": "2027-01-01T13:52:00Z",
    "est": "2027-01-01T13:52:00Z",
    "cancelled": false
@@ -593,6 +613,16 @@
    "sched": "2027-01-01T18:17:00Z",
    "est": "2027-01-01T18:17:00Z",
    "cancelled": false
+  },
+  {
+   "type": "passenger",
+   "code": "WN",
+   "flight": "WN 818",
+   "city": "Tampa",
+   "gate": "16",
+   "sched": "2027-01-01T19:00:00Z",
+   "est": "2027-01-01T19:00:00Z",
+   "cancelled": false
   }
  ],
  "trains": [
@@ -621,9 +651,9 @@
    "live": true,
    "state": "enroute",
    "arr": "2027-01-01T13:53:00Z",
-   "miles": 325.94,
-   "mph": 78.1,
-   "posAt": "2027-01-01T06:53:09Z"
+   "miles": 313.82,
+   "mph": 20.1,
+   "posAt": "2027-01-01T07:07:10Z"
   },
   {
    "no": "64",
@@ -952,7 +982,7 @@
  "weather": {
   "temp": 30,
   "desc": "Cloudy",
-  "at": "2027-01-01T06:35:00Z",
+  "at": "2027-01-01T06:50:00Z",
   "wind": "S 7 mph",
   "feels": 23
  }
