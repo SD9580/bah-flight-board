@@ -1,17 +1,7 @@
 {
- "updated": "2027-01-01T11:50:04Z",
+ "updated": "2027-01-01T12:03:19Z",
  "source": "buffaloairport.com",
  "dep": [
-  {
-   "type": "passenger",
-   "code": "AA",
-   "flight": "AA 3733",
-   "city": "Miami",
-   "gate": "3",
-   "sched": "2027-01-01T10:00:00Z",
-   "est": "2027-01-01T09:52:00Z",
-   "cancelled": false
-  },
   {
    "type": "passenger",
    "code": "UA",
@@ -109,7 +99,7 @@
    "city": "New York-LGA",
    "gate": "22",
    "sched": "2027-01-01T12:00:00Z",
-   "est": "2027-01-01T12:00:00Z",
+   "est": "2027-01-01T11:59:00Z",
    "cancelled": false
   },
   {
@@ -129,7 +119,7 @@
    "city": "Fort Lauderdale",
    "gate": "7",
    "sched": "2027-01-01T12:00:00Z",
-   "est": "2027-01-01T12:00:00Z",
+   "est": "2027-01-01T11:53:00Z",
    "cancelled": false
   },
   {
@@ -139,7 +129,7 @@
    "city": "Dallas/Ft Worth",
    "gate": "6",
    "sched": "2027-01-01T12:03:00Z",
-   "est": "2027-01-01T12:03:00Z",
+   "est": "2027-01-01T11:56:00Z",
    "cancelled": false
   },
   {
@@ -551,6 +541,16 @@
    "sched": "2027-01-01T23:44:00Z",
    "est": "2027-01-01T23:44:00Z",
    "cancelled": false
+  },
+  {
+   "type": "passenger",
+   "code": "WN",
+   "flight": "WN 383",
+   "city": "Chicago-Midway",
+   "gate": "15",
+   "sched": "2027-01-01T23:55:00Z",
+   "est": "2027-01-01T23:55:00Z",
+   "cancelled": false
   }
  ],
  "arr": [
@@ -892,6 +892,26 @@
    "gate": "5",
    "sched": "2027-01-01T23:50:00Z",
    "est": "2027-01-01T23:50:00Z",
+   "cancelled": false
+  },
+  {
+   "type": "passenger",
+   "code": "B6",
+   "flight": "B6 1202",
+   "city": "New York-JFK",
+   "gate": "8",
+   "sched": "2027-01-01T23:58:00Z",
+   "est": "2027-01-01T23:58:00Z",
+   "cancelled": false
+  },
+  {
+   "type": "passenger",
+   "code": "F9",
+   "flight": "F9 1692",
+   "city": "Orlando",
+   "gate": "3",
+   "sched": "2027-01-02T00:02:00Z",
+   "est": "2027-01-02T00:02:00Z",
    "cancelled": false
   }
  ],
