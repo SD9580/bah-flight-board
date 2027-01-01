@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T07:24:10Z",
+ "updated": "2027-01-01T07:37:28Z",
  "source": "buffaloairport.com",
  "dep": [
   {
@@ -671,9 +671,9 @@
    "live": true,
    "state": "enroute",
    "arr": "2027-01-01T13:53:00Z",
-   "miles": 298.28,
-   "mph": 77.8,
-   "posAt": "2027-01-01T07:20:09Z"
+   "miles": 278.91,
+   "mph": 78.5,
+   "posAt": "2027-01-01T07:35:09Z"
   },
   {
    "no": "64",
