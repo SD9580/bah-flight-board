@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T03:52:00Z",
+ "updated": "2027-01-01T04:05:14Z",
  "source": "buffaloairport.com",
  "dep": [
   {
@@ -241,6 +241,36 @@
    "sched": "2027-01-01T15:50:00Z",
    "est": "2027-01-01T15:50:00Z",
    "cancelled": false
+  },
+  {
+   "type": "passenger",
+   "code": "AA",
+   "flight": "AA 4026",
+   "city": "Boston",
+   "gate": "4",
+   "sched": "2027-01-01T15:55:00Z",
+   "est": "2027-01-01T15:55:00Z",
+   "cancelled": false
+  },
+  {
+   "type": "passenger",
+   "code": "AA",
+   "flight": "AA 5294",
+   "city": "Philadelphia",
+   "gate": "2A",
+   "sched": "2027-01-01T16:00:00Z",
+   "est": "2027-01-01T16:00:00Z",
+   "cancelled": false
+  },
+  {
+   "type": "passenger",
+   "code": "B6",
+   "flight": "B6 2085",
+   "city": "Fort Lauderdale",
+   "gate": "",
+   "sched": "2027-01-01T16:00:00Z",
+   "est": "2027-01-01T16:00:00Z",
+   "cancelled": false
   }
  ],
  "arr": [
@@ -262,16 +292,6 @@
    "gate": "19",
    "sched": "2027-01-01T01:50:00Z",
    "est": "2027-01-01T02:27:00Z",
-   "cancelled": false
-  },
-  {
-   "type": "passenger",
-   "code": "WN",
-   "flight": "WN 2042",
-   "city": "Chicago-Midway",
-   "gate": "15",
-   "sched": "2027-01-01T01:55:00Z",
-   "est": "2027-01-01T01:32:00Z",
    "cancelled": false
   },
   {
@@ -351,7 +371,7 @@
    "city": "Charlotte",
    "gate": "5",
    "sched": "2027-01-01T04:06:00Z",
-   "est": "2027-01-01T03:55:00Z",
+   "est": "2027-01-01T03:51:00Z",
    "cancelled": false
   },
   {
@@ -361,7 +381,7 @@
    "city": "Newark",
    "gate": "14",
    "sched": "2027-01-01T04:09:00Z",
-   "est": "2027-01-01T03:48:00Z",
+   "est": "2027-01-01T03:52:00Z",
    "cancelled": false
   },
   {
@@ -515,9 +535,9 @@
    "live": true,
    "state": "enroute",
    "arr": "2027-01-01T05:29:00Z",
-   "miles": 84.59,
-   "mph": 71.5,
-   "posAt": "2027-01-01T03:50:12Z"
+   "miles": 72.69,
+   "mph": 78.5,
+   "posAt": "2027-01-01T04:02:10Z"
   },
   {
    "no": "280",
@@ -544,9 +564,9 @@
    "live": true,
    "state": "enroute",
    "arr": "2027-01-01T13:53:00Z",
-   "miles": 460.1,
-   "mph": 68.4,
-   "posAt": "2027-01-01T03:50:10Z"
+   "miles": 456.46,
+   "mph": 28.4,
+   "posAt": "2027-01-01T04:02:10Z"
   },
   {
    "no": "64",
@@ -707,7 +727,7 @@
     "away": "BAL",
     "home": "CIN",
     "as": 30,
-    "hs": 29,
+    "hs": 30,
     "state": "in",
     "detail": "3:00 - 4th",
     "k": "2027-01-01T01:15Z"
@@ -867,8 +887,8 @@
  "weather": {
   "temp": 30,
   "desc": "Clear",
-  "at": "2027-01-01T03:30:00Z",
-  "wind": "S 6 mph",
-  "feels": 24
+  "at": "2027-01-01T03:40:00Z",
+  "wind": "S 7 mph",
+  "feels": 23
  }
 }
