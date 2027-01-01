@@ -1,17 +1,7 @@
 {
- "updated": "2027-01-01T03:25:30Z",
+ "updated": "2027-01-01T03:38:48Z",
  "source": "buffaloairport.com",
  "dep": [
-  {
-   "type": "passenger",
-   "code": "B6",
-   "flight": "B6 501",
-   "city": "New York-JFK",
-   "gate": "7",
-   "sched": "2027-01-01T01:00:00Z",
-   "est": "2027-01-01T01:34:00Z",
-   "cancelled": false
-  },
   {
    "type": "passenger",
    "code": "AA",
@@ -237,16 +227,6 @@
   {
    "type": "passenger",
    "code": "B6",
-   "flight": "B6 2050",
-   "city": "Fort Myers",
-   "gate": "9",
-   "sched": "2027-01-01T01:22:00Z",
-   "est": "2027-01-01T01:26:00Z",
-   "cancelled": false
-  },
-  {
-   "type": "passenger",
-   "code": "B6",
    "flight": "B6 866",
    "city": "Fort Lauderdale",
    "gate": "8",
@@ -311,7 +291,7 @@
    "city": "Orlando",
    "gate": "21",
    "sched": "2027-01-01T03:25:00Z",
-   "est": "2027-01-01T03:38:00Z",
+   "est": "2027-01-01T03:39:00Z",
    "cancelled": false
   },
   {
@@ -321,7 +301,7 @@
    "city": "Denver",
    "gate": "10",
    "sched": "2027-01-01T03:45:00Z",
-   "est": "2027-01-01T03:30:00Z",
+   "est": "2027-01-01T03:32:00Z",
    "cancelled": false
   },
   {
@@ -331,7 +311,7 @@
    "city": "Dallas/Ft Worth",
    "gate": "6",
    "sched": "2027-01-01T03:47:00Z",
-   "est": "2027-01-01T03:32:00Z",
+   "est": "2027-01-01T03:27:00Z",
    "cancelled": false
   },
   {
@@ -351,7 +331,7 @@
    "city": "Tampa",
    "gate": "18",
    "sched": "2027-01-01T03:50:00Z",
-   "est": "2027-01-01T03:46:00Z",
+   "est": "2027-01-01T03:43:00Z",
    "cancelled": false
   },
   {
@@ -361,7 +341,7 @@
    "city": "Philadelphia",
    "gate": "2A",
    "sched": "2027-01-01T03:59:00Z",
-   "est": "2027-01-01T03:39:00Z",
+   "est": "2027-01-01T03:41:00Z",
    "cancelled": false
   },
   {
@@ -391,7 +371,7 @@
    "city": "New York-JFK",
    "gate": "7",
    "sched": "2027-01-01T04:47:00Z",
-   "est": "2027-01-01T04:30:00Z",
+   "est": "2027-01-01T04:32:00Z",
    "cancelled": false
   },
   {
@@ -515,9 +495,9 @@
    "live": true,
    "state": "enroute",
    "arr": "2027-01-01T05:29:00Z",
-   "miles": 110.64,
-   "mph": 77.4,
-   "posAt": "2027-01-01T03:23:10Z"
+   "miles": 99.78,
+   "mph": 78.4,
+   "posAt": "2027-01-01T03:35:10Z"
   },
   {
    "no": "280",
@@ -543,7 +523,10 @@
    "late": 0,
    "live": true,
    "state": "enroute",
-   "arr": "2027-01-01T13:53:00Z"
+   "arr": "2027-01-01T13:53:00Z",
+   "miles": 460.02,
+   "mph": 0.8,
+   "posAt": "2027-01-01T03:32:10Z"
   },
   {
    "no": "64",
@@ -706,7 +689,7 @@
     "as": 24,
     "hs": 23,
     "state": "in",
-    "detail": "14:16 - 4th",
+    "detail": "13:18 - 4th",
     "k": "2027-01-01T01:15Z"
    },
    {
