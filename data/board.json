@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T18:41:28Z",
+ "updated": "2027-01-01T18:54:55Z",
  "source": "buffaloairport.com",
  "dep": [
   {
@@ -79,7 +79,7 @@
    "city": "New York-LGA",
    "gate": "22",
    "sched": "2027-01-01T18:50:00Z",
-   "est": "2027-01-01T18:50:00Z",
+   "est": "2027-01-01T18:47:00Z",
    "cancelled": false
   },
   {
@@ -336,16 +336,6 @@
  "arr": [
   {
    "type": "passenger",
-   "code": "AA",
-   "flight": "AA 5661",
-   "city": "DC-Reagan",
-   "gate": "6",
-   "sched": "2027-01-01T16:42:00Z",
-   "est": "2027-01-01T16:33:00Z",
-   "cancelled": false
-  },
-  {
-   "type": "passenger",
    "code": "WN",
    "flight": "WN 1655",
    "city": "Baltimore",
@@ -421,7 +411,7 @@
    "city": "Tampa",
    "gate": "16",
    "sched": "2027-01-01T19:00:00Z",
-   "est": "2027-01-01T18:48:00Z",
+   "est": "2027-01-01T18:45:00Z",
    "cancelled": false
   },
   {
@@ -441,7 +431,7 @@
    "city": "Charlotte",
    "gate": "5",
    "sched": "2027-01-01T19:57:00Z",
-   "est": "2027-01-01T20:46:00Z",
+   "est": "2027-01-01T20:44:00Z",
    "cancelled": false
   },
   {
@@ -451,7 +441,7 @@
    "city": "Nashville",
    "gate": "18",
    "sched": "2027-01-01T20:15:00Z",
-   "est": "2027-01-01T20:05:00Z",
+   "est": "2027-01-01T20:06:00Z",
    "cancelled": false
   },
   {
@@ -731,7 +721,7 @@
    "city": "Orlando",
    "gate": "",
    "sched": "2027-01-02T03:25:00Z",
-   "est": "2027-01-02T03:25:00Z",
+   "est": "2027-01-02T03:31:00Z",
    "cancelled": false
   },
   {
@@ -865,9 +855,9 @@
    "live": true,
    "state": "enroute",
    "arr": "2027-01-01T20:19:00Z",
-   "miles": 90.0,
-   "mph": 54.9,
-   "posAt": "2027-01-01T18:38:11Z"
+   "miles": 75.35,
+   "mph": 64.9,
+   "posAt": "2027-01-01T18:53:10Z"
   },
   {
    "no": "281",
@@ -878,9 +868,9 @@
    "live": true,
    "state": "enroute",
    "arr": "2027-01-01T23:34:00Z",
-   "miles": 242.27,
-   "mph": 24.6,
-   "posAt": "2027-01-01T18:38:11Z"
+   "miles": 232.78,
+   "mph": 67.1,
+   "posAt": "2027-01-01T18:53:10Z"
   },
   {
    "no": "283",
@@ -891,9 +881,9 @@
    "live": true,
    "state": "enroute",
    "arr": "2027-01-02T02:21:00Z",
-   "miles": 283.86,
-   "mph": 41.5,
-   "posAt": "2027-01-01T18:38:11Z"
+   "miles": 280.7,
+   "mph": 73.8,
+   "posAt": "2027-01-01T18:53:10Z"
   },
   {
    "no": "49",
@@ -1208,6 +1198,7 @@
    }
   ],
   "news": [
+   "Small-truck explosion on New York street injures 8, FDNY says",
    "Read what intelligence agencies told Congress about Cuba after U.S. strikes",
    "New Year's storm batters California with more drenching rains and a blizzard in the mountains",
    "Ukraine says Russian attacks kill 6 as both sides trade accusations of ceasefire violations",
@@ -1216,18 +1207,17 @@
    "Number of migrants arriving in UK after crossing English Channel fell to 6-year low in 2026",
    "China calls for strict controls on AI to curb 'extreme risks' in new draft law",
    "A stark beginning for Palestinians in Gaza as Israeli strikes kill at least 14",
-   "Trump boosts tariff on autos from Canada to 35% in latest protectionist move",
-   "Cuba signals potential for dialogue after U.S. strikes as Havana sees increased military presence"
+   "Trump boosts tariff on autos from Canada to 35% in latest protectionist move"
   ],
   "alerts": [],
   "newsSource": "PBS NewsHour"
  },
  "sabresScores": [],
  "weather": {
-  "temp": 43,
+  "temp": 41,
   "desc": "Mostly Cloudy",
-  "at": "2027-01-01T18:10:00Z",
-  "wind": "SW 9 mph",
-  "feels": 37
+  "at": "2027-01-01T18:30:00Z",
+  "wind": "SW 10 mph",
+  "feels": 35
  }
 }
