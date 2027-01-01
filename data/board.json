@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T23:20:56Z",
+ "updated": "2027-01-01T23:34:08Z",
  "source": "buffaloairport.com",
  "dep": [
   {
@@ -79,7 +79,7 @@
    "city": "Atlanta",
    "gate": "3",
    "sched": "2027-01-01T23:33:00Z",
-   "est": "2027-01-01T23:33:00Z",
+   "est": "2027-01-01T23:23:00Z",
    "cancelled": false
   },
   {
@@ -281,19 +281,29 @@
    "sched": "2027-01-02T11:15:00Z",
    "est": "2027-01-02T11:15:00Z",
    "cancelled": false
+  },
+  {
+   "type": "passenger",
+   "code": "AA",
+   "flight": "AA 4447",
+   "city": "Chicago-O'Hare",
+   "gate": "4",
+   "sched": "2027-01-02T11:25:00Z",
+   "est": "2027-01-02T11:25:00Z",
+   "cancelled": false
+  },
+  {
+   "type": "passenger",
+   "code": "UA",
+   "flight": "UA 4681",
+   "city": "Chicago-O'Hare",
+   "gate": "",
+   "sched": "2027-01-02T11:30:00Z",
+   "est": "2027-01-02T11:30:00Z",
+   "cancelled": false
   }
  ],
  "arr": [
-  {
-   "type": "passenger",
-   "code": "WN",
-   "flight": "WN 298",
-   "city": "Baltimore",
-   "gate": "15",
-   "sched": "2027-01-01T21:30:00Z",
-   "est": "2027-01-01T21:11:00Z",
-   "cancelled": false
-  },
   {
    "type": "passenger",
    "code": "UA",
@@ -411,7 +421,7 @@
    "city": "Chicago-O'Hare",
    "gate": "4",
    "sched": "2027-01-02T00:12:00Z",
-   "est": "2027-01-01T23:52:00Z",
+   "est": "2027-01-01T23:50:00Z",
    "cancelled": false
   },
   {
@@ -541,7 +551,7 @@
    "city": "Orlando",
    "gate": "19",
    "sched": "2027-01-02T03:25:00Z",
-   "est": "2027-01-02T03:25:00Z",
+   "est": "2027-01-02T03:20:00Z",
    "cancelled": false
   },
   {
@@ -685,9 +695,9 @@
    "live": true,
    "state": "enroute",
    "arr": "2027-01-02T02:21:00Z",
-   "miles": 172.02,
-   "mph": 79.7,
-   "posAt": "2027-01-01T23:29:11Z"
+   "miles": 168.95,
+   "mph": 78.5,
+   "posAt": "2027-01-01T23:32:10Z"
   },
   {
    "no": "49",
@@ -741,6 +751,14 @@
    "name": "Maple Leaf",
    "to": "Toronto",
    "sched": "2027-01-02T20:19:00Z",
+   "late": 0,
+   "live": false
+  },
+  {
+   "no": "281",
+   "name": "Empire Service",
+   "to": "Niagara Falls",
+   "sched": "2027-01-02T23:34:00Z",
    "late": 0,
    "live": false
   }
@@ -1013,6 +1031,7 @@
    }
   ],
   "news": [
+   "Iranian state media reports explosions in Tehran and other cities as U.S.-Iran tensions ratchet up",
    "Britain enacts groundbreaking law to create a smoke-free generation",
    "Newsom opts California into federal school choice program dividing Democrats",
    "Trump signs a bill to tackle the repair backlog at national parks and forests",
@@ -1021,8 +1040,7 @@
    "Mike Waltz becomes White House press secretary as Trump weighs escalation in Cuba, Iran",
    "Rose Bowl postponed until Saturday due to Southern California storms and flooding",
    "Wisconsin governor shortens prison sentence of 'Making a Murderer' subject Brendan Dassey",
-   "Propane tank on truck's makeshift stove blamed for NYC explosion that injured 8",
-   "Read what intelligence agencies told Congress about Cuba after U.S. strikes"
+   "Propane tank on truck's makeshift stove blamed for NYC explosion that injured 8"
   ],
   "alerts": [],
   "newsSource": "PBS NewsHour"
@@ -1030,9 +1048,9 @@
  "sabresScores": [],
  "weather": {
   "temp": 34,
-  "desc": "Light Rain and Light Snow",
-  "at": "2027-01-01T22:40:00Z",
-  "wind": "E 9 mph",
+  "desc": "Light Snow and Fog/Mist",
+  "at": "2027-01-01T23:05:00Z",
+  "wind": "NE 9 mph",
   "feels": 26
  }
 }
