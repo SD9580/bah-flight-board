@@ -1,17 +1,7 @@
 {
- "updated": "2027-01-01T02:06:10Z",
+ "updated": "2027-01-01T02:19:22Z",
  "source": "buffaloairport.com",
  "dep": [
-  {
-   "type": "passenger",
-   "code": "B6",
-   "flight": "B6 1085",
-   "city": "Orlando",
-   "gate": "7",
-   "sched": "2026-12-31T18:55:00Z",
-   "est": "2027-01-01T00:14:00Z",
-   "cancelled": false
-  },
   {
    "type": "passenger",
    "code": "AA",
@@ -241,6 +231,16 @@
    "sched": "2027-01-01T13:25:00Z",
    "est": "2027-01-01T13:25:00Z",
    "cancelled": false
+  },
+  {
+   "type": "passenger",
+   "code": "WN",
+   "flight": "WN 1538",
+   "city": "Baltimore",
+   "gate": "16",
+   "sched": "2027-01-01T14:10:00Z",
+   "est": "2027-01-01T14:10:00Z",
+   "cancelled": false
   }
  ],
  "arr": [
@@ -252,36 +252,6 @@
    "gate": "7",
    "sched": "2026-12-31T23:58:00Z",
    "est": "2027-01-01T00:51:00Z",
-   "cancelled": false
-  },
-  {
-   "type": "passenger",
-   "code": "AA",
-   "flight": "AA 4340",
-   "city": "Chicago-O'Hare",
-   "gate": "1",
-   "sched": "2027-01-01T00:08:00Z",
-   "est": "2026-12-31T23:55:00Z",
-   "cancelled": false
-  },
-  {
-   "type": "passenger",
-   "code": "B6",
-   "flight": "B6 415",
-   "city": "Boston",
-   "gate": "8",
-   "sched": "2027-01-01T00:12:00Z",
-   "est": "2026-12-31T23:41:00Z",
-   "cancelled": false
-  },
-  {
-   "type": "passenger",
-   "code": "DL",
-   "flight": "DL 5397",
-   "city": "New York-LGA",
-   "gate": "22",
-   "sched": "2027-01-01T00:13:00Z",
-   "est": "2026-12-31T23:48:00Z",
    "cancelled": false
   },
   {
@@ -431,7 +401,7 @@
    "city": "Charlotte",
    "gate": "5",
    "sched": "2027-01-01T04:06:00Z",
-   "est": "2027-01-01T04:07:00Z",
+   "est": "2027-01-01T04:04:00Z",
    "cancelled": false
   },
   {
@@ -471,7 +441,7 @@
    "city": "Atlanta",
    "gate": "25",
    "sched": "2027-01-01T04:55:00Z",
-   "est": "2027-01-01T04:54:00Z",
+   "est": "2027-01-01T04:47:00Z",
    "cancelled": false
   },
   {
@@ -481,7 +451,7 @@
    "city": "Orlando",
    "gate": "11",
    "sched": "2027-01-01T04:56:00Z",
-   "est": "2027-01-01T06:04:00Z",
+   "est": "2027-01-01T07:18:00Z",
    "cancelled": false
   },
   {
@@ -535,9 +505,9 @@
    "live": true,
    "state": "enroute",
    "arr": "2027-01-01T05:29:00Z",
-   "miles": 157.71,
-   "mph": 75.7,
-   "posAt": "2027-01-01T02:14:10Z"
+   "miles": 154.08,
+   "mph": 76.7,
+   "posAt": "2027-01-01T02:17:10Z"
   },
   {
    "no": "280",
@@ -716,9 +686,9 @@
     "away": "BAL",
     "home": "CIN",
     "as": 10,
-    "hs": 7,
+    "hs": 10,
     "state": "in",
-    "detail": "4:53 - 2nd",
+    "detail": "4:43 - 2nd",
     "k": "2027-01-01T01:15Z"
    },
    {
