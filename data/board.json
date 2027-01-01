@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T10:57:07Z",
+ "updated": "2027-01-01T11:10:25Z",
  "source": "buffaloairport.com",
  "dep": [
   {
@@ -39,7 +39,7 @@
    "city": "Detroit",
    "gate": "23",
    "sched": "2027-01-01T11:00:00Z",
-   "est": "2027-01-01T11:00:00Z",
+   "est": "2027-01-01T10:56:00Z",
    "cancelled": false
   },
   {
@@ -59,7 +59,7 @@
    "city": "New York-JFK",
    "gate": "8",
    "sched": "2027-01-01T11:00:00Z",
-   "est": "2027-01-01T11:00:00Z",
+   "est": "2027-01-01T10:53:00Z",
    "cancelled": false
   },
   {
@@ -823,6 +823,16 @@
    "sched": "2027-01-01T22:48:00Z",
    "est": "2027-01-01T22:48:00Z",
    "cancelled": false
+  },
+  {
+   "type": "passenger",
+   "code": "WN",
+   "flight": "WN 383",
+   "city": "Baltimore",
+   "gate": "15",
+   "sched": "2027-01-01T23:10:00Z",
+   "est": "2027-01-01T23:10:00Z",
+   "cancelled": false
   }
  ],
  "trains": [
@@ -845,9 +855,9 @@
    "live": true,
    "state": "enroute",
    "arr": "2027-01-01T13:53:00Z",
-   "miles": 178.87,
-   "mph": 60.8,
-   "posAt": "2027-01-01T10:53:09Z"
+   "miles": 166.46,
+   "mph": 78.1,
+   "posAt": "2027-01-01T11:08:09Z"
   },
   {
    "no": "64",
