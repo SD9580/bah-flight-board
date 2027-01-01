@@ -725,17 +725,19 @@
    "live": true,
    "state": "enroute",
    "arr": "2027-01-01T09:45:00Z",
-   "miles": 17.29,
-   "mph": 61.0,
-   "posAt": "2027-01-01T09:05:39Z"
+   "miles": 12.87,
+   "mph": 59.9,
+   "posAt": "2027-01-01T09:10:39Z"
   },
   {
    "no": "284",
    "name": "Empire Service",
    "to": "New York",
    "sched": "2027-01-01T12:39:00Z",
-   "late": 0,
-   "live": false
+   "late": 2,
+   "live": true,
+   "state": "enroute",
+   "arr": "2027-01-01T12:39:00Z"
   },
   {
    "no": "48",
@@ -746,9 +748,9 @@
    "live": true,
    "state": "enroute",
    "arr": "2027-01-01T13:53:00Z",
-   "miles": 239.53,
-   "mph": 78.5,
-   "posAt": "2027-01-01T09:08:09Z"
+   "miles": 237.07,
+   "mph": 38.0,
+   "posAt": "2027-01-01T09:11:09Z"
   },
   {
    "no": "64",
@@ -756,31 +758,39 @@
    "to": "New York",
    "sched": "2027-01-01T17:40:00Z",
    "late": 0,
-   "live": false
+   "live": true,
+   "state": "enroute",
+   "arr": "2027-01-01T17:36:00Z"
   },
   {
    "no": "63",
    "name": "Maple Leaf",
    "to": "Toronto",
    "sched": "2027-01-01T20:19:00Z",
-   "late": 0,
-   "live": false
+   "late": 2,
+   "live": true,
+   "state": "enroute",
+   "arr": "2027-01-01T20:19:00Z"
   },
   {
    "no": "281",
    "name": "Empire Service",
    "to": "Niagara Falls",
    "sched": "2027-01-01T23:34:00Z",
-   "late": 0,
-   "live": false
+   "late": 2,
+   "live": true,
+   "state": "enroute",
+   "arr": "2027-01-01T23:34:00Z"
   },
   {
    "no": "283",
    "name": "Empire Service",
    "to": "Niagara Falls",
    "sched": "2027-01-02T02:21:00Z",
-   "late": 0,
-   "live": false
+   "late": 2,
+   "live": true,
+   "state": "enroute",
+   "arr": "2027-01-02T02:21:00Z"
   },
   {
    "no": "49",
@@ -788,7 +798,19 @@
    "to": "Chicago",
    "sched": "2027-01-02T05:39:00Z",
    "late": 0,
-   "live": false
+   "live": true,
+   "state": "enroute",
+   "arr": "2027-01-02T05:29:00Z"
+  },
+  {
+   "no": "48",
+   "name": "Lake Shore Limited",
+   "to": "New York",
+   "sched": "2027-01-02T14:05:00Z",
+   "late": 0,
+   "live": true,
+   "state": "enroute",
+   "arr": "2027-01-02T13:53:00Z"
   }
  ],
  "trainSource": "Intercity Rail Map",
