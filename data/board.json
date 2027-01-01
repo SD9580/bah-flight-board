@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T00:19:33Z",
+ "updated": "2027-01-01T00:32:48Z",
  "source": "buffaloairport.com",
  "dep": [
   {
@@ -281,6 +281,16 @@
    "sched": "2027-01-01T12:05:00Z",
    "est": "2027-01-01T12:05:00Z",
    "cancelled": false
+  },
+  {
+   "type": "passenger",
+   "code": "WN",
+   "flight": "WN 2165",
+   "city": "Baltimore",
+   "gate": "16",
+   "sched": "2027-01-01T12:25:00Z",
+   "est": "2027-01-01T12:25:00Z",
+   "cancelled": false
   }
  ],
  "arr": [
@@ -451,7 +461,7 @@
    "city": "New York-JFK",
    "gate": "20",
    "sched": "2027-01-01T01:45:00Z",
-   "est": "2027-01-01T01:06:00Z",
+   "est": "2027-01-01T01:27:00Z",
    "cancelled": false
   },
   {
@@ -461,7 +471,7 @@
    "city": "Chicago-O'Hare",
    "gate": "12",
    "sched": "2027-01-01T01:47:00Z",
-   "est": "2027-01-01T01:25:00Z",
+   "est": "2027-01-01T01:30:00Z",
    "cancelled": false
   },
   {
@@ -481,7 +491,7 @@
    "city": "Chicago-Midway",
    "gate": "15",
    "sched": "2027-01-01T01:55:00Z",
-   "est": "2027-01-01T01:35:00Z",
+   "est": "2027-01-01T01:30:00Z",
    "cancelled": false
   },
   {
@@ -511,7 +521,7 @@
    "city": "Denver",
    "gate": "10",
    "sched": "2027-01-01T03:45:00Z",
-   "est": "2027-01-01T03:29:00Z",
+   "est": "2027-01-01T03:42:00Z",
    "cancelled": false
   },
   {
@@ -611,7 +621,17 @@
    "city": "Orlando",
    "gate": "11",
    "sched": "2027-01-01T04:56:00Z",
-   "est": "2027-01-01T06:02:00Z",
+   "est": "2027-01-01T06:04:00Z",
+   "cancelled": false
+  },
+  {
+   "type": "passenger",
+   "code": "B6",
+   "flight": "B6 492",
+   "city": "Los Angeles",
+   "gate": "",
+   "sched": "2027-01-01T12:25:00Z",
+   "est": "2027-01-01T12:25:00Z",
    "cancelled": false
   }
  ],
@@ -625,9 +645,9 @@
    "live": true,
    "state": "enroute",
    "arr": "2027-01-01T02:21:00Z",
-   "miles": 115.18,
-   "mph": 78.9,
-   "posAt": "2027-01-01T00:17:11Z"
+   "miles": 102.61,
+   "mph": 24.3,
+   "posAt": "2027-01-01T00:29:11Z"
   },
   {
    "no": "49",
@@ -638,9 +658,9 @@
    "live": true,
    "state": "enroute",
    "arr": "2027-01-01T05:29:00Z",
-   "miles": 248.32,
-   "mph": 87.4,
-   "posAt": "2027-01-01T00:17:10Z"
+   "miles": 242.35,
+   "mph": 0.0,
+   "posAt": "2027-01-01T00:29:10Z"
   },
   {
    "no": "280",
@@ -961,6 +981,7 @@
    }
   ],
   "news": [
+   "Russia and Ukraine enter 48-hour New Year's ceasefire, swap hundreds more prisoners",
    "Cuba releases opposition activist detained after U.S. strike, placing him under house arrest",
    "Xi calls on more people in Taiwan to join 'reunification' cause in New Year message",
    "NSA issues rare public warning on AI's threat to digital security",
@@ -969,8 +990,7 @@
    "The growing problem of fabricated scientific research",
    "Brown student finds healing in little paintings after campus shooting",
    "Tony Plohetski and Geoff Bennett discuss making peace with parents on 'Settle In'",
-   "The iconic images of 2026 \u2013 and the photojournalists who captured them",
-   "The influential people we lost in 2026"
+   "The iconic images of 2026 \u2013 and the photojournalists who captured them"
   ],
   "alerts": [],
   "newsSource": "PBS NewsHour"
