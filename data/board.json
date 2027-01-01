@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T05:11:26Z",
+ "updated": "2027-01-01T05:24:43Z",
  "source": "buffaloairport.com",
  "dep": [
   {
@@ -331,6 +331,16 @@
    "sched": "2027-01-01T17:07:00Z",
    "est": "2027-01-01T17:07:00Z",
    "cancelled": false
+  },
+  {
+   "type": "passenger",
+   "code": "AA",
+   "flight": "AA 5661",
+   "city": "DC-Reagan",
+   "gate": "6",
+   "sched": "2027-01-01T17:19:00Z",
+   "est": "2027-01-01T17:19:00Z",
+   "cancelled": false
   }
  ],
  "arr": [
@@ -461,7 +471,7 @@
    "city": "Los Angeles",
    "gate": "8",
    "sched": "2027-01-01T12:25:00Z",
-   "est": "2027-01-01T12:25:00Z",
+   "est": "2027-01-01T12:19:00Z",
    "cancelled": false
   },
   {
@@ -593,11 +603,8 @@
    "sched": "2027-01-01T05:39:00Z",
    "late": 0,
    "live": true,
-   "state": "enroute",
-   "arr": "2027-01-01T05:21:00Z",
-   "miles": 1.87,
-   "mph": 40.3,
-   "posAt": "2027-01-01T05:20:12Z"
+   "state": "station",
+   "arr": "2027-01-01T05:22:00Z"
   },
   {
    "no": "280",
@@ -624,9 +631,9 @@
    "live": true,
    "state": "enroute",
    "arr": "2027-01-01T13:53:00Z",
-   "miles": 405.22,
-   "mph": 77.8,
-   "posAt": "2027-01-01T05:20:12Z"
+   "miles": 401.66,
+   "mph": 77.7,
+   "posAt": "2027-01-01T05:23:09Z"
   },
   {
    "no": "64",
@@ -946,9 +953,9 @@
  "sabresScores": [],
  "weather": {
   "temp": 28,
-  "desc": "Clear",
-  "at": "2027-01-01T04:20:00Z",
-  "wind": "S 6 mph",
+  "desc": "Mostly Clear",
+  "at": "2027-01-01T04:50:00Z",
+  "wind": "SE 6 mph",
   "feels": 22
  }
 }
