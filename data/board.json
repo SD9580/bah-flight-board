@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T01:39:44Z",
+ "updated": "2027-01-01T01:52:57Z",
  "source": "buffaloairport.com",
  "dep": [
   {
@@ -10,16 +10,6 @@
    "gate": "7",
    "sched": "2026-12-31T18:55:00Z",
    "est": "2027-01-01T00:14:00Z",
-   "cancelled": false
-  },
-  {
-   "type": "passenger",
-   "code": "AA",
-   "flight": "AA 6058",
-   "city": "Philadelphia",
-   "gate": "4",
-   "sched": "2026-12-31T23:44:00Z",
-   "est": "2026-12-31T23:30:00Z",
    "cancelled": false
   },
   {
@@ -59,7 +49,7 @@
    "city": "New York-JFK",
    "gate": "7",
    "sched": "2027-01-01T01:00:00Z",
-   "est": "2027-01-01T01:37:00Z",
+   "est": "2027-01-01T01:34:00Z",
    "cancelled": false
   },
   {
@@ -266,16 +256,6 @@
  "arr": [
   {
    "type": "passenger",
-   "code": "AA",
-   "flight": "AA 799",
-   "city": "Charlotte",
-   "gate": "5",
-   "sched": "2026-12-31T23:50:00Z",
-   "est": "2026-12-31T23:32:00Z",
-   "cancelled": false
-  },
-  {
-   "type": "passenger",
    "code": "B6",
    "flight": "B6 1202",
    "city": "New York-JFK",
@@ -381,7 +361,7 @@
    "city": "Denver",
    "gate": "19",
    "sched": "2027-01-01T01:50:00Z",
-   "est": "2027-01-01T02:28:00Z",
+   "est": "2027-01-01T02:29:00Z",
    "cancelled": false
   },
   {
@@ -401,7 +381,7 @@
    "city": "Baltimore",
    "gate": "16",
    "sched": "2027-01-01T03:00:00Z",
-   "est": "2027-01-01T02:48:00Z",
+   "est": "2027-01-01T02:54:00Z",
    "cancelled": false
   },
   {
@@ -411,7 +391,7 @@
    "city": "Orlando",
    "gate": "21",
    "sched": "2027-01-01T03:25:00Z",
-   "est": "2027-01-01T03:37:00Z",
+   "est": "2027-01-01T03:41:00Z",
    "cancelled": false
   },
   {
@@ -451,7 +431,7 @@
    "city": "Tampa",
    "gate": "18",
    "sched": "2027-01-01T03:50:00Z",
-   "est": "2027-01-01T03:38:00Z",
+   "est": "2027-01-01T03:39:00Z",
    "cancelled": false
   },
   {
@@ -501,7 +481,7 @@
    "city": "Miami",
    "gate": "4",
    "sched": "2027-01-01T04:49:00Z",
-   "est": "2027-01-01T04:35:00Z",
+   "est": "2027-01-01T04:42:00Z",
    "cancelled": false
   },
   {
@@ -542,6 +522,16 @@
    "gate": "16",
    "sched": "2027-01-01T13:25:00Z",
    "est": "2027-01-01T13:25:00Z",
+   "cancelled": false
+  },
+  {
+   "type": "passenger",
+   "code": "F9",
+   "flight": "F9 1244",
+   "city": "Tampa",
+   "gate": "",
+   "sched": "2027-01-01T13:52:00Z",
+   "est": "2027-01-01T13:52:00Z",
    "cancelled": false
   }
  ],
@@ -891,6 +881,7 @@
    }
   ],
   "news": [
+   "Macron says 'history will judge' his 10 years as president in last New Year's Eve address",
    "Exercising to your own playlist is sound advice, research shows. Here's what works best",
    "Russia and Ukraine enter 48-hour New Year's ceasefire, swap hundreds more prisoners",
    "Cuba releases opposition activist detained after U.S. strike, placing him under house arrest",
@@ -899,8 +890,7 @@
    "News Wrap: Torrential rains cause flooding in California",
    "Federal funding changes threaten groups fighting housing discrimination",
    "The growing problem of fabricated scientific research",
-   "Brown student finds healing in little paintings after campus shooting",
-   "Tony Plohetski and Geoff Bennett discuss making peace with parents on 'Settle In'"
+   "Brown student finds healing in little paintings after campus shooting"
   ],
   "alerts": [],
   "newsSource": "PBS NewsHour"
@@ -909,8 +899,8 @@
  "weather": {
   "temp": 30,
   "desc": "Clear",
-  "at": "2027-01-01T01:10:00Z",
-  "wind": "S 8 mph",
+  "at": "2027-01-01T01:30:00Z",
+  "wind": "S 7 mph",
   "feels": 23
  }
 }
