@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T06:30:55Z",
+ "updated": "2027-01-01T06:44:08Z",
  "source": "buffaloairport.com",
  "dep": [
   {
@@ -361,6 +361,16 @@
    "sched": "2027-01-01T18:10:00Z",
    "est": "2027-01-01T18:10:00Z",
    "cancelled": false
+  },
+  {
+   "type": "passenger",
+   "code": "UA",
+   "flight": "UA 4735",
+   "city": "Chicago-O'Hare",
+   "gate": "",
+   "sched": "2027-01-01T18:38:00Z",
+   "est": "2027-01-01T18:38:00Z",
+   "cancelled": false
   }
  ],
  "arr": [
@@ -621,9 +631,9 @@
    "live": true,
    "state": "enroute",
    "arr": "2027-01-01T13:53:00Z",
-   "miles": 347.27,
-   "mph": 77.6,
-   "posAt": "2027-01-01T06:29:09Z"
+   "miles": 338.06,
+   "mph": 23.3,
+   "posAt": "2027-01-01T06:41:10Z"
   },
   {
    "no": "64",
@@ -951,9 +961,9 @@
  "sabresScores": [],
  "weather": {
   "temp": 27,
-  "desc": "Clear",
-  "at": "2027-01-01T05:35:00Z",
-  "wind": "S 5 mph",
-  "feels": 21
+  "desc": "",
+  "at": "2027-01-01T05:54:00Z",
+  "wind": "S 6 mph",
+  "feels": 20
  }
 }
