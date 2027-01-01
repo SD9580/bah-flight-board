@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T08:44:24Z",
+ "updated": "2027-01-01T08:57:36Z",
  "source": "buffaloairport.com",
  "dep": [
   {
@@ -451,19 +451,19 @@
    "sched": "2027-01-01T20:27:00Z",
    "est": "2027-01-01T20:27:00Z",
    "cancelled": false
+  },
+  {
+   "type": "passenger",
+   "code": "WN",
+   "flight": "WN 498",
+   "city": "Baltimore",
+   "gate": "18",
+   "sched": "2027-01-01T20:55:00Z",
+   "est": "2027-01-01T20:55:00Z",
+   "cancelled": false
   }
  ],
  "arr": [
-  {
-   "type": "passenger",
-   "code": "B6",
-   "flight": "B6 1586",
-   "city": "Orlando",
-   "gate": "11",
-   "sched": "2027-01-01T04:56:00Z",
-   "est": "2027-01-01T06:53:00Z",
-   "cancelled": false
-  },
   {
    "type": "passenger",
    "code": "B6",
@@ -726,9 +726,9 @@
    "live": true,
    "state": "enroute",
    "arr": "2027-01-01T13:53:00Z",
-   "miles": 255.83,
-   "mph": 78.3,
-   "posAt": "2027-01-01T08:53:09Z"
+   "miles": 252.54,
+   "mph": 78.2,
+   "posAt": "2027-01-01T08:56:09Z"
   },
   {
    "no": "64",
@@ -1056,9 +1056,9 @@
  "sabresScores": [],
  "weather": {
   "temp": 30,
-  "desc": "Cloudy",
-  "at": "2027-01-01T07:25:00Z",
-  "wind": "S 6 mph",
-  "feels": 24
+  "desc": "",
+  "at": "2027-01-01T07:54:00Z",
+  "wind": "S 5 mph",
+  "feels": 25
  }
 }
