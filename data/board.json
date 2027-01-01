@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T08:17:54Z",
+ "updated": "2027-01-01T08:31:10Z",
  "source": "buffaloairport.com",
  "dep": [
   {
@@ -441,6 +441,16 @@
    "sched": "2027-01-01T19:50:00Z",
    "est": "2027-01-01T19:50:00Z",
    "cancelled": false
+  },
+  {
+   "type": "passenger",
+   "code": "AA",
+   "flight": "AA 3962",
+   "city": "Charlotte",
+   "gate": "5",
+   "sched": "2027-01-01T20:27:00Z",
+   "est": "2027-01-01T20:27:00Z",
+   "cancelled": false
   }
  ],
  "arr": [
@@ -713,7 +723,7 @@
    "arr": "2027-01-01T13:53:00Z",
    "miles": 261.23,
    "mph": 0.0,
-   "posAt": "2027-01-01T08:14:09Z"
+   "posAt": "2027-01-01T08:29:09Z"
   },
   {
    "no": "64",
