@@ -1,27 +1,7 @@
 {
- "updated": "2027-01-01T18:14:56Z",
+ "updated": "2027-01-01T18:28:13Z",
  "source": "buffaloairport.com",
  "dep": [
-  {
-   "type": "passenger",
-   "code": "WN",
-   "flight": "WN 1374",
-   "city": "Orlando",
-   "gate": "18",
-   "sched": "2027-01-01T16:20:00Z",
-   "est": "2027-01-01T16:28:00Z",
-   "cancelled": false
-  },
-  {
-   "type": "passenger",
-   "code": "AA",
-   "flight": "AA 1203",
-   "city": "Charlotte",
-   "gate": "5",
-   "sched": "2027-01-01T16:25:00Z",
-   "est": "2027-01-01T16:21:00Z",
-   "cancelled": false
-  },
   {
    "type": "passenger",
    "code": "AA",
@@ -356,16 +336,6 @@
  "arr": [
   {
    "type": "passenger",
-   "code": "DL",
-   "flight": "DL 4636",
-   "city": "Detroit",
-   "gate": "23",
-   "sched": "2027-01-01T16:27:00Z",
-   "est": "2027-01-01T16:09:00Z",
-   "cancelled": false
-  },
-  {
-   "type": "passenger",
    "code": "AA",
    "flight": "AA 5661",
    "city": "DC-Reagan",
@@ -461,7 +431,7 @@
    "city": "DC-Dulles",
    "gate": "10",
    "sched": "2027-01-01T19:15:00Z",
-   "est": "2027-01-01T19:16:00Z",
+   "est": "2027-01-01T19:07:00Z",
    "cancelled": false
   },
   {
@@ -481,7 +451,7 @@
    "city": "Nashville",
    "gate": "18",
    "sched": "2027-01-01T20:15:00Z",
-   "est": "2027-01-01T20:09:00Z",
+   "est": "2027-01-01T20:06:00Z",
    "cancelled": false
   },
   {
@@ -895,9 +865,9 @@
    "live": true,
    "state": "enroute",
    "arr": "2027-01-01T20:19:00Z",
-   "miles": 119.18,
-   "mph": 78.3,
-   "posAt": "2027-01-01T18:11:10Z"
+   "miles": 101.96,
+   "mph": 28.7,
+   "posAt": "2027-01-01T18:26:13Z"
   },
   {
    "no": "281",
@@ -908,9 +878,9 @@
    "live": true,
    "state": "enroute",
    "arr": "2027-01-01T23:34:00Z",
-   "miles": 253.46,
-   "mph": 0.0,
-   "posAt": "2027-01-01T18:11:10Z"
+   "miles": 251.21,
+   "mph": 52.2,
+   "posAt": "2027-01-01T18:26:13Z"
   },
   {
    "no": "283",
@@ -920,7 +890,10 @@
    "late": 2,
    "live": true,
    "state": "enroute",
-   "arr": "2027-01-02T02:21:00Z"
+   "arr": "2027-01-02T02:21:00Z",
+   "miles": 287.86,
+   "mph": 18.1,
+   "posAt": "2027-01-01T18:23:10Z"
   },
   {
    "no": "49",
@@ -1235,6 +1208,7 @@
    }
   ],
   "news": [
+   "Read what intelligence agencies told Congress about Cuba after U.S. strikes",
    "New Year's storm batters California with more drenching rains and a blizzard in the mountains",
    "Ukraine says Russian attacks kill 6 as both sides trade accusations of ceasefire violations",
    "Multiple people killed and injured by gunfire during New Year's celebrations",
@@ -1243,8 +1217,7 @@
    "China calls for strict controls on AI to curb 'extreme risks' in new draft law",
    "A stark beginning for Palestinians in Gaza as Israeli strikes kill at least 14",
    "Trump boosts tariff on autos from Canada to 35% in latest protectionist move",
-   "Cuba signals potential for dialogue after U.S. strikes as Havana sees increased military presence",
-   "Trump invokes 1950s anti-communist law after U.S. strikes on Cuba draw criticism"
+   "Cuba signals potential for dialogue after U.S. strikes as Havana sees increased military presence"
   ],
   "alerts": [],
   "newsSource": "PBS NewsHour"
@@ -1252,9 +1225,9 @@
  "sabresScores": [],
  "weather": {
   "temp": 43,
-  "desc": "Partly Cloudy",
-  "at": "2027-01-01T17:40:00Z",
-  "wind": "SW 10 mph",
-  "feels": 37
+  "desc": "Mostly Cloudy",
+  "at": "2027-01-01T17:55:00Z",
+  "wind": "SW 8 mph",
+  "feels": 38
  }
 }
