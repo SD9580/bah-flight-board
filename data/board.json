@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T02:32:34Z",
+ "updated": "2027-01-01T02:45:50Z",
  "source": "buffaloairport.com",
  "dep": [
   {
@@ -281,7 +281,7 @@
    "city": "Fort Lauderdale",
    "gate": "8",
    "sched": "2027-01-01T01:43:00Z",
-   "est": "2027-01-01T02:36:00Z",
+   "est": "2027-01-01T02:41:00Z",
    "cancelled": false
   },
   {
@@ -331,7 +331,7 @@
    "city": "Baltimore",
    "gate": "16",
    "sched": "2027-01-01T03:00:00Z",
-   "est": "2027-01-01T02:50:00Z",
+   "est": "2027-01-01T02:56:00Z",
    "cancelled": false
   },
   {
@@ -371,7 +371,7 @@
    "city": "Detroit",
    "gate": "23",
    "sched": "2027-01-01T03:48:00Z",
-   "est": "2027-01-01T03:32:00Z",
+   "est": "2027-01-01T03:34:00Z",
    "cancelled": false
   },
   {
@@ -391,7 +391,7 @@
    "city": "Philadelphia",
    "gate": "2A",
    "sched": "2027-01-01T03:59:00Z",
-   "est": "2027-01-01T03:49:00Z",
+   "est": "2027-01-01T03:40:00Z",
    "cancelled": false
   },
   {
@@ -401,7 +401,7 @@
    "city": "Charlotte",
    "gate": "5",
    "sched": "2027-01-01T04:06:00Z",
-   "est": "2027-01-01T03:57:00Z",
+   "est": "2027-01-01T03:53:00Z",
    "cancelled": false
   },
   {
@@ -441,7 +441,7 @@
    "city": "Atlanta",
    "gate": "25",
    "sched": "2027-01-01T04:55:00Z",
-   "est": "2027-01-01T04:47:00Z",
+   "est": "2027-01-01T04:42:00Z",
    "cancelled": false
   },
   {
@@ -483,19 +483,29 @@
    "sched": "2027-01-01T13:52:00Z",
    "est": "2027-01-01T13:52:00Z",
    "cancelled": false
+  },
+  {
+   "type": "passenger",
+   "code": "UA",
+   "flight": "UA 4633",
+   "city": "Chicago-O'Hare",
+   "gate": "",
+   "sched": "2027-01-01T14:43:00Z",
+   "est": "2027-01-01T14:43:00Z",
+   "cancelled": false
+  },
+  {
+   "type": "passenger",
+   "code": "UA",
+   "flight": "UA 4322",
+   "city": "DC-Dulles",
+   "gate": "",
+   "sched": "2027-01-01T14:45:00Z",
+   "est": "2027-01-01T14:45:00Z",
+   "cancelled": false
   }
  ],
  "trains": [
-  {
-   "no": "283",
-   "name": "Empire Service",
-   "to": "Niagara Falls",
-   "sched": "2027-01-01T02:21:00Z",
-   "late": 0,
-   "live": true,
-   "state": "station",
-   "arr": "2027-01-01T02:12:00Z"
-  },
   {
    "no": "49",
    "name": "Lake Shore Limited",
@@ -505,9 +515,9 @@
    "live": true,
    "state": "enroute",
    "arr": "2027-01-01T05:29:00Z",
-   "miles": 140.67,
-   "mph": 63.4,
-   "posAt": "2027-01-01T02:29:10Z"
+   "miles": 129.74,
+   "mph": 0.0,
+   "posAt": "2027-01-01T02:44:10Z"
   },
   {
    "no": "280",
@@ -852,10 +862,10 @@
  },
  "sabresScores": [],
  "weather": {
-  "temp": 30,
+  "temp": 31,
   "desc": "",
-  "at": "2027-01-01T01:50:00Z",
+  "at": "2027-01-01T01:54:00Z",
   "wind": "S 6 mph",
-  "feels": 24
+  "feels": 25
  }
 }
