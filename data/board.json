@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T18:28:13Z",
+ "updated": "2027-01-01T18:41:28Z",
  "source": "buffaloairport.com",
  "dep": [
   {
@@ -69,7 +69,7 @@
    "city": "Chicago-O'Hare",
    "gate": "12",
    "sched": "2027-01-01T18:38:00Z",
-   "est": "2027-01-01T18:38:00Z",
+   "est": "2027-01-01T18:33:00Z",
    "cancelled": false
   },
   {
@@ -421,7 +421,7 @@
    "city": "Tampa",
    "gate": "16",
    "sched": "2027-01-01T19:00:00Z",
-   "est": "2027-01-01T18:49:00Z",
+   "est": "2027-01-01T18:48:00Z",
    "cancelled": false
   },
   {
@@ -441,7 +441,7 @@
    "city": "Charlotte",
    "gate": "5",
    "sched": "2027-01-01T19:57:00Z",
-   "est": "2027-01-01T20:31:00Z",
+   "est": "2027-01-01T20:46:00Z",
    "cancelled": false
   },
   {
@@ -451,7 +451,7 @@
    "city": "Nashville",
    "gate": "18",
    "sched": "2027-01-01T20:15:00Z",
-   "est": "2027-01-01T20:06:00Z",
+   "est": "2027-01-01T20:05:00Z",
    "cancelled": false
   },
   {
@@ -531,7 +531,7 @@
    "city": "Atlanta",
    "gate": "3",
    "sched": "2027-01-01T22:48:00Z",
-   "est": "2027-01-01T22:48:00Z",
+   "est": "2027-01-01T22:43:00Z",
    "cancelled": false
   },
   {
@@ -851,7 +851,7 @@
    "city": "Orlando",
    "gate": "11",
    "sched": "2027-01-02T04:56:00Z",
-   "est": "2027-01-02T04:56:00Z",
+   "est": "2027-01-02T06:46:00Z",
    "cancelled": false
   }
  ],
@@ -865,9 +865,9 @@
    "live": true,
    "state": "enroute",
    "arr": "2027-01-01T20:19:00Z",
-   "miles": 101.96,
-   "mph": 28.7,
-   "posAt": "2027-01-01T18:26:13Z"
+   "miles": 90.0,
+   "mph": 54.9,
+   "posAt": "2027-01-01T18:38:11Z"
   },
   {
    "no": "281",
@@ -878,9 +878,9 @@
    "live": true,
    "state": "enroute",
    "arr": "2027-01-01T23:34:00Z",
-   "miles": 251.21,
-   "mph": 52.2,
-   "posAt": "2027-01-01T18:26:13Z"
+   "miles": 242.27,
+   "mph": 24.6,
+   "posAt": "2027-01-01T18:38:11Z"
   },
   {
    "no": "283",
@@ -891,9 +891,9 @@
    "live": true,
    "state": "enroute",
    "arr": "2027-01-02T02:21:00Z",
-   "miles": 287.86,
-   "mph": 18.1,
-   "posAt": "2027-01-01T18:23:10Z"
+   "miles": 283.86,
+   "mph": 41.5,
+   "posAt": "2027-01-01T18:38:11Z"
   },
   {
    "no": "49",
@@ -1226,8 +1226,8 @@
  "weather": {
   "temp": 43,
   "desc": "Mostly Cloudy",
-  "at": "2027-01-01T17:55:00Z",
-  "wind": "SW 8 mph",
-  "feels": 38
+  "at": "2027-01-01T18:10:00Z",
+  "wind": "SW 9 mph",
+  "feels": 37
  }
 }
