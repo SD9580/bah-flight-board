@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T02:59:05Z",
+ "updated": "2027-01-01T03:12:17Z",
  "source": "buffaloairport.com",
  "dep": [
   {
@@ -10,16 +10,6 @@
    "gate": "7",
    "sched": "2027-01-01T01:00:00Z",
    "est": "2027-01-01T01:34:00Z",
-   "cancelled": false
-  },
-  {
-   "type": "passenger",
-   "code": "B6",
-   "flight": "B6 491",
-   "city": "Los Angeles",
-   "gate": "8",
-   "sched": "2027-01-01T01:05:00Z",
-   "est": "2027-01-01T00:48:00Z",
    "cancelled": false
   },
   {
@@ -236,16 +226,6 @@
  "arr": [
   {
    "type": "passenger",
-   "code": "AA",
-   "flight": "AA 3897",
-   "city": "Boston",
-   "gate": "3",
-   "sched": "2027-01-01T01:03:00Z",
-   "est": "2027-01-01T00:43:00Z",
-   "cancelled": false
-  },
-  {
-   "type": "passenger",
    "code": "B6",
    "flight": "B6 2050",
    "city": "Fort Myers",
@@ -331,7 +311,7 @@
    "city": "Denver",
    "gate": "10",
    "sched": "2027-01-01T03:45:00Z",
-   "est": "2027-01-01T03:35:00Z",
+   "est": "2027-01-01T03:30:00Z",
    "cancelled": false
   },
   {
@@ -351,7 +331,7 @@
    "city": "Detroit",
    "gate": "23",
    "sched": "2027-01-01T03:48:00Z",
-   "est": "2027-01-01T03:34:00Z",
+   "est": "2027-01-01T03:46:00Z",
    "cancelled": false
   },
   {
@@ -371,7 +351,7 @@
    "city": "Philadelphia",
    "gate": "2A",
    "sched": "2027-01-01T03:59:00Z",
-   "est": "2027-01-01T03:38:00Z",
+   "est": "2027-01-01T03:39:00Z",
    "cancelled": false
   },
   {
@@ -391,7 +371,7 @@
    "city": "Newark",
    "gate": "14",
    "sched": "2027-01-01T04:09:00Z",
-   "est": "2027-01-01T04:09:00Z",
+   "est": "2027-01-01T03:48:00Z",
    "cancelled": false
   },
   {
@@ -401,7 +381,7 @@
    "city": "New York-JFK",
    "gate": "7",
    "sched": "2027-01-01T04:47:00Z",
-   "est": "2027-01-01T04:41:00Z",
+   "est": "2027-01-01T04:30:00Z",
    "cancelled": false
   },
   {
@@ -421,7 +401,7 @@
    "city": "Atlanta",
    "gate": "25",
    "sched": "2027-01-01T04:55:00Z",
-   "est": "2027-01-01T04:42:00Z",
+   "est": "2027-01-01T04:45:00Z",
    "cancelled": false
   },
   {
@@ -493,6 +473,16 @@
    "sched": "2027-01-01T14:59:00Z",
    "est": "2027-01-01T14:59:00Z",
    "cancelled": false
+  },
+  {
+   "type": "passenger",
+   "code": "B6",
+   "flight": "B6 2086",
+   "city": "Fort Lauderdale",
+   "gate": "",
+   "sched": "2027-01-01T15:09:00Z",
+   "est": "2027-01-01T15:09:00Z",
+   "cancelled": false
   }
  ],
  "trains": [
@@ -505,9 +495,9 @@
    "live": true,
    "state": "enroute",
    "arr": "2027-01-01T05:29:00Z",
-   "miles": 129.74,
-   "mph": 0.0,
-   "posAt": "2027-01-01T02:56:10Z"
+   "miles": 128.8,
+   "mph": 55.6,
+   "posAt": "2027-01-01T03:08:10Z"
   },
   {
    "no": "280",
@@ -696,7 +686,7 @@
     "as": 17,
     "hs": 20,
     "state": "in",
-    "detail": "8:56 - 3rd",
+    "detail": "8:16 - 3rd",
     "k": "2027-01-01T01:15Z"
    },
    {
