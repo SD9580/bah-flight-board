@@ -1,17 +1,7 @@
 {
- "updated": "2027-01-01T20:41:09Z",
+ "updated": "2027-01-01T20:54:23Z",
  "source": "buffaloairport.com",
  "dep": [
-  {
-   "type": "passenger",
-   "code": "DL",
-   "flight": "DL 5707",
-   "city": "New York-LGA",
-   "gate": "22",
-   "sched": "2027-01-01T18:50:00Z",
-   "est": "2027-01-01T18:47:00Z",
-   "cancelled": false
-  },
   {
    "type": "passenger",
    "code": "B6",
@@ -127,7 +117,7 @@
    "code": "UA",
    "flight": "UA 4494",
    "city": "Chicago-O'Hare",
-   "gate": "12",
+   "gate": "10",
    "sched": "2027-01-01T22:35:00Z",
    "est": "2027-01-01T22:35:00Z",
    "cancelled": false
@@ -311,7 +301,7 @@
    "city": "Chicago-Midway",
    "gate": "16",
    "sched": "2027-01-01T21:00:00Z",
-   "est": "2027-01-01T20:40:00Z",
+   "est": "2027-01-01T20:38:00Z",
    "cancelled": false
   },
   {
@@ -339,7 +329,7 @@
    "code": "UA",
    "flight": "UA 4590",
    "city": "Chicago-O'Hare",
-   "gate": "12",
+   "gate": "10",
    "sched": "2027-01-01T21:52:00Z",
    "est": "2027-01-01T21:29:00Z",
    "cancelled": false
@@ -351,7 +341,7 @@
    "city": "Detroit",
    "gate": "23",
    "sched": "2027-01-01T22:12:00Z",
-   "est": "2027-01-01T21:51:00Z",
+   "est": "2027-01-01T21:45:00Z",
    "cancelled": false
   },
   {
@@ -361,7 +351,7 @@
    "city": "New York-LGA",
    "gate": "5",
    "sched": "2027-01-01T22:37:00Z",
-   "est": "2027-01-01T22:14:00Z",
+   "est": "2027-01-01T22:08:00Z",
    "cancelled": false
   },
   {
@@ -381,7 +371,7 @@
    "city": "Atlanta",
    "gate": "3",
    "sched": "2027-01-01T22:48:00Z",
-   "est": "2027-01-01T22:37:00Z",
+   "est": "2027-01-01T22:38:00Z",
    "cancelled": false
   },
   {
@@ -521,7 +511,7 @@
    "city": "Denver",
    "gate": "16",
    "sched": "2027-01-02T01:50:00Z",
-   "est": "2027-01-02T01:45:00Z",
+   "est": "2027-01-02T01:44:00Z",
    "cancelled": false
   },
   {
@@ -715,9 +705,9 @@
    "live": true,
    "state": "enroute",
    "arr": "2027-01-01T23:34:00Z",
-   "miles": 148.19,
-   "mph": 71.4,
-   "posAt": "2027-01-01T20:37:11Z"
+   "miles": 134.24,
+   "mph": 37.2,
+   "posAt": "2027-01-01T20:50:11Z"
   },
   {
    "no": "283",
@@ -728,9 +718,9 @@
    "live": true,
    "state": "enroute",
    "arr": "2027-01-02T02:21:00Z",
-   "miles": 254.73,
-   "mph": 0.0,
-   "posAt": "2027-01-01T20:38:10Z"
+   "miles": 253.75,
+   "mph": 90.3,
+   "posAt": "2027-01-01T20:49:40Z"
   },
   {
    "no": "49",
@@ -740,7 +730,10 @@
    "late": 0,
    "live": true,
    "state": "enroute",
-   "arr": "2027-01-02T05:29:00Z"
+   "arr": "2027-01-02T05:29:00Z",
+   "miles": 285.06,
+   "mph": 17.1,
+   "posAt": "2027-01-01T20:45:40Z"
   },
   {
    "no": "280",
@@ -1053,6 +1046,7 @@
    }
   ],
   "news": [
+   "Trump signs a bill to tackle the repair backlog at national parks and forests",
    "Los Lobos co-founder Louie P\u00e9rez dies at 73 after a stroke",
    "Where things stand as U.S.-Iran tensions rise again",
    "Mike Waltz becomes White House press secretary as Trump weighs escalation in Cuba, Iran",
@@ -1061,8 +1055,7 @@
    "Small-truck explosion on New York street injures 8, FDNY says",
    "Read what intelligence agencies told Congress about Cuba after U.S. strikes",
    "New Year's storm batters California with more drenching rains and a blizzard in the mountains",
-   "Ukraine says Russian attacks kill 6 as both sides trade accusations of ceasefire violations",
-   "Multiple people killed and injured by gunfire during New Year's celebrations"
+   "Ukraine says Russian attacks kill 6 as both sides trade accusations of ceasefire violations"
   ],
   "alerts": [],
   "newsSource": "PBS NewsHour"
@@ -1071,8 +1064,8 @@
  "weather": {
   "temp": 39,
   "desc": "Cloudy",
-  "at": "2027-01-01T20:20:00Z",
-  "wind": "W 7 mph",
-  "feels": 34
+  "at": "2027-01-01T20:35:00Z",
+  "wind": "W 6 mph",
+  "feels": 35
  }
 }
