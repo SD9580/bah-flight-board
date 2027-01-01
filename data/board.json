@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T08:04:18Z",
+ "updated": "2027-01-01T08:17:54Z",
  "source": "buffaloairport.com",
  "dep": [
   {
@@ -673,6 +673,16 @@
    "sched": "2027-01-01T19:57:00Z",
    "est": "2027-01-01T19:57:00Z",
    "cancelled": false
+  },
+  {
+   "type": "passenger",
+   "code": "WN",
+   "flight": "WN 498",
+   "city": "Nashville",
+   "gate": "18",
+   "sched": "2027-01-01T20:15:00Z",
+   "est": "2027-01-01T20:15:00Z",
+   "cancelled": false
   }
  ],
  "trains": [
@@ -703,7 +713,7 @@
    "arr": "2027-01-01T13:53:00Z",
    "miles": 261.23,
    "mph": 0.0,
-   "posAt": "2027-01-01T08:02:09Z"
+   "posAt": "2027-01-01T08:14:09Z"
   },
   {
    "no": "64",
