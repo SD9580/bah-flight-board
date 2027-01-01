@@ -1,17 +1,7 @@
 {
- "updated": "2027-01-01T14:56:01Z",
+ "updated": "2027-01-01T15:09:14Z",
  "source": "buffaloairport.com",
  "dep": [
-  {
-   "type": "passenger",
-   "code": "WN",
-   "flight": "WN 845",
-   "city": "Chicago-Midway",
-   "gate": "21",
-   "sched": "2027-01-01T13:05:00Z",
-   "est": "2027-01-01T13:04:00Z",
-   "cancelled": false
-  },
   {
    "type": "passenger",
    "code": "UA",
@@ -511,7 +501,7 @@
    "city": "DC-Dulles",
    "gate": "10",
    "sched": "2027-01-01T14:45:00Z",
-   "est": "2027-01-01T14:55:00Z",
+   "est": "2027-01-01T14:56:00Z",
    "cancelled": false
   },
   {
@@ -561,7 +551,7 @@
    "city": "Chicago-Midway",
    "gate": "18",
    "sched": "2027-01-01T15:40:00Z",
-   "est": "2027-01-01T15:23:00Z",
+   "est": "2027-01-01T15:21:00Z",
    "cancelled": false
   },
   {
@@ -611,7 +601,7 @@
    "city": "Chicago-O'Hare",
    "gate": "12",
    "sched": "2027-01-01T18:03:00Z",
-   "est": "2027-01-01T18:03:00Z",
+   "est": "2027-01-01T17:57:00Z",
    "cancelled": false
   },
   {
@@ -631,7 +621,7 @@
    "city": "Orlando",
    "gate": "18",
    "sched": "2027-01-01T18:05:00Z",
-   "est": "2027-01-01T17:52:00Z",
+   "est": "2027-01-01T17:38:00Z",
    "cancelled": false
   },
   {
@@ -651,7 +641,7 @@
    "city": "Philadelphia",
    "gate": "4",
    "sched": "2027-01-01T18:17:00Z",
-   "est": "2027-01-01T18:17:00Z",
+   "est": "2027-01-01T18:05:00Z",
    "cancelled": false
   },
   {
@@ -933,6 +923,36 @@
    "sched": "2027-01-02T02:47:00Z",
    "est": "2027-01-02T03:42:00Z",
    "cancelled": false
+  },
+  {
+   "type": "passenger",
+   "code": "AA",
+   "flight": "AA 4743",
+   "city": "Boston",
+   "gate": "1",
+   "sched": "2027-01-02T02:58:00Z",
+   "est": "2027-01-02T02:58:00Z",
+   "cancelled": false
+  },
+  {
+   "type": "passenger",
+   "code": "WN",
+   "flight": "WN 4310",
+   "city": "Baltimore",
+   "gate": "",
+   "sched": "2027-01-02T03:00:00Z",
+   "est": "2027-01-02T03:10:00Z",
+   "cancelled": false
+  },
+  {
+   "type": "passenger",
+   "code": "AA",
+   "flight": "AA 4772",
+   "city": "New York-LGA",
+   "gate": "2",
+   "sched": "2027-01-02T03:07:00Z",
+   "est": "2027-01-02T03:07:00Z",
+   "cancelled": false
   }
  ],
  "trains": [
@@ -945,9 +965,9 @@
    "live": true,
    "state": "enroute",
    "arr": "2027-01-01T17:36:00Z",
-   "miles": 42.9,
-   "mph": 32.5,
-   "posAt": "2027-01-01T14:53:10Z"
+   "miles": 31.68,
+   "mph": 29.2,
+   "posAt": "2027-01-01T15:05:10Z"
   },
   {
    "no": "63",
@@ -960,7 +980,7 @@
    "arr": "2027-01-01T20:19:00Z",
    "miles": 253.46,
    "mph": 0.0,
-   "posAt": "2027-01-01T14:53:10Z"
+   "posAt": "2027-01-01T15:05:09Z"
   },
   {
    "no": "281",
@@ -1304,8 +1324,8 @@
  "sabresScores": [],
  "weather": {
   "temp": 36,
-  "desc": "Cloudy",
-  "at": "2027-01-01T14:35:00Z",
+  "desc": "Mostly Cloudy",
+  "at": "2027-01-01T14:55:00Z",
   "wind": "S 7 mph",
   "feels": 30
  }
