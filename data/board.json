@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T23:07:41Z",
+ "updated": "2027-01-01T23:20:56Z",
  "source": "buffaloairport.com",
  "dep": [
   {
@@ -59,7 +59,7 @@
    "city": "New York-LGA",
    "gate": "5",
    "sched": "2027-01-01T23:23:00Z",
-   "est": "2027-01-01T23:23:00Z",
+   "est": "2027-01-01T23:16:00Z",
    "cancelled": false
   },
   {
@@ -119,7 +119,7 @@
    "city": "Charlotte",
    "gate": "5",
    "sched": "2027-01-02T00:47:00Z",
-   "est": "2027-01-02T01:32:00Z",
+   "est": "2027-01-02T02:05:00Z",
    "cancelled": false
   },
   {
@@ -261,6 +261,26 @@
    "sched": "2027-01-02T11:01:00Z",
    "est": "2027-01-02T11:01:00Z",
    "cancelled": false
+  },
+  {
+   "type": "passenger",
+   "code": "WN",
+   "flight": "WN 839",
+   "city": "Orlando",
+   "gate": "16",
+   "sched": "2027-01-02T11:10:00Z",
+   "est": "2027-01-02T11:10:00Z",
+   "cancelled": false
+  },
+  {
+   "type": "passenger",
+   "code": "DL",
+   "flight": "DL 2664",
+   "city": "Atlanta",
+   "gate": "22",
+   "sched": "2027-01-02T11:15:00Z",
+   "est": "2027-01-02T11:15:00Z",
+   "cancelled": false
   }
  ],
  "arr": [
@@ -351,7 +371,7 @@
    "city": "Charlotte",
    "gate": "5",
    "sched": "2027-01-01T23:50:00Z",
-   "est": "2027-01-02T01:06:00Z",
+   "est": "2027-01-02T01:35:00Z",
    "cancelled": false
   },
   {
@@ -391,7 +411,7 @@
    "city": "Chicago-O'Hare",
    "gate": "4",
    "sched": "2027-01-02T00:12:00Z",
-   "est": "2027-01-01T23:54:00Z",
+   "est": "2027-01-01T23:52:00Z",
    "cancelled": false
   },
   {
@@ -421,7 +441,7 @@
    "city": "DC-Reagan",
    "gate": "6",
    "sched": "2027-01-02T00:22:00Z",
-   "est": "2027-01-02T00:02:00Z",
+   "est": "2027-01-02T00:04:00Z",
    "cancelled": false
   },
   {
@@ -461,7 +481,7 @@
    "city": "Denver",
    "gate": "16",
    "sched": "2027-01-02T01:50:00Z",
-   "est": "2027-01-02T01:48:00Z",
+   "est": "2027-01-02T01:43:00Z",
    "cancelled": false
   },
   {
@@ -481,7 +501,7 @@
    "city": "San Juan",
    "gate": "9",
    "sched": "2027-01-02T02:47:00Z",
-   "est": "2027-01-02T03:00:00Z",
+   "est": "2027-01-02T02:55:00Z",
    "cancelled": false
   },
   {
@@ -501,7 +521,7 @@
    "city": "Baltimore",
    "gate": "21",
    "sched": "2027-01-02T03:00:00Z",
-   "est": "2027-01-02T02:52:00Z",
+   "est": "2027-01-02T02:48:00Z",
    "cancelled": false
   },
   {
