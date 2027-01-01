@@ -1,27 +1,7 @@
 {
- "updated": "2027-01-01T02:45:50Z",
+ "updated": "2027-01-01T02:59:05Z",
  "source": "buffaloairport.com",
  "dep": [
-  {
-   "type": "passenger",
-   "code": "AA",
-   "flight": "AA 799",
-   "city": "Charlotte",
-   "gate": "5",
-   "sched": "2027-01-01T00:47:00Z",
-   "est": "2027-01-01T00:32:00Z",
-   "cancelled": false
-  },
-  {
-   "type": "passenger",
-   "code": "UA",
-   "flight": "UA 4270",
-   "city": "DC-Dulles",
-   "gate": "12",
-   "sched": "2027-01-01T00:52:00Z",
-   "est": "2027-01-01T00:42:00Z",
-   "cancelled": false
-  },
   {
    "type": "passenger",
    "code": "B6",
@@ -241,19 +221,19 @@
    "sched": "2027-01-01T14:10:00Z",
    "est": "2027-01-01T14:10:00Z",
    "cancelled": false
+  },
+  {
+   "type": "passenger",
+   "code": "F9",
+   "flight": "F9 1243",
+   "city": "Tampa",
+   "gate": "",
+   "sched": "2027-01-01T14:47:00Z",
+   "est": "2027-01-01T14:47:00Z",
+   "cancelled": false
   }
  ],
  "arr": [
-  {
-   "type": "passenger",
-   "code": "B6",
-   "flight": "B6 1202",
-   "city": "New York-JFK",
-   "gate": "7",
-   "sched": "2026-12-31T23:58:00Z",
-   "est": "2027-01-01T00:51:00Z",
-   "cancelled": false
-  },
   {
    "type": "passenger",
    "code": "AA",
@@ -331,7 +311,7 @@
    "city": "Baltimore",
    "gate": "16",
    "sched": "2027-01-01T03:00:00Z",
-   "est": "2027-01-01T02:56:00Z",
+   "est": "2027-01-01T02:54:00Z",
    "cancelled": false
   },
   {
@@ -341,7 +321,7 @@
    "city": "Orlando",
    "gate": "21",
    "sched": "2027-01-01T03:25:00Z",
-   "est": "2027-01-01T03:41:00Z",
+   "est": "2027-01-01T03:39:00Z",
    "cancelled": false
   },
   {
@@ -381,7 +361,7 @@
    "city": "Tampa",
    "gate": "18",
    "sched": "2027-01-01T03:50:00Z",
-   "est": "2027-01-01T03:39:00Z",
+   "est": "2027-01-01T03:46:00Z",
    "cancelled": false
   },
   {
@@ -391,7 +371,7 @@
    "city": "Philadelphia",
    "gate": "2A",
    "sched": "2027-01-01T03:59:00Z",
-   "est": "2027-01-01T03:40:00Z",
+   "est": "2027-01-01T03:38:00Z",
    "cancelled": false
   },
   {
@@ -431,7 +411,7 @@
    "city": "Miami",
    "gate": "4",
    "sched": "2027-01-01T04:49:00Z",
-   "est": "2027-01-01T04:42:00Z",
+   "est": "2027-01-01T04:38:00Z",
    "cancelled": false
   },
   {
@@ -503,6 +483,16 @@
    "sched": "2027-01-01T14:45:00Z",
    "est": "2027-01-01T14:45:00Z",
    "cancelled": false
+  },
+  {
+   "type": "passenger",
+   "code": "B6",
+   "flight": "B6 2902",
+   "city": "New York-JFK",
+   "gate": "",
+   "sched": "2027-01-01T14:59:00Z",
+   "est": "2027-01-01T14:59:00Z",
+   "cancelled": false
   }
  ],
  "trains": [
@@ -517,7 +507,7 @@
    "arr": "2027-01-01T05:29:00Z",
    "miles": 129.74,
    "mph": 0.0,
-   "posAt": "2027-01-01T02:44:10Z"
+   "posAt": "2027-01-01T02:56:10Z"
   },
   {
    "no": "280",
@@ -706,7 +696,7 @@
     "as": 17,
     "hs": 17,
     "state": "in",
-    "detail": "15:00 - 3rd",
+    "detail": "14:18 - 3rd",
     "k": "2027-01-01T01:15Z"
    },
    {
