@@ -1,17 +1,7 @@
 {
- "updated": "2027-01-01T14:16:16Z",
+ "updated": "2027-01-01T14:29:29Z",
  "source": "buffaloairport.com",
  "dep": [
-  {
-   "type": "passenger",
-   "code": "WN",
-   "flight": "WN 2165",
-   "city": "Baltimore",
-   "gate": "16",
-   "sched": "2027-01-01T12:25:00Z",
-   "est": "2027-01-01T12:25:00Z",
-   "cancelled": false
-  },
   {
    "type": "passenger",
    "code": "WN",
@@ -49,7 +39,7 @@
    "city": "Baltimore",
    "gate": "16",
    "sched": "2027-01-01T14:10:00Z",
-   "est": "2027-01-01T14:10:00Z",
+   "est": "2027-01-01T14:15:00Z",
    "cancelled": false
   },
   {
@@ -89,7 +79,7 @@
    "city": "Boston",
    "gate": "8",
    "sched": "2027-01-01T15:50:00Z",
-   "est": "2027-01-01T15:50:00Z",
+   "est": "2027-01-01T16:11:00Z",
    "cancelled": false
   },
   {
@@ -486,16 +476,6 @@
  "arr": [
   {
    "type": "passenger",
-   "code": "B6",
-   "flight": "B6 492",
-   "city": "Los Angeles",
-   "gate": "9",
-   "sched": "2027-01-01T12:25:00Z",
-   "est": "2027-01-01T12:18:00Z",
-   "cancelled": false
-  },
-  {
-   "type": "passenger",
    "code": "WN",
    "flight": "WN 3865",
    "city": "Baltimore",
@@ -521,7 +501,7 @@
    "city": "Chicago-O'Hare",
    "gate": "12",
    "sched": "2027-01-01T14:43:00Z",
-   "est": "2027-01-01T14:23:00Z",
+   "est": "2027-01-01T14:24:00Z",
    "cancelled": false
   },
   {
@@ -541,7 +521,7 @@
    "city": "New York-JFK",
    "gate": "8",
    "sched": "2027-01-01T14:59:00Z",
-   "est": "2027-01-01T15:16:00Z",
+   "est": "2027-01-01T15:26:00Z",
    "cancelled": false
   },
   {
@@ -561,7 +541,7 @@
    "city": "Chicago-O'Hare",
    "gate": "6",
    "sched": "2027-01-01T15:17:00Z",
-   "est": "2027-01-01T14:40:00Z",
+   "est": "2027-01-01T14:37:00Z",
    "cancelled": false
   },
   {
@@ -581,7 +561,7 @@
    "city": "Chicago-Midway",
    "gate": "18",
    "sched": "2027-01-01T15:40:00Z",
-   "est": "2027-01-01T15:24:00Z",
+   "est": "2027-01-01T15:23:00Z",
    "cancelled": false
   },
   {
@@ -947,16 +927,6 @@
  ],
  "trains": [
   {
-   "no": "48",
-   "name": "Lake Shore Limited",
-   "to": "New York",
-   "sched": "2027-01-01T14:05:00Z",
-   "late": 0,
-   "live": true,
-   "state": "departed",
-   "arr": "2027-01-01T13:45:00Z"
-  },
-  {
    "no": "64",
    "name": "Maple Leaf",
    "to": "New York",
@@ -965,9 +935,9 @@
    "live": true,
    "state": "enroute",
    "arr": "2027-01-01T17:36:00Z",
-   "miles": 64.3,
-   "mph": 29.2,
-   "posAt": "2027-01-01T14:11:10Z"
+   "miles": 60.16,
+   "mph": 24.4,
+   "posAt": "2027-01-01T14:23:10Z"
   },
   {
    "no": "63",
@@ -978,9 +948,9 @@
    "live": true,
    "state": "enroute",
    "arr": "2027-01-01T20:19:00Z",
-   "miles": 252.32,
-   "mph": 89.5,
-   "posAt": "2027-01-01T14:11:10Z"
+   "miles": 253.51,
+   "mph": 83.1,
+   "posAt": "2027-01-01T14:23:10Z"
   },
   {
    "no": "281",
@@ -1307,6 +1277,7 @@
    }
   ],
   "news": [
+   "Trump boosts tariff on autos from Canada to 35% in latest protectionist move",
    "Cuba signals potential for dialogue after U.S. strikes as Havana sees increased military presence",
    "Trump invokes 1950s anti-communist law after U.S. strikes on Cuba draw criticism",
    "Macron says 'history will judge' his 10 years as president in last New Year's Eve address",
@@ -1315,8 +1286,7 @@
    "Cuba releases opposition activist detained after U.S. strike, placing him under house arrest",
    "Xi calls on more people in Taiwan to join 'reunification' cause in New Year message",
    "NSA issues rare public warning on AI's threat to digital security",
-   "News Wrap: Torrential rains cause flooding in California",
-   "Federal funding changes threaten groups fighting housing discrimination"
+   "News Wrap: Torrential rains cause flooding in California"
   ],
   "alerts": [],
   "newsSource": "PBS NewsHour"
