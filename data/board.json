@@ -1,17 +1,7 @@
 {
- "updated": "2027-01-01T20:27:56Z",
+ "updated": "2027-01-01T20:41:09Z",
  "source": "buffaloairport.com",
  "dep": [
-  {
-   "type": "passenger",
-   "code": "UA",
-   "flight": "UA 4735",
-   "city": "Chicago-O'Hare",
-   "gate": "12",
-   "sched": "2027-01-01T18:38:00Z",
-   "est": "2027-01-01T18:33:00Z",
-   "cancelled": false
-  },
   {
    "type": "passenger",
    "code": "DL",
@@ -169,7 +159,7 @@
    "city": "Tampa",
    "gate": "18",
    "sched": "2027-01-01T23:30:00Z",
-   "est": "2027-01-01T23:31:00Z",
+   "est": "2027-01-01T23:34:00Z",
    "cancelled": false
   },
   {
@@ -301,7 +291,7 @@
    "city": "Charlotte",
    "gate": "5",
    "sched": "2027-01-01T19:57:00Z",
-   "est": "2027-01-01T20:29:00Z",
+   "est": "2027-01-01T20:27:00Z",
    "cancelled": false
   },
   {
@@ -321,7 +311,7 @@
    "city": "Chicago-Midway",
    "gate": "16",
    "sched": "2027-01-01T21:00:00Z",
-   "est": "2027-01-01T20:43:00Z",
+   "est": "2027-01-01T20:40:00Z",
    "cancelled": false
   },
   {
@@ -331,7 +321,7 @@
    "city": "Newark",
    "gate": "12",
    "sched": "2027-01-01T21:04:00Z",
-   "est": "2027-01-01T20:35:00Z",
+   "est": "2027-01-01T20:33:00Z",
    "cancelled": false
   },
   {
@@ -381,7 +371,7 @@
    "city": "Orlando",
    "gate": "18",
    "sched": "2027-01-01T22:40:00Z",
-   "est": "2027-01-01T22:56:00Z",
+   "est": "2027-01-01T22:59:00Z",
    "cancelled": false
   },
   {
@@ -391,7 +381,7 @@
    "city": "Atlanta",
    "gate": "3",
    "sched": "2027-01-01T22:48:00Z",
-   "est": "2027-01-01T22:43:00Z",
+   "est": "2027-01-01T22:37:00Z",
    "cancelled": false
   },
   {
@@ -531,7 +521,7 @@
    "city": "Denver",
    "gate": "16",
    "sched": "2027-01-02T01:50:00Z",
-   "est": "2027-01-02T01:39:00Z",
+   "est": "2027-01-02T01:45:00Z",
    "cancelled": false
   },
   {
@@ -631,7 +621,7 @@
    "city": "Tampa",
    "gate": "15",
    "sched": "2027-01-02T03:50:00Z",
-   "est": "2027-01-02T04:01:00Z",
+   "est": "2027-01-02T04:05:00Z",
    "cancelled": false
   },
   {
@@ -717,16 +707,6 @@
  ],
  "trains": [
   {
-   "no": "63",
-   "name": "Maple Leaf",
-   "to": "Toronto",
-   "sched": "2027-01-01T20:19:00Z",
-   "late": 0,
-   "live": true,
-   "state": "station",
-   "arr": "2027-01-01T20:06:00Z"
-  },
-  {
    "no": "281",
    "name": "Empire Service",
    "to": "Niagara Falls",
@@ -735,9 +715,9 @@
    "live": true,
    "state": "enroute",
    "arr": "2027-01-01T23:34:00Z",
-   "miles": 158.46,
-   "mph": 59.1,
-   "posAt": "2027-01-01T20:26:10Z"
+   "miles": 148.19,
+   "mph": 71.4,
+   "posAt": "2027-01-01T20:37:11Z"
   },
   {
    "no": "283",
@@ -748,9 +728,9 @@
    "live": true,
    "state": "enroute",
    "arr": "2027-01-02T02:21:00Z",
-   "miles": 251.59,
-   "mph": 88.9,
-   "posAt": "2027-01-01T20:26:10Z"
+   "miles": 254.73,
+   "mph": 0.0,
+   "posAt": "2027-01-01T20:38:10Z"
   },
   {
    "no": "49",
@@ -1073,6 +1053,7 @@
    }
   ],
   "news": [
+   "Los Lobos co-founder Louie P\u00e9rez dies at 73 after a stroke",
    "Where things stand as U.S.-Iran tensions rise again",
    "Mike Waltz becomes White House press secretary as Trump weighs escalation in Cuba, Iran",
    "Rose Bowl postponed until Saturday due to Southern California storms and flooding",
@@ -1081,8 +1062,7 @@
    "Read what intelligence agencies told Congress about Cuba after U.S. strikes",
    "New Year's storm batters California with more drenching rains and a blizzard in the mountains",
    "Ukraine says Russian attacks kill 6 as both sides trade accusations of ceasefire violations",
-   "Multiple people killed and injured by gunfire during New Year's celebrations",
-   "Intel agencies brief Congress on Cuba drone program but didn't assess imminent threat before strike"
+   "Multiple people killed and injured by gunfire during New Year's celebrations"
   ],
   "alerts": [],
   "newsSource": "PBS NewsHour"
@@ -1090,8 +1070,8 @@
  "sabresScores": [],
  "weather": {
   "temp": 39,
-  "desc": "Mostly Cloudy",
-  "at": "2027-01-01T19:35:00Z",
+  "desc": "Cloudy",
+  "at": "2027-01-01T20:20:00Z",
   "wind": "W 7 mph",
   "feels": 34
  }
