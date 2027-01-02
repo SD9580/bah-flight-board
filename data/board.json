@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-02T13:44:33Z",
+ "updated": "2027-01-02T13:57:49Z",
  "source": "buffaloairport.com",
  "dep": [
   {
@@ -129,7 +129,7 @@
    "city": "Boston",
    "gate": "7",
    "sched": "2027-01-02T14:00:00Z",
-   "est": "2027-01-02T14:00:00Z",
+   "est": "2027-01-02T13:49:00Z",
    "cancelled": false
   },
   {
@@ -247,7 +247,7 @@
    "code": "DL",
    "flight": "DL 4636",
    "city": "Detroit",
-   "gate": "25",
+   "gate": "20",
    "sched": "2027-01-02T17:07:00Z",
    "est": "2027-01-02T17:07:00Z",
    "cancelled": false
@@ -359,7 +359,7 @@
    "city": "Orlando",
    "gate": "18",
    "sched": "2027-01-02T19:45:00Z",
-   "est": "2027-01-02T19:48:00Z",
+   "est": "2027-01-02T19:58:00Z",
    "cancelled": false
   },
   {
@@ -449,7 +449,7 @@
    "city": "Baltimore",
    "gate": "15",
    "sched": "2027-01-02T22:40:00Z",
-   "est": "2027-01-02T22:59:00Z",
+   "est": "2027-01-02T22:53:00Z",
    "cancelled": false
   },
   {
@@ -621,7 +621,7 @@
    "city": "Atlanta",
    "gate": "",
    "sched": "2027-01-02T14:29:00Z",
-   "est": "2027-01-02T14:56:00Z",
+   "est": "2027-01-02T14:58:00Z",
    "cancelled": false
   },
   {
@@ -631,7 +631,7 @@
    "city": "DC-Dulles",
    "gate": "10",
    "sched": "2027-01-02T14:45:00Z",
-   "est": "2027-01-02T14:43:00Z",
+   "est": "2027-01-02T14:35:00Z",
    "cancelled": false
   },
   {
@@ -651,7 +651,7 @@
    "city": "New York-JFK",
    "gate": "8",
    "sched": "2027-01-02T14:59:00Z",
-   "est": "2027-01-02T15:05:00Z",
+   "est": "2027-01-02T15:35:00Z",
    "cancelled": false
   },
   {
@@ -681,7 +681,7 @@
    "city": "Charlotte",
    "gate": "5",
    "sched": "2027-01-02T15:40:00Z",
-   "est": "2027-01-02T15:48:00Z",
+   "est": "2027-01-02T15:46:00Z",
    "cancelled": false
   },
   {
@@ -711,7 +711,7 @@
    "city": "Atlanta",
    "gate": "22",
    "sched": "2027-01-02T16:10:00Z",
-   "est": "2027-01-02T16:01:00Z",
+   "est": "2027-01-02T15:56:00Z",
    "cancelled": false
   },
   {
@@ -729,7 +729,7 @@
    "code": "DL",
    "flight": "DL 4636",
    "city": "Detroit",
-   "gate": "25",
+   "gate": "20",
    "sched": "2027-01-02T16:27:00Z",
    "est": "2027-01-02T16:27:00Z",
    "cancelled": false
@@ -781,7 +781,7 @@
    "city": "Nashville",
    "gate": "16",
    "sched": "2027-01-02T17:10:00Z",
-   "est": "2027-01-02T17:10:00Z",
+   "est": "2027-01-02T17:01:00Z",
    "cancelled": false
   },
   {
@@ -821,7 +821,7 @@
    "city": "Orlando",
    "gate": "7",
    "sched": "2027-01-02T18:04:00Z",
-   "est": "2027-01-02T18:04:00Z",
+   "est": "2027-01-02T18:10:00Z",
    "cancelled": false
   },
   {
@@ -831,7 +831,7 @@
    "city": "Dallas",
    "gate": "16",
    "sched": "2027-01-02T18:20:00Z",
-   "est": "2027-01-02T18:20:00Z",
+   "est": "2027-01-02T18:12:00Z",
    "cancelled": false
   },
   {
@@ -851,7 +851,7 @@
    "city": "Tampa",
    "gate": "18",
    "sched": "2027-01-02T19:05:00Z",
-   "est": "2027-01-02T19:08:00Z",
+   "est": "2027-01-02T19:18:00Z",
    "cancelled": false
   },
   {
@@ -919,7 +919,7 @@
    "code": "UA",
    "flight": "UA 4590",
    "city": "Chicago-O'Hare",
-   "gate": "",
+   "gate": "12",
    "sched": "2027-01-02T21:52:00Z",
    "est": "2027-01-02T21:52:00Z",
    "cancelled": false
@@ -931,7 +931,7 @@
    "city": "Fort Lauderdale",
    "gate": "15",
    "sched": "2027-01-02T22:05:00Z",
-   "est": "2027-01-02T22:24:00Z",
+   "est": "2027-01-02T22:18:00Z",
    "cancelled": false
   },
   {
@@ -1082,6 +1082,16 @@
    "gate": "8",
    "sched": "2027-01-03T01:43:00Z",
    "est": "2027-01-03T01:43:00Z",
+   "cancelled": false
+  },
+  {
+   "type": "passenger",
+   "code": "UA",
+   "flight": "UA 6043",
+   "city": "Chicago-O'Hare",
+   "gate": "",
+   "sched": "2027-01-03T01:47:00Z",
+   "est": "2027-01-03T01:47:00Z",
    "cancelled": false
   }
  ],
@@ -1447,6 +1457,7 @@
    }
   ],
   "news": [
+   "Trump cites threat of chemical weapons and aerosolized fentanyl in justifying new Iran strikes",
    "New U.S. and Israeli strikes on Iran put regional allies on edge",
    "Storm system brings flooding, tornadoes to Southern California",
    "News Wrap: Intelligence agencies stop short of calling Cuba threat imminent",
@@ -1455,8 +1466,7 @@
    "Brooks and Capehart on U.S. strikes on Cuba and new attacks on Iran",
    "Federal panel rushes to approve projects in Trump's Washington makeover",
    "Balcony solar panels offer a new way to cut utility bills",
-   "U.S., Israel launch heavy strikes on Iran as Trump says its Revolutionary Guard is a 'cancer' and 'must be eradicated'",
-   "Britain enacts groundbreaking law to create a smoke-free generation"
+   "U.S., Israel launch heavy strikes on Iran as Trump says its Revolutionary Guard is a 'cancer' and 'must be eradicated'"
   ],
   "alerts": [],
   "newsSource": "PBS NewsHour"
