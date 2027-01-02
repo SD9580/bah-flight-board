@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-02T04:53:04Z",
+ "updated": "2027-01-02T05:06:19Z",
  "source": "buffaloairport.com",
  "dep": [
   {
@@ -351,6 +351,26 @@
    "sched": "2027-01-02T16:25:00Z",
    "est": "2027-01-02T16:25:00Z",
    "cancelled": false
+  },
+  {
+   "type": "passenger",
+   "code": "AA",
+   "flight": "AA 4367",
+   "city": "Boston",
+   "gate": "6",
+   "sched": "2027-01-02T17:03:00Z",
+   "est": "2027-01-02T17:03:00Z",
+   "cancelled": false
+  },
+  {
+   "type": "passenger",
+   "code": "B6",
+   "flight": "B6 2901",
+   "city": "New York-JFK",
+   "gate": "8",
+   "sched": "2027-01-02T17:05:00Z",
+   "est": "2027-01-02T17:05:00Z",
+   "cancelled": false
   }
  ],
  "arr": [
@@ -362,36 +382,6 @@
    "gate": "5",
    "sched": "2027-01-01T23:50:00Z",
    "est": "2027-01-02T03:47:00Z",
-   "cancelled": false
-  },
-  {
-   "type": "passenger",
-   "code": "B6",
-   "flight": "B6 866",
-   "city": "Fort Lauderdale",
-   "gate": "8",
-   "sched": "2027-01-02T01:43:00Z",
-   "est": "2027-01-02T02:55:00Z",
-   "cancelled": false
-  },
-  {
-   "type": "passenger",
-   "code": "AA",
-   "flight": "AA 4743",
-   "city": "Boston",
-   "gate": "1",
-   "sched": "2027-01-02T02:58:00Z",
-   "est": "2027-01-02T02:37:00Z",
-   "cancelled": false
-  },
-  {
-   "type": "passenger",
-   "code": "WN",
-   "flight": "WN 4310",
-   "city": "Baltimore",
-   "gate": "21",
-   "sched": "2027-01-02T03:00:00Z",
-   "est": "2027-01-02T02:43:00Z",
    "cancelled": false
   },
   {
@@ -703,6 +693,16 @@
    "sched": "2027-01-02T16:42:00Z",
    "est": "2027-01-02T16:42:00Z",
    "cancelled": false
+  },
+  {
+   "type": "passenger",
+   "code": "WN",
+   "flight": "WN 1928",
+   "city": "Baltimore",
+   "gate": "18",
+   "sched": "2027-01-02T16:55:00Z",
+   "est": "2027-01-02T16:55:00Z",
+   "cancelled": false
   }
  ],
  "trains": [
@@ -715,9 +715,9 @@
    "live": true,
    "state": "enroute",
    "arr": "2027-01-02T05:39:00Z",
-   "miles": 47.76,
-   "mph": 75.3,
-   "posAt": "2027-01-02T05:02:10Z"
+   "miles": 44.13,
+   "mph": 74.4,
+   "posAt": "2027-01-02T05:05:09Z"
   },
   {
    "no": "280",
@@ -744,9 +744,9 @@
    "live": true,
    "state": "enroute",
    "arr": "2027-01-02T13:53:00Z",
-   "miles": 402.31,
-   "mph": 78.3,
-   "posAt": "2027-01-02T05:02:10Z"
+   "miles": 398.73,
+   "mph": 77.4,
+   "posAt": "2027-01-02T05:05:09Z"
   },
   {
    "no": "64",
