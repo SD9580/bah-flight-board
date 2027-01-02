@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-02T10:52:13Z",
+ "updated": "2027-01-02T11:05:27Z",
  "source": "buffaloairport.com",
  "dep": [
   {
@@ -59,7 +59,7 @@
    "city": "New York-LGA",
    "gate": "20",
    "sched": "2027-01-02T11:00:00Z",
-   "est": "2027-01-02T11:00:00Z",
+   "est": "2027-01-02T11:02:00Z",
    "cancelled": false
   },
   {
@@ -69,7 +69,7 @@
    "city": "Orlando",
    "gate": "11",
    "sched": "2027-01-02T11:00:00Z",
-   "est": "2027-01-02T11:00:00Z",
+   "est": "2027-01-02T10:55:00Z",
    "cancelled": false
   },
   {
@@ -79,7 +79,7 @@
    "city": "New York-JFK",
    "gate": "7",
    "sched": "2027-01-02T11:00:00Z",
-   "est": "2027-01-02T11:00:00Z",
+   "est": "2027-01-02T10:52:00Z",
    "cancelled": false
   },
   {
@@ -89,7 +89,7 @@
    "city": "Charlotte",
    "gate": "5",
    "sched": "2027-01-02T11:01:00Z",
-   "est": "2027-01-02T11:01:00Z",
+   "est": "2027-01-02T11:00:00Z",
    "cancelled": false
   },
   {
@@ -581,6 +581,16 @@
    "sched": "2027-01-02T22:52:00Z",
    "est": "2027-01-02T22:52:00Z",
    "cancelled": false
+  },
+  {
+   "type": "passenger",
+   "code": "DL",
+   "flight": "DL 5113",
+   "city": "New York-LGA",
+   "gate": "25",
+   "sched": "2027-01-02T22:59:00Z",
+   "est": "2027-01-02T22:59:00Z",
+   "cancelled": false
   }
  ],
  "arr": [
@@ -641,7 +651,7 @@
    "city": "New York-JFK",
    "gate": "8",
    "sched": "2027-01-02T14:59:00Z",
-   "est": "2027-01-02T14:59:00Z",
+   "est": "2027-01-02T14:45:00Z",
    "cancelled": false
   },
   {
@@ -953,6 +963,16 @@
    "sched": "2027-01-02T22:30:00Z",
    "est": "2027-01-02T22:35:00Z",
    "cancelled": false
+  },
+  {
+   "type": "passenger",
+   "code": "DL",
+   "flight": "DL 2050",
+   "city": "Atlanta",
+   "gate": "22",
+   "sched": "2027-01-02T22:54:00Z",
+   "est": "2027-01-02T22:47:00Z",
+   "cancelled": false
   }
  ],
  "trains": [
@@ -973,9 +993,9 @@
    "live": true,
    "state": "enroute",
    "arr": "2027-01-02T13:53:00Z",
-   "miles": 180.12,
+   "miles": 173.7,
    "mph": 0.0,
-   "posAt": "2027-01-02T10:50:10Z"
+   "posAt": "2027-01-02T11:02:10Z"
   },
   {
    "no": "64",
