@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-02T07:46:45Z",
+ "updated": "2027-01-02T07:59:59Z",
  "source": "buffaloairport.com",
  "dep": [
   {
@@ -491,6 +491,26 @@
    "sched": "2027-01-02T19:45:00Z",
    "est": "2027-01-02T19:45:00Z",
    "cancelled": false
+  },
+  {
+   "type": "passenger",
+   "code": "UA",
+   "flight": "UA 4291",
+   "city": "DC-Dulles",
+   "gate": "",
+   "sched": "2027-01-02T19:50:00Z",
+   "est": "2027-01-02T19:50:00Z",
+   "cancelled": false
+  },
+  {
+   "type": "passenger",
+   "code": "AA",
+   "flight": "AA 4496",
+   "city": "New York-LGA",
+   "gate": "6",
+   "sched": "2027-01-02T19:54:00Z",
+   "est": "2027-01-02T19:54:00Z",
+   "cancelled": false
   }
  ],
  "arr": [
@@ -793,6 +813,16 @@
    "sched": "2027-01-02T19:18:00Z",
    "est": "2027-01-02T19:14:00Z",
    "cancelled": false
+  },
+  {
+   "type": "passenger",
+   "code": "WN",
+   "flight": "WN 449",
+   "city": "Baltimore",
+   "gate": "16",
+   "sched": "2027-01-02T19:55:00Z",
+   "est": "2027-01-02T19:55:00Z",
+   "cancelled": false
   }
  ],
  "trains": [
@@ -823,7 +853,7 @@
    "arr": "2027-01-02T13:53:00Z",
    "miles": 261.22,
    "mph": 0.0,
-   "posAt": "2027-01-02T07:44:09Z"
+   "posAt": "2027-01-02T07:56:09Z"
   },
   {
    "no": "64",
