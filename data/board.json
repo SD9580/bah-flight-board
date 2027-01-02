@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-02T04:39:50Z",
+ "updated": "2027-01-02T04:53:04Z",
  "source": "buffaloairport.com",
  "dep": [
   {
@@ -376,16 +376,6 @@
   },
   {
    "type": "passenger",
-   "code": "B6",
-   "flight": "B6 634",
-   "city": "San Juan",
-   "gate": "9",
-   "sched": "2027-01-02T02:47:00Z",
-   "est": "2027-01-02T02:52:00Z",
-   "cancelled": false
-  },
-  {
-   "type": "passenger",
    "code": "AA",
    "flight": "AA 4743",
    "city": "Boston",
@@ -481,7 +471,7 @@
    "city": "Charlotte",
    "gate": "2",
    "sched": "2027-01-02T04:06:00Z",
-   "est": "2027-01-02T06:03:00Z",
+   "est": "2027-01-02T06:01:00Z",
    "cancelled": false
   },
   {
@@ -511,7 +501,7 @@
    "city": "New York-JFK",
    "gate": "7",
    "sched": "2027-01-02T04:47:00Z",
-   "est": "2027-01-02T04:43:00Z",
+   "est": "2027-01-02T04:46:00Z",
    "cancelled": false
   },
   {
@@ -521,7 +511,7 @@
    "city": "Miami",
    "gate": "3",
    "sched": "2027-01-02T04:49:00Z",
-   "est": "2027-01-02T04:46:00Z",
+   "est": "2027-01-02T04:42:00Z",
    "cancelled": false
   },
   {
@@ -703,6 +693,16 @@
    "sched": "2027-01-02T16:33:00Z",
    "est": "2027-01-02T16:21:00Z",
    "cancelled": false
+  },
+  {
+   "type": "passenger",
+   "code": "AA",
+   "flight": "AA 5661",
+   "city": "DC-Reagan",
+   "gate": "4",
+   "sched": "2027-01-02T16:42:00Z",
+   "est": "2027-01-02T16:42:00Z",
+   "cancelled": false
   }
  ],
  "trains": [
@@ -715,9 +715,9 @@
    "live": true,
    "state": "enroute",
    "arr": "2027-01-02T05:38:00Z",
-   "miles": 59.12,
-   "mph": 0.1,
-   "posAt": "2027-01-02T04:47:10Z"
+   "miles": 59.1,
+   "mph": 0.0,
+   "posAt": "2027-01-02T04:50:10Z"
   },
   {
    "no": "280",
@@ -744,9 +744,9 @@
    "live": true,
    "state": "enroute",
    "arr": "2027-01-02T13:53:00Z",
-   "miles": 418.96,
-   "mph": 71.0,
-   "posAt": "2027-01-02T04:47:10Z"
+   "miles": 415.54,
+   "mph": 78.5,
+   "posAt": "2027-01-02T04:50:10Z"
   },
   {
    "no": "64",
@@ -1065,10 +1065,10 @@
  },
  "sabresScores": [],
  "weather": {
-  "temp": 34,
+  "temp": 32,
   "desc": "Light Snow and Fog/Mist",
-  "at": "2027-01-02T03:55:00Z",
-  "wind": "NE 7 mph",
-  "feels": 28
+  "at": "2027-01-02T04:18:00Z",
+  "wind": "NE 6 mph",
+  "feels": 26
  }
 }
