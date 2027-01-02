@@ -1,17 +1,7 @@
 {
- "updated": "2027-01-02T00:27:24Z",
+ "updated": "2027-01-02T00:40:38Z",
  "source": "buffaloairport.com",
  "dep": [
-  {
-   "type": "passenger",
-   "code": "UA",
-   "flight": "UA 4494",
-   "city": "Chicago-O'Hare",
-   "gate": "10",
-   "sched": "2027-01-01T22:35:00Z",
-   "est": "2027-01-01T22:30:00Z",
-   "cancelled": false
-  },
   {
    "type": "passenger",
    "code": "DL",
@@ -79,7 +69,7 @@
    "city": "Chicago-O'Hare",
    "gate": "4",
    "sched": "2027-01-02T00:43:00Z",
-   "est": "2027-01-02T00:43:00Z",
+   "est": "2027-01-02T00:32:00Z",
    "cancelled": false
   },
   {
@@ -341,19 +331,19 @@
    "sched": "2027-01-02T12:03:00Z",
    "est": "2027-01-02T12:03:00Z",
    "cancelled": false
-  }
- ],
- "arr": [
+  },
   {
    "type": "passenger",
    "code": "AA",
-   "flight": "AA 4474",
+   "flight": "AA 4619",
    "city": "New York-LGA",
-   "gate": "5",
-   "sched": "2027-01-01T22:37:00Z",
-   "est": "2027-01-01T22:00:00Z",
+   "gate": "2",
+   "sched": "2027-01-02T12:31:00Z",
+   "est": "2027-01-02T12:31:00Z",
    "cancelled": false
-  },
+  }
+ ],
+ "arr": [
   {
    "type": "passenger",
    "code": "WN",
@@ -401,7 +391,7 @@
    "city": "Charlotte",
    "gate": "5",
    "sched": "2027-01-01T23:50:00Z",
-   "est": "2027-01-02T02:37:00Z",
+   "est": "2027-01-02T02:57:00Z",
    "cancelled": false
   },
   {
@@ -481,7 +471,7 @@
    "city": "Fort Lauderdale",
    "gate": "8",
    "sched": "2027-01-02T01:43:00Z",
-   "est": "2027-01-02T02:51:00Z",
+   "est": "2027-01-02T03:08:00Z",
    "cancelled": false
   },
   {
@@ -521,7 +511,7 @@
    "city": "Chicago-Midway",
    "gate": "18",
    "sched": "2027-01-02T01:55:00Z",
-   "est": "2027-01-02T01:25:00Z",
+   "est": "2027-01-02T01:24:00Z",
    "cancelled": false
   },
   {
@@ -715,9 +705,9 @@
    "live": true,
    "state": "enroute",
    "arr": "2027-01-02T02:23:00Z",
-   "miles": 125.87,
-   "mph": 76.9,
-   "posAt": "2027-01-02T00:23:10Z"
+   "miles": 106.82,
+   "mph": 77.6,
+   "posAt": "2027-01-02T00:38:10Z"
   },
   {
    "no": "49",
@@ -728,9 +718,9 @@
    "live": true,
    "state": "enroute",
    "arr": "2027-01-02T05:29:00Z",
-   "miles": 243.57,
-   "mph": 72.1,
-   "posAt": "2027-01-02T00:23:10Z"
+   "miles": 239.96,
+   "mph": 85.5,
+   "posAt": "2027-01-02T00:38:10Z"
   },
   {
    "no": "280",
@@ -1067,10 +1057,10 @@
  },
  "sabresScores": [],
  "weather": {
-  "temp": 34,
-  "desc": "Light Snow and Fog/Mist",
-  "at": "2027-01-01T23:55:00Z",
+  "temp": 33,
+  "desc": "",
+  "at": "2027-01-02T00:07:00Z",
   "wind": "E 8 mph",
-  "feels": 27
+  "feels": 26
  }
 }
