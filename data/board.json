@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-02T02:13:58Z",
+ "updated": "2027-01-02T02:27:24Z",
  "source": "buffaloairport.com",
  "dep": [
   {
@@ -19,7 +19,7 @@
    "city": "Charlotte",
    "gate": "5",
    "sched": "2027-01-02T00:47:00Z",
-   "est": "2027-01-02T05:30:00Z",
+   "est": "2027-01-02T06:00:00Z",
    "cancelled": false
   },
   {
@@ -331,7 +331,7 @@
    "city": "Charlotte",
    "gate": "5",
    "sched": "2027-01-01T23:50:00Z",
-   "est": "2027-01-02T03:54:00Z",
+   "est": "2027-01-02T03:49:00Z",
    "cancelled": false
   },
   {
@@ -341,17 +341,7 @@
    "city": "DC-Dulles",
    "gate": "10",
    "sched": "2027-01-02T00:05:00Z",
-   "est": "2027-01-02T01:21:00Z",
-   "cancelled": false
-  },
-  {
-   "type": "passenger",
-   "code": "AA",
-   "flight": "AA 3956",
-   "city": "DC-Reagan",
-   "gate": "6",
-   "sched": "2027-01-02T00:22:00Z",
-   "est": "2027-01-02T00:04:00Z",
+   "est": "2027-01-02T01:13:00Z",
    "cancelled": false
   },
   {
@@ -441,7 +431,7 @@
    "city": "New York-LGA",
    "gate": "2",
    "sched": "2027-01-02T03:07:00Z",
-   "est": "2027-01-02T02:42:00Z",
+   "est": "2027-01-02T02:39:00Z",
    "cancelled": false
   },
   {
@@ -481,7 +471,7 @@
    "city": "Detroit",
    "gate": "23",
    "sched": "2027-01-02T03:48:00Z",
-   "est": "2027-01-02T03:34:00Z",
+   "est": "2027-01-02T03:25:00Z",
    "cancelled": false
   },
   {
@@ -511,7 +501,7 @@
    "city": "Charlotte",
    "gate": "5",
    "sched": "2027-01-02T04:06:00Z",
-   "est": "2027-01-02T05:38:00Z",
+   "est": "2027-01-02T05:45:00Z",
    "cancelled": false
   },
   {
@@ -521,7 +511,7 @@
    "city": "Newark",
    "gate": "14",
    "sched": "2027-01-02T04:09:00Z",
-   "est": "2027-01-02T04:09:00Z",
+   "est": "2027-01-02T04:00:00Z",
    "cancelled": false
   },
   {
@@ -593,6 +583,16 @@
    "sched": "2027-01-02T12:55:00Z",
    "est": "2027-01-02T12:55:00Z",
    "cancelled": false
+  },
+  {
+   "type": "passenger",
+   "code": "WN",
+   "flight": "WN 714",
+   "city": "Tampa",
+   "gate": "18",
+   "sched": "2027-01-02T14:15:00Z",
+   "est": "2027-01-02T14:15:00Z",
+   "cancelled": false
   }
  ],
  "trains": [
@@ -615,9 +615,9 @@
    "live": true,
    "state": "enroute",
    "arr": "2027-01-02T05:29:00Z",
-   "miles": 176.25,
-   "mph": 12.9,
-   "posAt": "2027-01-02T02:23:10Z"
+   "miles": 174.58,
+   "mph": 72.1,
+   "posAt": "2027-01-02T02:26:10Z"
   },
   {
    "no": "280",
@@ -964,7 +964,7 @@
  "weather": {
   "temp": 34,
   "desc": "Light Snow and Fog/Mist",
-  "at": "2027-01-02T01:35:00Z",
+  "at": "2027-01-02T02:15:00Z",
   "wind": "E 8 mph",
   "feels": 27
  }
