@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-02T03:46:50Z",
+ "updated": "2027-01-02T04:00:04Z",
  "source": "buffaloairport.com",
  "dep": [
   {
@@ -7,19 +7,9 @@
    "code": "AA",
    "flight": "AA 799",
    "city": "Charlotte",
-   "gate": "5",
+   "gate": "2",
    "sched": "2027-01-02T00:47:00Z",
    "est": "2027-01-02T06:38:00Z",
-   "cancelled": false
-  },
-  {
-   "type": "passenger",
-   "code": "UA",
-   "flight": "UA 4270",
-   "city": "DC-Dulles",
-   "gate": "10",
-   "sched": "2027-01-02T00:52:00Z",
-   "est": "2027-01-02T01:52:00Z",
    "cancelled": false
   },
   {
@@ -311,6 +301,26 @@
    "sched": "2027-01-02T15:42:00Z",
    "est": "2027-01-02T15:42:00Z",
    "cancelled": false
+  },
+  {
+   "type": "passenger",
+   "code": "B6",
+   "flight": "B6 716",
+   "city": "Boston",
+   "gate": "8",
+   "sched": "2027-01-02T15:50:00Z",
+   "est": "2027-01-02T15:50:00Z",
+   "cancelled": false
+  },
+  {
+   "type": "passenger",
+   "code": "B6",
+   "flight": "B6 2085",
+   "city": "Fort Lauderdale",
+   "gate": "7",
+   "sched": "2027-01-02T16:00:00Z",
+   "est": "2027-01-02T16:00:00Z",
+   "cancelled": false
   }
  ],
  "arr": [
@@ -321,7 +331,7 @@
    "city": "Charlotte",
    "gate": "5",
    "sched": "2027-01-01T23:50:00Z",
-   "est": "2027-01-02T03:48:00Z",
+   "est": "2027-01-02T03:47:00Z",
    "cancelled": false
   },
   {
@@ -332,36 +342,6 @@
    "gate": "8",
    "sched": "2027-01-02T01:43:00Z",
    "est": "2027-01-02T02:55:00Z",
-   "cancelled": false
-  },
-  {
-   "type": "passenger",
-   "code": "UA",
-   "flight": "UA 6043",
-   "city": "Chicago-O'Hare",
-   "gate": "12",
-   "sched": "2027-01-02T01:47:00Z",
-   "est": "2027-01-02T01:22:00Z",
-   "cancelled": false
-  },
-  {
-   "type": "passenger",
-   "code": "WN",
-   "flight": "WN 988",
-   "city": "Denver",
-   "gate": "16",
-   "sched": "2027-01-02T01:50:00Z",
-   "est": "2027-01-02T01:37:00Z",
-   "cancelled": false
-  },
-  {
-   "type": "passenger",
-   "code": "WN",
-   "flight": "WN 2042",
-   "city": "Chicago-Midway",
-   "gate": "18",
-   "sched": "2027-01-02T01:55:00Z",
-   "est": "2027-01-02T01:21:00Z",
    "cancelled": false
   },
   {
@@ -411,7 +391,7 @@
    "city": "Orlando",
    "gate": "19",
    "sched": "2027-01-02T03:25:00Z",
-   "est": "2027-01-02T05:30:00Z",
+   "est": "2027-01-02T05:41:00Z",
    "cancelled": false
   },
   {
@@ -451,7 +431,7 @@
    "city": "Tampa",
    "gate": "15",
    "sched": "2027-01-02T03:50:00Z",
-   "est": "2027-01-02T03:51:00Z",
+   "est": "2027-01-02T03:50:00Z",
    "cancelled": false
   },
   {
@@ -469,7 +449,7 @@
    "code": "AA",
    "flight": "AA 2429",
    "city": "Charlotte",
-   "gate": "5",
+   "gate": "2",
    "sched": "2027-01-02T04:06:00Z",
    "est": "2027-01-02T06:03:00Z",
    "cancelled": false
@@ -481,7 +461,7 @@
    "city": "Newark",
    "gate": "14",
    "sched": "2027-01-02T04:09:00Z",
-   "est": "2027-01-02T03:53:00Z",
+   "est": "2027-01-02T03:58:00Z",
    "cancelled": false
   },
   {
@@ -491,7 +471,7 @@
    "city": "Chicago-O'Hare",
    "gate": "4",
    "sched": "2027-01-02T04:42:00Z",
-   "est": "2027-01-02T04:16:00Z",
+   "est": "2027-01-02T04:21:00Z",
    "cancelled": false
   },
   {
@@ -633,6 +613,16 @@
    "sched": "2027-01-02T15:45:00Z",
    "est": "2027-01-02T15:45:00Z",
    "cancelled": false
+  },
+  {
+   "type": "passenger",
+   "code": "AA",
+   "flight": "AA 5868",
+   "city": "Philadelphia",
+   "gate": "4",
+   "sched": "2027-01-02T15:56:00Z",
+   "est": "2027-01-02T15:56:00Z",
+   "cancelled": false
   }
  ],
  "trains": [
@@ -645,9 +635,9 @@
    "live": true,
    "state": "enroute",
    "arr": "2027-01-02T05:37:00Z",
-   "miles": 110.22,
-   "mph": 72.1,
-   "posAt": "2027-01-02T03:44:10Z"
+   "miles": 96.66,
+   "mph": 64.9,
+   "posAt": "2027-01-02T03:59:10Z"
   },
   {
    "no": "280",
@@ -674,9 +664,9 @@
    "live": true,
    "state": "enroute",
    "arr": "2027-01-02T13:53:00Z",
-   "miles": 461.01,
-   "mph": 39.2,
-   "posAt": "2027-01-02T03:44:10Z"
+   "miles": 456.01,
+   "mph": 43.7,
+   "posAt": "2027-01-02T03:59:12Z"
   },
   {
    "no": "64",
