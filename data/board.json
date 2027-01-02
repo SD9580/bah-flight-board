@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-02T02:53:54Z",
+ "updated": "2027-01-02T03:07:09Z",
  "source": "buffaloairport.com",
  "dep": [
   {
@@ -20,36 +20,6 @@
    "gate": "10",
    "sched": "2027-01-02T00:52:00Z",
    "est": "2027-01-02T01:52:00Z",
-   "cancelled": false
-  },
-  {
-   "type": "passenger",
-   "code": "F9",
-   "flight": "F9 1691",
-   "city": "Orlando",
-   "gate": "3",
-   "sched": "2027-01-02T00:58:00Z",
-   "est": "2027-01-02T00:49:00Z",
-   "cancelled": false
-  },
-  {
-   "type": "passenger",
-   "code": "B6",
-   "flight": "B6 501",
-   "city": "New York-JFK",
-   "gate": "8",
-   "sched": "2027-01-02T01:00:00Z",
-   "est": "2027-01-02T00:46:00Z",
-   "cancelled": false
-  },
-  {
-   "type": "passenger",
-   "code": "B6",
-   "flight": "B6 491",
-   "city": "Los Angeles",
-   "gate": "7",
-   "sched": "2027-01-02T01:05:00Z",
-   "est": "2027-01-02T00:58:00Z",
    "cancelled": false
   },
   {
@@ -301,6 +271,16 @@
    "sched": "2027-01-02T14:00:00Z",
    "est": "2027-01-02T14:00:00Z",
    "cancelled": false
+  },
+  {
+   "type": "passenger",
+   "code": "WN",
+   "flight": "WN 785",
+   "city": "Fort Lauderdale",
+   "gate": "18",
+   "sched": "2027-01-02T14:55:00Z",
+   "est": "2027-01-02T14:55:00Z",
+   "cancelled": false
   }
  ],
  "arr": [
@@ -331,7 +311,7 @@
    "city": "Fort Lauderdale",
    "gate": "8",
    "sched": "2027-01-02T01:43:00Z",
-   "est": "2027-01-02T02:58:00Z",
+   "est": "2027-01-02T02:55:00Z",
    "cancelled": false
   },
   {
@@ -381,7 +361,7 @@
    "city": "San Juan",
    "gate": "9",
    "sched": "2027-01-02T02:47:00Z",
-   "est": "2027-01-02T02:50:00Z",
+   "est": "2027-01-02T02:52:00Z",
    "cancelled": false
   },
   {
@@ -431,7 +411,7 @@
    "city": "Denver",
    "gate": "10",
    "sched": "2027-01-02T03:45:00Z",
-   "est": "2027-01-02T03:12:00Z",
+   "est": "2027-01-02T03:10:00Z",
    "cancelled": false
   },
   {
@@ -451,7 +431,7 @@
    "city": "Detroit",
    "gate": "23",
    "sched": "2027-01-02T03:48:00Z",
-   "est": "2027-01-02T03:25:00Z",
+   "est": "2027-01-02T03:40:00Z",
    "cancelled": false
   },
   {
@@ -461,7 +441,7 @@
    "city": "Tampa",
    "gate": "15",
    "sched": "2027-01-02T03:50:00Z",
-   "est": "2027-01-02T03:55:00Z",
+   "est": "2027-01-02T03:54:00Z",
    "cancelled": false
   },
   {
@@ -471,7 +451,7 @@
    "city": "Philadelphia",
    "gate": "2A",
    "sched": "2027-01-02T03:59:00Z",
-   "est": "2027-01-02T03:51:00Z",
+   "est": "2027-01-02T03:49:00Z",
    "cancelled": false
   },
   {
@@ -501,7 +481,7 @@
    "city": "Chicago-O'Hare",
    "gate": "4",
    "sched": "2027-01-02T04:42:00Z",
-   "est": "2027-01-02T04:12:00Z",
+   "est": "2027-01-02T04:07:00Z",
    "cancelled": false
   },
   {
@@ -511,7 +491,7 @@
    "city": "New York-JFK",
    "gate": "7",
    "sched": "2027-01-02T04:47:00Z",
-   "est": "2027-01-02T04:38:00Z",
+   "est": "2027-01-02T04:22:00Z",
    "cancelled": false
   },
   {
@@ -593,6 +573,26 @@
    "sched": "2027-01-02T14:48:00Z",
    "est": "2027-01-02T14:48:00Z",
    "cancelled": false
+  },
+  {
+   "type": "passenger",
+   "code": "B6",
+   "flight": "B6 2902",
+   "city": "New York-JFK",
+   "gate": "8",
+   "sched": "2027-01-02T14:59:00Z",
+   "est": "2027-01-02T14:59:00Z",
+   "cancelled": false
+  },
+  {
+   "type": "passenger",
+   "code": "AA",
+   "flight": "AA 4969",
+   "city": "Chicago-O'Hare",
+   "gate": "6",
+   "sched": "2027-01-02T15:05:00Z",
+   "est": "2027-01-02T15:05:00Z",
+   "cancelled": false
   }
  ],
  "trains": [
@@ -604,10 +604,10 @@
    "late": 0,
    "live": true,
    "state": "enroute",
-   "arr": "2027-01-02T05:29:00Z",
-   "miles": 152.04,
-   "mph": 75.5,
-   "posAt": "2027-01-02T02:50:10Z"
+   "arr": "2027-01-02T05:35:00Z",
+   "miles": 137.31,
+   "mph": 72.7,
+   "posAt": "2027-01-02T03:02:10Z"
   },
   {
    "no": "280",
@@ -952,10 +952,10 @@
  },
  "sabresScores": [],
  "weather": {
-  "temp": 34,
+  "temp": 33,
   "desc": "Light Snow and Fog/Mist",
-  "at": "2027-01-02T02:25:00Z",
-  "wind": "E 8 mph",
+  "at": "2027-01-02T02:43:00Z",
+  "wind": "E 7 mph",
   "feels": 27
  }
 }
