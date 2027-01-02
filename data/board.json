@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-02T13:18:05Z",
+ "updated": "2027-01-02T13:31:19Z",
  "source": "buffaloairport.com",
  "dep": [
   {
@@ -10,26 +10,6 @@
    "gate": "22",
    "sched": "2027-01-02T11:15:00Z",
    "est": "2027-01-02T12:09:00Z",
-   "cancelled": false
-  },
-  {
-   "type": "passenger",
-   "code": "AA",
-   "flight": "AA 4447",
-   "city": "Chicago-O'Hare",
-   "gate": "4",
-   "sched": "2027-01-02T11:25:00Z",
-   "est": "2027-01-02T11:24:00Z",
-   "cancelled": false
-  },
-  {
-   "type": "passenger",
-   "code": "UA",
-   "flight": "UA 4681",
-   "city": "Chicago-O'Hare",
-   "gate": "12",
-   "sched": "2027-01-02T11:30:00Z",
-   "est": "2027-01-02T11:26:00Z",
    "cancelled": false
   },
   {
@@ -139,7 +119,7 @@
    "city": "Baltimore",
    "gate": "16",
    "sched": "2027-01-02T13:35:00Z",
-   "est": "2027-01-02T13:35:00Z",
+   "est": "2027-01-02T13:28:00Z",
    "cancelled": false
   },
   {
@@ -469,7 +449,7 @@
    "city": "Baltimore",
    "gate": "15",
    "sched": "2027-01-02T22:40:00Z",
-   "est": "2027-01-02T22:40:00Z",
+   "est": "2027-01-02T22:44:00Z",
    "cancelled": false
   },
   {
@@ -489,7 +469,7 @@
    "city": "New York-LGA",
    "gate": "25",
    "sched": "2027-01-02T22:59:00Z",
-   "est": "2027-01-02T22:59:00Z",
+   "est": "2027-01-02T23:45:00Z",
    "cancelled": false
   },
   {
@@ -591,6 +571,16 @@
    "sched": "2027-01-03T01:05:00Z",
    "est": "2027-01-03T01:05:00Z",
    "cancelled": false
+  },
+  {
+   "type": "passenger",
+   "code": "AA",
+   "flight": "AA 6308",
+   "city": "Chicago-O'Hare",
+   "gate": "4",
+   "sched": "2027-01-03T01:26:00Z",
+   "est": "2027-01-03T01:26:00Z",
+   "cancelled": false
   }
  ],
  "arr": [
@@ -621,7 +611,7 @@
    "city": "Tampa",
    "gate": "18",
    "sched": "2027-01-02T14:15:00Z",
-   "est": "2027-01-02T14:11:00Z",
+   "est": "2027-01-02T14:12:00Z",
    "cancelled": false
   },
   {
@@ -631,7 +621,7 @@
    "city": "Atlanta",
    "gate": "",
    "sched": "2027-01-02T14:29:00Z",
-   "est": "2027-01-02T14:29:00Z",
+   "est": "2027-01-02T14:53:00Z",
    "cancelled": false
   },
   {
@@ -661,7 +651,7 @@
    "city": "New York-JFK",
    "gate": "8",
    "sched": "2027-01-02T14:59:00Z",
-   "est": "2027-01-02T14:45:00Z",
+   "est": "2027-01-02T15:05:00Z",
    "cancelled": false
   },
   {
@@ -671,7 +661,7 @@
    "city": "Chicago-O'Hare",
    "gate": "6",
    "sched": "2027-01-02T15:05:00Z",
-   "est": "2027-01-02T14:51:00Z",
+   "est": "2027-01-02T14:42:00Z",
    "cancelled": false
   },
   {
@@ -721,7 +711,7 @@
    "city": "Atlanta",
    "gate": "22",
    "sched": "2027-01-02T16:10:00Z",
-   "est": "2027-01-02T16:06:00Z",
+   "est": "2027-01-02T16:01:00Z",
    "cancelled": false
   },
   {
@@ -771,7 +761,7 @@
    "city": "DC-Reagan",
    "gate": "4",
    "sched": "2027-01-02T16:42:00Z",
-   "est": "2027-01-02T16:42:00Z",
+   "est": "2027-01-02T16:48:00Z",
    "cancelled": false
   },
   {
@@ -941,7 +931,7 @@
    "city": "Fort Lauderdale",
    "gate": "15",
    "sched": "2027-01-02T22:05:00Z",
-   "est": "2027-01-02T22:05:00Z",
+   "est": "2027-01-02T22:09:00Z",
    "cancelled": false
   },
   {
@@ -961,7 +951,7 @@
    "city": "New York-LGA",
    "gate": "25",
    "sched": "2027-01-02T22:19:00Z",
-   "est": "2027-01-02T22:05:00Z",
+   "est": "2027-01-02T23:00:00Z",
    "cancelled": false
   },
   {
@@ -1442,7 +1432,7 @@
  "weather": {
   "temp": 28,
   "desc": "Mostly Clear",
-  "at": "2027-01-02T12:50:00Z",
+  "at": "2027-01-02T13:05:00Z",
   "wind": "N 5 mph",
   "feels": 23
  }
