@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-02T04:00:04Z",
+ "updated": "2027-01-02T04:13:23Z",
  "source": "buffaloairport.com",
  "dep": [
   {
@@ -217,7 +217,7 @@
    "code": "AA",
    "flight": "AA 4619",
    "city": "New York-LGA",
-   "gate": "2",
+   "gate": "5",
    "sched": "2027-01-02T12:31:00Z",
    "est": "2027-01-02T12:31:00Z",
    "cancelled": false
@@ -471,7 +471,7 @@
    "city": "Chicago-O'Hare",
    "gate": "4",
    "sched": "2027-01-02T04:42:00Z",
-   "est": "2027-01-02T04:21:00Z",
+   "est": "2027-01-02T04:17:00Z",
    "cancelled": false
   },
   {
@@ -491,7 +491,7 @@
    "city": "Miami",
    "gate": "3",
    "sched": "2027-01-02T04:49:00Z",
-   "est": "2027-01-02T04:43:00Z",
+   "est": "2027-01-02T04:46:00Z",
    "cancelled": false
   },
   {
@@ -521,7 +521,7 @@
    "city": "Los Angeles",
    "gate": "7",
    "sched": "2027-01-02T12:25:00Z",
-   "est": "2027-01-02T12:25:00Z",
+   "est": "2027-01-02T13:04:00Z",
    "cancelled": false
   },
   {
@@ -623,6 +623,16 @@
    "sched": "2027-01-02T15:56:00Z",
    "est": "2027-01-02T15:56:00Z",
    "cancelled": false
+  },
+  {
+   "type": "passenger",
+   "code": "DL",
+   "flight": "DL 1384",
+   "city": "Atlanta",
+   "gate": "25",
+   "sched": "2027-01-02T16:10:00Z",
+   "est": "2027-01-02T16:02:00Z",
+   "cancelled": false
   }
  ],
  "trains": [
@@ -635,9 +645,9 @@
    "live": true,
    "state": "enroute",
    "arr": "2027-01-02T05:37:00Z",
-   "miles": 96.66,
-   "mph": 64.9,
-   "posAt": "2027-01-02T03:59:10Z"
+   "miles": 86.02,
+   "mph": 64.3,
+   "posAt": "2027-01-02T04:11:10Z"
   },
   {
    "no": "280",
@@ -664,9 +674,9 @@
    "live": true,
    "state": "enroute",
    "arr": "2027-01-02T13:53:00Z",
-   "miles": 456.01,
-   "mph": 43.7,
-   "posAt": "2027-01-02T03:59:12Z"
+   "miles": 454.35,
+   "mph": 0.0,
+   "posAt": "2027-01-02T04:11:10Z"
   },
   {
    "no": "64",
@@ -987,8 +997,8 @@
  "weather": {
   "temp": 34,
   "desc": "Light Snow and Fog/Mist",
-  "at": "2027-01-02T03:15:00Z",
-  "wind": "E 6 mph",
-  "feels": 29
+  "at": "2027-01-02T03:55:00Z",
+  "wind": "NE 7 mph",
+  "feels": 28
  }
 }
