@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-02T09:19:41Z",
+ "updated": "2027-01-02T09:32:55Z",
  "source": "buffaloairport.com",
  "dep": [
   {
@@ -531,6 +531,16 @@
    "sched": "2027-01-02T21:00:00Z",
    "est": "2027-01-02T21:00:00Z",
    "cancelled": false
+  },
+  {
+   "type": "passenger",
+   "code": "WN",
+   "flight": "WN 2422",
+   "city": "Dallas",
+   "gate": "16",
+   "sched": "2027-01-02T21:30:00Z",
+   "est": "2027-01-02T21:35:00Z",
+   "cancelled": false
   }
  ],
  "arr": [
@@ -551,7 +561,7 @@
    "city": "Baltimore",
    "gate": "16",
    "sched": "2027-01-02T12:55:00Z",
-   "est": "2027-01-02T12:55:00Z",
+   "est": "2027-01-02T12:41:00Z",
    "cancelled": false
   },
   {
@@ -842,6 +852,16 @@
    "gate": "16",
    "sched": "2027-01-02T20:50:00Z",
    "est": "2027-01-02T20:55:00Z",
+   "cancelled": false
+  },
+  {
+   "type": "passenger",
+   "code": "WN",
+   "flight": "WN 606",
+   "city": "Orlando",
+   "gate": "18",
+   "sched": "2027-01-02T21:20:00Z",
+   "est": "2027-01-02T21:20:00Z",
    "cancelled": false
   }
  ],
