@@ -1,17 +1,7 @@
 {
- "updated": "2027-01-02T12:38:25Z",
+ "updated": "2027-01-02T12:51:37Z",
  "source": "buffaloairport.com",
  "dep": [
-  {
-   "type": "passenger",
-   "code": "WN",
-   "flight": "WN 1355",
-   "city": "Baltimore",
-   "gate": "19",
-   "sched": "2027-01-02T10:45:00Z",
-   "est": "2027-01-02T10:38:00Z",
-   "cancelled": false
-  },
   {
    "type": "passenger",
    "code": "DL",
@@ -641,7 +631,7 @@
    "city": "Baltimore",
    "gate": "16",
    "sched": "2027-01-02T12:55:00Z",
-   "est": "2027-01-02T12:44:00Z",
+   "est": "2027-01-02T12:43:00Z",
    "cancelled": false
   },
   {
@@ -721,7 +711,7 @@
    "city": "Charlotte",
    "gate": "5",
    "sched": "2027-01-02T15:40:00Z",
-   "est": "2027-01-02T15:40:00Z",
+   "est": "2027-01-02T15:48:00Z",
    "cancelled": false
   },
   {
@@ -1115,9 +1105,9 @@
    "live": true,
    "state": "enroute",
    "arr": "2027-01-02T13:48:00Z",
-   "miles": 70.65,
-   "mph": 77.9,
-   "posAt": "2027-01-02T12:44:10Z"
+   "miles": 67.06,
+   "mph": 75.6,
+   "posAt": "2027-01-02T12:47:10Z"
   },
   {
    "no": "64",
@@ -1137,8 +1127,8 @@
    "state": "enroute",
    "arr": "2027-01-02T20:19:00Z",
    "miles": 282.88,
-   "mph": 0.0,
-   "posAt": "2027-01-02T12:44:10Z"
+   "mph": 9.6,
+   "posAt": "2027-01-02T12:45:42Z"
   },
   {
    "no": "281",
@@ -1466,9 +1456,9 @@
  "sabresScores": [],
  "weather": {
   "temp": 30,
-  "desc": "Partly Cloudy",
-  "at": "2027-01-02T11:31:00Z",
-  "wind": "NE 10 mph",
-  "feels": 21
+  "desc": "",
+  "at": "2027-01-02T11:54:00Z",
+  "wind": "NE 7 mph",
+  "feels": 23
  }
 }
