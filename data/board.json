@@ -1,17 +1,7 @@
 {
- "updated": "2027-01-01T23:47:25Z",
+ "updated": "2027-01-02T00:00:42Z",
  "source": "buffaloairport.com",
  "dep": [
-  {
-   "type": "passenger",
-   "code": "WN",
-   "flight": "WN 711",
-   "city": "Nashville",
-   "gate": "16",
-   "sched": "2027-01-01T22:00:00Z",
-   "est": "2027-01-01T21:58:00Z",
-   "cancelled": false
-  },
   {
    "type": "passenger",
    "code": "WN",
@@ -89,7 +79,7 @@
    "city": "Chicago-Midway",
    "gate": "15",
    "sched": "2027-01-01T23:55:00Z",
-   "est": "2027-01-01T23:55:00Z",
+   "est": "2027-01-01T23:53:00Z",
    "cancelled": false
   },
   {
@@ -291,19 +281,69 @@
    "sched": "2027-01-02T11:30:00Z",
    "est": "2027-01-02T11:30:00Z",
    "cancelled": false
+  },
+  {
+   "type": "passenger",
+   "code": "AA",
+   "flight": "AA 4788",
+   "city": "Boston",
+   "gate": "1",
+   "sched": "2027-01-02T12:00:00Z",
+   "est": "2027-01-02T12:00:00Z",
+   "cancelled": false
+  },
+  {
+   "type": "passenger",
+   "code": "AA",
+   "flight": "AA 5294",
+   "city": "Philadelphia",
+   "gate": "2A",
+   "sched": "2027-01-02T12:00:00Z",
+   "est": "2027-01-02T12:00:00Z",
+   "cancelled": false
+  },
+  {
+   "type": "passenger",
+   "code": "DL",
+   "flight": "DL 5284",
+   "city": "New York-JFK",
+   "gate": "25",
+   "sched": "2027-01-02T12:00:00Z",
+   "est": "2027-01-02T12:00:00Z",
+   "cancelled": false
+  },
+  {
+   "type": "passenger",
+   "code": "B6",
+   "flight": "B6 635",
+   "city": "San Juan",
+   "gate": "9",
+   "sched": "2027-01-02T12:00:00Z",
+   "est": "2027-01-02T12:00:00Z",
+   "cancelled": false
+  },
+  {
+   "type": "passenger",
+   "code": "B6",
+   "flight": "B6 865",
+   "city": "Fort Lauderdale",
+   "gate": "8",
+   "sched": "2027-01-02T12:00:00Z",
+   "est": "2027-01-02T12:00:00Z",
+   "cancelled": false
+  },
+  {
+   "type": "passenger",
+   "code": "WN",
+   "flight": "WN 852",
+   "city": "Tampa",
+   "gate": "21",
+   "sched": "2027-01-02T12:00:00Z",
+   "est": "2027-01-02T12:00:00Z",
+   "cancelled": false
   }
  ],
  "arr": [
-  {
-   "type": "passenger",
-   "code": "UA",
-   "flight": "UA 4590",
-   "city": "Chicago-O'Hare",
-   "gate": "10",
-   "sched": "2027-01-01T21:52:00Z",
-   "est": "2027-01-01T21:30:00Z",
-   "cancelled": false
-  },
   {
    "type": "passenger",
    "code": "DL",
@@ -371,7 +411,7 @@
    "city": "Charlotte",
    "gate": "5",
    "sched": "2027-01-01T23:50:00Z",
-   "est": "2027-01-02T01:50:00Z",
+   "est": "2027-01-02T02:10:00Z",
    "cancelled": false
   },
   {
@@ -391,7 +431,7 @@
    "city": "Orlando",
    "gate": "3",
    "sched": "2027-01-02T00:02:00Z",
-   "est": "2027-01-01T23:59:00Z",
+   "est": "2027-01-01T23:52:00Z",
    "cancelled": false
   },
   {
@@ -411,7 +451,7 @@
    "city": "Chicago-O'Hare",
    "gate": "4",
    "sched": "2027-01-02T00:12:00Z",
-   "est": "2027-01-01T23:49:00Z",
+   "est": "2027-01-01T23:48:00Z",
    "cancelled": false
   },
   {
@@ -431,7 +471,7 @@
    "city": "New York-LGA",
    "gate": "20",
    "sched": "2027-01-02T00:13:00Z",
-   "est": "2027-01-01T23:47:00Z",
+   "est": "2027-01-01T23:48:00Z",
    "cancelled": false
   },
   {
@@ -441,7 +481,7 @@
    "city": "DC-Reagan",
    "gate": "6",
    "sched": "2027-01-02T00:22:00Z",
-   "est": "2027-01-02T00:05:00Z",
+   "est": "2027-01-02T00:06:00Z",
    "cancelled": false
   },
   {
@@ -461,7 +501,7 @@
    "city": "New York-JFK",
    "gate": "25",
    "sched": "2027-01-02T01:45:00Z",
-   "est": "2027-01-02T01:22:00Z",
+   "est": "2027-01-02T00:59:00Z",
    "cancelled": false
   },
   {
@@ -471,7 +511,7 @@
    "city": "Chicago-O'Hare",
    "gate": "12",
    "sched": "2027-01-02T01:47:00Z",
-   "est": "2027-01-02T01:43:00Z",
+   "est": "2027-01-02T01:40:00Z",
    "cancelled": false
   },
   {
@@ -481,7 +521,7 @@
    "city": "Denver",
    "gate": "16",
    "sched": "2027-01-02T01:50:00Z",
-   "est": "2027-01-02T01:43:00Z",
+   "est": "2027-01-02T01:45:00Z",
    "cancelled": false
   },
   {
@@ -667,27 +707,17 @@
  ],
  "trains": [
   {
-   "no": "281",
-   "name": "Empire Service",
-   "to": "Niagara Falls",
-   "sched": "2027-01-01T23:34:00Z",
-   "late": 0,
-   "live": true,
-   "state": "station",
-   "arr": "2027-01-01T23:19:00Z"
-  },
-  {
    "no": "283",
    "name": "Empire Service",
    "to": "Niagara Falls",
    "sched": "2027-01-02T02:21:00Z",
-   "late": 6,
+   "late": 3,
    "live": true,
    "state": "enroute",
-   "arr": "2027-01-02T02:25:00Z",
-   "miles": 159.27,
-   "mph": 75.8,
-   "posAt": "2027-01-01T23:44:11Z"
+   "arr": "2027-01-02T02:22:00Z",
+   "miles": 140.54,
+   "mph": 78.8,
+   "posAt": "2027-01-01T23:59:10Z"
   },
   {
    "no": "49",
@@ -1021,16 +1051,16 @@
    }
   ],
   "news": [
+   "News Wrap: Intelligence agencies stop short of calling Cuba threat imminent",
+   "'It's a bailout,' college basketball player criticizes Protect College Sports Act",
+   "Congress gets generational makeover as new members take office",
+   "Brooks and Capehart on U.S. strikes on Cuba and new attacks on Iran",
    "U.S., Israel launch heavy strikes on Iran as Trump says its Revolutionary Guard is a 'cancer' and 'must be eradicated'",
    "Britain enacts groundbreaking law to create a smoke-free generation",
    "Newsom opts California into federal school choice program dividing Democrats",
    "Trump signs a bill to tackle the repair backlog at national parks and forests",
    "Los Lobos co-founder Louie P\u00e9rez dies at 73 after a stroke",
-   "Where things stand as U.S.-Iran tensions rise again",
-   "Mike Waltz becomes White House press secretary as Trump weighs escalation in Cuba, Iran",
-   "Rose Bowl postponed until Saturday due to Southern California storms and flooding",
-   "Wisconsin governor shortens prison sentence of 'Making a Murderer' subject Brendan Dassey",
-   "Propane tank on truck's makeshift stove blamed for NYC explosion that injured 8"
+   "Where things stand as U.S.-Iran tensions rise again"
   ],
   "alerts": [],
   "newsSource": "PBS NewsHour"
