@@ -601,13 +601,13 @@
    "name": "Empire Service",
    "to": "Niagara Falls",
    "sched": "2027-01-02T02:21:00Z",
-   "late": 4,
+   "late": 0,
    "live": true,
    "state": "enroute",
-   "arr": "2027-01-02T02:25:00Z",
-   "miles": 11.39,
-   "mph": 78.5,
-   "posAt": "2027-01-02T02:11:11Z"
+   "arr": "2027-01-02T02:21:00Z",
+   "miles": 7.51,
+   "mph": 77.1,
+   "posAt": "2027-01-02T02:14:11Z"
   },
   {
    "no": "49",
