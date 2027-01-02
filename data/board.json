@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-02T11:31:53Z",
+ "updated": "2027-01-02T11:45:27Z",
  "source": "buffaloairport.com",
  "dep": [
   {
@@ -109,7 +109,7 @@
    "city": "Atlanta",
    "gate": "22",
    "sched": "2027-01-02T11:15:00Z",
-   "est": "2027-01-02T11:30:00Z",
+   "est": "2027-01-02T11:40:00Z",
    "cancelled": false
   },
   {
@@ -601,6 +601,16 @@
    "sched": "2027-01-02T23:10:00Z",
    "est": "2027-01-02T23:10:00Z",
    "cancelled": false
+  },
+  {
+   "type": "passenger",
+   "code": "AA",
+   "flight": "AA 6058",
+   "city": "Philadelphia",
+   "gate": "4",
+   "sched": "2027-01-02T23:44:00Z",
+   "est": "2027-01-02T23:44:00Z",
+   "cancelled": false
   }
  ],
  "arr": [
@@ -631,7 +641,7 @@
    "city": "Tampa",
    "gate": "18",
    "sched": "2027-01-02T14:15:00Z",
-   "est": "2027-01-02T14:11:00Z",
+   "est": "2027-01-02T14:09:00Z",
    "cancelled": false
   },
   {
@@ -1003,6 +1013,16 @@
    "sched": "2027-01-02T23:17:00Z",
    "est": "2027-01-02T23:17:00Z",
    "cancelled": false
+  },
+  {
+   "type": "passenger",
+   "code": "AA",
+   "flight": "AA 799",
+   "city": "Charlotte",
+   "gate": "5",
+   "sched": "2027-01-02T23:43:00Z",
+   "est": "2027-01-02T23:43:00Z",
+   "cancelled": false
   }
  ],
  "trains": [
@@ -1025,9 +1045,9 @@
    "live": true,
    "state": "enroute",
    "arr": "2027-01-02T13:53:00Z",
-   "miles": 149.73,
+   "miles": 134.59,
    "mph": 77.8,
-   "posAt": "2027-01-02T11:29:10Z"
+   "posAt": "2027-01-02T11:41:10Z"
   },
   {
    "no": "64",
