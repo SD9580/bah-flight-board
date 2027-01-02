@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-02T11:05:27Z",
+ "updated": "2027-01-02T11:18:42Z",
  "source": "buffaloairport.com",
  "dep": [
   {
@@ -49,7 +49,7 @@
    "city": "Detroit",
    "gate": "23",
    "sched": "2027-01-02T11:00:00Z",
-   "est": "2027-01-02T11:00:00Z",
+   "est": "2027-01-02T11:14:00Z",
    "cancelled": false
   },
   {
@@ -99,7 +99,7 @@
    "city": "Orlando",
    "gate": "16",
    "sched": "2027-01-02T11:10:00Z",
-   "est": "2027-01-02T11:10:00Z",
+   "est": "2027-01-02T11:08:00Z",
    "cancelled": false
   },
   {
@@ -109,7 +109,7 @@
    "city": "Atlanta",
    "gate": "22",
    "sched": "2027-01-02T11:15:00Z",
-   "est": "2027-01-02T11:15:00Z",
+   "est": "2027-01-02T11:30:00Z",
    "cancelled": false
   },
   {
@@ -289,7 +289,7 @@
    "city": "Chicago-O'Hare",
    "gate": "12",
    "sched": "2027-01-02T15:42:00Z",
-   "est": "2027-01-02T15:42:00Z",
+   "est": "2027-01-02T15:44:00Z",
    "cancelled": false
   },
   {
@@ -591,6 +591,16 @@
    "sched": "2027-01-02T22:59:00Z",
    "est": "2027-01-02T22:59:00Z",
    "cancelled": false
+  },
+  {
+   "type": "passenger",
+   "code": "WN",
+   "flight": "WN 2657",
+   "city": "Orlando",
+   "gate": "16",
+   "sched": "2027-01-02T23:10:00Z",
+   "est": "2027-01-02T23:10:00Z",
+   "cancelled": false
   }
  ],
  "arr": [
@@ -671,7 +681,7 @@
    "city": "Fort Lauderdale",
    "gate": "7",
    "sched": "2027-01-02T15:09:00Z",
-   "est": "2027-01-02T15:09:00Z",
+   "est": "2027-01-02T15:25:00Z",
    "cancelled": false
   },
   {
@@ -973,6 +983,26 @@
    "sched": "2027-01-02T22:54:00Z",
    "est": "2027-01-02T22:47:00Z",
    "cancelled": false
+  },
+  {
+   "type": "passenger",
+   "code": "WN",
+   "flight": "WN 1568",
+   "city": "Denver",
+   "gate": "15",
+   "sched": "2027-01-02T23:10:00Z",
+   "est": "2027-01-02T23:15:00Z",
+   "cancelled": false
+  },
+  {
+   "type": "passenger",
+   "code": "AA",
+   "flight": "AA 5853",
+   "city": "Philadelphia",
+   "gate": "4",
+   "sched": "2027-01-02T23:17:00Z",
+   "est": "2027-01-02T23:17:00Z",
+   "cancelled": false
   }
  ],
  "trains": [
@@ -981,8 +1011,10 @@
    "name": "Empire Service",
    "to": "New York",
    "sched": "2027-01-02T12:39:00Z",
-   "late": 0,
-   "live": false
+   "late": 2,
+   "live": true,
+   "state": "enroute",
+   "arr": "2027-01-02T12:39:00Z"
   },
   {
    "no": "48",
@@ -993,9 +1025,9 @@
    "live": true,
    "state": "enroute",
    "arr": "2027-01-02T13:53:00Z",
-   "miles": 173.7,
-   "mph": 0.0,
-   "posAt": "2027-01-02T11:02:10Z"
+   "miles": 164.64,
+   "mph": 79.2,
+   "posAt": "2027-01-02T11:17:10Z"
   },
   {
    "no": "64",
@@ -1332,6 +1364,8 @@
  "weather": {
   "temp": 32,
   "desc": "Cloudy",
-  "at": "2027-01-02T10:20:00Z"
+  "at": "2027-01-02T10:55:00Z",
+  "wind": "NE 11 mph",
+  "feels": 23
  }
 }
