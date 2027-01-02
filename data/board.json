@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-02T17:43:01Z",
+ "updated": "2027-01-02T17:56:15Z",
  "source": "buffaloairport.com",
  "dep": [
   {
@@ -179,7 +179,7 @@
    "city": "Nashville",
    "gate": "18",
    "sched": "2027-01-02T18:40:00Z",
-   "est": "2027-01-02T18:51:00Z",
+   "est": "2027-01-02T18:46:00Z",
    "cancelled": false
   },
   {
@@ -249,7 +249,7 @@
    "city": "Baltimore",
    "gate": "16",
    "sched": "2027-01-02T20:30:00Z",
-   "est": "2027-01-02T21:00:00Z",
+   "est": "2027-01-02T21:01:00Z",
    "cancelled": false
   },
   {
@@ -269,7 +269,7 @@
    "city": "Dallas",
    "gate": "16",
    "sched": "2027-01-02T21:30:00Z",
-   "est": "2027-01-02T21:56:00Z",
+   "est": "2027-01-02T22:04:00Z",
    "cancelled": false
   },
   {
@@ -299,7 +299,7 @@
    "city": "Baltimore",
    "gate": "15",
    "sched": "2027-01-02T22:40:00Z",
-   "est": "2027-01-02T22:48:00Z",
+   "est": "2027-01-02T22:49:00Z",
    "cancelled": false
   },
   {
@@ -456,26 +456,6 @@
   },
   {
    "type": "passenger",
-   "code": "WN",
-   "flight": "WN 1481",
-   "city": "Orlando",
-   "gate": "16",
-   "sched": "2027-01-02T15:45:00Z",
-   "est": "2027-01-02T15:41:00Z",
-   "cancelled": false
-  },
-  {
-   "type": "passenger",
-   "code": "AA",
-   "flight": "AA 5868",
-   "city": "Philadelphia",
-   "gate": "4",
-   "sched": "2027-01-02T15:56:00Z",
-   "est": "2027-01-02T15:35:00Z",
-   "cancelled": false
-  },
-  {
-   "type": "passenger",
    "code": "DL",
    "flight": "DL 1384",
    "city": "Atlanta",
@@ -571,7 +551,7 @@
    "city": "Fort Myers",
    "gate": "18",
    "sched": "2027-01-02T18:00:00Z",
-   "est": "2027-01-02T18:11:00Z",
+   "est": "2027-01-02T18:06:00Z",
    "cancelled": false
   },
   {
@@ -611,7 +591,7 @@
    "city": "New York-LGA",
    "gate": "5",
    "sched": "2027-01-02T18:51:00Z",
-   "est": "2027-01-02T19:00:00Z",
+   "est": "2027-01-02T18:59:00Z",
    "cancelled": false
   },
   {
@@ -631,7 +611,7 @@
    "city": "DC-Dulles",
    "gate": "10",
    "sched": "2027-01-02T19:15:00Z",
-   "est": "2027-01-02T19:15:00Z",
+   "est": "2027-01-02T19:00:00Z",
    "cancelled": false
   },
   {
@@ -651,7 +631,7 @@
    "city": "Baltimore",
    "gate": "16",
    "sched": "2027-01-02T19:55:00Z",
-   "est": "2027-01-02T20:25:00Z",
+   "est": "2027-01-02T20:26:00Z",
    "cancelled": false
   },
   {
@@ -671,7 +651,7 @@
    "city": "Phoenix",
    "gate": "16",
    "sched": "2027-01-02T20:50:00Z",
-   "est": "2027-01-02T21:16:00Z",
+   "est": "2027-01-02T21:24:00Z",
    "cancelled": false
   },
   {
@@ -701,7 +681,7 @@
    "city": "Fort Lauderdale",
    "gate": "15",
    "sched": "2027-01-02T22:05:00Z",
-   "est": "2027-01-02T22:13:00Z",
+   "est": "2027-01-02T22:14:00Z",
    "cancelled": false
   },
   {
@@ -1061,7 +1041,17 @@
    "city": "Las Vegas",
    "gate": "",
    "sched": "2027-01-03T05:25:00Z",
-   "est": "2027-01-03T05:41:00Z",
+   "est": "2027-01-03T05:45:00Z",
+   "cancelled": false
+  },
+  {
+   "type": "passenger",
+   "code": "WN",
+   "flight": "WN 4611",
+   "city": "Orlando",
+   "gate": "",
+   "sched": "2027-01-03T05:55:00Z",
+   "est": "2027-01-03T06:06:00Z",
    "cancelled": false
   }
  ],
