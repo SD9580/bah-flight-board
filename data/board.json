@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-02T10:12:31Z",
+ "updated": "2027-01-02T10:25:42Z",
  "source": "buffaloairport.com",
  "dep": [
   {
@@ -427,7 +427,7 @@
    "code": "DL",
    "flight": "DL 8786",
    "city": "Miami",
-   "gate": "",
+   "gate": "25",
    "sched": "2027-01-02T18:30:00Z",
    "est": "2027-01-02T18:30:00Z",
    "cancelled": false
@@ -749,7 +749,7 @@
    "code": "DL",
    "flight": "DL 8800",
    "city": "Atlanta",
-   "gate": "21",
+   "gate": "25",
    "sched": "2027-01-02T17:34:00Z",
    "est": "2027-01-02T17:29:00Z",
    "cancelled": false
@@ -903,6 +903,16 @@
    "sched": "2027-01-02T22:12:00Z",
    "est": "2027-01-02T21:57:00Z",
    "cancelled": false
+  },
+  {
+   "type": "passenger",
+   "code": "DL",
+   "flight": "DL 5113",
+   "city": "New York-LGA",
+   "gate": "25",
+   "sched": "2027-01-02T22:19:00Z",
+   "est": "2027-01-02T22:05:00Z",
+   "cancelled": false
   }
  ],
  "trains": [
@@ -923,9 +933,9 @@
    "live": true,
    "state": "enroute",
    "arr": "2027-01-02T13:53:00Z",
-   "miles": 202.73,
-   "mph": 3.9,
-   "posAt": "2027-01-02T10:07:40Z"
+   "miles": 196.14,
+   "mph": 45.6,
+   "posAt": "2027-01-02T10:23:09Z"
   },
   {
    "no": "64",
@@ -1260,10 +1270,10 @@
  },
  "sabresScores": [],
  "weather": {
-  "temp": 34,
+  "temp": 33,
   "desc": "Cloudy",
-  "at": "2027-01-02T09:20:00Z",
-  "wind": "N 13 mph",
-  "feels": 25
+  "at": "2027-01-02T09:37:00Z",
+  "wind": "NE 13 mph",
+  "feels": 24
  }
 }
