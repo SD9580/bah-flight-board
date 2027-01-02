@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-02T17:03:17Z",
+ "updated": "2027-01-02T17:16:33Z",
  "source": "buffaloairport.com",
  "dep": [
   {
@@ -39,7 +39,7 @@
    "city": "Boston",
    "gate": "7",
    "sched": "2027-01-02T15:50:00Z",
-   "est": "2027-01-02T17:51:00Z",
+   "est": "2027-01-02T17:55:00Z",
    "cancelled": false
   },
   {
@@ -89,7 +89,7 @@
    "city": "Boston",
    "gate": "5",
    "sched": "2027-01-02T17:03:00Z",
-   "est": "2027-01-02T17:17:00Z",
+   "est": "2027-01-02T17:22:00Z",
    "cancelled": false
   },
   {
@@ -99,7 +99,7 @@
    "city": "New York-JFK",
    "gate": "8",
    "sched": "2027-01-02T17:05:00Z",
-   "est": "2027-01-02T17:05:00Z",
+   "est": "2027-01-02T17:09:00Z",
    "cancelled": false
   },
   {
@@ -129,7 +129,7 @@
    "city": "DC-Reagan",
    "gate": "4",
    "sched": "2027-01-02T17:19:00Z",
-   "est": "2027-01-02T17:19:00Z",
+   "est": "2027-01-02T17:12:00Z",
    "cancelled": false
   },
   {
@@ -139,7 +139,7 @@
    "city": "Atlanta",
    "gate": "22",
    "sched": "2027-01-02T17:20:00Z",
-   "est": "2027-01-02T17:20:00Z",
+   "est": "2027-01-02T17:12:00Z",
    "cancelled": false
   },
   {
@@ -229,7 +229,7 @@
    "city": "Orlando",
    "gate": "18",
    "sched": "2027-01-02T19:45:00Z",
-   "est": "2027-01-02T20:00:00Z",
+   "est": "2027-01-02T20:04:00Z",
    "cancelled": false
   },
   {
@@ -269,7 +269,7 @@
    "city": "Baltimore",
    "gate": "16",
    "sched": "2027-01-02T20:30:00Z",
-   "est": "2027-01-02T21:08:00Z",
+   "est": "2027-01-02T21:01:00Z",
    "cancelled": false
   },
   {
@@ -289,7 +289,7 @@
    "city": "Dallas",
    "gate": "16",
    "sched": "2027-01-02T21:30:00Z",
-   "est": "2027-01-02T21:30:00Z",
+   "est": "2027-01-02T21:38:00Z",
    "cancelled": false
   },
   {
@@ -481,17 +481,7 @@
    "city": "New York-JFK",
    "gate": "7",
    "sched": "2027-01-02T14:59:00Z",
-   "est": "2027-01-02T17:06:00Z",
-   "cancelled": false
-  },
-  {
-   "type": "passenger",
-   "code": "AA",
-   "flight": "AA 4969",
-   "city": "Chicago-O'Hare",
-   "gate": "6",
-   "sched": "2027-01-02T15:05:00Z",
-   "est": "2027-01-02T14:38:00Z",
+   "est": "2027-01-02T17:05:00Z",
    "cancelled": false
   },
   {
@@ -681,7 +671,7 @@
    "city": "Tampa",
    "gate": "18",
    "sched": "2027-01-02T19:05:00Z",
-   "est": "2027-01-02T19:20:00Z",
+   "est": "2027-01-02T19:24:00Z",
    "cancelled": false
   },
   {
@@ -701,7 +691,7 @@
    "city": "New York-JFK",
    "gate": "23",
    "sched": "2027-01-02T19:18:00Z",
-   "est": "2027-01-02T19:14:00Z",
+   "est": "2027-01-02T18:54:00Z",
    "cancelled": false
   },
   {
@@ -711,7 +701,7 @@
    "city": "Baltimore",
    "gate": "16",
    "sched": "2027-01-02T19:55:00Z",
-   "est": "2027-01-02T20:33:00Z",
+   "est": "2027-01-02T20:26:00Z",
    "cancelled": false
   },
   {
@@ -731,7 +721,7 @@
    "city": "Phoenix",
    "gate": "16",
    "sched": "2027-01-02T20:50:00Z",
-   "est": "2027-01-02T20:48:00Z",
+   "est": "2027-01-02T20:58:00Z",
    "cancelled": false
   },
   {
@@ -1093,6 +1083,26 @@
    "sched": "2027-01-03T05:01:00Z",
    "est": "2027-01-03T04:55:00Z",
    "cancelled": false
+  },
+  {
+   "type": "passenger",
+   "code": "AA",
+   "flight": "AA 2429",
+   "city": "Charlotte",
+   "gate": "5",
+   "sched": "2027-01-03T05:14:00Z",
+   "est": "2027-01-03T05:14:00Z",
+   "cancelled": false
+  },
+  {
+   "type": "passenger",
+   "code": "WN",
+   "flight": "WN 4310",
+   "city": "Baltimore",
+   "gate": "",
+   "sched": "2027-01-03T05:15:00Z",
+   "est": "2027-01-03T05:20:00Z",
+   "cancelled": false
   }
  ],
  "trains": [
@@ -1450,6 +1460,7 @@
    }
   ],
   "news": [
+   "More storms threaten flood-stricken California as holiday travelers head home",
    "U.S. and Israel target Iran's leaders as Tehran's retaliation kills at least 16 across the Gulf",
    "Trump cites threat of chemical weapons and aerosolized fentanyl in justifying new Iran strikes",
    "New U.S. and Israeli strikes on Iran put regional allies on edge",
@@ -1458,8 +1469,7 @@
    "'It's a bailout,' college basketball player criticizes Protect College Sports Act",
    "Congress gets generational makeover as new members take office",
    "Brooks and Capehart on U.S. strikes on Cuba and new attacks on Iran",
-   "Federal panel rushes to approve projects in Trump's Washington makeover",
-   "Balcony solar panels offer a new way to cut utility bills"
+   "Federal panel rushes to approve projects in Trump's Washington makeover"
   ],
   "alerts": [],
   "newsSource": "PBS NewsHour"
@@ -1477,9 +1487,9 @@
  ],
  "weather": {
   "temp": 34,
-  "desc": "Partly Cloudy",
-  "at": "2027-01-02T16:35:00Z",
-  "wind": "NE 8 mph",
+  "desc": "Mostly Cloudy",
+  "at": "2027-01-02T16:55:00Z",
+  "wind": "N 8 mph",
   "feels": 27
  }
 }
