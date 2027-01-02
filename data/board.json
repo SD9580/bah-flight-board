@@ -819,6 +819,14 @@
    "sched": "2027-01-03T02:21:00Z",
    "late": 0,
    "live": false
+  },
+  {
+   "no": "49",
+   "name": "Lake Shore Limited",
+   "to": "Chicago",
+   "sched": "2027-01-03T05:39:00Z",
+   "late": 0,
+   "live": false
   }
  ],
  "trainSource": "Intercity Rail Map",
