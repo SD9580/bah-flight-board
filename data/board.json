@@ -1,17 +1,7 @@
 {
- "updated": "2027-01-02T01:46:57Z",
+ "updated": "2027-01-02T02:00:26Z",
  "source": "buffaloairport.com",
  "dep": [
-  {
-   "type": "passenger",
-   "code": "WN",
-   "flight": "WN 383",
-   "city": "Chicago-Midway",
-   "gate": "15",
-   "sched": "2027-01-01T23:55:00Z",
-   "est": "2027-01-01T23:53:00Z",
-   "cancelled": false
-  },
   {
    "type": "passenger",
    "code": "AA",
@@ -49,7 +39,7 @@
    "city": "DC-Dulles",
    "gate": "10",
    "sched": "2027-01-02T00:52:00Z",
-   "est": "2027-01-02T02:15:00Z",
+   "est": "2027-01-02T01:52:00Z",
    "cancelled": false
   },
   {
@@ -321,6 +311,16 @@
    "sched": "2027-01-02T13:35:00Z",
    "est": "2027-01-02T13:35:00Z",
    "cancelled": false
+  },
+  {
+   "type": "passenger",
+   "code": "B6",
+   "flight": "B6 216",
+   "city": "Boston",
+   "gate": "7",
+   "sched": "2027-01-02T14:00:00Z",
+   "est": "2027-01-02T14:00:00Z",
+   "cancelled": false
   }
  ],
  "arr": [
@@ -331,17 +331,7 @@
    "city": "Charlotte",
    "gate": "5",
    "sched": "2027-01-01T23:50:00Z",
-   "est": "2027-01-02T03:38:00Z",
-   "cancelled": false
-  },
-  {
-   "type": "passenger",
-   "code": "B6",
-   "flight": "B6 1202",
-   "city": "New York-JFK",
-   "gate": "8",
-   "sched": "2027-01-01T23:58:00Z",
-   "est": "2027-01-01T23:38:00Z",
+   "est": "2027-01-02T03:53:00Z",
    "cancelled": false
   },
   {
@@ -471,7 +461,7 @@
    "city": "Boston",
    "gate": "1",
    "sched": "2027-01-02T02:58:00Z",
-   "est": "2027-01-02T02:34:00Z",
+   "est": "2027-01-02T02:38:00Z",
    "cancelled": false
   },
   {
@@ -481,7 +471,7 @@
    "city": "Baltimore",
    "gate": "21",
    "sched": "2027-01-02T03:00:00Z",
-   "est": "2027-01-02T02:44:00Z",
+   "est": "2027-01-02T02:43:00Z",
    "cancelled": false
   },
   {
@@ -491,7 +481,7 @@
    "city": "New York-LGA",
    "gate": "2",
    "sched": "2027-01-02T03:07:00Z",
-   "est": "2027-01-02T02:23:00Z",
+   "est": "2027-01-02T02:40:00Z",
    "cancelled": false
   },
   {
@@ -501,7 +491,7 @@
    "city": "Orlando",
    "gate": "19",
    "sched": "2027-01-02T03:25:00Z",
-   "est": "2027-01-02T05:27:00Z",
+   "est": "2027-01-02T05:26:00Z",
    "cancelled": false
   },
   {
@@ -531,7 +521,7 @@
    "city": "Detroit",
    "gate": "23",
    "sched": "2027-01-02T03:48:00Z",
-   "est": "2027-01-02T03:39:00Z",
+   "est": "2027-01-02T03:34:00Z",
    "cancelled": false
   },
   {
@@ -561,7 +551,7 @@
    "city": "Charlotte",
    "gate": "5",
    "sched": "2027-01-02T04:06:00Z",
-   "est": "2027-01-02T05:19:00Z",
+   "est": "2027-01-02T05:38:00Z",
    "cancelled": false
   },
   {
@@ -1007,10 +997,10 @@
  },
  "sabresScores": [],
  "weather": {
-  "temp": 33,
+  "temp": 34,
   "desc": "Light Snow and Fog/Mist",
-  "at": "2027-01-02T01:10:00Z",
+  "at": "2027-01-02T01:35:00Z",
   "wind": "E 8 mph",
-  "feels": 26
+  "feels": 27
  }
 }
