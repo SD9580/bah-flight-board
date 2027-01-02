@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-02T11:45:27Z",
+ "updated": "2027-01-02T11:58:41Z",
  "source": "buffaloairport.com",
  "dep": [
   {
@@ -109,7 +109,7 @@
    "city": "Atlanta",
    "gate": "22",
    "sched": "2027-01-02T11:15:00Z",
-   "est": "2027-01-02T11:40:00Z",
+   "est": "2027-01-02T12:00:00Z",
    "cancelled": false
   },
   {
@@ -139,7 +139,7 @@
    "city": "Boston",
    "gate": "1",
    "sched": "2027-01-02T12:00:00Z",
-   "est": "2027-01-02T12:00:00Z",
+   "est": "2027-01-02T11:56:00Z",
    "cancelled": false
   },
   {
@@ -189,7 +189,7 @@
    "city": "Tampa",
    "gate": "21",
    "sched": "2027-01-02T12:00:00Z",
-   "est": "2027-01-02T12:00:00Z",
+   "est": "2027-01-02T11:52:00Z",
    "cancelled": false
   },
   {
@@ -611,6 +611,16 @@
    "sched": "2027-01-02T23:44:00Z",
    "est": "2027-01-02T23:44:00Z",
    "cancelled": false
+  },
+  {
+   "type": "passenger",
+   "code": "WN",
+   "flight": "WN 1568",
+   "city": "Tampa",
+   "gate": "15",
+   "sched": "2027-01-02T23:50:00Z",
+   "est": "2027-01-02T23:55:00Z",
+   "cancelled": false
   }
  ],
  "arr": [
@@ -631,7 +641,7 @@
    "city": "Baltimore",
    "gate": "16",
    "sched": "2027-01-02T12:55:00Z",
-   "est": "2027-01-02T12:36:00Z",
+   "est": "2027-01-02T12:43:00Z",
    "cancelled": false
   },
   {
@@ -641,7 +651,7 @@
    "city": "Tampa",
    "gate": "18",
    "sched": "2027-01-02T14:15:00Z",
-   "est": "2027-01-02T14:09:00Z",
+   "est": "2027-01-02T14:10:00Z",
    "cancelled": false
   },
   {
@@ -661,7 +671,7 @@
    "city": "Chicago-O'Hare",
    "gate": "12",
    "sched": "2027-01-02T14:48:00Z",
-   "est": "2027-01-02T14:48:00Z",
+   "est": "2027-01-02T15:23:00Z",
    "cancelled": false
   },
   {
@@ -711,7 +721,7 @@
    "city": "Orlando",
    "gate": "16",
    "sched": "2027-01-02T15:45:00Z",
-   "est": "2027-01-02T15:45:00Z",
+   "est": "2027-01-02T15:41:00Z",
    "cancelled": false
   },
   {
@@ -1023,6 +1033,16 @@
    "sched": "2027-01-02T23:43:00Z",
    "est": "2027-01-02T23:43:00Z",
    "cancelled": false
+  },
+  {
+   "type": "passenger",
+   "code": "B6",
+   "flight": "B6 1202",
+   "city": "New York-JFK",
+   "gate": "8",
+   "sched": "2027-01-02T23:58:00Z",
+   "est": "2027-01-02T23:58:00Z",
+   "cancelled": false
   }
  ],
  "trains": [
@@ -1035,9 +1055,9 @@
    "live": true,
    "state": "enroute",
    "arr": "2027-01-02T12:39:00Z",
-   "miles": 20.67,
-   "mph": 30.3,
-   "posAt": "2027-01-02T11:53:10Z"
+   "miles": 19.8,
+   "mph": 38.0,
+   "posAt": "2027-01-02T11:56:10Z"
   },
   {
    "no": "48",
@@ -1048,9 +1068,9 @@
    "live": true,
    "state": "enroute",
    "arr": "2027-01-02T13:53:00Z",
-   "miles": 122.08,
-   "mph": 78.2,
-   "posAt": "2027-01-02T11:53:09Z"
+   "miles": 118.22,
+   "mph": 78.5,
+   "posAt": "2027-01-02T11:56:10Z"
   },
   {
    "no": "64",
@@ -1388,9 +1408,9 @@
  "sabresScores": [],
  "weather": {
   "temp": 30,
-  "desc": "Cloudy",
-  "at": "2027-01-02T11:05:00Z",
-  "wind": "NE 15 mph",
-  "feels": 19
+  "desc": "Partly Cloudy",
+  "at": "2027-01-02T11:31:00Z",
+  "wind": "NE 10 mph",
+  "feels": 21
  }
 }
