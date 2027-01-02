@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-02T14:37:28Z",
+ "updated": "2027-01-02T14:50:42Z",
  "source": "buffaloairport.com",
  "dep": [
   {
@@ -99,7 +99,7 @@
    "city": "Boston",
    "gate": "8",
    "sched": "2027-01-02T15:50:00Z",
-   "est": "2027-01-02T15:50:00Z",
+   "est": "2027-01-02T17:35:00Z",
    "cancelled": false
   },
   {
@@ -227,7 +227,7 @@
    "code": "DL",
    "flight": "DL 8786",
    "city": "Miami",
-   "gate": "25",
+   "gate": "22",
    "sched": "2027-01-02T18:30:00Z",
    "est": "2027-01-02T18:30:00Z",
    "cancelled": false
@@ -279,7 +279,7 @@
    "city": "Orlando",
    "gate": "18",
    "sched": "2027-01-02T19:45:00Z",
-   "est": "2027-01-02T19:54:00Z",
+   "est": "2027-01-02T19:53:00Z",
    "cancelled": false
   },
   {
@@ -369,7 +369,7 @@
    "city": "Baltimore",
    "gate": "15",
    "sched": "2027-01-02T22:40:00Z",
-   "est": "2027-01-02T22:41:00Z",
+   "est": "2027-01-02T22:42:00Z",
    "cancelled": false
   },
   {
@@ -501,19 +501,19 @@
    "sched": "2027-01-03T01:26:00Z",
    "est": "2027-01-03T01:26:00Z",
    "cancelled": false
+  },
+  {
+   "type": "passenger",
+   "code": "F9",
+   "flight": "F9 1351",
+   "city": "Orlando",
+   "gate": "3",
+   "sched": "2027-01-03T02:38:00Z",
+   "est": "2027-01-03T02:38:00Z",
+   "cancelled": false
   }
  ],
  "arr": [
-  {
-   "type": "passenger",
-   "code": "B6",
-   "flight": "B6 492",
-   "city": "Los Angeles",
-   "gate": "7",
-   "sched": "2027-01-02T12:25:00Z",
-   "est": "2027-01-02T12:48:00Z",
-   "cancelled": false
-  },
   {
    "type": "passenger",
    "code": "WN",
@@ -541,7 +541,7 @@
    "city": "Atlanta",
    "gate": "",
    "sched": "2027-01-02T14:29:00Z",
-   "est": "2027-01-02T14:58:00Z",
+   "est": "2027-01-02T15:01:00Z",
    "cancelled": false
   },
   {
@@ -561,7 +561,7 @@
    "city": "Chicago-O'Hare",
    "gate": "12",
    "sched": "2027-01-02T14:48:00Z",
-   "est": "2027-01-02T15:39:00Z",
+   "est": "2027-01-02T15:35:00Z",
    "cancelled": false
   },
   {
@@ -571,7 +571,7 @@
    "city": "New York-JFK",
    "gate": "8",
    "sched": "2027-01-02T14:59:00Z",
-   "est": "2027-01-02T16:20:00Z",
+   "est": "2027-01-02T16:50:00Z",
    "cancelled": false
   },
   {
@@ -581,7 +581,7 @@
    "city": "Chicago-O'Hare",
    "gate": "6",
    "sched": "2027-01-02T15:05:00Z",
-   "est": "2027-01-02T14:36:00Z",
+   "est": "2027-01-02T14:38:00Z",
    "cancelled": false
   },
   {
@@ -641,7 +641,7 @@
    "city": "Boston",
    "gate": "7",
    "sched": "2027-01-02T16:15:00Z",
-   "est": "2027-01-02T15:51:00Z",
+   "est": "2027-01-02T15:49:00Z",
    "cancelled": false
   },
   {
@@ -709,9 +709,9 @@
    "code": "DL",
    "flight": "DL 8800",
    "city": "Atlanta",
-   "gate": "25",
+   "gate": "22",
    "sched": "2027-01-02T17:34:00Z",
-   "est": "2027-01-02T17:34:00Z",
+   "est": "2027-01-02T17:29:00Z",
    "cancelled": false
   },
   {
@@ -771,7 +771,7 @@
    "city": "Tampa",
    "gate": "18",
    "sched": "2027-01-02T19:05:00Z",
-   "est": "2027-01-02T19:14:00Z",
+   "est": "2027-01-02T19:13:00Z",
    "cancelled": false
   },
   {
@@ -851,7 +851,7 @@
    "city": "Fort Lauderdale",
    "gate": "15",
    "sched": "2027-01-02T22:05:00Z",
-   "est": "2027-01-02T22:06:00Z",
+   "est": "2027-01-02T22:07:00Z",
    "cancelled": false
   },
   {
@@ -1013,6 +1013,26 @@
    "sched": "2027-01-03T01:47:00Z",
    "est": "2027-01-03T01:47:00Z",
    "cancelled": false
+  },
+  {
+   "type": "passenger",
+   "code": "WN",
+   "flight": "WN 2805",
+   "city": "Chicago-Midway",
+   "gate": "",
+   "sched": "2027-01-03T02:45:00Z",
+   "est": "2027-01-03T02:50:00Z",
+   "cancelled": false
+  },
+  {
+   "type": "passenger",
+   "code": "B6",
+   "flight": "B6 634",
+   "city": "San Juan",
+   "gate": "9",
+   "sched": "2027-01-03T02:47:00Z",
+   "est": "2027-01-03T02:47:00Z",
+   "cancelled": false
   }
  ],
  "trains": [
@@ -1025,9 +1045,9 @@
    "live": true,
    "state": "enroute",
    "arr": "2027-01-02T17:36:00Z",
-   "miles": 53.67,
-   "mph": 33.4,
-   "posAt": "2027-01-02T14:34:10Z"
+   "miles": 46.37,
+   "mph": 0.0,
+   "posAt": "2027-01-02T14:45:40Z"
   },
   {
    "no": "63",
@@ -1038,9 +1058,9 @@
    "live": true,
    "state": "enroute",
    "arr": "2027-01-02T20:19:00Z",
-   "miles": 253.8,
-   "mph": 107.6,
-   "posAt": "2027-01-02T14:35:10Z"
+   "miles": 253.45,
+   "mph": 0.0,
+   "posAt": "2027-01-02T14:47:11Z"
   },
   {
    "no": "281",
