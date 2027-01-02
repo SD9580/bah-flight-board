@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-02T15:17:10Z",
+ "updated": "2027-01-02T15:30:23Z",
  "source": "buffaloairport.com",
  "dep": [
   {
@@ -49,7 +49,7 @@
    "city": "DC-Dulles",
    "gate": "10",
    "sched": "2027-01-02T15:20:00Z",
-   "est": "2027-01-02T15:20:00Z",
+   "est": "2027-01-02T15:19:00Z",
    "cancelled": false
   },
   {
@@ -89,7 +89,7 @@
    "city": "Fort Lauderdale",
    "gate": "7",
    "sched": "2027-01-02T16:00:00Z",
-   "est": "2027-01-02T16:02:00Z",
+   "est": "2027-01-02T16:13:00Z",
    "cancelled": false
   },
   {
@@ -119,7 +119,7 @@
    "city": "Fort Myers",
    "gate": "16",
    "sched": "2027-01-02T16:25:00Z",
-   "est": "2027-01-02T16:27:00Z",
+   "est": "2027-01-02T16:25:00Z",
    "cancelled": false
   },
   {
@@ -127,7 +127,7 @@
    "code": "AA",
    "flight": "AA 4367",
    "city": "Boston",
-   "gate": "6",
+   "gate": "5",
    "sched": "2027-01-02T17:03:00Z",
    "est": "2027-01-02T17:03:00Z",
    "cancelled": false
@@ -229,7 +229,7 @@
    "city": "Nashville",
    "gate": "18",
    "sched": "2027-01-02T18:40:00Z",
-   "est": "2027-01-02T18:40:00Z",
+   "est": "2027-01-02T18:45:00Z",
    "cancelled": false
   },
   {
@@ -299,7 +299,7 @@
    "city": "Baltimore",
    "gate": "16",
    "sched": "2027-01-02T20:30:00Z",
-   "est": "2027-01-02T21:23:00Z",
+   "est": "2027-01-02T21:02:00Z",
    "cancelled": false
   },
   {
@@ -349,7 +349,7 @@
    "city": "Baltimore",
    "gate": "15",
    "sched": "2027-01-02T22:40:00Z",
-   "est": "2027-01-02T22:42:00Z",
+   "est": "2027-01-02T22:40:00Z",
    "cancelled": false
   },
   {
@@ -399,7 +399,7 @@
    "city": "Tampa",
    "gate": "15",
    "sched": "2027-01-02T23:50:00Z",
-   "est": "2027-01-02T23:55:00Z",
+   "est": "2027-01-02T23:50:00Z",
    "cancelled": false
   },
   {
@@ -561,7 +561,7 @@
    "city": "Fort Lauderdale",
    "gate": "7",
    "sched": "2027-01-02T15:09:00Z",
-   "est": "2027-01-02T15:17:00Z",
+   "est": "2027-01-02T15:28:00Z",
    "cancelled": false
   },
   {
@@ -581,7 +581,7 @@
    "city": "Orlando",
    "gate": "16",
    "sched": "2027-01-02T15:45:00Z",
-   "est": "2027-01-02T15:47:00Z",
+   "est": "2027-01-02T15:41:00Z",
    "cancelled": false
   },
   {
@@ -621,7 +621,7 @@
    "city": "Detroit",
    "gate": "20",
    "sched": "2027-01-02T16:27:00Z",
-   "est": "2027-01-02T16:04:00Z",
+   "est": "2027-01-02T15:56:00Z",
    "cancelled": false
   },
   {
@@ -629,7 +629,7 @@
    "code": "AA",
    "flight": "AA 4367",
    "city": "Boston",
-   "gate": "6",
+   "gate": "5",
    "sched": "2027-01-02T16:33:00Z",
    "est": "2027-01-02T16:07:00Z",
    "cancelled": false
@@ -671,7 +671,7 @@
    "city": "Nashville",
    "gate": "16",
    "sched": "2027-01-02T17:10:00Z",
-   "est": "2027-01-02T17:01:00Z",
+   "est": "2027-01-02T16:58:00Z",
    "cancelled": false
   },
   {
@@ -681,7 +681,7 @@
    "city": "Atlanta",
    "gate": "22",
    "sched": "2027-01-02T17:34:00Z",
-   "est": "2027-01-02T17:34:00Z",
+   "est": "2027-01-02T17:31:00Z",
    "cancelled": false
   },
   {
@@ -691,7 +691,7 @@
    "city": "Fort Myers",
    "gate": "18",
    "sched": "2027-01-02T18:00:00Z",
-   "est": "2027-01-02T17:55:00Z",
+   "est": "2027-01-02T18:05:00Z",
    "cancelled": false
   },
   {
@@ -711,7 +711,7 @@
    "city": "Orlando",
    "gate": "7",
    "sched": "2027-01-02T18:04:00Z",
-   "est": "2027-01-02T18:09:00Z",
+   "est": "2027-01-02T18:08:00Z",
    "cancelled": false
   },
   {
@@ -771,7 +771,7 @@
    "city": "Baltimore",
    "gate": "16",
    "sched": "2027-01-02T19:55:00Z",
-   "est": "2027-01-02T20:48:00Z",
+   "est": "2027-01-02T20:27:00Z",
    "cancelled": false
   },
   {
@@ -821,7 +821,7 @@
    "city": "Fort Lauderdale",
    "gate": "15",
    "sched": "2027-01-02T22:05:00Z",
-   "est": "2027-01-02T22:07:00Z",
+   "est": "2027-01-02T22:05:00Z",
    "cancelled": false
   },
   {
@@ -871,7 +871,7 @@
    "city": "Denver",
    "gate": "15",
    "sched": "2027-01-02T23:10:00Z",
-   "est": "2027-01-02T23:15:00Z",
+   "est": "2027-01-02T23:10:00Z",
    "cancelled": false
   },
   {
@@ -1013,6 +1013,16 @@
    "sched": "2027-01-03T03:13:00Z",
    "est": "2027-01-03T03:13:00Z",
    "cancelled": false
+  },
+  {
+   "type": "passenger",
+   "code": "AA",
+   "flight": "AA 4772",
+   "city": "New York-LGA",
+   "gate": "2",
+   "sched": "2027-01-03T03:18:00Z",
+   "est": "2027-01-03T03:18:00Z",
+   "cancelled": false
   }
  ],
  "trains": [
@@ -1025,9 +1035,9 @@
    "live": true,
    "state": "enroute",
    "arr": "2027-01-02T17:36:00Z",
-   "miles": 31.35,
-   "mph": 17.0,
-   "posAt": "2027-01-02T15:10:40Z"
+   "miles": 24.47,
+   "mph": 35.3,
+   "posAt": "2027-01-02T15:25:41Z"
   },
   {
    "no": "63",
@@ -1038,9 +1048,9 @@
    "live": true,
    "state": "enroute",
    "arr": "2027-01-02T20:19:00Z",
-   "miles": 253.46,
-   "mph": 15.6,
-   "posAt": "2027-01-02T15:11:42Z"
+   "miles": 244.31,
+   "mph": 103.2,
+   "posAt": "2027-01-02T15:26:11Z"
   },
   {
    "no": "281",
@@ -1050,7 +1060,10 @@
    "late": 2,
    "live": true,
    "state": "enroute",
-   "arr": "2027-01-02T23:34:00Z"
+   "arr": "2027-01-02T23:34:00Z",
+   "miles": 285.69,
+   "mph": 0.7,
+   "posAt": "2027-01-02T15:23:11Z"
   },
   {
    "no": "283",
