@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-02T14:50:42Z",
+ "updated": "2027-01-02T15:03:56Z",
  "source": "buffaloairport.com",
  "dep": [
   {
@@ -10,16 +10,6 @@
    "gate": "5",
    "sched": "2027-01-02T12:31:00Z",
    "est": "2027-01-02T13:35:00Z",
-   "cancelled": false
-  },
-  {
-   "type": "passenger",
-   "code": "WN",
-   "flight": "WN 1626",
-   "city": "Chicago-Midway",
-   "gate": "18",
-   "sched": "2027-01-02T13:00:00Z",
-   "est": "2027-01-02T12:58:00Z",
    "cancelled": false
   },
   {
@@ -59,7 +49,7 @@
    "city": "Fort Lauderdale",
    "gate": "18",
    "sched": "2027-01-02T14:55:00Z",
-   "est": "2027-01-02T14:55:00Z",
+   "est": "2027-01-02T14:53:00Z",
    "cancelled": false
   },
   {
@@ -97,7 +87,7 @@
    "code": "B6",
    "flight": "B6 716",
    "city": "Boston",
-   "gate": "8",
+   "gate": "7",
    "sched": "2027-01-02T15:50:00Z",
    "est": "2027-01-02T17:35:00Z",
    "cancelled": false
@@ -139,7 +129,7 @@
    "city": "Fort Myers",
    "gate": "16",
    "sched": "2027-01-02T16:25:00Z",
-   "est": "2027-01-02T16:25:00Z",
+   "est": "2027-01-02T16:27:00Z",
    "cancelled": false
   },
   {
@@ -157,7 +147,7 @@
    "code": "B6",
    "flight": "B6 2901",
    "city": "New York-JFK",
-   "gate": "7",
+   "gate": "8",
    "sched": "2027-01-02T17:05:00Z",
    "est": "2027-01-02T17:05:00Z",
    "cancelled": false
@@ -179,7 +169,7 @@
    "city": "New York-LGA",
    "gate": "23",
    "sched": "2027-01-02T17:15:00Z",
-   "est": "2027-01-02T17:15:00Z",
+   "est": "2027-01-02T17:22:00Z",
    "cancelled": false
   },
   {
@@ -517,16 +507,6 @@
   {
    "type": "passenger",
    "code": "WN",
-   "flight": "WN 4749",
-   "city": "Baltimore",
-   "gate": "16",
-   "sched": "2027-01-02T12:55:00Z",
-   "est": "2027-01-02T12:43:00Z",
-   "cancelled": false
-  },
-  {
-   "type": "passenger",
-   "code": "WN",
    "flight": "WN 714",
    "city": "Tampa",
    "gate": "18",
@@ -569,7 +549,7 @@
    "code": "B6",
    "flight": "B6 2902",
    "city": "New York-JFK",
-   "gate": "8",
+   "gate": "7",
    "sched": "2027-01-02T14:59:00Z",
    "est": "2027-01-02T16:50:00Z",
    "cancelled": false
@@ -611,7 +591,7 @@
    "city": "Orlando",
    "gate": "16",
    "sched": "2027-01-02T15:45:00Z",
-   "est": "2027-01-02T15:42:00Z",
+   "est": "2027-01-02T15:47:00Z",
    "cancelled": false
   },
   {
@@ -621,7 +601,7 @@
    "city": "Philadelphia",
    "gate": "4",
    "sched": "2027-01-02T15:56:00Z",
-   "est": "2027-01-02T15:31:00Z",
+   "est": "2027-01-02T15:32:00Z",
    "cancelled": false
   },
   {
@@ -639,7 +619,7 @@
    "code": "B6",
    "flight": "B6 715",
    "city": "Boston",
-   "gate": "7",
+   "gate": "8",
    "sched": "2027-01-02T16:15:00Z",
    "est": "2027-01-02T15:49:00Z",
    "cancelled": false
@@ -651,7 +631,7 @@
    "city": "Detroit",
    "gate": "20",
    "sched": "2027-01-02T16:27:00Z",
-   "est": "2027-01-02T16:05:00Z",
+   "est": "2027-01-02T16:04:00Z",
    "cancelled": false
   },
   {
@@ -661,7 +641,7 @@
    "city": "Boston",
    "gate": "6",
    "sched": "2027-01-02T16:33:00Z",
-   "est": "2027-01-02T16:02:00Z",
+   "est": "2027-01-02T15:59:00Z",
    "cancelled": false
   },
   {
@@ -671,7 +651,7 @@
    "city": "New York-LGA",
    "gate": "23",
    "sched": "2027-01-02T16:33:00Z",
-   "est": "2027-01-02T16:07:00Z",
+   "est": "2027-01-02T16:57:00Z",
    "cancelled": false
   },
   {
@@ -711,7 +691,7 @@
    "city": "Atlanta",
    "gate": "22",
    "sched": "2027-01-02T17:34:00Z",
-   "est": "2027-01-02T17:29:00Z",
+   "est": "2027-01-02T17:34:00Z",
    "cancelled": false
   },
   {
@@ -721,7 +701,7 @@
    "city": "Fort Myers",
    "gate": "18",
    "sched": "2027-01-02T18:00:00Z",
-   "est": "2027-01-02T17:58:00Z",
+   "est": "2027-01-02T17:55:00Z",
    "cancelled": false
   },
   {
@@ -1045,9 +1025,9 @@
    "live": true,
    "state": "enroute",
    "arr": "2027-01-02T17:36:00Z",
-   "miles": 46.37,
-   "mph": 0.0,
-   "posAt": "2027-01-02T14:45:40Z"
+   "miles": 43.2,
+   "mph": 29.4,
+   "posAt": "2027-01-02T14:55:40Z"
   },
   {
    "no": "63",
@@ -1060,7 +1040,7 @@
    "arr": "2027-01-02T20:19:00Z",
    "miles": 253.45,
    "mph": 0.0,
-   "posAt": "2027-01-02T14:47:11Z"
+   "posAt": "2027-01-02T14:59:10Z"
   },
   {
    "no": "281",
