@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-02T08:39:59Z",
+ "updated": "2027-01-02T08:53:13Z",
  "source": "buffaloairport.com",
  "dep": [
   {
@@ -843,6 +843,16 @@
    "sched": "2027-01-02T20:20:00Z",
    "est": "2027-01-02T20:20:00Z",
    "cancelled": false
+  },
+  {
+   "type": "passenger",
+   "code": "WN",
+   "flight": "WN 2971",
+   "city": "Phoenix",
+   "gate": "16",
+   "sched": "2027-01-02T20:50:00Z",
+   "est": "2027-01-02T20:55:00Z",
+   "cancelled": false
   }
  ],
  "trains": [
@@ -872,9 +882,9 @@
    "live": true,
    "state": "enroute",
    "arr": "2027-01-02T13:53:00Z",
-   "miles": 259.93,
-   "mph": 41.8,
-   "posAt": "2027-01-02T08:38:09Z"
+   "miles": 250.07,
+   "mph": 78.3,
+   "posAt": "2027-01-02T08:50:09Z"
   },
   {
    "no": "64",
@@ -1201,10 +1211,8 @@
  },
  "sabresScores": [],
  "weather": {
-  "temp": 33,
+  "temp": 34,
   "desc": "Light Snow and Fog/Mist",
-  "at": "2027-01-02T07:40:00Z",
-  "wind": "N 10 mph",
-  "feels": 25
+  "at": "2027-01-02T08:30:00Z"
  }
 }
