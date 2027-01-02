@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-02T09:46:05Z",
+ "updated": "2027-01-02T09:59:19Z",
  "source": "buffaloairport.com",
  "dep": [
   {
@@ -9,7 +9,7 @@
    "city": "Miami",
    "gate": "3",
    "sched": "2027-01-02T10:00:00Z",
-   "est": "2027-01-02T10:00:00Z",
+   "est": "2027-01-02T09:58:00Z",
    "cancelled": false
   },
   {
@@ -863,6 +863,16 @@
    "sched": "2027-01-02T21:20:00Z",
    "est": "2027-01-02T21:20:00Z",
    "cancelled": false
+  },
+  {
+   "type": "passenger",
+   "code": "UA",
+   "flight": "UA 4590",
+   "city": "Chicago-O'Hare",
+   "gate": "",
+   "sched": "2027-01-02T21:52:00Z",
+   "est": "2027-01-02T21:52:00Z",
+   "cancelled": false
   }
  ],
  "trains": [
@@ -893,9 +903,9 @@
    "live": true,
    "state": "enroute",
    "arr": "2027-01-02T13:53:00Z",
-   "miles": 210.51,
-   "mph": 42.8,
-   "posAt": "2027-01-02T09:50:09Z"
+   "miles": 207.53,
+   "mph": 40.1,
+   "posAt": "2027-01-02T09:56:09Z"
   },
   {
    "no": "64",
