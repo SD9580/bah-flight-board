@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-02T08:53:13Z",
+ "updated": "2027-01-02T09:06:28Z",
  "source": "buffaloairport.com",
  "dep": [
   {
@@ -529,7 +529,17 @@
    "city": "Baltimore",
    "gate": "16",
    "sched": "2027-01-02T20:30:00Z",
-   "est": "2027-01-02T20:30:00Z",
+   "est": "2027-01-02T20:35:00Z",
+   "cancelled": false
+  },
+  {
+   "type": "passenger",
+   "code": "WN",
+   "flight": "WN 615",
+   "city": "Sarasota",
+   "gate": "18",
+   "sched": "2027-01-02T21:00:00Z",
+   "est": "2027-01-02T21:00:00Z",
    "cancelled": false
   }
  ],
@@ -831,7 +841,7 @@
    "city": "Baltimore",
    "gate": "16",
    "sched": "2027-01-02T19:55:00Z",
-   "est": "2027-01-02T19:55:00Z",
+   "est": "2027-01-02T20:00:00Z",
    "cancelled": false
   },
   {
