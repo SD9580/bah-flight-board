@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-02T12:11:56Z",
+ "updated": "2027-01-02T12:25:10Z",
  "source": "buffaloairport.com",
  "dep": [
   {
@@ -269,7 +269,7 @@
    "city": "Chicago-O'Hare",
    "gate": "12",
    "sched": "2027-01-02T15:42:00Z",
-   "est": "2027-01-02T15:44:00Z",
+   "est": "2027-01-02T16:14:00Z",
    "cancelled": false
   },
   {
@@ -641,7 +641,7 @@
    "city": "Tampa",
    "gate": "18",
    "sched": "2027-01-02T14:15:00Z",
-   "est": "2027-01-02T14:10:00Z",
+   "est": "2027-01-02T14:11:00Z",
    "cancelled": false
   },
   {
@@ -671,7 +671,7 @@
    "city": "Chicago-O'Hare",
    "gate": "12",
    "sched": "2027-01-02T14:48:00Z",
-   "est": "2027-01-02T15:23:00Z",
+   "est": "2027-01-02T15:44:00Z",
    "cancelled": false
   },
   {
@@ -701,7 +701,7 @@
    "city": "Fort Lauderdale",
    "gate": "7",
    "sched": "2027-01-02T15:09:00Z",
-   "est": "2027-01-02T15:24:00Z",
+   "est": "2027-01-02T15:17:00Z",
    "cancelled": false
   },
   {
@@ -751,7 +751,7 @@
    "city": "Boston",
    "gate": "8",
    "sched": "2027-01-02T16:15:00Z",
-   "est": "2027-01-02T16:15:00Z",
+   "est": "2027-01-02T16:08:00Z",
    "cancelled": false
   },
   {
@@ -1062,6 +1062,26 @@
    "gate": "",
    "sched": "2027-01-03T00:05:00Z",
    "est": "2027-01-03T00:05:00Z",
+   "cancelled": false
+  },
+  {
+   "type": "passenger",
+   "code": "B6",
+   "flight": "B6 415",
+   "city": "Boston",
+   "gate": "7",
+   "sched": "2027-01-03T00:12:00Z",
+   "est": "2027-01-03T00:12:00Z",
+   "cancelled": false
+  },
+  {
+   "type": "passenger",
+   "code": "AA",
+   "flight": "AA 5327",
+   "city": "DC-Reagan",
+   "gate": "4",
+   "sched": "2027-01-03T00:23:00Z",
+   "est": "2027-01-03T00:23:00Z",
    "cancelled": false
   }
  ],
