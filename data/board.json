@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-02T07:33:30Z",
+ "updated": "2027-01-02T07:46:45Z",
  "source": "buffaloairport.com",
  "dep": [
   {
@@ -481,19 +481,19 @@
    "sched": "2027-01-02T19:00:00Z",
    "est": "2027-01-02T19:00:00Z",
    "cancelled": false
-  }
- ],
- "arr": [
+  },
   {
    "type": "passenger",
    "code": "WN",
-   "flight": "WN 4611",
+   "flight": "WN 620",
    "city": "Orlando",
-   "gate": "19",
-   "sched": "2027-01-02T03:25:00Z",
-   "est": "2027-01-02T05:35:00Z",
+   "gate": "18",
+   "sched": "2027-01-02T19:45:00Z",
+   "est": "2027-01-02T19:45:00Z",
    "cancelled": false
-  },
+  }
+ ],
+ "arr": [
   {
    "type": "passenger",
    "code": "AA",
@@ -821,9 +821,9 @@
    "live": true,
    "state": "enroute",
    "arr": "2027-01-02T13:53:00Z",
-   "miles": 263.88,
-   "mph": 54.7,
-   "posAt": "2027-01-02T07:32:09Z"
+   "miles": 261.22,
+   "mph": 0.0,
+   "posAt": "2027-01-02T07:44:09Z"
   },
   {
    "no": "64",
