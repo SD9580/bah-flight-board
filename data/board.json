@@ -601,9 +601,9 @@
    "name": "Empire Service",
    "to": "Niagara Falls",
    "sched": "2027-01-02T02:21:00Z",
-   "late": 1,
+   "late": 4,
    "live": true,
-   "state": "station",
+   "state": "departed",
    "arr": "2027-01-02T02:20:00Z"
   },
   {
@@ -615,9 +615,9 @@
    "live": true,
    "state": "enroute",
    "arr": "2027-01-02T05:29:00Z",
-   "miles": 174.58,
-   "mph": 72.1,
-   "posAt": "2027-01-02T02:26:10Z"
+   "miles": 172.52,
+   "mph": 77.3,
+   "posAt": "2027-01-02T02:29:10Z"
   },
   {
    "no": "280",
