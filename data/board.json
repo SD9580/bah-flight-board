@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-02T05:59:53Z",
+ "updated": "2027-01-02T06:13:29Z",
  "source": "buffaloairport.com",
  "dep": [
   {
@@ -461,17 +461,7 @@
    "city": "Charlotte",
    "gate": "2",
    "sched": "2027-01-02T04:06:00Z",
-   "est": "2027-01-02T06:03:00Z",
-   "cancelled": false
-  },
-  {
-   "type": "passenger",
-   "code": "UA",
-   "flight": "UA 4186",
-   "city": "Newark",
-   "gate": "14",
-   "sched": "2027-01-02T04:09:00Z",
-   "est": "2027-01-02T03:58:00Z",
+   "est": "2027-01-02T06:08:00Z",
    "cancelled": false
   },
   {
@@ -723,6 +713,36 @@
    "sched": "2027-01-02T17:34:00Z",
    "est": "2027-01-02T17:29:00Z",
    "cancelled": false
+  },
+  {
+   "type": "passenger",
+   "code": "WN",
+   "flight": "WN 3207",
+   "city": "Fort Myers",
+   "gate": "18",
+   "sched": "2027-01-02T18:00:00Z",
+   "est": "2027-01-02T18:00:00Z",
+   "cancelled": false
+  },
+  {
+   "type": "passenger",
+   "code": "UA",
+   "flight": "UA 4542",
+   "city": "Chicago-O'Hare",
+   "gate": "",
+   "sched": "2027-01-02T18:03:00Z",
+   "est": "2027-01-02T18:03:00Z",
+   "cancelled": false
+  },
+  {
+   "type": "passenger",
+   "code": "B6",
+   "flight": "B6 1086",
+   "city": "Orlando",
+   "gate": "7",
+   "sched": "2027-01-02T18:04:00Z",
+   "est": "2027-01-02T18:04:00Z",
+   "cancelled": false
   }
  ],
  "trains": [
@@ -731,7 +751,7 @@
    "name": "Lake Shore Limited",
    "to": "Chicago",
    "sched": "2027-01-02T05:39:00Z",
-   "late": 10,
+   "late": 24,
    "live": true,
    "state": "departed",
    "arr": "2027-01-02T05:42:00Z"
@@ -761,9 +781,9 @@
    "live": true,
    "state": "enroute",
    "arr": "2027-01-02T13:53:00Z",
-   "miles": 362.71,
-   "mph": 78.5,
-   "posAt": "2027-01-02T05:56:09Z"
+   "miles": 344.98,
+   "mph": 78.3,
+   "posAt": "2027-01-02T06:11:09Z"
   },
   {
    "no": "64",
@@ -1091,8 +1111,8 @@
  "sabresScores": [],
  "weather": {
   "temp": 32,
-  "desc": "",
-  "at": "2027-01-02T05:32:00Z",
+  "desc": "Light Snow and Fog/Mist",
+  "at": "2027-01-02T05:50:00Z",
   "wind": "NE 9 mph",
   "feels": 24
  }
