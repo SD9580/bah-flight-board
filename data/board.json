@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-02T06:13:29Z",
+ "updated": "2027-01-02T06:26:46Z",
  "source": "buffaloairport.com",
  "dep": [
   {
@@ -447,16 +447,6 @@
   {
    "type": "passenger",
    "code": "AA",
-   "flight": "AA 5298",
-   "city": "Philadelphia",
-   "gate": "2A",
-   "sched": "2027-01-02T03:59:00Z",
-   "est": "2027-01-02T04:14:00Z",
-   "cancelled": false
-  },
-  {
-   "type": "passenger",
-   "code": "AA",
    "flight": "AA 2429",
    "city": "Charlotte",
    "gate": "2",
@@ -743,19 +733,19 @@
    "sched": "2027-01-02T18:04:00Z",
    "est": "2027-01-02T18:04:00Z",
    "cancelled": false
+  },
+  {
+   "type": "passenger",
+   "code": "WN",
+   "flight": "WN 4608",
+   "city": "Dallas",
+   "gate": "16",
+   "sched": "2027-01-02T18:20:00Z",
+   "est": "2027-01-02T18:20:00Z",
+   "cancelled": false
   }
  ],
  "trains": [
-  {
-   "no": "49",
-   "name": "Lake Shore Limited",
-   "to": "Chicago",
-   "sched": "2027-01-02T05:39:00Z",
-   "late": 24,
-   "live": true,
-   "state": "departed",
-   "arr": "2027-01-02T05:42:00Z"
-  },
   {
    "no": "280",
    "name": "Empire Service",
@@ -781,9 +771,9 @@
    "live": true,
    "state": "enroute",
    "arr": "2027-01-02T13:53:00Z",
-   "miles": 344.98,
-   "mph": 78.3,
-   "posAt": "2027-01-02T06:11:09Z"
+   "miles": 337.56,
+   "mph": 52.1,
+   "posAt": "2027-01-02T06:23:09Z"
   },
   {
    "no": "64",
