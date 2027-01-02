@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-02T05:06:19Z",
+ "updated": "2027-01-02T05:19:51Z",
  "source": "buffaloairport.com",
  "dep": [
   {
@@ -371,6 +371,36 @@
    "sched": "2027-01-02T17:05:00Z",
    "est": "2027-01-02T17:05:00Z",
    "cancelled": false
+  },
+  {
+   "type": "passenger",
+   "code": "DL",
+   "flight": "DL 4636",
+   "city": "Detroit",
+   "gate": "23",
+   "sched": "2027-01-02T17:07:00Z",
+   "est": "2027-01-02T17:07:00Z",
+   "cancelled": false
+  },
+  {
+   "type": "passenger",
+   "code": "DL",
+   "flight": "DL 5694",
+   "city": "New York-LGA",
+   "gate": "23",
+   "sched": "2027-01-02T17:15:00Z",
+   "est": "2027-01-02T17:15:00Z",
+   "cancelled": false
+  },
+  {
+   "type": "passenger",
+   "code": "AA",
+   "flight": "AA 5661",
+   "city": "DC-Reagan",
+   "gate": "4",
+   "sched": "2027-01-02T17:19:00Z",
+   "est": "2027-01-02T17:19:00Z",
+   "cancelled": false
   }
  ],
  "arr": [
@@ -382,16 +412,6 @@
    "gate": "5",
    "sched": "2027-01-01T23:50:00Z",
    "est": "2027-01-02T03:47:00Z",
-   "cancelled": false
-  },
-  {
-   "type": "passenger",
-   "code": "AA",
-   "flight": "AA 4772",
-   "city": "New York-LGA",
-   "gate": "2",
-   "sched": "2027-01-02T03:07:00Z",
-   "est": "2027-01-02T02:35:00Z",
    "cancelled": false
   },
   {
@@ -703,6 +723,16 @@
    "sched": "2027-01-02T16:55:00Z",
    "est": "2027-01-02T16:55:00Z",
    "cancelled": false
+  },
+  {
+   "type": "passenger",
+   "code": "WN",
+   "flight": "WN 2170",
+   "city": "Nashville",
+   "gate": "16",
+   "sched": "2027-01-02T17:10:00Z",
+   "est": "2027-01-02T17:10:00Z",
+   "cancelled": false
   }
  ],
  "trains": [
@@ -904,15 +934,6 @@
  "ticker": {
   "scores": [
    {
-    "away": "BAL",
-    "home": "CIN",
-    "as": 30,
-    "hs": 37,
-    "state": "post",
-    "detail": "Final/OT",
-    "k": "2027-01-01T01:15Z"
-   },
-   {
     "away": "WSH",
     "home": "JAX",
     "as": 0,
@@ -929,6 +950,15 @@
     "state": "pre",
     "detail": "1/2 - 8:00 PM EST",
     "k": "2027-01-03T01:00Z"
+   },
+   {
+    "away": "BAL",
+    "home": "CIN",
+    "as": 30,
+    "hs": 37,
+    "state": "post",
+    "detail": "Final/OT",
+    "k": "2027-01-01T01:15Z"
    },
    {
     "away": "NO",
@@ -1067,8 +1097,8 @@
  "weather": {
   "temp": 32,
   "desc": "Light Snow and Fog/Mist",
-  "at": "2027-01-02T04:18:00Z",
-  "wind": "NE 6 mph",
-  "feels": 26
+  "at": "2027-01-02T04:55:00Z",
+  "wind": "NE 8 mph",
+  "feels": 25
  }
 }
