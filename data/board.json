@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-02T10:25:42Z",
+ "updated": "2027-01-02T10:38:57Z",
  "source": "buffaloairport.com",
  "dep": [
   {
@@ -29,7 +29,7 @@
    "city": "Newark",
    "gate": "14",
    "sched": "2027-01-02T10:30:00Z",
-   "est": "2027-01-02T10:30:00Z",
+   "est": "2027-01-02T10:25:00Z",
    "cancelled": false
   },
   {
@@ -367,7 +367,7 @@
    "code": "DL",
    "flight": "DL 4636",
    "city": "Detroit",
-   "gate": "23",
+   "gate": "25",
    "sched": "2027-01-02T17:07:00Z",
    "est": "2027-01-02T17:07:00Z",
    "cancelled": false
@@ -397,7 +397,7 @@
    "code": "DL",
    "flight": "DL 1384",
    "city": "Atlanta",
-   "gate": "25",
+   "gate": "22",
    "sched": "2027-01-02T17:20:00Z",
    "est": "2027-01-02T17:20:00Z",
    "cancelled": false
@@ -551,6 +551,16 @@
    "sched": "2027-01-02T22:00:00Z",
    "est": "2027-01-02T22:00:00Z",
    "cancelled": false
+  },
+  {
+   "type": "passenger",
+   "code": "UA",
+   "flight": "UA 4494",
+   "city": "Chicago-O'Hare",
+   "gate": "12",
+   "sched": "2027-01-02T22:35:00Z",
+   "est": "2027-01-02T22:35:00Z",
+   "cancelled": false
   }
  ],
  "arr": [
@@ -669,7 +679,7 @@
    "code": "DL",
    "flight": "DL 1384",
    "city": "Atlanta",
-   "gate": "25",
+   "gate": "22",
    "sched": "2027-01-02T16:10:00Z",
    "est": "2027-01-02T16:02:00Z",
    "cancelled": false
@@ -689,7 +699,7 @@
    "code": "DL",
    "flight": "DL 4636",
    "city": "Detroit",
-   "gate": "23",
+   "gate": "25",
    "sched": "2027-01-02T16:27:00Z",
    "est": "2027-01-02T16:27:00Z",
    "cancelled": false
@@ -913,6 +923,16 @@
    "sched": "2027-01-02T22:19:00Z",
    "est": "2027-01-02T22:05:00Z",
    "cancelled": false
+  },
+  {
+   "type": "passenger",
+   "code": "WN",
+   "flight": "WN 281",
+   "city": "Sarasota",
+   "gate": "16",
+   "sched": "2027-01-02T22:30:00Z",
+   "est": "2027-01-02T22:35:00Z",
+   "cancelled": false
   }
  ],
  "trains": [
@@ -933,9 +953,9 @@
    "live": true,
    "state": "enroute",
    "arr": "2027-01-02T13:53:00Z",
-   "miles": 196.14,
-   "mph": 45.6,
-   "posAt": "2027-01-02T10:23:09Z"
+   "miles": 185.71,
+   "mph": 78.2,
+   "posAt": "2027-01-02T10:35:10Z"
   },
   {
    "no": "64",
@@ -1270,10 +1290,8 @@
  },
  "sabresScores": [],
  "weather": {
-  "temp": 33,
+  "temp": 32,
   "desc": "Cloudy",
-  "at": "2027-01-02T09:37:00Z",
-  "wind": "NE 13 mph",
-  "feels": 24
+  "at": "2027-01-02T10:20:00Z"
  }
 }
