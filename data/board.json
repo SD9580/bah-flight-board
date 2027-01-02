@@ -1,17 +1,7 @@
 {
- "updated": "2027-01-02T17:16:33Z",
+ "updated": "2027-01-02T17:29:48Z",
  "source": "buffaloairport.com",
  "dep": [
-  {
-   "type": "passenger",
-   "code": "UA",
-   "flight": "UA 4935",
-   "city": "DC-Dulles",
-   "gate": "10",
-   "sched": "2027-01-02T15:20:00Z",
-   "est": "2027-01-02T15:19:00Z",
-   "cancelled": false
-  },
   {
    "type": "passenger",
    "code": "AA",
@@ -189,7 +179,7 @@
    "city": "Chicago-O'Hare",
    "gate": "12",
    "sched": "2027-01-02T18:38:00Z",
-   "est": "2027-01-02T18:38:00Z",
+   "est": "2027-01-02T19:20:00Z",
    "cancelled": false
   },
   {
@@ -199,7 +189,7 @@
    "city": "Nashville",
    "gate": "18",
    "sched": "2027-01-02T18:40:00Z",
-   "est": "2027-01-02T18:44:00Z",
+   "est": "2027-01-02T18:51:00Z",
    "cancelled": false
   },
   {
@@ -486,16 +476,6 @@
   },
   {
    "type": "passenger",
-   "code": "B6",
-   "flight": "B6 2086",
-   "city": "Fort Lauderdale",
-   "gate": "7",
-   "sched": "2027-01-02T15:09:00Z",
-   "est": "2027-01-02T15:20:00Z",
-   "cancelled": false
-  },
-  {
-   "type": "passenger",
    "code": "AA",
    "flight": "AA 1203",
    "city": "Charlotte",
@@ -621,7 +601,7 @@
    "city": "Fort Myers",
    "gate": "18",
    "sched": "2027-01-02T18:00:00Z",
-   "est": "2027-01-02T18:04:00Z",
+   "est": "2027-01-02T18:11:00Z",
    "cancelled": false
   },
   {
@@ -631,7 +611,7 @@
    "city": "Chicago-O'Hare",
    "gate": "12",
    "sched": "2027-01-02T18:03:00Z",
-   "est": "2027-01-02T18:59:00Z",
+   "est": "2027-01-02T18:53:00Z",
    "cancelled": false
   },
   {
@@ -741,7 +721,7 @@
    "city": "Chicago-O'Hare",
    "gate": "12",
    "sched": "2027-01-02T21:52:00Z",
-   "est": "2027-01-02T21:52:00Z",
+   "est": "2027-01-03T00:20:00Z",
    "cancelled": false
   },
   {
@@ -1102,6 +1082,16 @@
    "gate": "",
    "sched": "2027-01-03T05:15:00Z",
    "est": "2027-01-03T05:20:00Z",
+   "cancelled": false
+  },
+  {
+   "type": "passenger",
+   "code": "WN",
+   "flight": "WN 4469",
+   "city": "Las Vegas",
+   "gate": "",
+   "sched": "2027-01-03T05:25:00Z",
+   "est": "2027-01-03T05:36:00Z",
    "cancelled": false
   }
  ],
@@ -1488,8 +1478,8 @@
  "weather": {
   "temp": 34,
   "desc": "Mostly Cloudy",
-  "at": "2027-01-02T16:55:00Z",
-  "wind": "N 8 mph",
-  "feels": 27
+  "at": "2027-01-02T17:05:00Z",
+  "wind": "N 6 mph",
+  "feels": 29
  }
 }
