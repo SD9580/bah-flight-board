@@ -1,17 +1,7 @@
 {
- "updated": "2027-01-02T09:06:28Z",
+ "updated": "2027-01-02T09:19:41Z",
  "source": "buffaloairport.com",
  "dep": [
-  {
-   "type": "passenger",
-   "code": "AA",
-   "flight": "AA 799",
-   "city": "Charlotte",
-   "gate": "2",
-   "sched": "2027-01-02T00:47:00Z",
-   "est": "2027-01-02T07:09:00Z",
-   "cancelled": false
-  },
   {
    "type": "passenger",
    "code": "AA",
@@ -547,21 +537,11 @@
   {
    "type": "passenger",
    "code": "B6",
-   "flight": "B6 1586",
-   "city": "Orlando",
-   "gate": "11",
-   "sched": "2027-01-02T04:56:00Z",
-   "est": "2027-01-02T07:12:00Z",
-   "cancelled": false
-  },
-  {
-   "type": "passenger",
-   "code": "B6",
    "flight": "B6 492",
    "city": "Los Angeles",
    "gate": "7",
    "sched": "2027-01-02T12:25:00Z",
-   "est": "2027-01-02T12:53:00Z",
+   "est": "2027-01-02T12:47:00Z",
    "cancelled": false
   },
   {
@@ -581,7 +561,7 @@
    "city": "Tampa",
    "gate": "18",
    "sched": "2027-01-02T14:15:00Z",
-   "est": "2027-01-02T14:15:00Z",
+   "est": "2027-01-02T14:18:00Z",
    "cancelled": false
   },
   {
@@ -875,9 +855,9 @@
    "live": true,
    "state": "enroute",
    "arr": "2027-01-02T09:45:00Z",
-   "miles": 11.64,
-   "mph": 38.7,
-   "posAt": "2027-01-02T09:14:10Z"
+   "miles": 10.34,
+   "mph": 37.8,
+   "posAt": "2027-01-02T09:17:09Z"
   },
   {
    "no": "284",
@@ -896,9 +876,9 @@
    "live": true,
    "state": "enroute",
    "arr": "2027-01-02T13:53:00Z",
-   "miles": 230.76,
-   "mph": 23.6,
-   "posAt": "2027-01-02T09:14:10Z"
+   "miles": 229.88,
+   "mph": 59.0,
+   "posAt": "2027-01-02T09:17:09Z"
   },
   {
    "no": "64",
