@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-02T08:26:37Z",
+ "updated": "2027-01-02T08:39:59Z",
  "source": "buffaloairport.com",
  "dep": [
   {
@@ -521,6 +521,16 @@
    "sched": "2027-01-02T20:20:00Z",
    "est": "2027-01-02T20:20:00Z",
    "cancelled": false
+  },
+  {
+   "type": "passenger",
+   "code": "WN",
+   "flight": "WN 2381",
+   "city": "Baltimore",
+   "gate": "16",
+   "sched": "2027-01-02T20:30:00Z",
+   "est": "2027-01-02T20:30:00Z",
+   "cancelled": false
   }
  ],
  "arr": [
@@ -541,7 +551,7 @@
    "city": "Los Angeles",
    "gate": "7",
    "sched": "2027-01-02T12:25:00Z",
-   "est": "2027-01-02T13:05:00Z",
+   "est": "2027-01-02T12:53:00Z",
    "cancelled": false
   },
   {
@@ -842,7 +852,8 @@
    "to": "New York",
    "sched": "2027-01-02T09:45:00Z",
    "late": 0,
-   "live": false
+   "live": true,
+   "state": "enroute"
   },
   {
    "no": "284",
@@ -861,9 +872,9 @@
    "live": true,
    "state": "enroute",
    "arr": "2027-01-02T13:53:00Z",
-   "miles": 261.22,
-   "mph": 0.0,
-   "posAt": "2027-01-02T08:23:09Z"
+   "miles": 259.93,
+   "mph": 41.8,
+   "posAt": "2027-01-02T08:38:09Z"
   },
   {
    "no": "64",
