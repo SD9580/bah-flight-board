@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-02T00:53:51Z",
+ "updated": "2027-01-02T01:07:08Z",
  "source": "buffaloairport.com",
  "dep": [
   {
@@ -331,19 +331,19 @@
    "sched": "2027-01-02T12:31:00Z",
    "est": "2027-01-02T12:31:00Z",
    "cancelled": false
-  }
- ],
- "arr": [
+  },
   {
    "type": "passenger",
    "code": "WN",
-   "flight": "WN 2564",
-   "city": "Orlando",
+   "flight": "WN 1626",
+   "city": "Chicago-Midway",
    "gate": "18",
-   "sched": "2027-01-01T22:40:00Z",
-   "est": "2027-01-01T23:00:00Z",
+   "sched": "2027-01-02T13:00:00Z",
+   "est": "2027-01-02T13:00:00Z",
    "cancelled": false
-  },
+  }
+ ],
+ "arr": [
   {
    "type": "passenger",
    "code": "WN",
@@ -371,7 +371,7 @@
    "city": "Charlotte",
    "gate": "5",
    "sched": "2027-01-01T23:50:00Z",
-   "est": "2027-01-02T03:37:00Z",
+   "est": "2027-01-02T03:38:00Z",
    "cancelled": false
   },
   {
@@ -401,7 +401,7 @@
    "city": "DC-Dulles",
    "gate": "10",
    "sched": "2027-01-02T00:05:00Z",
-   "est": "2027-01-02T01:21:00Z",
+   "est": "2027-01-02T01:17:00Z",
    "cancelled": false
   },
   {
@@ -451,7 +451,7 @@
    "city": "Fort Lauderdale",
    "gate": "8",
    "sched": "2027-01-02T01:43:00Z",
-   "est": "2027-01-02T03:03:00Z",
+   "est": "2027-01-02T02:58:00Z",
    "cancelled": false
   },
   {
@@ -511,7 +511,7 @@
    "city": "Boston",
    "gate": "1",
    "sched": "2027-01-02T02:58:00Z",
-   "est": "2027-01-02T02:43:00Z",
+   "est": "2027-01-02T02:33:00Z",
    "cancelled": false
   },
   {
@@ -541,7 +541,7 @@
    "city": "Orlando",
    "gate": "19",
    "sched": "2027-01-02T03:25:00Z",
-   "est": "2027-01-02T05:15:00Z",
+   "est": "2027-01-02T05:20:00Z",
    "cancelled": false
   },
   {
@@ -551,7 +551,7 @@
    "city": "Denver",
    "gate": "10",
    "sched": "2027-01-02T03:45:00Z",
-   "est": "2027-01-02T03:24:00Z",
+   "est": "2027-01-02T03:17:00Z",
    "cancelled": false
   },
   {
@@ -561,7 +561,7 @@
    "city": "Dallas/Ft Worth",
    "gate": "6",
    "sched": "2027-01-02T03:47:00Z",
-   "est": "2027-01-02T03:47:00Z",
+   "est": "2027-01-02T03:43:00Z",
    "cancelled": false
   },
   {
@@ -631,7 +631,7 @@
    "city": "New York-JFK",
    "gate": "7",
    "sched": "2027-01-02T04:47:00Z",
-   "est": "2027-01-02T04:47:00Z",
+   "est": "2027-01-02T04:38:00Z",
    "cancelled": false
   },
   {
@@ -673,6 +673,16 @@
    "sched": "2027-01-02T12:25:00Z",
    "est": "2027-01-02T12:25:00Z",
    "cancelled": false
+  },
+  {
+   "type": "passenger",
+   "code": "WN",
+   "flight": "WN 4749",
+   "city": "Baltimore",
+   "gate": "16",
+   "sched": "2027-01-02T12:55:00Z",
+   "est": "2027-01-02T12:55:00Z",
+   "cancelled": false
   }
  ],
  "trains": [
@@ -685,9 +695,9 @@
    "live": true,
    "state": "enroute",
    "arr": "2027-01-02T02:23:00Z",
-   "miles": 94.84,
-   "mph": 71.3,
-   "posAt": "2027-01-02T00:50:11Z"
+   "miles": 80.55,
+   "mph": 76.3,
+   "posAt": "2027-01-02T01:04:40Z"
   },
   {
    "no": "49",
@@ -698,9 +708,9 @@
    "live": true,
    "state": "enroute",
    "arr": "2027-01-02T05:29:00Z",
-   "miles": 228.42,
-   "mph": 69.0,
-   "posAt": "2027-01-02T00:50:11Z"
+   "miles": 214.99,
+   "mph": 49.6,
+   "posAt": "2027-01-02T01:05:10Z"
   },
   {
    "no": "280",
@@ -1037,10 +1047,10 @@
  },
  "sabresScores": [],
  "weather": {
-  "temp": 33,
-  "desc": "",
-  "at": "2027-01-02T00:07:00Z",
-  "wind": "E 8 mph",
-  "feels": 26
+  "temp": 34,
+  "desc": "Light Snow and Fog/Mist",
+  "at": "2027-01-02T00:50:00Z",
+  "wind": "E 7 mph",
+  "feels": 28
  }
 }
