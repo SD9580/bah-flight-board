@@ -1,17 +1,7 @@
 {
- "updated": "2027-01-02T12:25:10Z",
+ "updated": "2027-01-02T12:38:25Z",
  "source": "buffaloairport.com",
  "dep": [
-  {
-   "type": "passenger",
-   "code": "UA",
-   "flight": "UA 4171",
-   "city": "Newark",
-   "gate": "14",
-   "sched": "2027-01-02T10:30:00Z",
-   "est": "2027-01-02T10:25:00Z",
-   "cancelled": false
-  },
   {
    "type": "passenger",
    "code": "WN",
@@ -139,7 +129,7 @@
    "city": "New York-JFK",
    "gate": "25",
    "sched": "2027-01-02T12:00:00Z",
-   "est": "2027-01-02T12:13:00Z",
+   "est": "2027-01-02T12:26:00Z",
    "cancelled": false
   },
   {
@@ -189,7 +179,7 @@
    "city": "New York-LGA",
    "gate": "5",
    "sched": "2027-01-02T12:31:00Z",
-   "est": "2027-01-02T12:31:00Z",
+   "est": "2027-01-02T12:29:00Z",
    "cancelled": false
   },
   {
@@ -289,7 +279,7 @@
    "city": "Fort Lauderdale",
    "gate": "7",
    "sched": "2027-01-02T16:00:00Z",
-   "est": "2027-01-02T16:00:00Z",
+   "est": "2027-01-02T16:02:00Z",
    "cancelled": false
   },
   {
@@ -499,7 +489,7 @@
    "city": "Baltimore",
    "gate": "16",
    "sched": "2027-01-02T20:30:00Z",
-   "est": "2027-01-02T20:37:00Z",
+   "est": "2027-01-02T20:36:00Z",
    "cancelled": false
   },
   {
@@ -611,6 +601,26 @@
    "sched": "2027-01-02T23:59:00Z",
    "est": "2027-01-02T23:59:00Z",
    "cancelled": false
+  },
+  {
+   "type": "passenger",
+   "code": "AA",
+   "flight": "AA 799",
+   "city": "Charlotte",
+   "gate": "5",
+   "sched": "2027-01-03T00:33:00Z",
+   "est": "2027-01-03T00:33:00Z",
+   "cancelled": false
+  },
+  {
+   "type": "passenger",
+   "code": "WN",
+   "flight": "WN 725",
+   "city": "Chicago-Midway",
+   "gate": "18",
+   "sched": "2027-01-03T00:35:00Z",
+   "est": "2027-01-03T00:35:00Z",
+   "cancelled": false
   }
  ],
  "arr": [
@@ -631,7 +641,7 @@
    "city": "Baltimore",
    "gate": "16",
    "sched": "2027-01-02T12:55:00Z",
-   "est": "2027-01-02T12:43:00Z",
+   "est": "2027-01-02T12:44:00Z",
    "cancelled": false
   },
   {
@@ -911,7 +921,7 @@
    "city": "Baltimore",
    "gate": "16",
    "sched": "2027-01-02T19:55:00Z",
-   "est": "2027-01-02T20:02:00Z",
+   "est": "2027-01-02T20:01:00Z",
    "cancelled": false
   },
   {
