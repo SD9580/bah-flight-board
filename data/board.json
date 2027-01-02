@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-02T15:43:37Z",
+ "updated": "2027-01-02T15:57:01Z",
  "source": "buffaloairport.com",
  "dep": [
   {
@@ -59,7 +59,7 @@
    "city": "Boston",
    "gate": "7",
    "sched": "2027-01-02T15:50:00Z",
-   "est": "2027-01-02T17:35:00Z",
+   "est": "2027-01-02T18:05:00Z",
    "cancelled": false
   },
   {
@@ -69,7 +69,7 @@
    "city": "Fort Lauderdale",
    "gate": "7",
    "sched": "2027-01-02T16:00:00Z",
-   "est": "2027-01-02T16:23:00Z",
+   "est": "2027-01-02T16:33:00Z",
    "cancelled": false
   },
   {
@@ -239,7 +239,7 @@
    "city": "Orlando",
    "gate": "18",
    "sched": "2027-01-02T19:45:00Z",
-   "est": "2027-01-02T19:54:00Z",
+   "est": "2027-01-02T19:50:00Z",
    "cancelled": false
   },
   {
@@ -541,7 +541,7 @@
    "city": "Fort Lauderdale",
    "gate": "7",
    "sched": "2027-01-02T15:09:00Z",
-   "est": "2027-01-02T15:38:00Z",
+   "est": "2027-01-02T15:48:00Z",
    "cancelled": false
   },
   {
@@ -561,7 +561,7 @@
    "city": "Orlando",
    "gate": "16",
    "sched": "2027-01-02T15:45:00Z",
-   "est": "2027-01-02T15:43:00Z",
+   "est": "2027-01-02T15:41:00Z",
    "cancelled": false
   },
   {
@@ -601,7 +601,7 @@
    "city": "Detroit",
    "gate": "20",
    "sched": "2027-01-02T16:27:00Z",
-   "est": "2027-01-02T15:56:00Z",
+   "est": "2027-01-02T16:00:00Z",
    "cancelled": false
   },
   {
@@ -611,7 +611,7 @@
    "city": "Boston",
    "gate": "5",
    "sched": "2027-01-02T16:33:00Z",
-   "est": "2027-01-02T16:09:00Z",
+   "est": "2027-01-02T16:13:00Z",
    "cancelled": false
   },
   {
@@ -621,7 +621,7 @@
    "city": "New York-LGA",
    "gate": "23",
    "sched": "2027-01-02T16:33:00Z",
-   "est": "2027-01-02T16:31:00Z",
+   "est": "2027-01-02T16:42:00Z",
    "cancelled": false
   },
   {
@@ -631,7 +631,7 @@
    "city": "DC-Reagan",
    "gate": "4",
    "sched": "2027-01-02T16:42:00Z",
-   "est": "2027-01-02T16:40:00Z",
+   "est": "2027-01-02T16:32:00Z",
    "cancelled": false
   },
   {
@@ -701,7 +701,7 @@
    "city": "Dallas",
    "gate": "16",
    "sched": "2027-01-02T18:20:00Z",
-   "est": "2027-01-02T18:07:00Z",
+   "est": "2027-01-02T18:15:00Z",
    "cancelled": false
   },
   {
@@ -721,7 +721,7 @@
    "city": "Tampa",
    "gate": "18",
    "sched": "2027-01-02T19:05:00Z",
-   "est": "2027-01-02T19:14:00Z",
+   "est": "2027-01-02T19:10:00Z",
    "cancelled": false
   },
   {
@@ -871,7 +871,7 @@
    "city": "Charlotte",
    "gate": "5",
    "sched": "2027-01-02T23:43:00Z",
-   "est": "2027-01-02T23:43:00Z",
+   "est": "2027-01-02T23:47:00Z",
    "cancelled": false
   },
   {
@@ -1013,6 +1013,36 @@
    "sched": "2027-01-03T03:33:00Z",
    "est": "2027-01-03T03:02:00Z",
    "cancelled": false
+  },
+  {
+   "type": "passenger",
+   "code": "UA",
+   "flight": "UA 310",
+   "city": "Denver",
+   "gate": "",
+   "sched": "2027-01-03T03:45:00Z",
+   "est": "2027-01-03T03:45:00Z",
+   "cancelled": false
+  },
+  {
+   "type": "passenger",
+   "code": "AA",
+   "flight": "AA 2401",
+   "city": "Dallas/Ft Worth",
+   "gate": "6",
+   "sched": "2027-01-03T03:47:00Z",
+   "est": "2027-01-03T03:47:00Z",
+   "cancelled": false
+  },
+  {
+   "type": "passenger",
+   "code": "AA",
+   "flight": "AA 5298",
+   "city": "Philadelphia",
+   "gate": "2A",
+   "sched": "2027-01-03T03:57:00Z",
+   "est": "2027-01-03T03:57:00Z",
+   "cancelled": false
   }
  ],
  "trains": [
@@ -1025,9 +1055,9 @@
    "live": true,
    "state": "enroute",
    "arr": "2027-01-02T17:36:00Z",
-   "miles": 22.06,
-   "mph": 0.0,
-   "posAt": "2027-01-02T15:41:11Z"
+   "miles": 21.77,
+   "mph": 10.0,
+   "posAt": "2027-01-02T15:53:10Z"
   },
   {
    "no": "63",
@@ -1038,9 +1068,9 @@
    "live": true,
    "state": "enroute",
    "arr": "2027-01-02T20:19:00Z",
-   "miles": 237.31,
-   "mph": 94.2,
-   "posAt": "2027-01-02T15:41:11Z"
+   "miles": 228.01,
+   "mph": 0.0,
+   "posAt": "2027-01-02T15:53:10Z"
   },
   {
    "no": "281",
@@ -1051,9 +1081,9 @@
    "live": true,
    "state": "enroute",
    "arr": "2027-01-02T23:34:00Z",
-   "miles": 283.49,
-   "mph": 57.6,
-   "posAt": "2027-01-02T15:41:11Z"
+   "miles": 279.18,
+   "mph": 69.1,
+   "posAt": "2027-01-02T15:53:11Z"
   },
   {
    "no": "283",
@@ -1387,9 +1417,9 @@
  "sabresScores": [],
  "weather": {
   "temp": 30,
-  "desc": "Partly Cloudy",
-  "at": "2027-01-02T14:15:00Z",
-  "wind": "N 6 mph",
-  "feels": 24
+  "desc": "Mostly Clear",
+  "at": "2027-01-02T14:54:00Z",
+  "wind": "NE 8 mph",
+  "feels": 22
  }
 }
